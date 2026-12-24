@@ -5,7 +5,7 @@ import 'trainer_state.dart';
 class FeedbackCoordinator {
   FeedbackCoordinator({
     required void Function() onChanged,
-    Duration feedbackDuration = const Duration(milliseconds: 900),
+    Duration feedbackDuration = const Duration(milliseconds: 500),
   }) : _onChanged = onChanged,
        _feedbackDuration = feedbackDuration;
 
@@ -18,12 +18,19 @@ class FeedbackCoordinator {
 
   TrainingFeedback? get feedback => _feedback;
 
-  Future<void> show(TrainingOutcome outcome, {Duration? holdDuration}) {
+  Future<void> show(
+    TrainingOutcome outcome, {
+    Duration? holdDuration,
+    String? correctAnswer,
+  }) {
     _feedbackTimer?.cancel();
     _feedbackCompleter?.complete();
     _feedbackCompleter = null;
 
-    _feedback = TrainingFeedback(outcome: outcome);
+    _feedback = TrainingFeedback(
+      outcome: outcome,
+      correctAnswer: correctAnswer,
+    );
     _onChanged();
 
     final completer = Completer<void>();

@@ -6,12 +6,7 @@ import 'training/domain/learning_language.dart';
 
 enum ExerciseDifficultyTier { easy, medium, hard }
 
-enum ExerciseMode {
-  speak,
-  chooseFromPrompt,
-  chooseFromAnswer,
-  listenAndChoose,
-}
+enum ExerciseMode { speak, chooseFromPrompt, chooseFromAnswer, listenAndChoose }
 
 extension ExerciseModeX on ExerciseMode {
   String get label {
@@ -167,6 +162,7 @@ class ExerciseCard {
     required this.promptText,
     required List<String> acceptedAnswers,
     required this.celebrationText,
+    this.progressLabel,
     this.concept,
     this.matcherConfig = const ExerciseMatcherConfig(),
     this.chooseFromPrompt,
@@ -184,6 +180,7 @@ class ExerciseCard {
   final String promptText;
   final List<String> acceptedAnswers;
   final String celebrationText;
+  final String? progressLabel;
   final ExerciseConcept? concept;
   final ExerciseMatcherConfig matcherConfig;
   final ChoiceExerciseSpec? chooseFromPrompt;

@@ -4,6 +4,7 @@ import 'dart:math' as math;
 import 'app_definition.dart';
 import 'base_language_profile.dart';
 import 'core/logging/app_logger.dart';
+import 'day_key.dart';
 import 'exercise_option_shuffler.dart';
 import 'exercise_models.dart';
 import 'feedback_coordinator.dart';
@@ -120,6 +121,8 @@ class TrainerSession {
   SessionStats? _sessionStats;
   TrainingCelebration? _pendingCelebration;
   int _celebrationEventId = 0;
+  DateTime? _sessionBoundaryAt;
+  bool get _sessionBoundaryReached => _sessionBoundaryAt != null;
   TrainingState _state = TrainingState.initial();
 
   bool get _shouldStop => _stopRequested || _disposeRequested || _disposed;
@@ -130,9 +133,15 @@ class TrainerSession {
 
   TrainingState get state => _state;
   Stream<List<double>> get soundStream => _services.soundWave.stream;
+  int get dailyCardsCompleted => _progressManager.dailySummary().completedToday;
   int get dailyGoalCards => _progressManager.dailySummary().targetToday;
-  int get sessionCardsCompleted => _sessionTracker.cardsCompleted;
-  int get sessionTargetCards => _sessionTracker.targetCards;
+  int get sessionCardsCompleted => _sessionBoundaryReached
+      ? dailyGoalCards
+      : SessionProgressPlan.currentSessionProgress(
+          cardsCompletedToday: _progressManager.dailySummary().completedToday,
+          sessionSize: dailyGoalCards,
+        );
+  int get sessionTargetCards => dailyGoalCards;
   TrainerSessionPhase get phase => _phase;
 
   set onStateChanged(void Function() callback) {
@@ -206,6 +215,7 @@ class TrainerSession {
       ),
     );
     if (_shouldStop) return;
+    _resetSessionCounters();
     if (!_progressManager.hasRemainingCards) {
       await _completeSessionCore(reason: SessionCompletionReason.noCards);
       return;
@@ -213,7 +223,6 @@ class TrainerSession {
     _runtimeCoordinator.resetInteraction();
     _silentDetector.reset();
     _errorMessage = null;
-    _resetSessionCounters(targetCards: _initialSessionTargetCards());
     await _services.keepAwake.setEnabled(true);
     if (_shouldStop) return;
     await _startNextCardCore();
@@ -227,13 +236,15 @@ class TrainerSession {
 
   Future<void> _continueSessionCore() async {
     if (_shouldStop) return;
-    if (_phase != TrainerSessionPhase.sessionCompleted || _disposeRequested) {
+    if (_phase != TrainerSessionPhase.sessionCompleted ||
+        _disposeRequested ||
+        !_progressManager.hasRemainingCards) {
       return;
     }
     _transitionTo(TrainerSessionPhase.starting, reason: 'continue requested');
     _autoStopCommitted = false;
     _silentDetector.reset();
-    _resetSessionCounters(targetCards: dailyGoalCards);
+    _resetSessionCounters();
     _sessionStats = null;
     _errorMessage = null;
     _pendingCelebration = null;
@@ -541,19 +552,9 @@ class TrainerSession {
     );
   }
 
-  int _initialSessionTargetCards() {
-    final summary = _progressManager.dailySummary();
-    final sessionSize = SessionProgressPlan.normalizeSessionSize(
-      summary.targetToday,
-    );
-    return SessionProgressPlan.cardsToFinishCurrentSession(
-      cardsCompletedToday: summary.completedToday,
-      sessionSize: sessionSize,
-    );
-  }
-
-  void _resetSessionCounters({required int targetCards}) {
-    _sessionTracker.reset(targetCards: targetCards);
+  void _resetSessionCounters() {
+    _sessionBoundaryAt = null;
+    _sessionTracker.reset();
   }
 
   void _syncState() {
@@ -597,25 +598,32 @@ class TrainerSession {
         reason: 'session completion: ${reason.name}',
       );
     }
-    final now = DateTime.now();
+    final now = _sessionBoundaryAt ?? DateTime.now();
     final elapsed = _sessionTracker.elapsed(now: now);
-    final todayStats = await _sessionStatsRecorder.record(
-      cardsCompleted: _sessionTracker.cardsCompleted,
-      elapsed: elapsed,
-      now: now,
-    );
+    final dailySummary = _progressManager.dailySummary(now: now);
+    final todayStats = _sessionTracker.statsPersisted
+        ? _settingsRepository.readDailySessionStats(now: now)
+        : await _sessionStatsRecorder.record(
+            cardsCompleted: _sessionTracker.cardsCompleted,
+            completedToday: dailySummary.completedToday,
+            sessionSize: dailySummary.targetToday,
+            elapsed: elapsed,
+            now: now,
+          );
     if (_sessionTracker.hasCompletedCards) {
       _sessionTracker.markStatsPersisted();
     }
-    final dailySummary = _progressManager.dailySummary(now: now);
     if (_shouldStop) return;
     await _runtimeCoordinator.disposeRuntime(clearState: true);
     if (_shouldStop) return;
     await _services.keepAwake.setEnabled(false);
     if (_shouldStop) return;
     _sessionStats = SessionStats(
-      cardsCompleted: _sessionTracker.cardsCompleted,
+      cardsCompleted: sessionCardsCompleted,
       duration: elapsed,
+      earnedSessionReward: _sessionBoundaryReached,
+      courseCompleted: !_progressManager.hasRemainingCards,
+      dayKey: formatDayKey(now),
       sessionsCompletedToday: todayStats.sessionsCompleted,
       cardsCompletedToday: dailySummary.completedToday,
       durationToday: todayStats.duration,
@@ -636,9 +644,12 @@ class TrainerSession {
     if (_sessionTracker.startedAt == null) {
       return;
     }
-    final now = DateTime.now();
+    final now = _sessionBoundaryAt ?? DateTime.now();
+    final summary = _progressManager.dailySummary(now: now);
     await _sessionStatsRecorder.record(
       cardsCompleted: _sessionTracker.cardsCompleted,
+      completedToday: summary.completedToday,
+      sessionSize: summary.targetToday,
       elapsed: _sessionTracker.elapsed(now: now),
       now: now,
     );
@@ -649,7 +660,7 @@ class TrainerSession {
     if (_stopRequested || _disposeRequested || !_isTrainingLifecycleActive) {
       return;
     }
-    if (_sessionTracker.reachedLimit) {
+    if (_sessionBoundaryReached) {
       await _handleSessionLimitReached();
       return;
     }
@@ -830,19 +841,38 @@ class TrainerSession {
     final taskState = claim.taskState;
     await _runtimeCoordinator.disposeClaim(claim);
     if (_shouldStop) return;
+    final answeredAt = DateTime.now();
     final progressUpdate = await _taskProgressRecorder.record(
       taskState: taskState,
+      now: answeredAt,
       outcome: outcome,
       language: _currentLanguage(),
     );
     if (_shouldStop) return;
+    if (progressUpdate.affectsProgress && !progressUpdate.isSkipped) {
+      final summary = _progressManager.dailySummary(now: answeredAt);
+      if (SessionProgressPlan.isSessionBoundary(
+        cardsCompletedToday: summary.completedToday,
+        sessionSize: summary.targetToday,
+      )) {
+        _sessionBoundaryAt = answeredAt;
+        // Commit the earned block and streak before showing any interruptible
+        // animation or mastery overlay. Completion/stop will not count it twice.
+        await _persistCurrentSessionIfNeeded();
+        if (_shouldStop) return;
+      }
+    }
     if (progressUpdate.affectsProgress && progressUpdate.learned) {
-      await _queueCelebration(taskState);
+      _queueCelebration(taskState);
       if (_shouldStop) return;
     }
 
     final feedbackHold = _feedbackCoordinator.show(
       outcome,
+      correctAnswer:
+          outcome == TrainingOutcome.wrong || outcome == TrainingOutcome.timeout
+          ? taskState.expectedAnswer
+          : null,
       holdDuration: _feedbackHoldDuration(taskState, outcome),
     );
 
@@ -890,22 +920,24 @@ class TrainerSession {
     TaskState taskState,
     TrainingOutcome outcome,
   ) {
+    if (outcome == TrainingOutcome.wrong ||
+        outcome == TrainingOutcome.timeout) {
+      return const Duration(milliseconds: 2200);
+    }
     if (taskState is SpeakState && outcome == TrainingOutcome.correct) {
       return _fastSpeechCorrectFeedbackDuration;
     }
     return null;
   }
 
-  Future<void> _queueCelebration(TaskState taskState) async {
-    final nextCounter = _settingsRepository.readCelebrationCounter() + 1;
-    await _settingsRepository.setCelebrationCounter(nextCounter);
+  void _queueCelebration(TaskState taskState) {
+    final nextCounter = _progressManager.learnedCount;
     if (_shouldStop) return;
     _celebrationEventId += 1;
     _pendingCelebration = TrainingCelebration(
       eventId: _celebrationEventId,
       counter: nextCounter,
       masteredText: taskState.celebrationText,
-      modeLabel: taskState.mode.label,
       categoryLabel: taskState.family.label,
     );
     _syncState();

@@ -7,6 +7,7 @@ import 'package:trainer_core/trainer_core.dart'
     show SessionStats, TrainingEndButton;
 
 import '../view_models/training_status_view_model.dart';
+import 'reward_media_index.dart';
 
 class TrainingStatusView extends StatelessWidget {
   const TrainingStatusView({
@@ -139,9 +140,9 @@ class _SessionSummaryCardState extends State<_SessionSummaryCard> {
     final sessionWord = widget.stats.sessionsCompletedToday == 1
         ? 'session'
         : 'sessions';
-    final selectedImage = _resolveImageAsset(
-      widget.stats.sessionsCompletedToday,
-    );
+    final selectedImage = widget.stats.earnedSessionReward
+        ? _resolveImageAsset(widget.stats.sessionsCompletedToday)
+        : null;
     final buttonGap = widget.fullscreen ? 12.0 : 8.0;
     final cardPadding = widget.fullscreen ? 24.0 : 16.0;
     final borderRadius = widget.fullscreen ? 24.0 : 16.0;
@@ -155,7 +156,9 @@ class _SessionSummaryCardState extends State<_SessionSummaryCard> {
             _buildSessionImage(theme, selectedImage, imageSize),
             const SizedBox(height: 16),
             Text(
-              'Session complete',
+              widget.stats.courseCompleted
+                  ? 'All cards learned'
+                  : 'Session complete',
               style: theme.textTheme.headlineSmall?.copyWith(
                 fontWeight: FontWeight.w700,
               ),
@@ -163,12 +166,12 @@ class _SessionSummaryCardState extends State<_SessionSummaryCard> {
             ),
             const SizedBox(height: 12),
             Text(
-              'This session: ${widget.stats.cardsCompleted} cards',
+              'This block: ${widget.stats.cardsCompleted} answers',
               style: textStyle,
               textAlign: TextAlign.center,
             ),
             Text(
-              'This duration: ${_formatDuration(widget.stats.duration)}',
+              'This visit: ${_formatDuration(widget.stats.duration)}',
               style: textStyle,
               textAlign: TextAlign.center,
             ),
@@ -179,7 +182,7 @@ class _SessionSummaryCardState extends State<_SessionSummaryCard> {
               textAlign: TextAlign.center,
             ),
             Text(
-              'Cards today: ${widget.stats.cardsCompletedToday}',
+              'Answers today: ${widget.stats.cardsCompletedToday}',
               style: textStyle,
               textAlign: TextAlign.center,
             ),
@@ -189,14 +192,16 @@ class _SessionSummaryCardState extends State<_SessionSummaryCard> {
               textAlign: TextAlign.center,
             ),
             const SizedBox(height: 20),
-            SizedBox(
-              width: double.infinity,
-              child: FilledButton(
-                onPressed: widget.onContinue,
-                child: const Text('Continue session'),
+            if (!widget.stats.courseCompleted) ...[
+              SizedBox(
+                width: double.infinity,
+                child: FilledButton(
+                  onPressed: widget.onContinue,
+                  child: const Text('Continue session'),
+                ),
               ),
-            ),
-            SizedBox(height: buttonGap),
+              SizedBox(height: buttonGap),
+            ],
             TrainingEndButton(onPressed: widget.onEndTraining, expand: true),
           ],
         );
@@ -280,8 +285,11 @@ class _SessionSummaryCardState extends State<_SessionSummaryCard> {
 
   String? _resolveImageAsset(int sessionNumber) {
     if (_images.isEmpty) return null;
-    final normalizedSessionNumber = sessionNumber <= 0 ? 1 : sessionNumber;
-    final index = (normalizedSessionNumber - 1) % _images.length;
+    final index = rewardMediaIndex(
+      widget.stats.dayKey,
+      sessionNumber,
+      _images.length,
+    );
     return _images[index].asset;
   }
 

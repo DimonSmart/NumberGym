@@ -2,54 +2,41 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:trainer_core/trainer_core.dart';
 
 void main() {
-  test('target cards follow started and completed sessions', () {
+  test('block progress is independent of visits and bonus practice', () {
     expect(
-      SessionProgressPlan.targetCards(
-        cardsCompletedToday: 0,
-        sessionsCompleted: 0,
-        sessionSize: 50,
-      ),
-      50,
-    );
-    expect(
-      SessionProgressPlan.targetCards(
+      SessionProgressPlan.currentSessionProgress(
         cardsCompletedToday: 5,
-        sessionsCompleted: 0,
         sessionSize: 50,
       ),
-      50,
+      5,
     );
     expect(
-      SessionProgressPlan.targetCards(
+      SessionProgressPlan.isSessionBoundary(
+        cardsCompletedToday: 49,
+        sessionSize: 50,
+      ),
+      isFalse,
+    );
+    expect(
+      SessionProgressPlan.isSessionBoundary(
         cardsCompletedToday: 50,
-        sessionsCompleted: 1,
         sessionSize: 50,
       ),
-      50,
+      isTrue,
     );
     expect(
-      SessionProgressPlan.targetCards(
+      SessionProgressPlan.currentSessionProgress(
         cardsCompletedToday: 51,
-        sessionsCompleted: 1,
         sessionSize: 50,
       ),
-      100,
+      1,
     );
     expect(
-      SessionProgressPlan.targetCards(
+      SessionProgressPlan.isSessionBoundary(
         cardsCompletedToday: 100,
-        sessionsCompleted: 2,
         sessionSize: 50,
       ),
-      100,
-    );
-    expect(
-      SessionProgressPlan.targetCards(
-        cardsCompletedToday: 150,
-        sessionsCompleted: 3,
-        sessionSize: 50,
-      ),
-      150,
+      isTrue,
     );
   });
 

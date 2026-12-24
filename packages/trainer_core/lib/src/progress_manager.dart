@@ -1,6 +1,7 @@
 import 'dart:math';
 
 import 'daily_study_summary.dart';
+import 'day_key.dart';
 import 'exercise_models.dart';
 import 'learning_params.dart';
 import 'trainer_repositories.dart';
@@ -161,14 +162,7 @@ class ProgressManager {
     }
 
     final newCardsLimitReached = _isDailyNewLimitReached(resolvedNow);
-    if (newCardsLimitReached) {
-      final practiced = unlearnedCards.where((card) {
-        return progressFor(card.progressId).totalAttempts > 0;
-      }).toList();
-      if (practiced.isNotEmpty) {
-        unlearnedCards = practiced;
-      }
-    }
+    unlearnedCards = _activeCandidates(unlearnedCards, newCardsLimitReached);
 
     final weightByKey = <String, double>{};
     for (final card in unlearnedCards) {
@@ -186,6 +180,37 @@ class ProgressManager {
     }
     _rememberPicked(picked.progressId.storageKey);
     return picked;
+  }
+
+  List<ExerciseCard> _activeCandidates(
+    List<ExerciseCard> unlearnedCards,
+    bool newCardsLimitReached,
+  ) {
+    final started = unlearnedCards
+        .where((card) => progressFor(card.progressId).totalAttempts > 0)
+        .toList();
+    final fresh = unlearnedCards
+        .where((card) => progressFor(card.progressId).totalAttempts == 0)
+        .toList();
+    // Drain legacy queues rather than introduce new cards indefinitely.
+    // The limit counts started eligible cards; forced modes/capabilities may
+    // change the eligible set, so an empty queue never blocks learning.
+    final activeLimit = _learningParams.activeCardLimit;
+    if (started.isNotEmpty &&
+        (started.length >= activeLimit ||
+            newCardsLimitReached ||
+            fresh.isEmpty)) {
+      unlearnedCards = started;
+    } else if (fresh.isNotEmpty) {
+      // Introduce from the easiest available tier, then use weighted repetition.
+      final easiest = fresh
+          .map((c) => c.family.difficultyTier.index)
+          .reduce(min);
+      unlearnedCards = fresh
+          .where((c) => c.family.difficultyTier.index == easiest)
+          .toList();
+    }
+    return unlearnedCards;
   }
 
   Future<ProgressAttemptResult> recordAttempt({
@@ -208,7 +233,11 @@ class ProgressManager {
         timestamp.difference(
               DateTime.fromMillisecondsSinceEpoch(lastCluster.lastAnswerAt),
             ) <=
-            Duration(minutes: _learningParams.clusterMaxGapMinutes);
+            Duration(minutes: _learningParams.clusterMaxGapMinutes) &&
+        formatDayKey(timestamp) ==
+            formatDayKey(
+              DateTime.fromMillisecondsSinceEpoch(lastCluster.lastAnswerAt),
+            );
 
     final createdNewCluster = !withinGap;
     if (withinGap) {
@@ -230,15 +259,30 @@ class ProgressManager {
     }
 
     if (clusters.length > _learningParams.maxStoredClusters) {
-      clusters.removeRange(
-        0,
-        clusters.length - _learningParams.maxStoredClusters,
-      );
+      // Never discard today's counts, even with many separated practices.
+      while (clusters.length > _learningParams.maxStoredClusters &&
+          formatDayKey(
+                DateTime.fromMillisecondsSinceEpoch(
+                  clusters.first.lastAnswerAt,
+                ),
+              ) !=
+              formatDayKey(timestamp)) {
+        clusters.removeAt(0);
+      }
     }
 
+    final recentLimit = max(10, _learningParams.recentAttemptsWindow);
+    final recent = [
+      ...progress.knownRecentOutcomes(recentLimit - 1),
+      isCorrect,
+    ];
     var updated = progress.copyWith(
       clusters: clusters,
       consecutiveCorrect: isCorrect ? progress.consecutiveCorrect + 1 : 0,
+      lifetimeCorrect: progress.totalCorrect + (isCorrect ? 1 : 0),
+      lifetimeWrong: progress.totalWrong + (!isCorrect && !isSkipped ? 1 : 0),
+      lifetimeSkipped: progress.totalSkipped + (isSkipped ? 1 : 0),
+      recentOutcomes: recent,
     );
     if (updated.firstAttemptAt == 0) {
       updated = updated.copyWith(firstAttemptAt: updatedLastAnswerAt);
@@ -246,7 +290,9 @@ class ProgressManager {
 
     final family = _cardsByProgressKey[key]?.family;
     final wasLearned = progress.learned;
-    final isLearnedNow = family != null && _meetsMastery(family, updated);
+    final isLearnedNow =
+        wasLearned ||
+        (isCorrect && family != null && _meetsMastery(family, updated));
     updated = updated.copyWith(
       learned: isLearnedNow,
       learnedAt: isLearnedNow
@@ -268,8 +314,9 @@ class ProgressManager {
     final unlearned = _cards
         .where((card) => !(progressFor(card.progressId).learned))
         .toList();
+    final candidates = _activeCandidates(unlearned, newCardsLimitReached);
     final weightByKey = <String, double>{};
-    for (final card in unlearned) {
+    for (final card in candidates) {
       weightByKey[card.progressId.storageKey] = _cardWeight(
         card,
         progressFor(card.progressId),
@@ -278,7 +325,7 @@ class ProgressManager {
         applyCooldown: false,
       );
     }
-    final prioritized = unlearned.toList()
+    final prioritized = candidates.toList()
       ..sort((left, right) {
         final leftWeight = weightByKey[left.progressId.storageKey] ?? 0;
         final rightWeight = weightByKey[right.progressId.storageKey] ?? 0;
@@ -321,7 +368,10 @@ class ProgressManager {
   }
 
   bool _meetsMastery(ExerciseFamily family, CardProgress progress) {
-    if (progress.totalAttempts < _learningParams.minAttemptsToLearn) {
+    if (progress.answeredAttempts < _learningParams.minAttemptsToLearn ||
+        !progress.hasKnownRecentAccuracy(
+          _learningParams.recentAttemptsWindow,
+        )) {
       return false;
     }
     final accuracy = progress.recentAccuracy(
@@ -371,6 +421,11 @@ class ProgressManager {
       );
       final weakness = (targetAccuracy - recentAccuracy).clamp(0.0, 1.0);
       weight *= 1 + weakness * _learningParams.weaknessBoost;
+      // Keep near-mastery cards visible rather than rewarding novelty alone.
+      weight *=
+          1 +
+          (progress.answeredAttempts / _learningParams.minAttemptsToLearn)
+              .clamp(0.0, 1.0);
 
       if (progress.totalAttempts == 0) {
         weight *= newCardsLimitReached ? 0.05 : _learningParams.newCardBoost;
@@ -415,47 +470,12 @@ class ProgressManager {
     }
   }
 
-  bool _isDailyNewLimitReached(DateTime now) {
-    return _countNewCardsStartedToday(now) >=
-        _learningParams.dailyNewCardsLimit;
-  }
+  bool _isDailyNewLimitReached(DateTime now) =>
+      dailySummary(now: now).newCardsRemaining == 0;
 
-  int _countNewCardsStartedToday(DateTime now) {
-    final startOfDay = DateTime(
-      now.year,
-      now.month,
-      now.day,
-    ).millisecondsSinceEpoch;
-    final endOfDay =
-        DateTime(now.year, now.month, now.day + 1).millisecondsSinceEpoch - 1;
-    var count = 0;
-    for (final progress in _progressByKey.values) {
-      final firstAttemptAt = progress.firstAttemptAt;
-      if (firstAttemptAt >= startOfDay && firstAttemptAt <= endOfDay) {
-        count += 1;
-      }
-    }
-    return count;
-  }
+  int _countNewCardsStartedToday(DateTime now) =>
+      dailySummary(now: now).newCardsToday;
 
-  int _countAttemptsToday(DateTime now) {
-    final startOfDay = DateTime(
-      now.year,
-      now.month,
-      now.day,
-    ).millisecondsSinceEpoch;
-    final endOfDay =
-        DateTime(now.year, now.month, now.day + 1).millisecondsSinceEpoch - 1;
-    var attempts = 0;
-    for (final progress in _progressByKey.values) {
-      for (final cluster in progress.clusters) {
-        final at = cluster.lastAnswerAt;
-        if (at < startOfDay || at > endOfDay) {
-          continue;
-        }
-        attempts += cluster.totalAttempts;
-      }
-    }
-    return attempts;
-  }
+  int _countAttemptsToday(DateTime now) =>
+      dailySummary(now: now).completedToday;
 }

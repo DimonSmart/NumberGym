@@ -27,11 +27,6 @@ void main() {
     await tempDir.delete(recursive: true);
   });
 
-  test('celebration counter defaults to zero', () {
-    final repository = SettingsRepository(box);
-    expect(repository.readCelebrationCounter(), 0);
-  });
-
   test('auto simulation settings have safe defaults', () {
     final repository = SettingsRepository(box);
     expect(repository.readAutoSimulationEnabled(), isFalse);
@@ -70,15 +65,6 @@ void main() {
       repository.readAutoSimulationContinueCount(),
       autoSimulationContinueCountMax,
     );
-  });
-
-  test('celebration counter is persisted as non-negative value', () async {
-    final repository = SettingsRepository(box);
-    await repository.setCelebrationCounter(-3);
-    expect(repository.readCelebrationCounter(), 0);
-
-    await repository.setCelebrationCounter(7);
-    expect(repository.readCelebrationCounter(), 7);
   });
 
   test('daily session stats default to zero for current day', () {
@@ -126,8 +112,9 @@ void main() {
       final now = DateTime(2026, 2, 9, 9, 0);
 
       var stats = repository.readDailySessionStats(now: now);
-      stats = stats.addSession(
-        cards: 20,
+      stats = stats.recordPractice(
+        completedToday: 20,
+        sessionSize: 50,
         sessionDuration: const Duration(minutes: 4, seconds: 15),
         now: now,
       );
@@ -135,8 +122,9 @@ void main() {
 
       final later = DateTime(2026, 2, 9, 18, 0);
       stats = repository.readDailySessionStats(now: later);
-      stats = stats.addSession(
-        cards: 18,
+      stats = stats.recordPractice(
+        completedToday: 38,
+        sessionSize: 50,
         sessionDuration: const Duration(minutes: 3, seconds: 45),
         now: later,
       );
@@ -145,7 +133,7 @@ void main() {
       final sameDay = repository.readDailySessionStats(
         now: DateTime(2026, 2, 9, 22, 0),
       );
-      expect(sameDay.sessionsCompleted, 2);
+      expect(sameDay.sessionsCompleted, 0);
       expect(sameDay.cardsCompleted, 38);
       expect(sameDay.durationSeconds, 480);
     },

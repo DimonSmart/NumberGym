@@ -31,6 +31,7 @@ class ChoiceRuntime extends TaskRuntimeBase {
              remaining: cardDuration,
            ),
            options: spec.options,
+           correctAnswer: spec.correctOption,
          ),
        );
 
@@ -123,6 +124,7 @@ class ChoiceRuntime extends TaskRuntimeBase {
         remaining: _cardTimer.remaining(),
       ),
       options: _spec.options,
+      correctAnswer: _spec.correctOption,
     );
   }
 

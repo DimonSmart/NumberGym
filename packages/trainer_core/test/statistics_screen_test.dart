@@ -118,7 +118,7 @@ void main() {
       expect(find.text('Learned concepts: 0/1'), findsNothing);
       expect(find.text('0/1 learned'), findsNothing);
       expect(find.text('2/3 correct'), findsNothing);
-      expect(find.text('2/20'), findsWidgets);
+      expect(find.text('0%'), findsWidgets);
       expect(find.text('concepto'), findsNothing);
       expect(find.textContaining('lentamente'), findsNothing);
 
@@ -128,7 +128,7 @@ void main() {
       expect(find.text('concepto'), findsOneWidget);
       expect(find.textContaining('lentamente'), findsOneWidget);
       expect(find.text('I am here.'), findsNothing);
-      expect(find.text('2/20'), findsWidgets);
+      expect(find.text('0%'), findsWidgets);
     },
   );
 
@@ -182,8 +182,8 @@ void main() {
     expect(find.text('10'), findsOneWidget);
     expect(find.text('11'), findsOneWidget);
     expect(find.text('15'), findsOneWidget);
-    expect(find.text('3/20'), findsOneWidget);
-    expect(find.text('0/20'), findsWidgets);
+    expect(find.text('15%'), findsOneWidget);
+    expect(find.text('0%'), findsWidgets);
 
     final firstRowTop = tester.getTopLeft(find.text('10')).dy;
     final sixthTileTop = tester.getTopLeft(find.text('15')).dy;

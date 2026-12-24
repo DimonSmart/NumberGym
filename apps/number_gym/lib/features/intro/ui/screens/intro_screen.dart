@@ -84,11 +84,7 @@ class _IntroScreenState extends State<IntroScreen> {
     final cardsCompletedToday = dailySummary.completedToday < 0
         ? 0
         : dailySummary.completedToday;
-    final cardsTargetToday = SessionProgressPlan.targetCards(
-      cardsCompletedToday: cardsCompletedToday,
-      sessionsCompleted: dailySessionStats.sessionsCompleted,
-      sessionSize: sessionCardGoal,
-    );
+    final cardsTargetToday = dailySummary.targetToday;
 
     if (!mounted || requestId != _progressLoadRequestId) return;
     setState(() {
@@ -331,7 +327,7 @@ class _IntroScreenState extends State<IntroScreen> {
     final durationText = _formatDuration(_dailySessionStats.duration);
     final statusText = sessionBoundary
         ? '$sessionsCompleted $sessionWord completed today'
-        : 'Current session: $sessionProgress/$_sessionCardGoal';
+        : 'Current session: $sessionProgress/$_sessionCardGoal answers';
 
     return Container(
       width: double.infinity,
@@ -362,7 +358,10 @@ class _IntroScreenState extends State<IntroScreen> {
                 ],
               ),
               const SizedBox(height: 4),
-              Text('$completed of $goal cards', style: subStyle),
+              Text(
+                '${math.min(completed, goal)} of $goal answers',
+                style: subStyle,
+              ),
               Text(statusText, style: subStyle),
               Text('Duration today: $durationText', style: subStyle),
             ],

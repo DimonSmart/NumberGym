@@ -50,31 +50,11 @@ Compatibility matrix: `Docs/itemtype_learning_method.md`.
 
 ## 5. Session and scheduling rules
 
-- Training starts only if there are remaining unlearned cards.
-- Next card is chosen by weighted random from eligible unlearned cards.
-- Card weight factors:
-  - base type weight;
-  - weakness boost (relative to target accuracy);
-  - new-card boost;
-  - recent mistake boost;
-  - repeat cooldown penalty.
-- Daily controls:
-  - attempt limit;
-  - new-card limit.
-
-Learned cards are excluded from normal scheduling.
+[IDD-0005](../.idd/intent/IDD-0005.spec-learning-progress-and-gamification.md) is the authoritative behavior for scheduling, mastery, sessions, streaks and rewards.
 
 ## 6. Progress and mastery
 
-For each card, progress stores attempt clusters:
-- `correctCount`, `wrongCount`, `skippedCount`;
-- `lastAnswerAt`;
-- `firstAttemptAt`;
-- `learned`, `learnedAt`.
-
-Mastery requires:
-- minimum total attempts;
-- recent accuracy above item-type target.
+Progress stores stable card IDs, lifetime counts, exact recent outcomes, daily time clusters and earned mastery. The shared trainer owns calculations; content provides mastery thresholds and labels.
 
 ## 7. Task availability
 
@@ -96,8 +76,7 @@ Stored values include:
 - forced debug item type (debug only);
 - selected TTS voice per language;
 - daily session stats per language;
-- study streak per language;
-- celebration counter.
+- study streak per language.
 
 ## 9. Statistics
 

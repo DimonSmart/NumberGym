@@ -52,8 +52,6 @@ class TrainingStatsFamilyProgress {
     required this.learnedCards,
     required this.totalCorrect,
     required this.totalAttempts,
-    required this.creditedCorrectAttempts,
-    required this.requiredCorrectAttempts,
     required List<TrainingStatsCardProgress> cards,
     required List<TrainingStatsConceptProgress> concepts,
   }) : cards = List<TrainingStatsCardProgress>.unmodifiable(cards),
@@ -64,8 +62,6 @@ class TrainingStatsFamilyProgress {
   final int learnedCards;
   final int totalCorrect;
   final int totalAttempts;
-  final int creditedCorrectAttempts;
-  final int requiredCorrectAttempts;
   final List<TrainingStatsCardProgress> cards;
   final List<TrainingStatsConceptProgress> concepts;
 
@@ -81,8 +77,6 @@ class TrainingStatsConceptProgress {
     required this.learnedCards,
     required this.totalCorrect,
     required this.totalAttempts,
-    required this.creditedCorrectAttempts,
-    required this.requiredCorrectAttempts,
     required List<TrainingStatsCardProgress> cards,
   }) : cards = List<TrainingStatsCardProgress>.unmodifiable(cards);
 
@@ -91,17 +85,16 @@ class TrainingStatsConceptProgress {
   final int learnedCards;
   final int totalCorrect;
   final int totalAttempts;
-  final int creditedCorrectAttempts;
-  final int requiredCorrectAttempts;
   final List<TrainingStatsCardProgress> cards;
 
   bool get learned => totalCards > 0 && learnedCards == totalCards;
-  double get progressValue {
-    if (requiredCorrectAttempts <= 0) {
-      return 0;
-    }
-    return creditedCorrectAttempts / requiredCorrectAttempts;
-  }
+  double get progressValue => cards.isEmpty
+      ? 0
+      : cards.fold<double>(
+              0,
+              (sum, card) => sum + card.learningProgress.progressValue,
+            ) /
+            cards.length;
 }
 
 class TrainingStatsCardProgress {
@@ -157,21 +150,31 @@ class TrainingStatsLoader {
             rawProgress[card.progressId.storageKey] ?? CardProgress.empty,
     };
 
+    final dailySummary = DailyStudySummary.fromProgress(
+      progressById.values,
+      now: resolvedNow,
+      dailyAttemptLimit: _learningParams.dailyAttemptLimit,
+      dailyNewCardsLimit: _learningParams.dailyNewCardsLimit,
+    );
+    final dailyStats = _settingsRepository
+        .readDailySessionStats(now: resolvedNow)
+        .recordPractice(
+          completedToday: dailySummary.completedToday,
+          sessionSize: dailySummary.targetToday,
+          sessionDuration: Duration.zero,
+          now: resolvedNow,
+        );
     return TrainingStatsSnapshot(
       baseLanguage: baseLanguage,
       language: language,
       cards: snapshot.cards,
       progressById: progressById,
       learningParams: _learningParams,
-      dailySummary: DailyStudySummary.fromProgress(
-        progressById.values,
-        now: resolvedNow,
-      ),
-      dailySessionStats: _settingsRepository.readDailySessionStats(
-        now: resolvedNow,
-      ),
+      dailySummary: dailySummary,
+      dailySessionStats: dailyStats,
       streakSnapshot: _studyStreakService.readCurrentStreakSnapshot(
         now: resolvedNow,
+        sessionsCompletedToday: dailyStats.sessionsCompleted,
       ),
     );
   }
@@ -199,10 +202,6 @@ List<TrainingStatsFamilyProgress> _buildFamilyProgress(
     family.totalCards += 1;
     family.totalCorrect += progress.totalCorrect;
     family.totalAttempts += progress.totalAttempts;
-    family.creditedCorrectAttempts +=
-        cardLearningProgress.creditedCorrectAttempts;
-    family.requiredCorrectAttempts +=
-        cardLearningProgress.requiredCorrectAttempts;
     if (learned) {
       family.learnedCards += 1;
     }
@@ -225,10 +224,6 @@ List<TrainingStatsFamilyProgress> _buildFamilyProgress(
     conceptProgress.totalCards += 1;
     conceptProgress.totalCorrect += progress.totalCorrect;
     conceptProgress.totalAttempts += progress.totalAttempts;
-    conceptProgress.creditedCorrectAttempts +=
-        cardLearningProgress.creditedCorrectAttempts;
-    conceptProgress.requiredCorrectAttempts +=
-        cardLearningProgress.requiredCorrectAttempts;
     conceptProgress.cards.add(
       TrainingStatsCardProgress(
         card: card,
@@ -255,8 +250,6 @@ class _FamilyProgressBuilder {
   int learnedCards = 0;
   int totalCorrect = 0;
   int totalAttempts = 0;
-  int creditedCorrectAttempts = 0;
-  int requiredCorrectAttempts = 0;
   final List<TrainingStatsCardProgress> cards = <TrainingStatsCardProgress>[];
 
   TrainingStatsFamilyProgress build() {
@@ -273,8 +266,6 @@ class _FamilyProgressBuilder {
       learnedCards: learnedCards,
       totalCorrect: totalCorrect,
       totalAttempts: totalAttempts,
-      creditedCorrectAttempts: creditedCorrectAttempts,
-      requiredCorrectAttempts: requiredCorrectAttempts,
       cards: sortedCards,
       concepts: concepts,
     );
@@ -289,8 +280,6 @@ class _ConceptProgressBuilder {
   int learnedCards = 0;
   int totalCorrect = 0;
   int totalAttempts = 0;
-  int creditedCorrectAttempts = 0;
-  int requiredCorrectAttempts = 0;
   final List<TrainingStatsCardProgress> cards = <TrainingStatsCardProgress>[];
 
   TrainingStatsConceptProgress build() {
@@ -302,8 +291,6 @@ class _ConceptProgressBuilder {
       learnedCards: learnedCards,
       totalCorrect: totalCorrect,
       totalAttempts: totalAttempts,
-      creditedCorrectAttempts: creditedCorrectAttempts,
-      requiredCorrectAttempts: requiredCorrectAttempts,
       cards: sortedCards,
     );
   }

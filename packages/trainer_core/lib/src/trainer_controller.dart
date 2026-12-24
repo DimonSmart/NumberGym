@@ -53,6 +53,7 @@ class TrainerController extends ChangeNotifier {
   }
 
   Stream<List<double>> get soundStream => _session.soundStream;
+  int get dailyCardsCompleted => _session.dailyCardsCompleted;
   int get dailyGoalCards => _session.dailyGoalCards;
   int get sessionCardsCompleted => _session.sessionCardsCompleted;
   int get sessionTargetCards => _session.sessionTargetCards;

@@ -279,7 +279,11 @@ class _FeedbackBadge extends StatelessWidget {
     return Align(
       alignment: Alignment.center,
       child: Chip(
-        label: Text(label),
+        label: Text(
+          feedback.correctAnswer == null
+              ? label
+              : '$label · Correct answer: ${feedback.correctAnswer}',
+        ),
         backgroundColor: color.withValues(alpha: 0.15),
         labelStyle: theme.textTheme.labelLarge?.copyWith(color: color),
       ),
@@ -309,7 +313,7 @@ class _CelebrationCard extends StatelessWidget {
             ),
             const SizedBox(height: 6),
             Text(celebration.masteredText),
-            Text('${celebration.modeLabel} • ${celebration.categoryLabel}'),
+            Text(celebration.categoryLabel),
             const SizedBox(height: 10),
             FilledButton(onPressed: onContinue, child: const Text('Continue')),
           ],
@@ -340,25 +344,29 @@ class _SessionSummary extends StatelessWidget {
             mainAxisSize: MainAxisSize.min,
             children: [
               Text(
-                'Session Complete',
+                stats.courseCompleted
+                    ? 'All cards learned'
+                    : 'Session Complete',
                 style: Theme.of(
                   context,
                 ).textTheme.titleLarge?.copyWith(fontWeight: FontWeight.w700),
               ),
               const SizedBox(height: 12),
-              Text('Cards completed: ${stats.cardsCompleted}'),
+              Text('Answers in block: ${stats.cardsCompleted}'),
               Text('Sessions today: ${stats.sessionsCompletedToday}'),
-              Text('Cards today: ${stats.cardsCompletedToday}'),
+              Text('Answers today: ${stats.cardsCompletedToday}'),
               Text('Duration: ${stats.duration.inMinutes} min'),
               const SizedBox(height: 16),
               Row(
                 mainAxisAlignment: MainAxisAlignment.center,
                 children: [
-                  FilledButton(
-                    onPressed: onContinue,
-                    child: const Text('Continue'),
-                  ),
-                  const SizedBox(width: 12),
+                  if (!stats.courseCompleted) ...[
+                    FilledButton(
+                      onPressed: onContinue,
+                      child: const Text('Continue'),
+                    ),
+                    const SizedBox(width: 12),
+                  ],
                   TrainingEndButton(onPressed: onStop),
                 ],
               ),

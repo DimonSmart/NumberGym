@@ -17,6 +17,7 @@ import '../widgets/listening_view.dart';
 import '../widgets/multiple_choice_view.dart';
 import '../widgets/number_pronunciation_view.dart';
 import '../widgets/slider_peek.dart';
+import '../widgets/reward_media_index.dart';
 import '../widgets/training_status_view.dart';
 
 class TrainingScreen extends StatefulWidget {
@@ -46,8 +47,6 @@ class _TrainingScreenState extends State<TrainingScreen>
   static const String _successAnimationPrefix = 'assets/animations/success/';
   static const String _fallbackSuccessAnimation =
       'assets/animations/success/Success.json';
-  static const String _failureAnimationAsset =
-      'assets/animations/failure/Failure.json';
   static const Duration _overlayTransition = Duration(milliseconds: 200);
   static const Duration _autoSimulationTickDelay = Duration(milliseconds: 90);
   static const Duration _autoSimulationAfterFeedbackDelay = Duration(
@@ -114,6 +113,9 @@ class _TrainingScreenState extends State<TrainingScreen>
     _sessionSummaryVisibleSince = null;
     await _controller.initialize();
     if (!mounted) return;
+    _lastObservedSessionCards = _controller.sessionCardsCompleted;
+    _lastShownPeekMilestone = _lastObservedSessionCards ~/ 10;
+    _pendingPeekMilestone = 0;
     await _ensureTrainingStarted();
   }
 
@@ -151,6 +153,8 @@ class _TrainingScreenState extends State<TrainingScreen>
   void _trackSessionProgress({
     required int cardsCompleted,
     required bool canShowPeek,
+    required bool largerReward,
+    required int sessionTarget,
   }) {
     if (_lastObservedSessionCards != cardsCompleted) {
       final previous = _lastObservedSessionCards;
@@ -160,9 +164,15 @@ class _TrainingScreenState extends State<TrainingScreen>
         _lastShownPeekMilestone = 0;
       }
       final milestone = cardsCompleted ~/ 10;
-      if (milestone > _lastShownPeekMilestone) {
+      if (milestone > _lastShownPeekMilestone &&
+          cardsCompleted < sessionTarget) {
         _pendingPeekMilestone = milestone;
       }
+    }
+    if (largerReward) {
+      _lastShownPeekMilestone = cardsCompleted ~/ 10;
+      _pendingPeekMilestone = 0;
+      return;
     }
 
     if (!canShowPeek) return;
@@ -177,10 +187,13 @@ class _TrainingScreenState extends State<TrainingScreen>
     if (_pendingPeekMilestone <= _lastShownPeekMilestone) return;
     if (_sliderAssets.isEmpty) return;
 
-    final selected = pickRandomSliderPeekAsset(
-      assets: _sliderAssets,
-      random: _random,
-    );
+    final day = DateTime.now().toIso8601String().substring(0, 10);
+    final selected =
+        _sliderAssets[rewardMediaIndex(
+          day,
+          _controller.dailyCardsCompleted ~/ 10,
+          _sliderAssets.length,
+        )];
     final animation = createSliderPeekAnimation(
       controller: _sliderPeekController,
       clockPosition: selected.clockPosition,
@@ -193,19 +206,13 @@ class _TrainingScreenState extends State<TrainingScreen>
       _lastShownPeekMilestone = _pendingPeekMilestone;
     });
 
-    var timerWasPaused = false;
     try {
-      await _controller.pauseTaskTimer();
-      timerWasPaused = true;
       await playSliderPeekSequence(
         controller: _sliderPeekController,
         holdDuration: sliderPeekHoldDuration,
         shouldContinue: () => mounted,
       );
     } finally {
-      if (timerWasPaused && mounted) {
-        await _controller.resumeTaskTimer();
-      }
       if (mounted) {
         setState(() {
           _activeSliderAsset = null;
@@ -251,6 +258,11 @@ class _TrainingScreenState extends State<TrainingScreen>
           _trackSessionProgress(
             cardsCompleted: sessionCardsCompleted,
             canShowPeek: canShowPeek,
+            largerReward:
+                _controller.celebration != null ||
+                statusViewModel.sessionFinished ||
+                sessionCardsCompleted >= sessionTarget,
+            sessionTarget: sessionTarget,
           );
           _scheduleAutoSimulation();
 
@@ -386,6 +398,7 @@ class _TrainingScreenState extends State<TrainingScreen>
       _celebrationVisibleSince = null;
 
       if (state.sessionStats != null) {
+        if (state.sessionStats!.courseCompleted) return;
         if (state.phase != TrainerSessionPhase.sessionCompleted) {
           return;
         }
@@ -403,10 +416,6 @@ class _TrainingScreenState extends State<TrainingScreen>
         return;
       }
       _sessionSummaryVisibleSince = null;
-
-      if (_sliderPeekRunning) {
-        return;
-      }
 
       final task = state.currentTask;
       if (task == null) {
@@ -434,8 +443,8 @@ class _TrainingScreenState extends State<TrainingScreen>
   ) {
     final taskView = _buildTaskViewContent(theme, feedbackViewModel);
     return IgnorePointer(
-      ignoring: _sliderPeekRunning || !_controller.interactionEnabled,
-      child: TickerMode(enabled: !_sliderPeekRunning, child: taskView),
+      ignoring: !_controller.interactionEnabled,
+      child: taskView,
     );
   }
 
@@ -516,7 +525,6 @@ class _TrainingScreenState extends State<TrainingScreen>
                 accentColor: feedbackViewModel.overlayColor,
                 successAssetPrefix: _successAnimationPrefix,
                 fallbackSuccessAsset: _fallbackSuccessAnimation,
-                failureAsset: _failureAnimationAsset,
                 animationSize: _resolveOverlayAnimationSize(context),
               )
             : const SizedBox.shrink(key: ValueKey('feedback-hidden')),

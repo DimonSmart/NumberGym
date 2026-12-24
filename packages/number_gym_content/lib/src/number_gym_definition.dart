@@ -336,6 +336,7 @@ class NumberGymModule implements TrainingModule {
           language: language,
           familyId: 'phone33x3',
           localNumber: _uniquePhoneValue('phone33x3', rng, seen),
+          slot: i + 1,
         ),
       );
       seeds.add(
@@ -343,6 +344,7 @@ class NumberGymModule implements TrainingModule {
           language: language,
           familyId: 'phone3222',
           localNumber: _uniquePhoneValue('phone3222', rng, seen),
+          slot: i + 1,
         ),
       );
       seeds.add(
@@ -350,6 +352,7 @@ class NumberGymModule implements TrainingModule {
           language: language,
           familyId: 'phone2322',
           localNumber: _uniquePhoneValue('phone2322', rng, seen),
+          slot: i + 1,
         ),
       );
     }
@@ -360,6 +363,7 @@ class NumberGymModule implements TrainingModule {
     required LearningLanguage language,
     required String familyId,
     required int localNumber,
+    required int slot,
   }) {
     final family = _families[familyId]!;
     return _CardSeed(
@@ -372,6 +376,7 @@ class NumberGymModule implements TrainingModule {
       language: language,
       kind: _SeedKind.phone,
       phoneValue: localNumber,
+      slot: slot,
     );
   }
 
@@ -524,7 +529,10 @@ class NumberGymModule implements TrainingModule {
       displayText: displayText,
       promptText: displayText,
       acceptedAnswers: _uniqueStrings(<String>[displayText, spoken]),
-      celebrationText: '$displayText -> $spoken',
+      celebrationText: seed.kind == _SeedKind.timeRandom
+          ? 'Random time'
+          : '$displayText -> $spoken',
+      progressLabel: seed.kind == _SeedKind.timeRandom ? 'Random time' : null,
       matcherConfig: ExerciseMatcherConfig(promptAliases: promptAliases),
       chooseFromPrompt: ChoiceExerciseSpec(
         prompt: displayText,
@@ -594,7 +602,8 @@ class NumberGymModule implements TrainingModule {
         if (includePrefix) '+$_countryCode$compact',
         if (includePrefix) '$_countryCode$compact',
       ]),
-      celebrationText: '$prompt -> $spokenPrompt',
+      celebrationText: '${seed.family.shortLabel} · drill ${seed.slot}',
+      progressLabel: 'Drill ${seed.slot}',
       dynamicResolver: dynamicResolver,
     );
   }
@@ -855,6 +864,7 @@ class _CardSeed {
     this.numberValue,
     this.timeValue,
     this.phoneValue,
+    this.slot,
   });
 
   final ExerciseId id;
@@ -864,6 +874,7 @@ class _CardSeed {
   final int? numberValue;
   final TimeValue? timeValue;
   final int? phoneValue;
+  final int? slot;
 }
 
 List<String> _uniqueStrings(List<String> values) {

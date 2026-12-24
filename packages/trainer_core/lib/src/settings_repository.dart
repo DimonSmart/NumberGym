@@ -8,7 +8,6 @@ const String baseLanguageKey = 'baseLanguage';
 const String learningLanguageKey = 'learningLanguage';
 const String autoSimulationEnabledKey = 'autoSimulationEnabled';
 const String autoSimulationContinueCountKey = 'autoSimulationContinueCount';
-const String celebrationCounterKey = 'celebrationCounter';
 const String dailySessionStatsKeyPrefix = 'dailySessionStats';
 const String studyStreakKeyPrefix = 'studyStreak';
 const String debugForcedModeKey = 'debugForcedMode';
@@ -87,24 +86,6 @@ class SettingsRepository implements SettingsRepositoryBase {
     await settingsBox.put(
       autoSimulationContinueCountKey,
       _normalizeAutoSimulationContinueCount(count).toString(),
-    );
-  }
-
-  @override
-  int readCelebrationCounter() {
-    final raw = settingsBox.get(celebrationCounterKey);
-    final parsed = int.tryParse(raw ?? '');
-    if (parsed == null || parsed < 0) {
-      return 0;
-    }
-    return parsed;
-  }
-
-  @override
-  Future<void> setCelebrationCounter(int counter) async {
-    await settingsBox.put(
-      celebrationCounterKey,
-      (counter < 0 ? 0 : counter).toString(),
     );
   }
 

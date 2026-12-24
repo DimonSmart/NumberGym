@@ -32,12 +32,17 @@ class DailyStudySummary {
   }) {
     final resolvedNow = now ?? DateTime.now();
     final startOfDay = DateTime(
-      resolvedNow.year,
-      resolvedNow.month,
-      resolvedNow.day,
+      resolvedNow.toLocal().year,
+      resolvedNow.toLocal().month,
+      resolvedNow.toLocal().day,
     );
     final endOfDayMillis =
-        startOfDay.add(const Duration(days: 1)).millisecondsSinceEpoch - 1;
+        DateTime(
+          startOfDay.year,
+          startOfDay.month,
+          startOfDay.day + 1,
+        ).millisecondsSinceEpoch -
+        1;
     final startOfDayMillis = startOfDay.millisecondsSinceEpoch;
 
     var completedToday = 0;
@@ -62,7 +67,7 @@ class DailyStudySummary {
       targetToday: targetToday,
       remainingToday: remainingToday,
       nextDue: remainingToday == 0
-          ? startOfDay.add(const Duration(days: 1))
+          ? DateTime(startOfDay.year, startOfDay.month, startOfDay.day + 1)
           : null,
       newCardsToday: newCardsToday,
       newCardsRemaining: math.max(0, dailyNewCardsLimit - newCardsToday),
@@ -80,7 +85,7 @@ class DailyStudySummary {
       if (lastAnswerAt < startOfDayMillis || lastAnswerAt > endOfDayMillis) {
         continue;
       }
-      attempts += cluster.totalAttempts;
+      attempts += cluster.correctCount + cluster.wrongCount;
     }
     return attempts;
   }

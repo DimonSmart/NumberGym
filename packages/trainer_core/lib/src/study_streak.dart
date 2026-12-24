@@ -70,8 +70,10 @@ class StudyStreak {
     int retentionDays = defaultRetentionDays,
   }) {
     final normalizedDay = _startOfDay(day.toLocal());
-    final cutoff = normalizedDay.subtract(
-      Duration(days: (retentionDays < 1 ? 1 : retentionDays) - 1),
+    final cutoff = DateTime(
+      normalizedDay.year,
+      normalizedDay.month,
+      normalizedDay.day - (retentionDays < 1 ? 1 : retentionDays) + 1,
     );
     final updated = Map<String, int>.from(sessionsByDay);
     final dayKey = formatDayKey(normalizedDay);
@@ -98,7 +100,11 @@ class StudyStreak {
     if (hasActivityOn(resolvedNow)) {
       return _countConsecutiveBackwards(from: resolvedNow);
     }
-    final yesterday = resolvedNow.subtract(const Duration(days: 1));
+    final yesterday = DateTime(
+      resolvedNow.year,
+      resolvedNow.month,
+      resolvedNow.day - 1,
+    );
     if (hasActivityOn(yesterday)) {
       return _countConsecutiveBackwards(from: yesterday);
     }
@@ -110,7 +116,7 @@ class StudyStreak {
     var cursor = from;
     while (hasActivityOn(cursor)) {
       count += 1;
-      cursor = cursor.subtract(const Duration(days: 1));
+      cursor = DateTime(cursor.year, cursor.month, cursor.day - 1);
     }
     return count;
   }

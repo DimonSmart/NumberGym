@@ -359,12 +359,6 @@ class FakeSettingsRepository implements SettingsRepositoryBase {
   Future<void> setAutoSimulationContinueCount(int count) async {}
 
   @override
-  int readCelebrationCounter() => 0;
-
-  @override
-  Future<void> setCelebrationCounter(int counter) async {}
-
-  @override
   String? readTtsVoiceId(LearningLanguage language) => null;
 
   @override

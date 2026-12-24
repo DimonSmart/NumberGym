@@ -29,7 +29,6 @@ class CelebrationOverlay extends StatefulWidget {
 
 class _CelebrationOverlayState extends State<CelebrationOverlay> {
   CelebrationMediaSelection? _selection;
-  Object? _loadError;
   bool _loading = true;
   int _loadVersion = 0;
   VideoPlayerController? _videoController;
@@ -67,7 +66,6 @@ class _CelebrationOverlayState extends State<CelebrationOverlay> {
     setState(() {
       _loading = true;
       _selection = null;
-      _loadError = null;
     });
 
     try {
@@ -127,7 +125,6 @@ class _CelebrationOverlayState extends State<CelebrationOverlay> {
       );
       if (!_isLoadActive(loadVersion)) return;
       setState(() {
-        _loadError = error;
         _loading = false;
       });
     }
@@ -286,8 +283,7 @@ class _CelebrationOverlayState extends State<CelebrationOverlay> {
   }
 
   Widget _buildTopMetaRow(ThemeData theme) {
-    final methodLabel = widget.celebration.modeLabel.trim();
-    final leftText = methodLabel.isEmpty ? 'Training' : methodLabel;
+    const leftText = 'Content mastered';
     final sessionText = _resolveSessionText();
     final textStyle = theme.textTheme.labelLarge?.copyWith(
       color: theme.colorScheme.onSurfaceVariant.withValues(alpha: 0.92),
@@ -342,12 +338,7 @@ class _CelebrationOverlayState extends State<CelebrationOverlay> {
     }
 
     if (_selection == null) {
-      return _buildFallback(
-        theme: theme,
-        text: _loadError == null
-            ? 'Add reward media files to assets/images/goal_rewards/'
-            : 'Failed to load reward media',
-      );
+      return _buildFallback(theme: theme, text: 'Well done!');
     }
 
     if (_selection!.kind == CelebrationMediaKind.image) {

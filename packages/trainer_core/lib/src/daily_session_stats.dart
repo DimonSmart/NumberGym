@@ -1,4 +1,5 @@
 import 'day_key.dart';
+import 'session_progress_plan.dart';
 
 class DailySessionStats {
   const DailySessionStats({
@@ -31,16 +32,19 @@ class DailySessionStats {
     return DailySessionStats.emptyFor(now);
   }
 
-  DailySessionStats addSession({
-    required int cards,
+  DailySessionStats recordPractice({
+    required int completedToday,
+    required int sessionSize,
     required Duration sessionDuration,
     required DateTime now,
   }) {
     final base = normalizedFor(now);
+    final cards = completedToday < 0 ? 0 : completedToday;
     return DailySessionStats(
       dayKey: formatDayKey(now),
-      sessionsCompleted: base.sessionsCompleted + 1,
-      cardsCompleted: base.cardsCompleted + (cards < 0 ? 0 : cards),
+      sessionsCompleted:
+          cards ~/ SessionProgressPlan.normalizeSessionSize(sessionSize),
+      cardsCompleted: cards,
       durationSeconds:
           base.durationSeconds +
           (sessionDuration.inSeconds < 0 ? 0 : sessionDuration.inSeconds),

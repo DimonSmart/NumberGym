@@ -254,12 +254,7 @@ class _CompactCardTile extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
-    final score = _formatCreditedCorrect(
-      creditedCorrectAttempts:
-          cardProgress.learningProgress.creditedCorrectAttempts,
-      requiredCorrectAttempts:
-          cardProgress.learningProgress.requiredCorrectAttempts,
-    );
+    final score = cardProgress.learningProgress.label;
     final label = _cardDisplayTitle(cardProgress.card);
     final backgroundColor = _cardProgressColor(theme.colorScheme, cardProgress);
     final textColor =
@@ -268,9 +263,9 @@ class _CompactCardTile extends StatelessWidget {
         : theme.colorScheme.onSurface;
 
     return Tooltip(
-      message: '$label: $score',
+      message: '$label: $score · ${cardProgress.learningProgress.detail}',
       child: Semantics(
-        label: '$label, $score',
+        label: '$label, $score, ${cardProgress.learningProgress.detail}',
         child: Container(
           decoration: BoxDecoration(
             color: backgroundColor,
@@ -477,10 +472,9 @@ class _ConceptTileSummary extends StatelessWidget {
         ),
         const Spacer(),
         Text(
-          _formatCreditedCorrect(
-            creditedCorrectAttempts: concept.creditedCorrectAttempts,
-            requiredCorrectAttempts: concept.requiredCorrectAttempts,
-          ),
+          concept.learned
+              ? 'Learned'
+              : '${(concept.progressValue * 100).floor()}%',
           maxLines: 1,
           overflow: TextOverflow.ellipsis,
           style: theme.textTheme.labelSmall,
@@ -632,12 +626,7 @@ class _ConceptCardProgressRow extends StatelessWidget {
                 SizedBox(
                   width: scoreWidth,
                   child: Text(
-                    _formatCreditedCorrect(
-                      creditedCorrectAttempts:
-                          cardProgress.learningProgress.creditedCorrectAttempts,
-                      requiredCorrectAttempts:
-                          cardProgress.learningProgress.requiredCorrectAttempts,
-                    ),
+                    cardProgress.learningProgress.label,
                     textAlign: TextAlign.end,
                     maxLines: 1,
                     overflow: TextOverflow.ellipsis,
@@ -706,12 +695,9 @@ class _ConceptProgressRow extends StatelessWidget {
                     alignment: WrapAlignment.end,
                     children: [
                       Text(
-                        _formatCreditedCorrect(
-                          creditedCorrectAttempts:
-                              concept.creditedCorrectAttempts,
-                          requiredCorrectAttempts:
-                              concept.requiredCorrectAttempts,
-                        ),
+                        concept.learned
+                            ? 'Learned'
+                            : '${(concept.progressValue * 100).floor()}%',
                         style: theme.textTheme.bodySmall,
                       ),
                     ],
@@ -724,13 +710,6 @@ class _ConceptProgressRow extends StatelessWidget {
       ],
     );
   }
-}
-
-String _formatCreditedCorrect({
-  required int creditedCorrectAttempts,
-  required int requiredCorrectAttempts,
-}) {
-  return '$creditedCorrectAttempts/$requiredCorrectAttempts';
 }
 
 class _SplitText {
@@ -818,6 +797,7 @@ String _cardTitle(ExerciseCard card) {
 }
 
 String _cardDisplayTitle(ExerciseCard card) {
+  if (card.progressLabel != null) return card.progressLabel!;
   final displayText = card.displayText.trim();
   if (displayText.isNotEmpty) {
     return displayText;

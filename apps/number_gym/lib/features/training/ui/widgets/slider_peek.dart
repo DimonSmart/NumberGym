@@ -1,5 +1,3 @@
-import 'dart:math' as math;
-
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
@@ -45,37 +43,6 @@ Future<List<SliderPeekAsset>> loadSliderPeekAssets({
   }
   parsed.sort((a, b) => a.assetPath.compareTo(b.assetPath));
   return parsed;
-}
-
-SliderPeekAsset pickRandomSliderPeekAsset({
-  required List<SliderPeekAsset> assets,
-  required math.Random random,
-}) {
-  return assets[random.nextInt(assets.length)];
-}
-
-List<SliderPeekAsset> sliderPeekAssetsForClockPosition({
-  required List<SliderPeekAsset> assets,
-  required int clockPosition,
-}) {
-  return assets
-      .where((asset) => asset.clockPosition == clockPosition)
-      .toList(growable: false);
-}
-
-SliderPeekAsset? pickRandomSliderPeekAssetForClockPosition({
-  required List<SliderPeekAsset> assets,
-  required int clockPosition,
-  required math.Random random,
-}) {
-  final matching = sliderPeekAssetsForClockPosition(
-    assets: assets,
-    clockPosition: clockPosition,
-  );
-  if (matching.isEmpty) {
-    return null;
-  }
-  return matching[random.nextInt(matching.length)];
 }
 
 SliderPeekPlacement sliderPeekPlacementForClockPosition(int clockPosition) {
@@ -177,7 +144,7 @@ Future<void> playSliderPeekSequence({
 
 Size resolveSliderPeekSize(BuildContext context) {
   final screen = MediaQuery.sizeOf(context);
-  return Size(screen.width * 0.5, screen.height * 0.5);
+  return Size(screen.width * 0.24, screen.height * 0.35);
 }
 
 class SliderPeekOverlay extends StatelessWidget {

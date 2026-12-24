@@ -1,61 +1,35 @@
-import 'dart:math' as math;
-
+import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:number_gym/features/training/ui/widgets/slider_peek.dart';
+import 'package:number_gym/features/training/ui/widgets/reward_media_index.dart';
 
 void main() {
-  const assets = <SliderPeekAsset>[
-    SliderPeekAsset(
-      assetPath: 'assets/images/sliders/3_first.png',
-      clockPosition: 3,
-    ),
-    SliderPeekAsset(
-      assetPath: 'assets/images/sliders/3_second.png',
-      clockPosition: 3,
-    ),
-    SliderPeekAsset(
-      assetPath: 'assets/images/sliders/9_only.png',
-      clockPosition: 9,
-    ),
-  ];
-
-  test('returns only assets for selected clock position', () {
-    final matching = sliderPeekAssetsForClockPosition(
-      assets: assets,
-      clockPosition: 3,
-    );
-
-    expect(matching, hasLength(2));
-    expect(matching.every((asset) => asset.clockPosition == 3), isTrue);
+  test('side reward clock positions match their specified screen edge', () {
     expect(
-      matching.map((asset) => asset.assetPath),
-      containsAllInOrder(<String>[
-        'assets/images/sliders/3_first.png',
-        'assets/images/sliders/3_second.png',
-      ]),
+      sliderPeekPlacementForClockPosition(3).alignment,
+      Alignment.centerRight,
+    );
+    expect(
+      sliderPeekPlacementForClockPosition(9).hiddenOffset,
+      const Offset(-1, 0),
     );
   });
 
-  test('returns null when no assets exist for selected clock position', () {
-    final picked = pickRandomSliderPeekAssetForClockPosition(
-      assets: assets,
-      clockPosition: 0,
-      random: math.Random(1),
-    );
-
-    expect(picked, isNull);
+  test('every session and consecutive day rotate reward artwork', () {
+    const day = '2026-02-01';
+    final first = rewardMediaIndex(day, 1, 8);
+    expect(rewardMediaIndex('2026-02-02', 1, 8), (first + 1) % 8);
+    expect(rewardMediaIndex(day, 2, 8), (first + 1) % 8);
+    expect(rewardMediaIndex(day, 9, 8), first);
   });
 
-  test('never picks asset from another clock position', () {
-    final random = math.Random(7);
-    for (var i = 0; i < 25; i++) {
-      final picked = pickRandomSliderPeekAssetForClockPosition(
-        assets: assets,
-        clockPosition: 3,
-        random: random,
+  test('successive side milestones rotate without immediate repeats', () {
+    const day = '2026-02-01';
+    for (final ordinal in [1, 2, 3, 6, 7, 8]) {
+      expect(
+        rewardMediaIndex(day, ordinal, 3),
+        isNot(rewardMediaIndex(day, ordinal + 1, 3)),
       );
-      expect(picked, isNotNull);
-      expect(picked!.clockPosition, 3);
     }
   });
 }

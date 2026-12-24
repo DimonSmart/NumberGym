@@ -69,7 +69,7 @@ void main() {
       await progressManager.loadProgress(LearningLanguage.english);
 
       final tracker = SessionLifecycleTracker()
-        ..reset(targetCards: 20, now: DateTime(2026, 2, 10, 12, 0));
+        ..reset(now: DateTime(2026, 2, 10, 12, 0));
       final recorder = TaskProgressRecorder(
         progressManager: progressManager,
         sessionTracker: tracker,
@@ -109,7 +109,24 @@ void main() {
       ], language: LearningLanguage.english);
       expect(stored[taskId.storageKey]!.totalAttempts, 1);
       expect(stored[taskId.storageKey]!.totalCorrect, 1);
+      await recorder.record(
+        taskState: state,
+        outcome: TrainingOutcome.timeout,
+        language: LearningLanguage.english,
+      );
+      await recorder.record(
+        taskState: state,
+        outcome: TrainingOutcome.skipped,
+        language: LearningLanguage.english,
+      );
+      expect(tracker.cardsCompleted, 1);
+      await recorder.record(
+        taskState: state,
+        outcome: TrainingOutcome.wrong,
+        language: LearningLanguage.english,
+      );
+      expect(tracker.cardsCompleted, 2);
+      expect(progressManager.dailySummary().completedToday, 2);
     },
   );
-
 }

@@ -1,4 +1,5 @@
 import 'exercise_models.dart';
+import 'daily_study_summary.dart';
 
 class LearningParams {
   const LearningParams({
@@ -19,12 +20,13 @@ class LearningParams {
     required this.newCardBoost,
     required this.recentMistakeBoost,
     required this.cooldownPenalty,
+    this.activeCardLimit = 8,
   });
 
   factory LearningParams.defaults() {
     return const LearningParams(
-      dailyAttemptLimit: 50,
-      dailyNewCardsLimit: 15,
+      dailyAttemptLimit: DailyStudyPlan.cardLimit,
+      dailyNewCardsLimit: DailyStudyPlan.newCardsLimit,
       clusterMaxGapMinutes: 30,
       maxStoredClusters: 32,
       recentAttemptsWindow: 10,
@@ -43,6 +45,7 @@ class LearningParams {
     );
   }
 
+  final int activeCardLimit;
   final int dailyAttemptLimit;
   final int dailyNewCardsLimit;
   final int clusterMaxGapMinutes;

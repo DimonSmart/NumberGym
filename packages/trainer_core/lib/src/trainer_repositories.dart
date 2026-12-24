@@ -30,8 +30,6 @@ abstract class SettingsRepositoryBase {
   Future<void> setAutoSimulationEnabled(bool enabled);
   int readAutoSimulationContinueCount();
   Future<void> setAutoSimulationContinueCount(int count);
-  int readCelebrationCounter();
-  Future<void> setCelebrationCounter(int counter);
   String? readTtsVoiceId(LearningLanguage language);
   Future<void> setTtsVoiceId(LearningLanguage language, String? voiceId);
   String? readDebugForcedMode();

@@ -38,7 +38,10 @@ void main() {
       const ExerciseId(moduleId: 'test', familyId: 'digits', variantId: '2'),
     ];
     final keys = ids.map((id) => id.storageKey).toList();
-    final results = await repo.loadAll(keys, language: LearningLanguage.english);
+    final results = await repo.loadAll(
+      keys,
+      language: LearningLanguage.english,
+    );
 
     expect(results.length, keys.length);
     expect(results.keys, containsAll(keys));
@@ -74,13 +77,22 @@ void main() {
       language: LearningLanguage.english,
     );
     final keys = [
-      const ExerciseId(moduleId: 'test', familyId: 'digits', variantId: '0')
-          .storageKey,
-      const ExerciseId(moduleId: 'test', familyId: 'digits', variantId: '1')
-          .storageKey,
+      const ExerciseId(
+        moduleId: 'test',
+        familyId: 'digits',
+        variantId: '0',
+      ).storageKey,
+      const ExerciseId(
+        moduleId: 'test',
+        familyId: 'digits',
+        variantId: '1',
+      ).storageKey,
       targetId.storageKey,
     ];
-    final results = await repo.loadAll(keys, language: LearningLanguage.english);
+    final results = await repo.loadAll(
+      keys,
+      language: LearningLanguage.english,
+    );
     final stored = results[targetId.storageKey]!;
 
     expect(stored.learned, true);
@@ -91,6 +103,64 @@ void main() {
     expect(stored.firstAttemptAt, 800);
     expect(stored.consecutiveCorrect, 4);
   });
+
+  test(
+    'upgrading aggregate-only Hive records preserves known progress and exact recording survives reopen',
+    () async {
+      const key = 'test/digits/legacy';
+      final legacy = CardProgress(
+        learned: true,
+        clusters: const [
+          CardCluster(
+            lastAnswerAt: 1000,
+            correctCount: 19,
+            wrongCount: 3,
+            skippedCount: 1,
+          ),
+        ],
+        learnedAt: 1000,
+        firstAttemptAt: 800,
+        consecutiveCorrect: 2,
+      );
+      await box.close();
+      Hive.registerAdapter(_LegacyProgressAdapter(), override: true);
+      try {
+        box = await Hive.openBox<CardProgress>('progress_test');
+        await ProgressRepository(
+          box,
+        ).save(key, legacy, language: LearningLanguage.english);
+        await box.close();
+      } finally {
+        Hive.registerAdapter(CardProgressAdapter(), override: true);
+      }
+      box = await Hive.openBox<CardProgress>('progress_test');
+      final repo = ProgressRepository(box);
+      final restored = (await repo.loadAll([
+        key,
+      ], language: LearningLanguage.english))[key]!;
+      expect(restored.learned, isTrue);
+      expect(restored.totalAttempts, 23);
+      expect(restored.hasKnownRecentAccuracy(10), isFalse);
+      await repo.save(
+        key,
+        restored.copyWith(
+          lifetimeCorrect: 41,
+          lifetimeWrong: 3,
+          lifetimeSkipped: 1,
+          recentOutcomes: List.filled(10, true),
+        ),
+        language: LearningLanguage.english,
+      );
+      await box.close();
+      box = await Hive.openBox<CardProgress>('progress_test');
+      final exact = (await ProgressRepository(
+        box,
+      ).loadAll([key], language: LearningLanguage.english))[key]!;
+      expect(exact.totalAttempts, 45);
+      expect(exact.recentAccuracy(windowAttempts: 10), 1);
+      expect(exact.hasKnownRecentAccuracy(10), isTrue);
+    },
+  );
 
   test('reset clears progress for language', () async {
     final repo = ProgressRepository(box);
@@ -119,14 +189,14 @@ void main() {
       language: LearningLanguage.english,
     );
     await repo.reset(language: LearningLanguage.english);
-    final results = await repo.loadAll(
-      [
-        const ExerciseId(moduleId: 'test', familyId: 'digits', variantId: '0')
-            .storageKey,
-        targetId.storageKey,
-      ],
-      language: LearningLanguage.english,
-    );
+    final results = await repo.loadAll([
+      const ExerciseId(
+        moduleId: 'test',
+        familyId: 'digits',
+        variantId: '0',
+      ).storageKey,
+      targetId.storageKey,
+    ], language: LearningLanguage.english);
     final stored = results[targetId.storageKey]!;
 
     expect(stored.learned, false);
@@ -170,16 +240,38 @@ void main() {
 
     await repo.reset(language: LearningLanguage.english);
 
-    final englishResults = await repo.loadAll(
-      [targetId.storageKey],
-      language: LearningLanguage.english,
-    );
-    final spanishResults = await repo.loadAll(
-      [targetId.storageKey],
-      language: LearningLanguage.spanish,
-    );
+    final englishResults = await repo.loadAll([
+      targetId.storageKey,
+    ], language: LearningLanguage.english);
+    final spanishResults = await repo.loadAll([
+      targetId.storageKey,
+    ], language: LearningLanguage.spanish);
 
     expect(englishResults[targetId.storageKey]!.totalAttempts, 0);
     expect(spanishResults[targetId.storageKey]!.totalAttempts, 2);
   });
+}
+
+// The previously shipped wire layout (no ordered outcomes or lifetime totals).
+class _LegacyProgressAdapter extends TypeAdapter<CardProgress> {
+  @override
+  int get typeId => 0;
+
+  @override
+  CardProgress read(BinaryReader reader) => throw UnimplementedError();
+
+  @override
+  void write(BinaryWriter writer, CardProgress value) {
+    writer.writeBool(value.learned);
+    writer.writeInt(value.learnedAt);
+    writer.writeInt(value.firstAttemptAt);
+    writer.writeInt(value.clusters.length);
+    for (final cluster in value.clusters) {
+      writer.writeInt(cluster.lastAnswerAt);
+      writer.writeInt(cluster.correctCount);
+      writer.writeInt(cluster.wrongCount);
+      writer.writeInt(cluster.skippedCount);
+    }
+    writer.writeInt(value.consecutiveCorrect);
+  }
 }

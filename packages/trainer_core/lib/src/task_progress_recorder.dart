@@ -32,6 +32,7 @@ class TaskProgressRecorder {
     required TaskState taskState,
     required TrainingOutcome outcome,
     required LearningLanguage language,
+    DateTime? now,
   }) async {
     if (!taskState.affectsProgress) {
       appLogI(
@@ -51,14 +52,14 @@ class TaskProgressRecorder {
     final isSkipped =
         outcome == TrainingOutcome.timeout ||
         outcome == TrainingOutcome.skipped;
-    _sessionTracker.incrementCompleted();
-
     final attemptResult = await _progressManager.recordAttempt(
       progressKey: taskState.exerciseId,
       isCorrect: isCorrect,
       isSkipped: isSkipped,
       language: language,
+      now: now,
     );
+    if (!isSkipped) _sessionTracker.incrementCompleted();
     appLogI(
       'progress',
       'Attempt: mode=${taskState.mode.name} id=${taskState.exerciseId} '

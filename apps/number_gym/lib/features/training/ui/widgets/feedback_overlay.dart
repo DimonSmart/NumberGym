@@ -4,7 +4,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:lottie/lottie.dart';
 
-import 'package:trainer_core/trainer_core.dart' show TrainingFeedback, TrainingOutcome;
+import 'package:trainer_core/trainer_core.dart'
+    show TrainingFeedback, TrainingOutcome;
 
 import '../view_models/training_feedback_view_model.dart';
 
@@ -15,7 +16,6 @@ class FeedbackOverlay extends StatefulWidget {
     required this.accentColor,
     required this.successAssetPrefix,
     required this.fallbackSuccessAsset,
-    required this.failureAsset,
     this.animationSize = 240,
   });
 
@@ -23,7 +23,6 @@ class FeedbackOverlay extends StatefulWidget {
   final Color accentColor;
   final String successAssetPrefix;
   final String fallbackSuccessAsset;
-  final String failureAsset;
   final double animationSize;
 
   @override
@@ -103,7 +102,7 @@ class _FeedbackOverlayState extends State<FeedbackOverlay>
       final candidate = pool[_random.nextInt(pool.length)];
       asset = _canUseAsset(candidate) ? candidate : null;
     } else {
-      asset = _canUseAsset(widget.failureAsset) ? widget.failureAsset : null;
+      asset = null;
     }
     if (_activeAsset == asset) return;
     if (mounted) {
@@ -154,6 +153,17 @@ class _FeedbackOverlayState extends State<FeedbackOverlay>
                 ),
                 textAlign: TextAlign.center,
               ),
+              if (widget.feedback.correctAnswer case final answer?) ...[
+                const SizedBox(height: 8),
+                Padding(
+                  padding: const EdgeInsets.symmetric(horizontal: 20),
+                  child: Text(
+                    'Correct answer: $answer',
+                    style: theme.textTheme.titleMedium,
+                    textAlign: TextAlign.center,
+                  ),
+                ),
+              ],
             ],
           ),
         ),

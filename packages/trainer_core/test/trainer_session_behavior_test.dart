@@ -166,11 +166,12 @@ TrainingAppDefinition _buildAppDefinition({TrainingModule? module}) {
 TrainerController _buildController({
   TrainingModule? module,
   InMemoryProgressRepository? progressRepository,
+  FakeSettingsRepository? settingsRepository,
   VoidCallback? onAutoStop,
 }) {
   return TrainerController(
     appDefinition: _buildAppDefinition(module: module),
-    settingsRepository: FakeSettingsRepository(),
+    settingsRepository: settingsRepository ?? FakeSettingsRepository(),
     progressRepository: progressRepository ?? InMemoryProgressRepository(),
     services: buildFakeTrainingServices(),
     onAutoStop: onAutoStop,
@@ -246,55 +247,80 @@ void main() {
   });
 
   test(
-    'session reaches card limit after completing sessionTargetCards',
+    'interrupted session resumes and only completed block earns reward',
     () async {
-      final controller = _buildController();
-
+      final now = DateTime.now();
+      final settings = FakeSettingsRepository();
+      final repository = InMemoryProgressRepository();
+      const id = ExerciseId(
+        moduleId: _moduleId,
+        familyId: 'test_family',
+        variantId: '0',
+      );
+      await repository.save(
+        id.storageKey,
+        CardProgress(
+          learned: true,
+          clusters: [
+            CardCluster(
+              lastAnswerAt: now.millisecondsSinceEpoch,
+              correctCount: 48,
+              wrongCount: 0,
+              skippedCount: 0,
+            ),
+          ],
+          learnedAt: now.millisecondsSinceEpoch,
+          firstAttemptAt: now.millisecondsSinceEpoch,
+        ),
+        language: LearningLanguage.english,
+      );
+      var controller = _buildController(
+        progressRepository: repository,
+        settingsRepository: settings,
+      );
       await controller.initialize();
       await controller.startTraining();
-
-      expect(controller.currentTask, isNotNull);
-
-      // Complete cards with user interaction to prevent auto-stop
-      final target = controller.sessionTargetCards;
-      for (var i = 0; i < target; i++) {
-        await controller.completeCurrentTaskWithOutcome(
-          TrainingOutcome.skipped,
-          simulatedUserInteraction: true,
-        );
-      }
-
-      expect(controller.state.sessionStats, isNotNull);
-      expect(controller.state.sessionStats!.cardsCompleted, target);
-      expect(controller.currentTask, isNull);
-      expect(controller.phase, TrainerSessionPhase.sessionCompleted);
-      expect(controller.interactionEnabled, isFalse);
-      controller.dispose();
-    },
-  );
-
-  test('continueSession clears sessionStats and resumes training', () async {
-    final controller = _buildController();
-
-    await controller.initialize();
-    await controller.startTraining();
-
-    final target = controller.sessionTargetCards;
-    for (var i = 0; i < target; i++) {
+      expect(controller.sessionCardsCompleted, 48);
+      expect(controller.sessionTargetCards, 50);
       await controller.completeCurrentTaskWithOutcome(
         TrainingOutcome.skipped,
         simulatedUserInteraction: true,
       );
-    }
-    expect(controller.state.sessionStats, isNotNull);
-
-    await controller.continueSession();
-
-    expect(controller.state.sessionStats, isNull);
-    expect(controller.currentTask, isNotNull);
-    expect(controller.phase, TrainerSessionPhase.active);
-    controller.dispose();
-  });
+      expect(controller.sessionCardsCompleted, 48);
+      await controller.completeCurrentTaskWithOutcome(
+        TrainingOutcome.correct,
+        simulatedUserInteraction: true,
+      );
+      expect(controller.sessionCardsCompleted, 49);
+      await controller.stopTraining();
+      expect(settings.readDailySessionStats().sessionsCompleted, 0);
+      expect(settings.readStudyStreak().sessionsOn(now), 0);
+      await controller.disposeAsync();
+      controller = _buildController(
+        progressRepository: repository,
+        settingsRepository: settings,
+      );
+      await controller.initialize();
+      await controller.startTraining();
+      expect(controller.sessionCardsCompleted, 49);
+      await controller.completeCurrentTaskWithOutcome(
+        TrainingOutcome.correct,
+        simulatedUserInteraction: true,
+      );
+      expect(controller.state.sessionStats!.cardsCompleted, 50);
+      expect(controller.state.sessionStats!.earnedSessionReward, isTrue);
+      expect(controller.state.sessionStats!.sessionsCompletedToday, 1);
+      expect(controller.phase, TrainerSessionPhase.sessionCompleted);
+      expect(controller.interactionEnabled, isFalse);
+      expect(settings.readStudyStreak().sessionsOn(now), 1);
+      await controller.continueSession();
+      expect(controller.state.sessionStats, isNull);
+      expect(controller.currentTask, isNotNull);
+      expect(controller.sessionCardsCompleted, 0);
+      expect(controller.dailyGoalCards, 50);
+      await controller.disposeAsync();
+    },
+  );
 
   test('celebration fires when card transitions to learned', () async {
     // Seed card with 19 correct attempts so one more correct triggers learning
@@ -338,8 +364,97 @@ void main() {
 
     expect(controller.celebration, isNotNull);
     expect(controller.celebration!.categoryLabel, isNotEmpty);
-    controller.dispose();
+    expect(controller.celebration!.counter, 1);
+    await controller.continueAfterCelebration();
+    expect(controller.celebration, isNull);
+    expect(controller.state.sessionStats!.courseCompleted, isTrue);
+    expect(controller.state.sessionStats!.earnedSessionReward, isFalse);
+    await controller.continueSession();
+    expect(controller.phase, TrainerSessionPhase.sessionCompleted);
+    await controller.disposeAsync();
   });
+
+  test('mastery on the fiftieth answer precedes one session reward', () async {
+    final now = DateTime.now();
+    final repository = InMemoryProgressRepository();
+    final settings = FakeSettingsRepository();
+    for (var i = 0; i < 10; i++) {
+      final id = ExerciseId(
+        moduleId: _moduleId,
+        familyId: 'test_family',
+        variantId: '$i',
+      );
+      final learned = i != 0;
+      final count = i == 0 ? 19 : (i == 1 ? 30 : 20);
+      final at = i <= 1 ? now : now.subtract(const Duration(days: 3));
+      await repository.save(
+        id.storageKey,
+        CardProgress(
+          learned: learned,
+          clusters: [
+            CardCluster(
+              lastAnswerAt: at.millisecondsSinceEpoch,
+              correctCount: count,
+              wrongCount: 0,
+              skippedCount: 0,
+            ),
+          ],
+          learnedAt: learned ? at.millisecondsSinceEpoch : 0,
+          firstAttemptAt: at.millisecondsSinceEpoch,
+          consecutiveCorrect: count,
+        ),
+        language: LearningLanguage.english,
+      );
+    }
+    final controller = _buildController(
+      progressRepository: repository,
+      settingsRepository: settings,
+    );
+    await controller.initialize();
+    await controller.startTraining();
+    expect(controller.sessionCardsCompleted, 49);
+    await controller.completeCurrentTaskWithOutcome(
+      TrainingOutcome.correct,
+      simulatedUserInteraction: true,
+    );
+    expect(controller.celebration!.counter, 10);
+    expect(controller.state.sessionStats, isNull);
+    await controller.continueAfterCelebration();
+    expect(controller.celebration, isNull);
+    expect(controller.state.sessionStats!.earnedSessionReward, isTrue);
+    expect(controller.state.sessionStats!.courseCompleted, isTrue);
+    expect(controller.state.sessionStats!.sessionsCompletedToday, 1);
+    await controller.continueAfterCelebration();
+    await controller.continueSession();
+    expect(settings.readDailySessionStats().sessionsCompleted, 1);
+    await controller.disposeAsync();
+  });
+
+  test(
+    'wrong choice captures the correct answer before disposing runtime',
+    () async {
+      final states = <TrainingState>[];
+      final session = _buildSession();
+      session.onStateChanged = () => states.add(session.state);
+      await session.initialize();
+      await session.startTraining();
+      final expected = session.state.currentTask!.expectedAnswer;
+      await session.completeCurrentTaskWithOutcome(
+        TrainingOutcome.wrong,
+        simulatedUserInteraction: true,
+      );
+      expect(expected, isNotNull);
+      expect(
+        states
+            .where((s) => s.feedback?.outcome == TrainingOutcome.wrong)
+            .first
+            .feedback!
+            .correctAnswer,
+        expected,
+      );
+      await session.disposeAsync();
+    },
+  );
 
   test('queued action is skipped after stop request', () async {
     late ControllableTaskRuntime runtime;

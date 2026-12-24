@@ -4,9 +4,10 @@ import 'trainer_session_phase.dart';
 enum TrainingOutcome { correct, wrong, timeout, skipped }
 
 class TrainingFeedback {
-  const TrainingFeedback({required this.outcome});
+  const TrainingFeedback({required this.outcome, this.correctAnswer});
 
   final TrainingOutcome outcome;
+  final String? correctAnswer;
 }
 
 class SessionStats {
@@ -16,6 +17,9 @@ class SessionStats {
     required this.sessionsCompletedToday,
     required this.cardsCompletedToday,
     required this.durationToday,
+    required this.earnedSessionReward,
+    required this.courseCompleted,
+    required this.dayKey,
   });
 
   final int cardsCompleted;
@@ -23,6 +27,9 @@ class SessionStats {
   final int sessionsCompletedToday;
   final int cardsCompletedToday;
   final Duration durationToday;
+  final bool earnedSessionReward;
+  final bool courseCompleted;
+  final String dayKey;
 }
 
 class TrainingCelebration {
@@ -30,14 +37,12 @@ class TrainingCelebration {
     required this.eventId,
     required this.counter,
     required this.masteredText,
-    required this.modeLabel,
     required this.categoryLabel,
   });
 
   final int eventId;
   final int counter;
   final String masteredText;
-  final String modeLabel;
   final String categoryLabel;
 }
 
@@ -82,6 +87,21 @@ sealed class TaskState {
   final String celebrationText;
   final bool affectsProgress;
   final bool usesTimer;
+
+  String? get expectedAnswer => switch (this) {
+    ChoiceState(:final correctAnswer) =>
+      correctAnswer ?? (acceptedAnswers.isEmpty ? null : acceptedAnswers.first),
+    ListenAndChooseState(:final correctAnswer) => correctAnswer,
+    SpeakState() =>
+      acceptedAnswers
+              .where(
+                (answer) =>
+                    answer.trim().toLowerCase() !=
+                    promptText.trim().toLowerCase(),
+              )
+              .firstOrNull ??
+          acceptedAnswers.firstOrNull,
+  };
   final TimerState timer;
 }
 
@@ -139,10 +159,12 @@ final class ChoiceState extends TaskState {
     required super.celebrationText,
     required super.timer,
     required List<String> options,
+    this.correctAnswer,
   }) : options = List<String>.unmodifiable(options),
        super(affectsProgress: true, usesTimer: true);
 
   final List<String> options;
+  final String? correctAnswer;
 }
 
 final class ListenAndChooseState extends TaskState {

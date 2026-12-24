@@ -235,13 +235,12 @@ void main() {
       expect(snapshot.progressById[seededId]!.learned, isTrue);
       // completedToday = attempts in clusters whose lastAnswerAt is within today
       expect(snapshot.dailySummary.completedToday, 6);
-      expect(snapshot.dailySessionStats.sessionsCompleted, 2);
-      expect(snapshot.streakSnapshot.currentStreakDays, 3);
+      expect(snapshot.dailySessionStats.sessionsCompleted, 0);
+      expect(snapshot.streakSnapshot.currentStreakDays, 2);
       expect(snapshot.allLearned, isFalse);
 
       final family = snapshot.familyProgress.single;
-      expect(family.creditedCorrectAttempts, 20);
-      expect(family.requiredCorrectAttempts, 100);
+      expect(family.learnedCards, 1);
     },
   );
 
@@ -294,8 +293,6 @@ void main() {
     expect(present.learnedCards, 2);
     expect(present.totalCorrect, 43);
     expect(present.totalAttempts, 44);
-    expect(present.creditedCorrectAttempts, 43);
-    expect(present.requiredCorrectAttempts, 60);
     expect(present.totalConcepts, 2);
     expect(present.learnedConcepts, 1);
 
@@ -306,28 +303,18 @@ void main() {
     expect(presentConceptA.learnedCards, 1);
     expect(presentConceptA.totalCorrect, 23);
     expect(presentConceptA.totalAttempts, 24);
-    expect(presentConceptA.creditedCorrectAttempts, 23);
-    expect(presentConceptA.requiredCorrectAttempts, 40);
     expect(presentConceptA.learned, isFalse);
-    expect(presentConceptA.progressValue, 23 / 40);
+    expect(presentConceptA.progressValue, (1 + 4 / 20) / 2);
     expect(presentConceptA.cards, hasLength(2));
     expect(presentConceptA.cards[0].card.id.variantId, 'concept_a::first');
-    expect(
-      presentConceptA.cards[0].learningProgress.creditedCorrectAttempts,
-      20,
-    );
+    expect(presentConceptA.cards[0].learningProgress.progressValue, 1);
     expect(presentConceptA.cards[1].card.id.variantId, 'concept_a::second');
-    expect(
-      presentConceptA.cards[1].learningProgress.creditedCorrectAttempts,
-      3,
-    );
+    expect(presentConceptA.cards[1].learningProgress.answeredAttempts, 4);
 
     final presentConceptB = present.concepts.singleWhere(
       (concept) => concept.concept.id == 'concept_b',
     );
     expect(presentConceptB.learned, isTrue);
-    expect(presentConceptB.creditedCorrectAttempts, 20);
-    expect(presentConceptB.requiredCorrectAttempts, 20);
 
     final past = snapshot.familyProgress.singleWhere(
       (family) => family.family.id == 'past',
@@ -338,8 +325,6 @@ void main() {
     expect(pastConceptA.totalCards, 1);
     expect(pastConceptA.learnedCards, 1);
     expect(pastConceptA.learned, isTrue);
-    expect(pastConceptA.creditedCorrectAttempts, 17);
-    expect(pastConceptA.requiredCorrectAttempts, 17);
   });
 }
 

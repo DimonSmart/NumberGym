@@ -34,7 +34,10 @@ class StudyStreakService {
 
   final SettingsRepositoryBase _settingsRepository;
 
-  StudyStreakSnapshot readCurrentStreakSnapshot({DateTime? now}) {
+  StudyStreakSnapshot readCurrentStreakSnapshot({
+    DateTime? now,
+    int? sessionsCompletedToday,
+  }) {
     final resolvedNow = (now ?? DateTime.now()).toLocal();
     final today = DateTime(
       resolvedNow.year,
@@ -43,9 +46,9 @@ class StudyStreakService {
     );
     final monthStart = DateTime(today.year, today.month, 1);
     final monthEnd = DateTime(today.year, today.month + 1, 0);
-    final streak = _readNormalizedStreak(today);
+    final streak = _readNormalizedStreak(today, sessionsCompletedToday);
     final days = List<StudyStreakDaySnapshot>.generate(monthEnd.day, (index) {
-      final day = monthStart.add(Duration(days: index));
+      final day = DateTime(monthStart.year, monthStart.month, index + 1);
       return StudyStreakDaySnapshot(
         day: day,
         sessionsCompleted: streak.sessionsOn(day),
@@ -60,27 +63,26 @@ class StudyStreakService {
     );
   }
 
-  Future<StudyStreak> recordCompletedSession({DateTime? now}) async {
-    final resolvedNow = (now ?? DateTime.now()).toLocal();
-    final day = DateTime(resolvedNow.year, resolvedNow.month, resolvedNow.day);
-    final dailyStats = _settingsRepository.readDailySessionStats(now: day);
-    var updated = _readNormalizedStreak(day);
-    if (dailyStats.sessionsCompleted <= 0) {
-      updated = updated.addCompletedSession(now: day);
-    }
+  Future<StudyStreak> recordCompletedSessions({
+    required int sessionsCompleted,
+    DateTime? now,
+  }) async {
+    final day = (now ?? DateTime.now()).toLocal();
+    final updated = _readNormalizedStreak(day, sessionsCompleted);
     await _settingsRepository.setStudyStreak(updated);
     return updated;
   }
 
-  StudyStreak _readNormalizedStreak(DateTime day) {
+  StudyStreak _readNormalizedStreak(DateTime day, int? sessionsCompletedToday) {
     final streak = _settingsRepository.readStudyStreak();
-    final dailyStats = _settingsRepository.readDailySessionStats(now: day);
-    final sessionsToday = dailyStats.sessionsCompleted < 0
-        ? 0
-        : dailyStats.sessionsCompleted;
-    if (sessionsToday <= streak.sessionsOn(day)) {
-      return streak;
-    }
-    return streak.setSessionsForDay(day: day, sessionsCompleted: sessionsToday);
+    final storedSessions = _settingsRepository
+        .readDailySessionStats(now: day)
+        .sessionsCompleted;
+    final sessions =
+        sessionsCompletedToday ??
+        (storedSessions > streak.sessionsOn(day)
+            ? storedSessions
+            : streak.sessionsOn(day));
+    return streak.setSessionsForDay(day: day, sessionsCompleted: sessions);
   }
 }

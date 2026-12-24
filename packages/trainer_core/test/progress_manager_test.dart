@@ -168,66 +168,185 @@ void main() {
     },
   );
 
-  test('wrong answer can return learned card to learning state', () async {
-    const params = LearningParams(
-      dailyAttemptLimit: 50,
-      dailyNewCardsLimit: 15,
-      clusterMaxGapMinutes: 30,
-      maxStoredClusters: 32,
-      recentAttemptsWindow: 10,
-      minAttemptsToLearn: 3,
-      repeatCooldownCards: 0,
-      easyMasteryAccuracy: 1.0,
-      mediumMasteryAccuracy: 0.85,
-      hardMasteryAccuracy: 0.75,
-      easyTypeWeight: 1.0,
-      mediumTypeWeight: 1.0,
-      hardTypeWeight: 1.0,
-      weaknessBoost: 2.0,
-      newCardBoost: 1.0,
-      recentMistakeBoost: 1.0,
-      cooldownPenalty: 0.5,
-    );
-    const cardId = ExerciseId(
-      moduleId: _moduleId,
-      familyId: 'digits',
-      variantId: '0',
-    );
-    final repository = _InMemoryProgressRepository(
-      seeded: <String, CardProgress>{
-        cardId.storageKey: const CardProgress(
-          learned: true,
-          clusters: <CardCluster>[
-            CardCluster(
-              lastAnswerAt: 1000,
-              correctCount: 3,
-              wrongCount: 0,
-              skippedCount: 0,
-            ),
-          ],
-          learnedAt: 1000,
-          firstAttemptAt: 1000,
-        ),
-      },
-    );
-    final manager = _buildManager(
-      repository: repository,
-      learningParams: params,
-    );
+  test(
+    'learned status is durable even if a stale attempt is recorded',
+    () async {
+      const params = LearningParams(
+        dailyAttemptLimit: 50,
+        dailyNewCardsLimit: 15,
+        clusterMaxGapMinutes: 30,
+        maxStoredClusters: 32,
+        recentAttemptsWindow: 10,
+        minAttemptsToLearn: 3,
+        repeatCooldownCards: 0,
+        easyMasteryAccuracy: 1.0,
+        mediumMasteryAccuracy: 0.85,
+        hardMasteryAccuracy: 0.75,
+        easyTypeWeight: 1.0,
+        mediumTypeWeight: 1.0,
+        hardTypeWeight: 1.0,
+        weaknessBoost: 2.0,
+        newCardBoost: 1.0,
+        recentMistakeBoost: 1.0,
+        cooldownPenalty: 0.5,
+      );
+      const cardId = ExerciseId(
+        moduleId: _moduleId,
+        familyId: 'digits',
+        variantId: '0',
+      );
+      final repository = _InMemoryProgressRepository(
+        seeded: <String, CardProgress>{
+          cardId.storageKey: const CardProgress(
+            learned: true,
+            clusters: <CardCluster>[
+              CardCluster(
+                lastAnswerAt: 1000,
+                correctCount: 3,
+                wrongCount: 0,
+                skippedCount: 0,
+              ),
+            ],
+            learnedAt: 1000,
+            firstAttemptAt: 1000,
+          ),
+        },
+      );
+      final manager = _buildManager(
+        repository: repository,
+        learningParams: params,
+      );
 
-    await manager.loadProgress(_language);
-    await manager.recordAttempt(
-      progressKey: cardId,
-      isCorrect: false,
-      isSkipped: false,
-      language: _language,
-      now: DateTime(2026, 2, 8, 10, 0),
-    );
+      await manager.loadProgress(_language);
+      await manager.recordAttempt(
+        progressKey: cardId,
+        isCorrect: false,
+        isSkipped: false,
+        language: _language,
+        now: DateTime(2026, 2, 8, 10, 0),
+      );
 
-    final stored = repository.read(cardId.storageKey);
-    expect(stored.learned, isFalse);
-    expect(stored.learnedAt, 0);
-  });
+      final stored = repository.read(cardId.storageKey);
+      expect(stored.learned, isTrue);
+      expect(stored.learnedAt, 1000);
+    },
+  );
+
+  test(
+    'same-cluster wrong then correct answers use exact recent order',
+    () async {
+      final manager = _buildManager();
+      const cardId = ExerciseId(
+        moduleId: _moduleId,
+        familyId: 'digits',
+        variantId: '0',
+      );
+      await manager.loadProgress(_language);
+      final start = DateTime(2026, 2, 9, 12);
+      for (var i = 0; i < 20; i++) {
+        final result = await manager.recordAttempt(
+          progressKey: cardId,
+          isCorrect: i >= 10,
+          isSkipped: false,
+          language: _language,
+          now: start.add(Duration(seconds: i)),
+        );
+        expect(result.learned, i == 19);
+      }
+      final progress = manager.progressFor(cardId);
+      expect(progress.clusters, hasLength(1));
+      expect(progress.clusters.single.accuracy, .5);
+      expect(progress.recentAccuracy(windowAttempts: 10), 1);
+      expect(progress.learned, isTrue);
+    },
+  );
+
+  test(
+    'midnight separates clusters, skips are not daily credit, lifetime totals survive pruning',
+    () async {
+      final manager = _buildManager();
+      const cardId = ExerciseId(
+        moduleId: _moduleId,
+        familyId: 'digits',
+        variantId: '0',
+      );
+      await manager.loadProgress(_language);
+      final before = DateTime(2026, 2, 9, 23, 59);
+      final after = DateTime(2026, 2, 10, 0, 1);
+      await manager.recordAttempt(
+        progressKey: cardId,
+        isCorrect: false,
+        isSkipped: false,
+        language: _language,
+        now: before,
+      );
+      final second = await manager.recordAttempt(
+        progressKey: cardId,
+        isCorrect: false,
+        isSkipped: true,
+        language: _language,
+        now: after,
+      );
+      expect(second.newCluster, isTrue);
+      expect(manager.dailySummary(now: before).completedToday, 1);
+      expect(manager.dailySummary(now: after).completedToday, 0);
+      for (var i = 1; i <= 40; i++) {
+        await manager.recordAttempt(
+          progressKey: cardId,
+          isCorrect: false,
+          isSkipped: false,
+          language: _language,
+          now: DateTime(2026, 2, 10 + i, 12),
+        );
+      }
+      final stored = manager.progressFor(cardId);
+      expect(stored.clusters, hasLength(32));
+      expect(stored.totalWrong, 41);
+      expect(stored.totalSkipped, 1);
+      expect(stored.totalAttempts, 42);
+      expect(stored.learned, isFalse);
+    },
+  );
+
+  test(
+    'skips never satisfy minimum answered count or trigger mastery',
+    () async {
+      final manager = _buildManager();
+      const cardId = ExerciseId(
+        moduleId: _moduleId,
+        familyId: 'digits',
+        variantId: '0',
+      );
+      await manager.loadProgress(_language);
+      for (var i = 0; i < 20; i++) {
+        final result = await manager.recordAttempt(
+          progressKey: cardId,
+          isCorrect: false,
+          isSkipped: true,
+          language: _language,
+        );
+        expect(result.learned, isFalse);
+      }
+      for (var i = 0; i < 19; i++) {
+        final result = await manager.recordAttempt(
+          progressKey: cardId,
+          isCorrect: true,
+          isSkipped: false,
+          language: _language,
+        );
+        expect(result.learned, isFalse);
+      }
+      expect(manager.progressFor(cardId).answeredAttempts, 19);
+      expect(manager.dailySummary().completedToday, 19);
+      final mastered = await manager.recordAttempt(
+        progressKey: cardId,
+        isCorrect: true,
+        isSkipped: false,
+        language: _language,
+      );
+      expect(mastered.learned, isTrue);
+    },
+  );
 
   test('consecutive correct progress resets after a mistake', () async {
     final manager = _buildManager();

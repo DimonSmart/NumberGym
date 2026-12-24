@@ -32,8 +32,9 @@ class _TestModule implements TrainingModule {
       language == LearningLanguage.english;
 
   @override
-  List<ExerciseFamily> buildFamilies(LearningLanguage language) =>
-      [_testFamily];
+  List<ExerciseFamily> buildFamilies(LearningLanguage language) => [
+    _testFamily,
+  ];
 
   @override
   List<ExerciseCard> buildCards(LearningLanguage language) {
@@ -54,7 +55,12 @@ class _TestModule implements TrainingModule {
         chooseFromPrompt: ChoiceExerciseSpec(
           prompt: '$i',
           correctOption: 'option_$i',
-          options: ['option_$i', 'option_${i + 10}', 'option_${i + 20}', 'option_${i + 30}'],
+          options: [
+            'option_$i',
+            'option_${i + 10}',
+            'option_${i + 20}',
+            'option_${i + 30}',
+          ],
         ),
       );
     });
@@ -99,8 +105,8 @@ TrainingAppDefinition _buildTestAppDefinition() {
 class _SimpleTokenizer implements MatcherTokenizer {
   @override
   List<MatchingToken> tokenize(String text) => [
-        MatchingToken(display: text, normalized: text.toLowerCase()),
-      ];
+    MatchingToken(display: text, normalized: text.toLowerCase()),
+  ];
 }
 
 // ---------------------------------------------------------------------------
@@ -132,7 +138,7 @@ void main() {
 
       expect(autoStopCalled, 1);
       expect(controller.currentTask, isNull);
-      expect(controller.sessionCardsCompleted, 3);
+      expect(controller.sessionCardsCompleted, 0);
 
       controller.dispose();
     },

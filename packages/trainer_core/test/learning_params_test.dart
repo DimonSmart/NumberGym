@@ -52,9 +52,9 @@ void main() {
       learningParams: params,
     );
 
-    expect(activeProgress.creditedCorrectAttempts, 16);
-    expect(activeProgress.requiredCorrectAttempts, 16);
-    expect(activeProgress.progressValue, 1);
+    expect(activeProgress.answeredAttempts, 22);
+    expect(activeProgress.requiredAttempts, 20);
+    expect(activeProgress.progressValue, lessThan(1));
 
     final learnedProgress = CardLearningProgress.forCard(
       family: family,
@@ -67,8 +67,6 @@ void main() {
       learningParams: params,
     );
 
-    expect(learnedProgress.creditedCorrectAttempts, 16);
-    expect(learnedProgress.requiredCorrectAttempts, 16);
     expect(learnedProgress.progressValue, 1);
   });
 }

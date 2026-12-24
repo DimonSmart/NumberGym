@@ -32,7 +32,9 @@ void main() {
     test('number card celebrationText is "displayText -> spoken"', () {
       final card = module
           .buildCards(language)
-          .firstWhere((c) => c.id.familyId == 'digits' && c.id.variantId == '7');
+          .firstWhere(
+            (c) => c.id.familyId == 'digits' && c.id.variantId == '7',
+          );
 
       expect(card.celebrationText, contains(' -> '));
       final parts = card.celebrationText.split(' -> ');
@@ -53,7 +55,7 @@ void main() {
       expect(parts[1].trim(), isNotEmpty);
     });
 
-    test('phone card celebrationText is "prompt -> spokenPrompt"', () {
+    test('phone card celebration identifies the stable format and drill', () {
       final phoneCard = module
           .buildCards(language)
           .firstWhere(
@@ -61,11 +63,8 @@ void main() {
           )
           .resolveDynamic();
 
-      expect(phoneCard.celebrationText, contains(' -> '));
-      final parts = phoneCard.celebrationText.split(' -> ');
-      expect(parts.length, 2);
-      expect(parts[0], phoneCard.promptText);
-      expect(parts[1].trim(), isNotEmpty);
+      expect(phoneCard.celebrationText, 'Phone 3-3-3 · drill 1');
+      expect(phoneCard.progressLabel, 'Drill 1');
     });
   });
 }
