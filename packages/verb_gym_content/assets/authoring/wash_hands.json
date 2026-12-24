@@ -8,478 +8,1460 @@
     "id": "wash_hands",
     "meaning": {
       "en": {
-        "short": "to wash hands",
-        "description": "Practice to wash hands in present, past, and future sentences."
+        "short": "to wash one’s hands",
+        "description": "Practice this meaning in varied everyday contexts and verb forms."
       },
       "es": {
         "short": "lavarse las manos",
-        "description": "Practicar lavarse las manos en frases de presente, pasado y futuro."
+        "description": "Practica este significado en situaciones cotidianas y distintas formas verbales."
       }
     }
-  },
+  }
+,
   "examples": {
     "presentIndicative": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo me lavo las manos."
-            },
-            "text": {
-              "en": "I wash hands."
-            }
-          }
+          "I": {"sentence": {"es": "Normalmente, yo me lavo las manos."}, "text": {"en": "Normally, I wash my hands."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú te lavas las manos."
-            },
-            "text": {
-              "en": "You wash hands."
-            }
-          }
+          "You": {"sentence": {"es": "A menudo, tú te lavas las manos."}, "text": {"en": "Often, you wash your hands."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él se lava las manos."
-            },
-            "text": {
-              "en": "He washes hands."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella se lava las manos."
-            },
-            "text": {
-              "en": "She washes hands."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted se lava las manos."
-            },
-            "text": {
-              "en": "You wash hands."
-            }
-          }
+          "He": {"sentence": {"es": "A veces, él se lava las manos."}, "text": {"en": "Sometimes, he washes his hands."}},
+          "She": {"sentence": {"es": "Por lo general, ella se lava las manos."}, "text": {"en": "Usually, she washes her hands."}},
+          "YouFormal": {"sentence": {"es": "Normalmente, usted se lava las manos."}, "text": {"en": "Normally, you wash your hands."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros nos lavamos las manos."
-            },
-            "text": {
-              "en": "We wash hands."
-            }
-          }
+          "We": {"sentence": {"es": "A menudo, nosotros nos lavamos las manos."}, "text": {"en": "Often, we wash our hands."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros os laváis las manos."
-            },
-            "text": {
-              "en": "You wash hands."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "A veces, vosotros os laváis las manos."}, "text": {"en": "Sometimes, you all wash your hands."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos se lavan las manos."
-            },
-            "text": {
-              "en": "They wash hands."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes se lavan las manos."
-            },
-            "text": {
-              "en": "You wash hands."
-            }
-          }
+          "They": {"sentence": {"es": "Por lo general, ellos se lavan las manos."}, "text": {"en": "Usually, they wash their hands."}},
+          "YouPluralFormal": {"sentence": {"es": "Normalmente, ustedes se lavan las manos."}, "text": {"en": "Normally, you all wash your hands."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "A menudo, me lavo las manos antes de comer."}, "text": {"en": "Often, I wash my hands before eating."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Te lavas las manos antes de comer?"}, "text": {"en": "Do you wash your hands before eating?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él se lava las manos antes de comer?"}, "text": {"en": "Does he wash his hands before eating?"}},
+          "She": {"sentence": {"es": "¿Ella se lava las manos antes de comer?"}, "text": {"en": "Does she wash her hands before eating?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted se lava las manos antes de comer?"}, "text": {"en": "Do you wash your hands before eating?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Nos lavamos las manos antes de comer?"}, "text": {"en": "Do we wash our hands before eating?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Os laváis las manos antes de comer?"}, "text": {"en": "Do you all wash your hands before eating?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Se lavan las manos antes de comer?"}, "text": {"en": "Do they wash their hands before eating?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes se lavan las manos antes de comer?"}, "text": {"en": "Do you all wash your hands before eating?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "A veces, no me lavo las manos con agua y jabón."}, "text": {"en": "Sometimes, I do not wash my hands with soap and water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Por lo general, no te lavas las manos con agua y jabón."}, "text": {"en": "Usually, you do not wash your hands with soap and water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Normalmente, él no se lava las manos con agua y jabón."}, "text": {"en": "Normally, he does not wash his hands with soap and water."}},
+          "She": {"sentence": {"es": "A menudo, ella no se lava las manos con agua y jabón."}, "text": {"en": "Often, she does not wash her hands with soap and water."}},
+          "YouFormal": {"sentence": {"es": "A veces, usted no se lava las manos con agua y jabón."}, "text": {"en": "Sometimes, you do not wash your hands with soap and water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Por lo general, no nos lavamos las manos con agua y jabón."}, "text": {"en": "Usually, we do not wash our hands with soap and water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Normalmente, no os laváis las manos con agua y jabón."}, "text": {"en": "Normally, you all do not wash your hands with soap and water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "A menudo, no se lavan las manos con agua y jabón."}, "text": {"en": "Often, they do not wash their hands with soap and water."}},
+          "YouPluralFormal": {"sentence": {"es": "A veces, ustedes no se lavan las manos con agua y jabón."}, "text": {"en": "Sometimes, you all do not wash your hands with soap and water."}}
+        }
+      }
+    ],
+    "presentPerfect": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Hoy, yo me he lavado las manos."}, "text": {"en": "Today, I have washed my hands."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Esta semana, tú te has lavado las manos."}, "text": {"en": "This week, you have washed your hands."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Esta mañana, él se ha lavado las manos."}, "text": {"en": "This morning, he has washed his hands."}},
+          "She": {"sentence": {"es": "Últimamente, ella se ha lavado las manos."}, "text": {"en": "Lately, she has washed her hands."}},
+          "YouFormal": {"sentence": {"es": "Hoy, usted se ha lavado las manos."}, "text": {"en": "Today, you have washed your hands."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Esta semana, nosotros nos hemos lavado las manos."}, "text": {"en": "This week, we have washed our hands."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta mañana, vosotros os habéis lavado las manos."}, "text": {"en": "This morning, you all have washed your hands."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Últimamente, ellos se han lavado las manos."}, "text": {"en": "Lately, they have washed their hands."}},
+          "YouPluralFormal": {"sentence": {"es": "Hoy, ustedes se han lavado las manos."}, "text": {"en": "Today, you all have washed your hands."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta semana, me he lavado las manos antes de comer."}, "text": {"en": "This week, I have washed my hands before eating."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Te has lavado las manos antes de comer esta mañana?"}, "text": {"en": "Have you washed your hands before eating this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él se ha lavado las manos antes de comer últimamente?"}, "text": {"en": "Has he washed his hands before eating lately?"}},
+          "She": {"sentence": {"es": "¿Ella se ha lavado las manos antes de comer hoy?"}, "text": {"en": "Has she washed her hands before eating today?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted se ha lavado las manos antes de comer esta semana?"}, "text": {"en": "Have you washed your hands before eating this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Nos hemos lavado las manos antes de comer esta mañana?"}, "text": {"en": "Have we washed our hands before eating this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Os habéis lavado las manos antes de comer últimamente?"}, "text": {"en": "Have you all washed your hands before eating lately?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Se han lavado las manos antes de comer hoy?"}, "text": {"en": "Have they washed their hands before eating today?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes se han lavado las manos antes de comer esta semana?"}, "text": {"en": "Have you all washed your hands before eating this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todavía no me he lavado las manos con agua y jabón."}, "text": {"en": "I have not washed my hands with soap and water yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todavía no te has lavado las manos con agua y jabón."}, "text": {"en": "You have not washed your hands with soap and water yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él todavía no se ha lavado las manos con agua y jabón."}, "text": {"en": "He has not washed his hands with soap and water yet."}},
+          "She": {"sentence": {"es": "Ella todavía no se ha lavado las manos con agua y jabón."}, "text": {"en": "She has not washed her hands with soap and water yet."}},
+          "YouFormal": {"sentence": {"es": "Usted todavía no se ha lavado las manos con agua y jabón."}, "text": {"en": "You have not washed your hands with soap and water yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todavía no nos hemos lavado las manos con agua y jabón."}, "text": {"en": "We have not washed our hands with soap and water yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todavía no os habéis lavado las manos con agua y jabón."}, "text": {"en": "You all have not washed your hands with soap and water yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todavía no se han lavado las manos con agua y jabón."}, "text": {"en": "They have not washed their hands with soap and water yet."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes todavía no se han lavado las manos con agua y jabón."}, "text": {"en": "You all have not washed your hands with soap and water yet."}}
         }
       }
     ],
     "preterite": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo me lavé las manos ayer."
-            },
-            "text": {
-              "en": "I washed hands yesterday."
-            }
-          }
+          "I": {"sentence": {"es": "La semana pasada, yo me lavé las manos."}, "text": {"en": "Last week, I washed my hands."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú te lavaste las manos ayer."
-            },
-            "text": {
-              "en": "You washed hands yesterday."
-            }
-          }
+          "You": {"sentence": {"es": "Hace dos días, tú te lavaste las manos."}, "text": {"en": "Two days ago, you washed your hands."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él se lavó las manos ayer."
-            },
-            "text": {
-              "en": "He washed hands yesterday."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella se lavó las manos ayer."
-            },
-            "text": {
-              "en": "She washed hands yesterday."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted se lavó las manos ayer."
-            },
-            "text": {
-              "en": "You washed hands yesterday."
-            }
-          }
+          "He": {"sentence": {"es": "El otro día, él se lavó las manos."}, "text": {"en": "The other day, he washed his hands."}},
+          "She": {"sentence": {"es": "Anoche, ella se lavó las manos."}, "text": {"en": "Last night, she washed her hands."}},
+          "YouFormal": {"sentence": {"es": "Ayer, usted se lavó las manos."}, "text": {"en": "Yesterday, you washed your hands."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros nos lavamos las manos ayer."
-            },
-            "text": {
-              "en": "We washed hands yesterday."
-            }
-          }
+          "We": {"sentence": {"es": "El lunes pasado, nosotros nos lavamos las manos."}, "text": {"en": "Last Monday, we washed our hands."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros os lavasteis las manos ayer."
-            },
-            "text": {
-              "en": "You washed hands yesterday."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "La semana pasada, vosotros os lavasteis las manos."}, "text": {"en": "Last week, you all washed your hands."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos se lavaron las manos ayer."
-            },
-            "text": {
-              "en": "They washed hands yesterday."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes se lavaron las manos ayer."
-            },
-            "text": {
-              "en": "You washed hands yesterday."
-            }
-          }
+          "They": {"sentence": {"es": "Hace dos días, ellos se lavaron las manos."}, "text": {"en": "Two days ago, they washed their hands."}},
+          "YouPluralFormal": {"sentence": {"es": "El otro día, ustedes se lavaron las manos."}, "text": {"en": "The other day, you all washed your hands."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Hace dos días, me lavé las manos antes de comer."}, "text": {"en": "Two days ago, I washed my hands before eating."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Te lavaste las manos antes de comer el otro día?"}, "text": {"en": "Did you wash your hands before eating the other day?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él se lavó las manos antes de comer anoche?"}, "text": {"en": "Did he wash his hands before eating last night?"}},
+          "She": {"sentence": {"es": "¿Ella se lavó las manos antes de comer ayer?"}, "text": {"en": "Did she wash her hands before eating yesterday?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted se lavó las manos antes de comer el lunes pasado?"}, "text": {"en": "Did you wash your hands before eating last Monday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Nos lavamos las manos antes de comer la semana pasada?"}, "text": {"en": "Did we wash our hands before eating last week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Os lavasteis las manos antes de comer hace dos días?"}, "text": {"en": "Did you all wash your hands before eating two days ago?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Se lavaron las manos antes de comer el otro día?"}, "text": {"en": "Did they wash their hands before eating the other day?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes se lavaron las manos antes de comer anoche?"}, "text": {"en": "Did you all wash your hands before eating last night?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "El otro día, no me lavé las manos con agua y jabón."}, "text": {"en": "The other day, I did not wash my hands with soap and water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Anoche, no te lavaste las manos con agua y jabón."}, "text": {"en": "Last night, you did not wash your hands with soap and water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Ayer, él no se lavó las manos con agua y jabón."}, "text": {"en": "Yesterday, he did not wash his hands with soap and water."}},
+          "She": {"sentence": {"es": "El lunes pasado, ella no se lavó las manos con agua y jabón."}, "text": {"en": "Last Monday, she did not wash her hands with soap and water."}},
+          "YouFormal": {"sentence": {"es": "La semana pasada, usted no se lavó las manos con agua y jabón."}, "text": {"en": "Last week, you did not wash your hands with soap and water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Hace dos días, no nos lavamos las manos con agua y jabón."}, "text": {"en": "Two days ago, we did not wash our hands with soap and water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "El otro día, no os lavasteis las manos con agua y jabón."}, "text": {"en": "The other day, you all did not wash your hands with soap and water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Anoche, no se lavaron las manos con agua y jabón."}, "text": {"en": "Last night, they did not wash their hands with soap and water."}},
+          "YouPluralFormal": {"sentence": {"es": "Ayer, ustedes no se lavaron las manos con agua y jabón."}, "text": {"en": "Yesterday, you all did not wash your hands with soap and water."}}
+        }
+      }
+    ],
+    "imperfectIndicative": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Antes, yo me lavaba las manos."}, "text": {"en": "In the past, I used to wash my hands."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En aquella época, tú te lavabas las manos."}, "text": {"en": "Back then, you used to wash your hands."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Por aquel entonces, él se lavaba las manos."}, "text": {"en": "At that time, he used to wash his hands."}},
+          "She": {"sentence": {"es": "Todos los días en aquella época, ella se lavaba las manos."}, "text": {"en": "Every day back then, she used to wash her hands."}},
+          "YouFormal": {"sentence": {"es": "Antes, usted se lavaba las manos."}, "text": {"en": "In the past, you used to wash your hands."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En aquella época, nosotros nos lavábamos las manos."}, "text": {"en": "Back then, we used to wash our hands."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Por aquel entonces, vosotros os lavabais las manos."}, "text": {"en": "At that time, you all used to wash your hands."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todos los días en aquella época, ellos se lavaban las manos."}, "text": {"en": "Every day back then, they used to wash their hands."}},
+          "YouPluralFormal": {"sentence": {"es": "Antes, ustedes se lavaban las manos."}, "text": {"en": "In the past, you all used to wash your hands."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En aquella época, me lavaba las manos antes de comer."}, "text": {"en": "Back then, I used to wash my hands before eating."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Te lavabas las manos antes de comer por aquel entonces?"}, "text": {"en": "Did you use to wash your hands before eating at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él se lavaba las manos antes de comer todos los días en aquella época?"}, "text": {"en": "Did he use to wash his hands before eating every day back then?"}},
+          "She": {"sentence": {"es": "¿Ella se lavaba las manos antes de comer antes?"}, "text": {"en": "Did she use to wash her hands before eating in the past?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted se lavaba las manos antes de comer en aquella época?"}, "text": {"en": "Did you use to wash your hands before eating back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Nos lavábamos las manos antes de comer por aquel entonces?"}, "text": {"en": "Did we use to wash our hands before eating at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Os lavabais las manos antes de comer todos los días en aquella época?"}, "text": {"en": "Did you all use to wash your hands before eating every day back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Se lavaban las manos antes de comer antes?"}, "text": {"en": "Did they use to wash their hands before eating in the past?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes se lavaban las manos antes de comer en aquella época?"}, "text": {"en": "Did you all use to wash your hands before eating back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Por aquel entonces, no me lavaba las manos con agua y jabón."}, "text": {"en": "At that time, I did not use to wash my hands with soap and water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todos los días en aquella época, no te lavabas las manos con agua y jabón."}, "text": {"en": "Every day back then, you did not use to wash your hands with soap and water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Antes, él no se lavaba las manos con agua y jabón."}, "text": {"en": "In the past, he did not use to wash his hands with soap and water."}},
+          "She": {"sentence": {"es": "En aquella época, ella no se lavaba las manos con agua y jabón."}, "text": {"en": "Back then, she did not use to wash her hands with soap and water."}},
+          "YouFormal": {"sentence": {"es": "Por aquel entonces, usted no se lavaba las manos con agua y jabón."}, "text": {"en": "At that time, you did not use to wash your hands with soap and water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todos los días en aquella época, no nos lavábamos las manos con agua y jabón."}, "text": {"en": "Every day back then, we did not use to wash our hands with soap and water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Antes, no os lavabais las manos con agua y jabón."}, "text": {"en": "In the past, you all did not use to wash your hands with soap and water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En aquella época, no se lavaban las manos con agua y jabón."}, "text": {"en": "Back then, they did not use to wash their hands with soap and water."}},
+          "YouPluralFormal": {"sentence": {"es": "Por aquel entonces, ustedes no se lavaban las manos con agua y jabón."}, "text": {"en": "At that time, you all did not use to wash your hands with soap and water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Cuando sonó el teléfono, yo me lavaba las manos."}, "text": {"en": "When the phone rang, I was washing my hands."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Cuando sonó el teléfono, tú te lavabas las manos."}, "text": {"en": "When the phone rang, you were washing your hands."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Cuando sonó el teléfono, él se lavaba las manos."}, "text": {"en": "When the phone rang, he was washing his hands."}},
+          "She": {"sentence": {"es": "Cuando sonó el teléfono, ella se lavaba las manos."}, "text": {"en": "When the phone rang, she was washing her hands."}},
+          "YouFormal": {"sentence": {"es": "Cuando sonó el teléfono, usted se lavaba las manos."}, "text": {"en": "When the phone rang, you were washing your hands."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Cuando sonó el teléfono, nosotros nos lavábamos las manos."}, "text": {"en": "When the phone rang, we were washing our hands."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Cuando sonó el teléfono, vosotros os lavabais las manos."}, "text": {"en": "When the phone rang, you all were washing your hands."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Cuando sonó el teléfono, ellos se lavaban las manos."}, "text": {"en": "When the phone rang, they were washing their hands."}},
+          "YouPluralFormal": {"sentence": {"es": "Cuando sonó el teléfono, ustedes se lavaban las manos."}, "text": {"en": "When the phone rang, you all were washing your hands."}}
+        }
+      }
+    ],
+    "nearFuture": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En unos minutos, yo me voy a lavar las manos."}, "text": {"en": "In a few minutes, I am going to wash my hands."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Mañana, tú te vas a lavar las manos."}, "text": {"en": "Tomorrow, you are going to wash your hands."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Esta tarde, él se va a lavar las manos."}, "text": {"en": "This afternoon, he is going to wash his hands."}},
+          "She": {"sentence": {"es": "Dentro de un rato, ella se va a lavar las manos."}, "text": {"en": "In a little while, she is going to wash her hands."}},
+          "YouFormal": {"sentence": {"es": "Este fin de semana, usted se va a lavar las manos."}, "text": {"en": "This weekend, you are going to wash your hands."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En unos minutos, nosotros nos vamos a lavar las manos."}, "text": {"en": "In a few minutes, we are going to wash our hands."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Mañana, vosotros os vais a lavar las manos."}, "text": {"en": "Tomorrow, you all are going to wash your hands."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Esta tarde, ellos se van a lavar las manos."}, "text": {"en": "This afternoon, they are going to wash their hands."}},
+          "YouPluralFormal": {"sentence": {"es": "Dentro de un rato, ustedes se van a lavar las manos."}, "text": {"en": "In a little while, you all are going to wash your hands."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Mañana, me voy a lavar las manos antes de comer."}, "text": {"en": "Tomorrow, I am going to wash my hands before eating."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Te vas a lavar las manos antes de comer esta tarde?"}, "text": {"en": "Are you going to wash your hands before eating this afternoon?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él se va a lavar las manos antes de comer dentro de un rato?"}, "text": {"en": "Is he going to wash his hands before eating in a little while?"}},
+          "She": {"sentence": {"es": "¿Ella se va a lavar las manos antes de comer este fin de semana?"}, "text": {"en": "Is she going to wash her hands before eating this weekend?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted se va a lavar las manos antes de comer en unos minutos?"}, "text": {"en": "Are you going to wash your hands before eating in a few minutes?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Nos vamos a lavar las manos antes de comer mañana?"}, "text": {"en": "Are we going to wash our hands before eating tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Os vais a lavar las manos antes de comer esta tarde?"}, "text": {"en": "Are you all going to wash your hands before eating this afternoon?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Se van a lavar las manos antes de comer dentro de un rato?"}, "text": {"en": "Are they going to wash their hands before eating in a little while?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes se van a lavar las manos antes de comer este fin de semana?"}, "text": {"en": "Are you all going to wash your hands before eating this weekend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta tarde, no me voy a lavar las manos con agua y jabón."}, "text": {"en": "This afternoon, I am not going to wash my hands with soap and water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Dentro de un rato, no te vas a lavar las manos con agua y jabón."}, "text": {"en": "In a little while, you are not going to wash your hands with soap and water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Este fin de semana, él no se va a lavar las manos con agua y jabón."}, "text": {"en": "This weekend, he is not going to wash his hands with soap and water."}},
+          "She": {"sentence": {"es": "En unos minutos, ella no se va a lavar las manos con agua y jabón."}, "text": {"en": "In a few minutes, she is not going to wash her hands with soap and water."}},
+          "YouFormal": {"sentence": {"es": "Mañana, usted no se va a lavar las manos con agua y jabón."}, "text": {"en": "Tomorrow, you are not going to wash your hands with soap and water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Esta tarde, no nos vamos a lavar las manos con agua y jabón."}, "text": {"en": "This afternoon, we are not going to wash our hands with soap and water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Dentro de un rato, no os vais a lavar las manos con agua y jabón."}, "text": {"en": "In a little while, you all are not going to wash your hands with soap and water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Este fin de semana, no se van a lavar las manos con agua y jabón."}, "text": {"en": "This weekend, they are not going to wash their hands with soap and water."}},
+          "YouPluralFormal": {"sentence": {"es": "En unos minutos, ustedes no se van a lavar las manos con agua y jabón."}, "text": {"en": "In a few minutes, you all are not going to wash your hands with soap and water."}}
         }
       }
     ],
     "futureSimple": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo me lavaré las manos mañana."
-            },
-            "text": {
-              "en": "I will wash hands tomorrow."
-            }
-          }
+          "I": {"sentence": {"es": "Dentro de dos días, yo me lavaré las manos."}, "text": {"en": "In two days, I will wash my hands."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú te lavarás las manos mañana."
-            },
-            "text": {
-              "en": "You will wash hands tomorrow."
-            }
-          }
+          "You": {"sentence": {"es": "Esta noche, tú te lavarás las manos."}, "text": {"en": "Tonight, you will wash your hands."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él se lavará las manos mañana."
-            },
-            "text": {
-              "en": "He will wash hands tomorrow."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella se lavará las manos mañana."
-            },
-            "text": {
-              "en": "She will wash hands tomorrow."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted se lavará las manos mañana."
-            },
-            "text": {
-              "en": "You will wash hands tomorrow."
-            }
-          }
+          "He": {"sentence": {"es": "Mañana, él se lavará las manos."}, "text": {"en": "Tomorrow, he will wash his hands."}},
+          "She": {"sentence": {"es": "La semana que viene, ella se lavará las manos."}, "text": {"en": "Next week, she will wash her hands."}},
+          "YouFormal": {"sentence": {"es": "Más tarde, usted se lavará las manos."}, "text": {"en": "Later, you will wash your hands."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros nos lavaremos las manos mañana."
-            },
-            "text": {
-              "en": "We will wash hands tomorrow."
-            }
-          }
+          "We": {"sentence": {"es": "Dentro de dos días, nosotros nos lavaremos las manos."}, "text": {"en": "In two days, we will wash our hands."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros os lavaréis las manos mañana."
-            },
-            "text": {
-              "en": "You will wash hands tomorrow."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Esta noche, vosotros os lavaréis las manos."}, "text": {"en": "Tonight, you all will wash your hands."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos se lavarán las manos mañana."
-            },
-            "text": {
-              "en": "They will wash hands tomorrow."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes se lavarán las manos mañana."
-            },
-            "text": {
-              "en": "You will wash hands tomorrow."
-            }
-          }
+          "They": {"sentence": {"es": "Mañana, ellos se lavarán las manos."}, "text": {"en": "Tomorrow, they will wash their hands."}},
+          "YouPluralFormal": {"sentence": {"es": "La semana que viene, ustedes se lavarán las manos."}, "text": {"en": "Next week, you all will wash your hands."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta noche, me lavaré las manos antes de comer."}, "text": {"en": "Tonight, I will wash my hands before eating."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Te lavarás las manos antes de comer mañana?"}, "text": {"en": "Will you wash your hands before eating tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él se lavará las manos antes de comer la semana que viene?"}, "text": {"en": "Will he wash his hands before eating next week?"}},
+          "She": {"sentence": {"es": "¿Ella se lavará las manos antes de comer más tarde?"}, "text": {"en": "Will she wash her hands before eating later?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted se lavará las manos antes de comer dentro de dos días?"}, "text": {"en": "Will you wash your hands before eating in two days?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Nos lavaremos las manos antes de comer esta noche?"}, "text": {"en": "Will we wash our hands before eating tonight?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Os lavaréis las manos antes de comer mañana?"}, "text": {"en": "Will you all wash your hands before eating tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Se lavarán las manos antes de comer la semana que viene?"}, "text": {"en": "Will they wash their hands before eating next week?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes se lavarán las manos antes de comer más tarde?"}, "text": {"en": "Will you all wash your hands before eating later?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Mañana, no me lavaré las manos con agua y jabón."}, "text": {"en": "Tomorrow, I will not wash my hands with soap and water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "La semana que viene, no te lavarás las manos con agua y jabón."}, "text": {"en": "Next week, you will not wash your hands with soap and water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Más tarde, él no se lavará las manos con agua y jabón."}, "text": {"en": "Later, he will not wash his hands with soap and water."}},
+          "She": {"sentence": {"es": "Dentro de dos días, ella no se lavará las manos con agua y jabón."}, "text": {"en": "In two days, she will not wash her hands with soap and water."}},
+          "YouFormal": {"sentence": {"es": "Esta noche, usted no se lavará las manos con agua y jabón."}, "text": {"en": "Tonight, you will not wash your hands with soap and water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Mañana, no nos lavaremos las manos con agua y jabón."}, "text": {"en": "Tomorrow, we will not wash our hands with soap and water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "La semana que viene, no os lavaréis las manos con agua y jabón."}, "text": {"en": "Next week, you all will not wash your hands with soap and water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Más tarde, no se lavarán las manos con agua y jabón."}, "text": {"en": "Later, they will not wash their hands with soap and water."}},
+          "YouPluralFormal": {"sentence": {"es": "Dentro de dos días, ustedes no se lavarán las manos con agua y jabón."}, "text": {"en": "In two days, you all will not wash your hands with soap and water."}}
+        }
+      }
+    ],
+    "conditionalSimple": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Con más tiempo, yo me lavaría las manos."}, "text": {"en": "With more time, I would wash my hands."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En ese caso, tú te lavarías las manos."}, "text": {"en": "In that case, you would wash your hands."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Si fuera posible, él se lavaría las manos."}, "text": {"en": "If possible, he would wash his hands."}},
+          "She": {"sentence": {"es": "Con más tiempo, ella se lavaría las manos."}, "text": {"en": "With more time, she would wash her hands."}},
+          "YouFormal": {"sentence": {"es": "En ese caso, usted se lavaría las manos."}, "text": {"en": "In that case, you would wash your hands."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Si fuera posible, nosotros nos lavaríamos las manos."}, "text": {"en": "If possible, we would wash our hands."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Con más tiempo, vosotros os lavaríais las manos."}, "text": {"en": "With more time, you all would wash your hands."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En ese caso, ellos se lavarían las manos."}, "text": {"en": "In that case, they would wash their hands."}},
+          "YouPluralFormal": {"sentence": {"es": "Si fuera posible, ustedes se lavarían las manos."}, "text": {"en": "If possible, you all would wash your hands."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En ese caso, me lavaría las manos antes de comer."}, "text": {"en": "In that case, I would wash my hands before eating."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Te lavarías las manos antes de comer si fuera posible?"}, "text": {"en": "Would you wash your hands before eating if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él se lavaría las manos antes de comer con más tiempo?"}, "text": {"en": "Would he wash his hands before eating with more time?"}},
+          "She": {"sentence": {"es": "¿Ella se lavaría las manos antes de comer en ese caso?"}, "text": {"en": "Would she wash her hands before eating in that case?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted se lavaría las manos antes de comer si fuera posible?"}, "text": {"en": "Would you wash your hands before eating if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Nos lavaríamos las manos antes de comer con más tiempo?"}, "text": {"en": "Would we wash our hands before eating with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Os lavaríais las manos antes de comer en ese caso?"}, "text": {"en": "Would you all wash your hands before eating in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Se lavarían las manos antes de comer si fuera posible?"}, "text": {"en": "Would they wash their hands before eating if possible?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes se lavarían las manos antes de comer con más tiempo?"}, "text": {"en": "Would you all wash your hands before eating with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Si fuera posible, no me lavaría las manos con agua y jabón."}, "text": {"en": "If possible, I would not wash my hands with soap and water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Con más tiempo, no te lavarías las manos con agua y jabón."}, "text": {"en": "With more time, you would not wash your hands with soap and water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En ese caso, él no se lavaría las manos con agua y jabón."}, "text": {"en": "In that case, he would not wash his hands with soap and water."}},
+          "She": {"sentence": {"es": "Si fuera posible, ella no se lavaría las manos con agua y jabón."}, "text": {"en": "If possible, she would not wash her hands with soap and water."}},
+          "YouFormal": {"sentence": {"es": "Con más tiempo, usted no se lavaría las manos con agua y jabón."}, "text": {"en": "With more time, you would not wash your hands with soap and water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En ese caso, no nos lavaríamos las manos con agua y jabón."}, "text": {"en": "In that case, we would not wash our hands with soap and water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Si fuera posible, no os lavaríais las manos con agua y jabón."}, "text": {"en": "If possible, you all would not wash your hands with soap and water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Con más tiempo, no se lavarían las manos con agua y jabón."}, "text": {"en": "With more time, they would not wash their hands with soap and water."}},
+          "YouPluralFormal": {"sentence": {"es": "En ese caso, ustedes no se lavarían las manos con agua y jabón."}, "text": {"en": "In that case, you all would not wash your hands with soap and water."}}
+        }
+      }
+    ],
+    "presentSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Es importante que yo me lave las manos."}, "text": {"en": "It is important for me to wash my hands."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Es importante que tú te laves las manos."}, "text": {"en": "It is important for you to wash your hands."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Es importante que él se lave las manos."}, "text": {"en": "It is important for him to wash his hands."}},
+          "She": {"sentence": {"es": "Es importante que ella se lave las manos."}, "text": {"en": "It is important for her to wash her hands."}},
+          "YouFormal": {"sentence": {"es": "Es importante que usted se lave las manos."}, "text": {"en": "It is important for you to wash your hands."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Es importante que nosotros nos lavemos las manos."}, "text": {"en": "It is important for us to wash our hands."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Es importante que vosotros os lavéis las manos."}, "text": {"en": "It is important for you all to wash your hands."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Es importante que ellos se laven las manos."}, "text": {"en": "It is important for them to wash their hands."}},
+          "YouPluralFormal": {"sentence": {"es": "Es importante que ustedes se laven las manos."}, "text": {"en": "It is important for you all to wash your hands."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Es necesario que me lave las manos antes de comer?"}, "text": {"en": "Is it necessary for me to wash my hands before eating?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Es necesario que te laves las manos antes de comer?"}, "text": {"en": "Is it necessary for you to wash your hands before eating?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Es necesario que él se lave las manos antes de comer?"}, "text": {"en": "Is it necessary for him to wash his hands before eating?"}},
+          "She": {"sentence": {"es": "¿Es necesario que ella se lave las manos antes de comer?"}, "text": {"en": "Is it necessary for her to wash her hands before eating?"}},
+          "YouFormal": {"sentence": {"es": "¿Es necesario que usted se lave las manos antes de comer?"}, "text": {"en": "Is it necessary for you to wash your hands before eating?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Es necesario que nos lavemos las manos antes de comer?"}, "text": {"en": "Is it necessary for us to wash our hands before eating?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Es necesario que os lavéis las manos antes de comer?"}, "text": {"en": "Is it necessary for you all to wash your hands before eating?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Es necesario que se laven las manos antes de comer?"}, "text": {"en": "Is it necessary for them to wash their hands before eating?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Es necesario que ustedes se laven las manos antes de comer?"}, "text": {"en": "Is it necessary for you all to wash your hands before eating?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No es necesario que me lave las manos con agua y jabón."}, "text": {"en": "It is not necessary for me to wash my hands with soap and water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No es necesario que te laves las manos con agua y jabón."}, "text": {"en": "It is not necessary for you to wash your hands with soap and water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No es necesario que él se lave las manos con agua y jabón."}, "text": {"en": "It is not necessary for him to wash his hands with soap and water."}},
+          "She": {"sentence": {"es": "No es necesario que ella se lave las manos con agua y jabón."}, "text": {"en": "It is not necessary for her to wash her hands with soap and water."}},
+          "YouFormal": {"sentence": {"es": "No es necesario que usted se lave las manos con agua y jabón."}, "text": {"en": "It is not necessary for you to wash your hands with soap and water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No es necesario que nos lavemos las manos con agua y jabón."}, "text": {"en": "It is not necessary for us to wash our hands with soap and water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No es necesario que os lavéis las manos con agua y jabón."}, "text": {"en": "It is not necessary for you all to wash your hands with soap and water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No es necesario que se laven las manos con agua y jabón."}, "text": {"en": "It is not necessary for them to wash their hands with soap and water."}},
+          "YouPluralFormal": {"sentence": {"es": "No es necesario que ustedes se laven las manos con agua y jabón."}, "text": {"en": "It is not necessary for you all to wash your hands with soap and water."}}
+        }
+      }
+    ],
+    "imperfectSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Era importante que yo me lavara las manos."}, "text": {"en": "It was important for me to wash my hands."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Era importante que tú te lavaras las manos."}, "text": {"en": "It was important for you to wash your hands."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Era importante que él se lavara las manos."}, "text": {"en": "It was important for him to wash his hands."}},
+          "She": {"sentence": {"es": "Era importante que ella se lavara las manos."}, "text": {"en": "It was important for her to wash her hands."}},
+          "YouFormal": {"sentence": {"es": "Era importante que usted se lavara las manos."}, "text": {"en": "It was important for you to wash your hands."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Era importante que nosotros nos laváramos las manos."}, "text": {"en": "It was important for us to wash our hands."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Era importante que vosotros os lavarais las manos."}, "text": {"en": "It was important for you all to wash your hands."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Era importante que ellos se lavaran las manos."}, "text": {"en": "It was important for them to wash their hands."}},
+          "YouPluralFormal": {"sentence": {"es": "Era importante que ustedes se lavaran las manos."}, "text": {"en": "It was important for you all to wash your hands."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Era necesario que me lavara las manos antes de comer?"}, "text": {"en": "Was it necessary for me to wash my hands before eating?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Era necesario que te lavaras las manos antes de comer?"}, "text": {"en": "Was it necessary for you to wash your hands before eating?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Era necesario que él se lavara las manos antes de comer?"}, "text": {"en": "Was it necessary for him to wash his hands before eating?"}},
+          "She": {"sentence": {"es": "¿Era necesario que ella se lavara las manos antes de comer?"}, "text": {"en": "Was it necessary for her to wash her hands before eating?"}},
+          "YouFormal": {"sentence": {"es": "¿Era necesario que usted se lavara las manos antes de comer?"}, "text": {"en": "Was it necessary for you to wash your hands before eating?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Era necesario que nos laváramos las manos antes de comer?"}, "text": {"en": "Was it necessary for us to wash our hands before eating?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Era necesario que os lavarais las manos antes de comer?"}, "text": {"en": "Was it necessary for you all to wash your hands before eating?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Era necesario que se lavaran las manos antes de comer?"}, "text": {"en": "Was it necessary for them to wash their hands before eating?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Era necesario que ustedes se lavaran las manos antes de comer?"}, "text": {"en": "Was it necessary for you all to wash your hands before eating?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No era necesario que me lavara las manos con agua y jabón."}, "text": {"en": "It was not necessary for me to wash my hands with soap and water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No era necesario que te lavaras las manos con agua y jabón."}, "text": {"en": "It was not necessary for you to wash your hands with soap and water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No era necesario que él se lavara las manos con agua y jabón."}, "text": {"en": "It was not necessary for him to wash his hands with soap and water."}},
+          "She": {"sentence": {"es": "No era necesario que ella se lavara las manos con agua y jabón."}, "text": {"en": "It was not necessary for her to wash her hands with soap and water."}},
+          "YouFormal": {"sentence": {"es": "No era necesario que usted se lavara las manos con agua y jabón."}, "text": {"en": "It was not necessary for you to wash your hands with soap and water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No era necesario que nos laváramos las manos con agua y jabón."}, "text": {"en": "It was not necessary for us to wash our hands with soap and water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No era necesario que os lavarais las manos con agua y jabón."}, "text": {"en": "It was not necessary for you all to wash your hands with soap and water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No era necesario que se lavaran las manos con agua y jabón."}, "text": {"en": "It was not necessary for them to wash their hands with soap and water."}},
+          "YouPluralFormal": {"sentence": {"es": "No era necesario que ustedes se lavaran las manos con agua y jabón."}, "text": {"en": "It was not necessary for you all to wash your hands with soap and water."}}
         }
       }
     ]

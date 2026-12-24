@@ -9,477 +9,1459 @@
     "meaning": {
       "en": {
         "short": "to write an email",
-        "description": "Practice to write an email in present, past, and future sentences."
+        "description": "Practice this meaning in varied everyday contexts and verb forms."
       },
       "es": {
         "short": "escribir un correo",
-        "description": "Practicar escribir un correo en frases de presente, pasado y futuro."
+        "description": "Practica este significado en situaciones cotidianas y distintas formas verbales."
       }
     }
-  },
+  }
+,
   "examples": {
     "presentIndicative": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo escribo un correo."
-            },
-            "text": {
-              "en": "I write an email."
-            }
-          }
+          "I": {"sentence": {"es": "Por lo general, yo escribo un correo."}, "text": {"en": "Usually, I write an email."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú escribes un correo."
-            },
-            "text": {
-              "en": "You write an email."
-            }
-          }
+          "You": {"sentence": {"es": "Normalmente, tú escribes un correo."}, "text": {"en": "Normally, you write an email."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él escribe un correo."
-            },
-            "text": {
-              "en": "He writes an email."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella escribe un correo."
-            },
-            "text": {
-              "en": "She writes an email."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted escribe un correo."
-            },
-            "text": {
-              "en": "You write an email."
-            }
-          }
+          "He": {"sentence": {"es": "A menudo, él escribe un correo."}, "text": {"en": "Often, he writes an email."}},
+          "She": {"sentence": {"es": "A veces, ella escribe un correo."}, "text": {"en": "Sometimes, she writes an email."}},
+          "YouFormal": {"sentence": {"es": "Por lo general, usted escribe un correo."}, "text": {"en": "Usually, you write an email."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros escribimos un correo."
-            },
-            "text": {
-              "en": "We write an email."
-            }
-          }
+          "We": {"sentence": {"es": "Normalmente, nosotros escribimos un correo."}, "text": {"en": "Normally, we write an email."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros escribís un correo."
-            },
-            "text": {
-              "en": "You write an email."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "A menudo, vosotros escribís un correo."}, "text": {"en": "Often, you all write an email."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos escriben un correo."
-            },
-            "text": {
-              "en": "They write an email."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes escriben un correo."
-            },
-            "text": {
-              "en": "You write an email."
-            }
-          }
+          "They": {"sentence": {"es": "A veces, ellos escriben un correo."}, "text": {"en": "Sometimes, they write an email."}},
+          "YouPluralFormal": {"sentence": {"es": "Por lo general, ustedes escriben un correo."}, "text": {"en": "Usually, you all write an email."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Normalmente, escribo una nota."}, "text": {"en": "Normally, I write a note."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Escribes una nota?"}, "text": {"en": "Do you write a note?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él escribe una nota?"}, "text": {"en": "Does he write a note?"}},
+          "She": {"sentence": {"es": "¿Ella escribe una nota?"}, "text": {"en": "Does she write a note?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted escribe una nota?"}, "text": {"en": "Do you write a note?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Escribimos una nota?"}, "text": {"en": "Do we write a note?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Escribís una nota?"}, "text": {"en": "Do you all write a note?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Escriben una nota?"}, "text": {"en": "Do they write a note?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes escriben una nota?"}, "text": {"en": "Do you all write a note?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "A menudo, no escribo un informe."}, "text": {"en": "Often, I do not write a report."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "A veces, no escribes un informe."}, "text": {"en": "Sometimes, you do not write a report."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Por lo general, él no escribe un informe."}, "text": {"en": "Usually, he does not write a report."}},
+          "She": {"sentence": {"es": "Normalmente, ella no escribe un informe."}, "text": {"en": "Normally, she does not write a report."}},
+          "YouFormal": {"sentence": {"es": "A menudo, usted no escribe un informe."}, "text": {"en": "Often, you do not write a report."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "A veces, no escribimos un informe."}, "text": {"en": "Sometimes, we do not write a report."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Por lo general, no escribís un informe."}, "text": {"en": "Usually, you all do not write a report."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Normalmente, no escriben un informe."}, "text": {"en": "Normally, they do not write a report."}},
+          "YouPluralFormal": {"sentence": {"es": "A menudo, ustedes no escriben un informe."}, "text": {"en": "Often, you all do not write a report."}}
+        }
+      }
+    ],
+    "presentPerfect": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Últimamente, yo he escrito un correo."}, "text": {"en": "Lately, I have written an email."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Hoy, tú has escrito un correo."}, "text": {"en": "Today, you have written an email."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Esta semana, él ha escrito un correo."}, "text": {"en": "This week, he has written an email."}},
+          "She": {"sentence": {"es": "Esta mañana, ella ha escrito un correo."}, "text": {"en": "This morning, she has written an email."}},
+          "YouFormal": {"sentence": {"es": "Últimamente, usted ha escrito un correo."}, "text": {"en": "Lately, you have written an email."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Hoy, nosotros hemos escrito un correo."}, "text": {"en": "Today, we have written an email."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta semana, vosotros habéis escrito un correo."}, "text": {"en": "This week, you all have written an email."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Esta mañana, ellos han escrito un correo."}, "text": {"en": "This morning, they have written an email."}},
+          "YouPluralFormal": {"sentence": {"es": "Últimamente, ustedes han escrito un correo."}, "text": {"en": "Lately, you all have written an email."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Hoy, he escrito una nota."}, "text": {"en": "Today, I have written a note."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Has escrito una nota esta semana?"}, "text": {"en": "Have you written a note this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él ha escrito una nota esta mañana?"}, "text": {"en": "Has he written a note this morning?"}},
+          "She": {"sentence": {"es": "¿Ella ha escrito una nota últimamente?"}, "text": {"en": "Has she written a note lately?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted ha escrito una nota hoy?"}, "text": {"en": "Have you written a note today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Hemos escrito una nota esta semana?"}, "text": {"en": "Have we written a note this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Habéis escrito una nota esta mañana?"}, "text": {"en": "Have you all written a note this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Han escrito una nota últimamente?"}, "text": {"en": "Have they written a note lately?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes han escrito una nota hoy?"}, "text": {"en": "Have you all written a note today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todavía no he escrito un informe."}, "text": {"en": "I have not written a report yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todavía no has escrito un informe."}, "text": {"en": "You have not written a report yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él todavía no ha escrito un informe."}, "text": {"en": "He has not written a report yet."}},
+          "She": {"sentence": {"es": "Ella todavía no ha escrito un informe."}, "text": {"en": "She has not written a report yet."}},
+          "YouFormal": {"sentence": {"es": "Usted todavía no ha escrito un informe."}, "text": {"en": "You have not written a report yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todavía no hemos escrito un informe."}, "text": {"en": "We have not written a report yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todavía no habéis escrito un informe."}, "text": {"en": "You all have not written a report yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todavía no han escrito un informe."}, "text": {"en": "They have not written a report yet."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes todavía no han escrito un informe."}, "text": {"en": "You all have not written a report yet."}}
         }
       }
     ],
     "preterite": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo escribí un correo ayer."
-            },
-            "text": {
-              "en": "I wrote an email yesterday."
-            }
-          }
+          "I": {"sentence": {"es": "Hace dos días, yo escribí un correo."}, "text": {"en": "Two days ago, I wrote an email."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú escribiste un correo ayer."
-            },
-            "text": {
-              "en": "You wrote an email yesterday."
-            }
-          }
+          "You": {"sentence": {"es": "El otro día, tú escribiste un correo."}, "text": {"en": "The other day, you wrote an email."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él escribió un correo ayer."
-            },
-            "text": {
-              "en": "He wrote an email yesterday."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella escribió un correo ayer."
-            },
-            "text": {
-              "en": "She wrote an email yesterday."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted escribió un correo ayer."
-            },
-            "text": {
-              "en": "You wrote an email yesterday."
-            }
-          }
+          "He": {"sentence": {"es": "Anoche, él escribió un correo."}, "text": {"en": "Last night, he wrote an email."}},
+          "She": {"sentence": {"es": "Ayer, ella escribió un correo."}, "text": {"en": "Yesterday, she wrote an email."}},
+          "YouFormal": {"sentence": {"es": "El lunes pasado, usted escribió un correo."}, "text": {"en": "Last Monday, you wrote an email."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros escribimos un correo ayer."
-            },
-            "text": {
-              "en": "We wrote an email yesterday."
-            }
-          }
+          "We": {"sentence": {"es": "La semana pasada, nosotros escribimos un correo."}, "text": {"en": "Last week, we wrote an email."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros escribisteis un correo ayer."
-            },
-            "text": {
-              "en": "You wrote an email yesterday."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Hace dos días, vosotros escribisteis un correo."}, "text": {"en": "Two days ago, you all wrote an email."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos escribieron un correo ayer."
-            },
-            "text": {
-              "en": "They wrote an email yesterday."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes escribieron un correo ayer."
-            },
-            "text": {
-              "en": "You wrote an email yesterday."
-            }
-          }
+          "They": {"sentence": {"es": "El otro día, ellos escribieron un correo."}, "text": {"en": "The other day, they wrote an email."}},
+          "YouPluralFormal": {"sentence": {"es": "Anoche, ustedes escribieron un correo."}, "text": {"en": "Last night, you all wrote an email."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "El otro día, escribí una nota."}, "text": {"en": "The other day, I wrote a note."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Escribiste una nota anoche?"}, "text": {"en": "Did you write a note last night?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él escribió una nota ayer?"}, "text": {"en": "Did he write a note yesterday?"}},
+          "She": {"sentence": {"es": "¿Ella escribió una nota el lunes pasado?"}, "text": {"en": "Did she write a note last Monday?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted escribió una nota la semana pasada?"}, "text": {"en": "Did you write a note last week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Escribimos una nota hace dos días?"}, "text": {"en": "Did we write a note two days ago?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Escribisteis una nota el otro día?"}, "text": {"en": "Did you all write a note the other day?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Escribieron una nota anoche?"}, "text": {"en": "Did they write a note last night?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes escribieron una nota ayer?"}, "text": {"en": "Did you all write a note yesterday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Anoche, no escribí un informe."}, "text": {"en": "Last night, I did not write a report."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Ayer, no escribiste un informe."}, "text": {"en": "Yesterday, you did not write a report."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "El lunes pasado, él no escribió un informe."}, "text": {"en": "Last Monday, he did not write a report."}},
+          "She": {"sentence": {"es": "La semana pasada, ella no escribió un informe."}, "text": {"en": "Last week, she did not write a report."}},
+          "YouFormal": {"sentence": {"es": "Hace dos días, usted no escribió un informe."}, "text": {"en": "Two days ago, you did not write a report."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "El otro día, no escribimos un informe."}, "text": {"en": "The other day, we did not write a report."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Anoche, no escribisteis un informe."}, "text": {"en": "Last night, you all did not write a report."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Ayer, no escribieron un informe."}, "text": {"en": "Yesterday, they did not write a report."}},
+          "YouPluralFormal": {"sentence": {"es": "El lunes pasado, ustedes no escribieron un informe."}, "text": {"en": "Last Monday, you all did not write a report."}}
+        }
+      }
+    ],
+    "imperfectIndicative": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todos los días en aquella época, yo escribía un correo."}, "text": {"en": "Every day back then, I used to write an email."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Antes, tú escribías un correo."}, "text": {"en": "In the past, you used to write an email."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En aquella época, él escribía un correo."}, "text": {"en": "Back then, he used to write an email."}},
+          "She": {"sentence": {"es": "Por aquel entonces, ella escribía un correo."}, "text": {"en": "At that time, she used to write an email."}},
+          "YouFormal": {"sentence": {"es": "Todos los días en aquella época, usted escribía un correo."}, "text": {"en": "Every day back then, you used to write an email."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Antes, nosotros escribíamos un correo."}, "text": {"en": "In the past, we used to write an email."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En aquella época, vosotros escribíais un correo."}, "text": {"en": "Back then, you all used to write an email."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Por aquel entonces, ellos escribían un correo."}, "text": {"en": "At that time, they used to write an email."}},
+          "YouPluralFormal": {"sentence": {"es": "Todos los días en aquella época, ustedes escribían un correo."}, "text": {"en": "Every day back then, you all used to write an email."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Antes, escribía una nota."}, "text": {"en": "In the past, I used to write a note."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Escribías una nota en aquella época?"}, "text": {"en": "Did you use to write a note back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él escribía una nota por aquel entonces?"}, "text": {"en": "Did he use to write a note at that time?"}},
+          "She": {"sentence": {"es": "¿Ella escribía una nota todos los días en aquella época?"}, "text": {"en": "Did she use to write a note every day back then?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted escribía una nota antes?"}, "text": {"en": "Did you use to write a note in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Escribíamos una nota en aquella época?"}, "text": {"en": "Did we use to write a note back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Escribíais una nota por aquel entonces?"}, "text": {"en": "Did you all use to write a note at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Escribían una nota todos los días en aquella época?"}, "text": {"en": "Did they use to write a note every day back then?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes escribían una nota antes?"}, "text": {"en": "Did you all use to write a note in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En aquella época, no escribía un informe."}, "text": {"en": "Back then, I did not use to write a report."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Por aquel entonces, no escribías un informe."}, "text": {"en": "At that time, you did not use to write a report."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Todos los días en aquella época, él no escribía un informe."}, "text": {"en": "Every day back then, he did not use to write a report."}},
+          "She": {"sentence": {"es": "Antes, ella no escribía un informe."}, "text": {"en": "In the past, she did not use to write a report."}},
+          "YouFormal": {"sentence": {"es": "En aquella época, usted no escribía un informe."}, "text": {"en": "Back then, you did not use to write a report."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Por aquel entonces, no escribíamos un informe."}, "text": {"en": "At that time, we did not use to write a report."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todos los días en aquella época, no escribíais un informe."}, "text": {"en": "Every day back then, you all did not use to write a report."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Antes, no escribían un informe."}, "text": {"en": "In the past, they did not use to write a report."}},
+          "YouPluralFormal": {"sentence": {"es": "En aquella época, ustedes no escribían un informe."}, "text": {"en": "Back then, you all did not use to write a report."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Cuando sonó el teléfono, yo escribía un correo."}, "text": {"en": "When the phone rang, I was writing an email."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Cuando sonó el teléfono, tú escribías un correo."}, "text": {"en": "When the phone rang, you were writing an email."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Cuando sonó el teléfono, él escribía un correo."}, "text": {"en": "When the phone rang, he was writing an email."}},
+          "She": {"sentence": {"es": "Cuando sonó el teléfono, ella escribía un correo."}, "text": {"en": "When the phone rang, she was writing an email."}},
+          "YouFormal": {"sentence": {"es": "Cuando sonó el teléfono, usted escribía un correo."}, "text": {"en": "When the phone rang, you were writing an email."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Cuando sonó el teléfono, nosotros escribíamos un correo."}, "text": {"en": "When the phone rang, we were writing an email."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Cuando sonó el teléfono, vosotros escribíais un correo."}, "text": {"en": "When the phone rang, you all were writing an email."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Cuando sonó el teléfono, ellos escribían un correo."}, "text": {"en": "When the phone rang, they were writing an email."}},
+          "YouPluralFormal": {"sentence": {"es": "Cuando sonó el teléfono, ustedes escribían un correo."}, "text": {"en": "When the phone rang, you all were writing an email."}}
+        }
+      }
+    ],
+    "nearFuture": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Dentro de un rato, yo voy a escribir un correo."}, "text": {"en": "In a little while, I am going to write an email."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Este fin de semana, tú vas a escribir un correo."}, "text": {"en": "This weekend, you are going to write an email."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En unos minutos, él va a escribir un correo."}, "text": {"en": "In a few minutes, he is going to write an email."}},
+          "She": {"sentence": {"es": "Mañana, ella va a escribir un correo."}, "text": {"en": "Tomorrow, she is going to write an email."}},
+          "YouFormal": {"sentence": {"es": "Esta tarde, usted va a escribir un correo."}, "text": {"en": "This afternoon, you are going to write an email."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Dentro de un rato, nosotros vamos a escribir un correo."}, "text": {"en": "In a little while, we are going to write an email."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Este fin de semana, vosotros vais a escribir un correo."}, "text": {"en": "This weekend, you all are going to write an email."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En unos minutos, ellos van a escribir un correo."}, "text": {"en": "In a few minutes, they are going to write an email."}},
+          "YouPluralFormal": {"sentence": {"es": "Mañana, ustedes van a escribir un correo."}, "text": {"en": "Tomorrow, you all are going to write an email."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Este fin de semana, voy a escribir una nota."}, "text": {"en": "This weekend, I am going to write a note."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Vas a escribir una nota en unos minutos?"}, "text": {"en": "Are you going to write a note in a few minutes?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él va a escribir una nota mañana?"}, "text": {"en": "Is he going to write a note tomorrow?"}},
+          "She": {"sentence": {"es": "¿Ella va a escribir una nota esta tarde?"}, "text": {"en": "Is she going to write a note this afternoon?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted va a escribir una nota dentro de un rato?"}, "text": {"en": "Are you going to write a note in a little while?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Vamos a escribir una nota este fin de semana?"}, "text": {"en": "Are we going to write a note this weekend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Vais a escribir una nota en unos minutos?"}, "text": {"en": "Are you all going to write a note in a few minutes?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Van a escribir una nota mañana?"}, "text": {"en": "Are they going to write a note tomorrow?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes van a escribir una nota esta tarde?"}, "text": {"en": "Are you all going to write a note this afternoon?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En unos minutos, no voy a escribir un informe."}, "text": {"en": "In a few minutes, I am not going to write a report."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Mañana, no vas a escribir un informe."}, "text": {"en": "Tomorrow, you are not going to write a report."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Esta tarde, él no va a escribir un informe."}, "text": {"en": "This afternoon, he is not going to write a report."}},
+          "She": {"sentence": {"es": "Dentro de un rato, ella no va a escribir un informe."}, "text": {"en": "In a little while, she is not going to write a report."}},
+          "YouFormal": {"sentence": {"es": "Este fin de semana, usted no va a escribir un informe."}, "text": {"en": "This weekend, you are not going to write a report."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En unos minutos, no vamos a escribir un informe."}, "text": {"en": "In a few minutes, we are not going to write a report."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Mañana, no vais a escribir un informe."}, "text": {"en": "Tomorrow, you all are not going to write a report."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Esta tarde, no van a escribir un informe."}, "text": {"en": "This afternoon, they are not going to write a report."}},
+          "YouPluralFormal": {"sentence": {"es": "Dentro de un rato, ustedes no van a escribir un informe."}, "text": {"en": "In a little while, you all are not going to write a report."}}
         }
       }
     ],
     "futureSimple": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo escribiré un correo mañana."
-            },
-            "text": {
-              "en": "I will write an email tomorrow."
-            }
-          }
+          "I": {"sentence": {"es": "La semana que viene, yo escribiré un correo."}, "text": {"en": "Next week, I will write an email."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú escribirás un correo mañana."
-            },
-            "text": {
-              "en": "You will write an email tomorrow."
-            }
-          }
+          "You": {"sentence": {"es": "Más tarde, tú escribirás un correo."}, "text": {"en": "Later, you will write an email."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él escribirá un correo mañana."
-            },
-            "text": {
-              "en": "He will write an email tomorrow."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella escribirá un correo mañana."
-            },
-            "text": {
-              "en": "She will write an email tomorrow."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted escribirá un correo mañana."
-            },
-            "text": {
-              "en": "You will write an email tomorrow."
-            }
-          }
+          "He": {"sentence": {"es": "Dentro de dos días, él escribirá un correo."}, "text": {"en": "In two days, he will write an email."}},
+          "She": {"sentence": {"es": "Esta noche, ella escribirá un correo."}, "text": {"en": "Tonight, she will write an email."}},
+          "YouFormal": {"sentence": {"es": "Mañana, usted escribirá un correo."}, "text": {"en": "Tomorrow, you will write an email."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros escribiremos un correo mañana."
-            },
-            "text": {
-              "en": "We will write an email tomorrow."
-            }
-          }
+          "We": {"sentence": {"es": "La semana que viene, nosotros escribiremos un correo."}, "text": {"en": "Next week, we will write an email."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros escribiréis un correo mañana."
-            },
-            "text": {
-              "en": "You will write an email tomorrow."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Más tarde, vosotros escribiréis un correo."}, "text": {"en": "Later, you all will write an email."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos escribirán un correo mañana."
-            },
-            "text": {
-              "en": "They will write an email tomorrow."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes escribirán un correo mañana."
-            },
-            "text": {
-              "en": "You will write an email tomorrow."
-            }
-          }
+          "They": {"sentence": {"es": "Dentro de dos días, ellos escribirán un correo."}, "text": {"en": "In two days, they will write an email."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta noche, ustedes escribirán un correo."}, "text": {"en": "Tonight, you all will write an email."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Más tarde, escribiré una nota."}, "text": {"en": "Later, I will write a note."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Escribirás una nota dentro de dos días?"}, "text": {"en": "Will you write a note in two days?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él escribirá una nota esta noche?"}, "text": {"en": "Will he write a note tonight?"}},
+          "She": {"sentence": {"es": "¿Ella escribirá una nota mañana?"}, "text": {"en": "Will she write a note tomorrow?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted escribirá una nota la semana que viene?"}, "text": {"en": "Will you write a note next week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Escribiremos una nota más tarde?"}, "text": {"en": "Will we write a note later?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Escribiréis una nota dentro de dos días?"}, "text": {"en": "Will you all write a note in two days?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Escribirán una nota esta noche?"}, "text": {"en": "Will they write a note tonight?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes escribirán una nota mañana?"}, "text": {"en": "Will you all write a note tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Dentro de dos días, no escribiré un informe."}, "text": {"en": "In two days, I will not write a report."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Esta noche, no escribirás un informe."}, "text": {"en": "Tonight, you will not write a report."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Mañana, él no escribirá un informe."}, "text": {"en": "Tomorrow, he will not write a report."}},
+          "She": {"sentence": {"es": "La semana que viene, ella no escribirá un informe."}, "text": {"en": "Next week, she will not write a report."}},
+          "YouFormal": {"sentence": {"es": "Más tarde, usted no escribirá un informe."}, "text": {"en": "Later, you will not write a report."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Dentro de dos días, no escribiremos un informe."}, "text": {"en": "In two days, we will not write a report."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta noche, no escribiréis un informe."}, "text": {"en": "Tonight, you all will not write a report."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Mañana, no escribirán un informe."}, "text": {"en": "Tomorrow, they will not write a report."}},
+          "YouPluralFormal": {"sentence": {"es": "La semana que viene, ustedes no escribirán un informe."}, "text": {"en": "Next week, you all will not write a report."}}
+        }
+      }
+    ],
+    "conditionalSimple": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En ese caso, yo escribiría un correo."}, "text": {"en": "In that case, I would write an email."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Si fuera posible, tú escribirías un correo."}, "text": {"en": "If possible, you would write an email."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Con más tiempo, él escribiría un correo."}, "text": {"en": "With more time, he would write an email."}},
+          "She": {"sentence": {"es": "En ese caso, ella escribiría un correo."}, "text": {"en": "In that case, she would write an email."}},
+          "YouFormal": {"sentence": {"es": "Si fuera posible, usted escribiría un correo."}, "text": {"en": "If possible, you would write an email."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Con más tiempo, nosotros escribiríamos un correo."}, "text": {"en": "With more time, we would write an email."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En ese caso, vosotros escribiríais un correo."}, "text": {"en": "In that case, you all would write an email."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Si fuera posible, ellos escribirían un correo."}, "text": {"en": "If possible, they would write an email."}},
+          "YouPluralFormal": {"sentence": {"es": "Con más tiempo, ustedes escribirían un correo."}, "text": {"en": "With more time, you all would write an email."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Si fuera posible, escribiría una nota."}, "text": {"en": "If possible, I would write a note."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Escribirías una nota con más tiempo?"}, "text": {"en": "Would you write a note with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él escribiría una nota en ese caso?"}, "text": {"en": "Would he write a note in that case?"}},
+          "She": {"sentence": {"es": "¿Ella escribiría una nota si fuera posible?"}, "text": {"en": "Would she write a note if possible?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted escribiría una nota con más tiempo?"}, "text": {"en": "Would you write a note with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Escribiríamos una nota en ese caso?"}, "text": {"en": "Would we write a note in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Escribiríais una nota si fuera posible?"}, "text": {"en": "Would you all write a note if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Escribirían una nota con más tiempo?"}, "text": {"en": "Would they write a note with more time?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes escribirían una nota en ese caso?"}, "text": {"en": "Would you all write a note in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Con más tiempo, no escribiría un informe."}, "text": {"en": "With more time, I would not write a report."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En ese caso, no escribirías un informe."}, "text": {"en": "In that case, you would not write a report."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Si fuera posible, él no escribiría un informe."}, "text": {"en": "If possible, he would not write a report."}},
+          "She": {"sentence": {"es": "Con más tiempo, ella no escribiría un informe."}, "text": {"en": "With more time, she would not write a report."}},
+          "YouFormal": {"sentence": {"es": "En ese caso, usted no escribiría un informe."}, "text": {"en": "In that case, you would not write a report."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Si fuera posible, no escribiríamos un informe."}, "text": {"en": "If possible, we would not write a report."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Con más tiempo, no escribiríais un informe."}, "text": {"en": "With more time, you all would not write a report."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En ese caso, no escribirían un informe."}, "text": {"en": "In that case, they would not write a report."}},
+          "YouPluralFormal": {"sentence": {"es": "Si fuera posible, ustedes no escribirían un informe."}, "text": {"en": "If possible, you all would not write a report."}}
+        }
+      }
+    ],
+    "presentSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Es importante que yo escriba un correo."}, "text": {"en": "It is important for me to write an email."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Es importante que tú escribas un correo."}, "text": {"en": "It is important for you to write an email."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Es importante que él escriba un correo."}, "text": {"en": "It is important for him to write an email."}},
+          "She": {"sentence": {"es": "Es importante que ella escriba un correo."}, "text": {"en": "It is important for her to write an email."}},
+          "YouFormal": {"sentence": {"es": "Es importante que usted escriba un correo."}, "text": {"en": "It is important for you to write an email."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Es importante que nosotros escribamos un correo."}, "text": {"en": "It is important for us to write an email."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Es importante que vosotros escribáis un correo."}, "text": {"en": "It is important for you all to write an email."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Es importante que ellos escriban un correo."}, "text": {"en": "It is important for them to write an email."}},
+          "YouPluralFormal": {"sentence": {"es": "Es importante que ustedes escriban un correo."}, "text": {"en": "It is important for you all to write an email."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Es necesario que escriba una nota?"}, "text": {"en": "Is it necessary for me to write a note?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Es necesario que escribas una nota?"}, "text": {"en": "Is it necessary for you to write a note?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Es necesario que él escriba una nota?"}, "text": {"en": "Is it necessary for him to write a note?"}},
+          "She": {"sentence": {"es": "¿Es necesario que ella escriba una nota?"}, "text": {"en": "Is it necessary for her to write a note?"}},
+          "YouFormal": {"sentence": {"es": "¿Es necesario que usted escriba una nota?"}, "text": {"en": "Is it necessary for you to write a note?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Es necesario que escribamos una nota?"}, "text": {"en": "Is it necessary for us to write a note?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Es necesario que escribáis una nota?"}, "text": {"en": "Is it necessary for you all to write a note?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Es necesario que escriban una nota?"}, "text": {"en": "Is it necessary for them to write a note?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Es necesario que ustedes escriban una nota?"}, "text": {"en": "Is it necessary for you all to write a note?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No es necesario que escriba un informe."}, "text": {"en": "It is not necessary for me to write a report."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No es necesario que escribas un informe."}, "text": {"en": "It is not necessary for you to write a report."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No es necesario que él escriba un informe."}, "text": {"en": "It is not necessary for him to write a report."}},
+          "She": {"sentence": {"es": "No es necesario que ella escriba un informe."}, "text": {"en": "It is not necessary for her to write a report."}},
+          "YouFormal": {"sentence": {"es": "No es necesario que usted escriba un informe."}, "text": {"en": "It is not necessary for you to write a report."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No es necesario que escribamos un informe."}, "text": {"en": "It is not necessary for us to write a report."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No es necesario que escribáis un informe."}, "text": {"en": "It is not necessary for you all to write a report."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No es necesario que escriban un informe."}, "text": {"en": "It is not necessary for them to write a report."}},
+          "YouPluralFormal": {"sentence": {"es": "No es necesario que ustedes escriban un informe."}, "text": {"en": "It is not necessary for you all to write a report."}}
+        }
+      }
+    ],
+    "imperfectSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Era importante que yo escribiera un correo."}, "text": {"en": "It was important for me to write an email."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Era importante que tú escribieras un correo."}, "text": {"en": "It was important for you to write an email."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Era importante que él escribiera un correo."}, "text": {"en": "It was important for him to write an email."}},
+          "She": {"sentence": {"es": "Era importante que ella escribiera un correo."}, "text": {"en": "It was important for her to write an email."}},
+          "YouFormal": {"sentence": {"es": "Era importante que usted escribiera un correo."}, "text": {"en": "It was important for you to write an email."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Era importante que nosotros escribiéramos un correo."}, "text": {"en": "It was important for us to write an email."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Era importante que vosotros escribierais un correo."}, "text": {"en": "It was important for you all to write an email."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Era importante que ellos escribieran un correo."}, "text": {"en": "It was important for them to write an email."}},
+          "YouPluralFormal": {"sentence": {"es": "Era importante que ustedes escribieran un correo."}, "text": {"en": "It was important for you all to write an email."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Era necesario que escribiera una nota?"}, "text": {"en": "Was it necessary for me to write a note?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Era necesario que escribieras una nota?"}, "text": {"en": "Was it necessary for you to write a note?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Era necesario que él escribiera una nota?"}, "text": {"en": "Was it necessary for him to write a note?"}},
+          "She": {"sentence": {"es": "¿Era necesario que ella escribiera una nota?"}, "text": {"en": "Was it necessary for her to write a note?"}},
+          "YouFormal": {"sentence": {"es": "¿Era necesario que usted escribiera una nota?"}, "text": {"en": "Was it necessary for you to write a note?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Era necesario que escribiéramos una nota?"}, "text": {"en": "Was it necessary for us to write a note?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Era necesario que escribierais una nota?"}, "text": {"en": "Was it necessary for you all to write a note?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Era necesario que escribieran una nota?"}, "text": {"en": "Was it necessary for them to write a note?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Era necesario que ustedes escribieran una nota?"}, "text": {"en": "Was it necessary for you all to write a note?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No era necesario que escribiera un informe."}, "text": {"en": "It was not necessary for me to write a report."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No era necesario que escribieras un informe."}, "text": {"en": "It was not necessary for you to write a report."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No era necesario que él escribiera un informe."}, "text": {"en": "It was not necessary for him to write a report."}},
+          "She": {"sentence": {"es": "No era necesario que ella escribiera un informe."}, "text": {"en": "It was not necessary for her to write a report."}},
+          "YouFormal": {"sentence": {"es": "No era necesario que usted escribiera un informe."}, "text": {"en": "It was not necessary for you to write a report."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No era necesario que escribiéramos un informe."}, "text": {"en": "It was not necessary for us to write a report."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No era necesario que escribierais un informe."}, "text": {"en": "It was not necessary for you all to write a report."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No era necesario que escribieran un informe."}, "text": {"en": "It was not necessary for them to write a report."}},
+          "YouPluralFormal": {"sentence": {"es": "No era necesario que ustedes escribieran un informe."}, "text": {"en": "It was not necessary for you all to write a report."}}
         }
       }
     ]

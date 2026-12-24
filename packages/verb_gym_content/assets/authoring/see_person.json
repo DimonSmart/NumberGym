@@ -9,477 +9,1408 @@
     "meaning": {
       "en": {
         "short": "to see a person",
-        "description": "Practice to see a person in present, past, and future sentences."
+        "description": "Practice this meaning in varied everyday contexts and verb forms."
       },
       "es": {
         "short": "ver a una persona",
-        "description": "Practicar ver a una persona en frases de presente, pasado y futuro."
+        "description": "Practica este significado en situaciones cotidianas y distintas formas verbales."
       }
     }
-  },
+  }
+,
   "examples": {
     "presentIndicative": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo veo a una persona."
-            },
-            "text": {
-              "en": "I see a person."
-            }
-          }
+          "I": {"sentence": {"es": "Normalmente, yo veo a una persona."}, "text": {"en": "Normally, I see a person."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú ves a una persona."
-            },
-            "text": {
-              "en": "You see a person."
-            }
-          }
+          "You": {"sentence": {"es": "A menudo, tú ves a una persona."}, "text": {"en": "Often, you see a person."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él ve a una persona."
-            },
-            "text": {
-              "en": "He sees a person."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella ve a una persona."
-            },
-            "text": {
-              "en": "She sees a person."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted ve a una persona."
-            },
-            "text": {
-              "en": "You see a person."
-            }
-          }
+          "He": {"sentence": {"es": "A veces, él ve a una persona."}, "text": {"en": "Sometimes, he sees a person."}},
+          "She": {"sentence": {"es": "Por lo general, ella ve a una persona."}, "text": {"en": "Usually, she sees a person."}},
+          "YouFormal": {"sentence": {"es": "Normalmente, usted ve a una persona."}, "text": {"en": "Normally, you see a person."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros vemos a una persona."
-            },
-            "text": {
-              "en": "We see a person."
-            }
-          }
+          "We": {"sentence": {"es": "A menudo, nosotros vemos a una persona."}, "text": {"en": "Often, we see a person."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros veis a una persona."
-            },
-            "text": {
-              "en": "You see a person."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "A veces, vosotros veis a una persona."}, "text": {"en": "Sometimes, you all see a person."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos ven a una persona."
-            },
-            "text": {
-              "en": "They see a person."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes ven a una persona."
-            },
-            "text": {
-              "en": "You see a person."
-            }
-          }
+          "They": {"sentence": {"es": "Por lo general, ellos ven a una persona."}, "text": {"en": "Usually, they see a person."}},
+          "YouPluralFormal": {"sentence": {"es": "Normalmente, ustedes ven a una persona."}, "text": {"en": "Normally, you all see a person."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "A menudo, veo a Ana."}, "text": {"en": "Often, I see Ana."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Ves a Ana?"}, "text": {"en": "Do you see Ana?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él ve a Ana?"}, "text": {"en": "Does he see Ana?"}},
+          "She": {"sentence": {"es": "¿Ella ve a Ana?"}, "text": {"en": "Does she see Ana?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted ve a Ana?"}, "text": {"en": "Do you see Ana?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Vemos a Ana?"}, "text": {"en": "Do we see Ana?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Veis a Ana?"}, "text": {"en": "Do you all see Ana?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Ven a Ana?"}, "text": {"en": "Do they see Ana?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes ven a Ana?"}, "text": {"en": "Do you all see Ana?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "A veces, no veo a un vecino."}, "text": {"en": "Sometimes, I do not see a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Por lo general, no ves a un vecino."}, "text": {"en": "Usually, you do not see a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Normalmente, él no ve a un vecino."}, "text": {"en": "Normally, he does not see a neighbor."}},
+          "She": {"sentence": {"es": "A menudo, ella no ve a un vecino."}, "text": {"en": "Often, she does not see a neighbor."}},
+          "YouFormal": {"sentence": {"es": "A veces, usted no ve a un vecino."}, "text": {"en": "Sometimes, you do not see a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Por lo general, no vemos a un vecino."}, "text": {"en": "Usually, we do not see a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Normalmente, no veis a un vecino."}, "text": {"en": "Normally, you all do not see a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "A menudo, no ven a un vecino."}, "text": {"en": "Often, they do not see a neighbor."}},
+          "YouPluralFormal": {"sentence": {"es": "A veces, ustedes no ven a un vecino."}, "text": {"en": "Sometimes, you all do not see a neighbor."}}
+        }
+      }
+    ],
+    "presentPerfect": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Hoy, yo he visto a una persona."}, "text": {"en": "Today, I have seen a person."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Esta semana, tú has visto a una persona."}, "text": {"en": "This week, you have seen a person."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Esta mañana, él ha visto a una persona."}, "text": {"en": "This morning, he has seen a person."}},
+          "She": {"sentence": {"es": "Últimamente, ella ha visto a una persona."}, "text": {"en": "Lately, she has seen a person."}},
+          "YouFormal": {"sentence": {"es": "Hoy, usted ha visto a una persona."}, "text": {"en": "Today, you have seen a person."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Esta semana, nosotros hemos visto a una persona."}, "text": {"en": "This week, we have seen a person."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta mañana, vosotros habéis visto a una persona."}, "text": {"en": "This morning, you all have seen a person."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Últimamente, ellos han visto a una persona."}, "text": {"en": "Lately, they have seen a person."}},
+          "YouPluralFormal": {"sentence": {"es": "Hoy, ustedes han visto a una persona."}, "text": {"en": "Today, you all have seen a person."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta semana, he visto a Ana."}, "text": {"en": "This week, I have seen Ana."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Has visto a Ana esta mañana?"}, "text": {"en": "Have you seen Ana this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él ha visto a Ana últimamente?"}, "text": {"en": "Has he seen Ana lately?"}},
+          "She": {"sentence": {"es": "¿Ella ha visto a Ana hoy?"}, "text": {"en": "Has she seen Ana today?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted ha visto a Ana esta semana?"}, "text": {"en": "Have you seen Ana this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Hemos visto a Ana esta mañana?"}, "text": {"en": "Have we seen Ana this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Habéis visto a Ana últimamente?"}, "text": {"en": "Have you all seen Ana lately?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Han visto a Ana hoy?"}, "text": {"en": "Have they seen Ana today?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes han visto a Ana esta semana?"}, "text": {"en": "Have you all seen Ana this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todavía no he visto a un vecino."}, "text": {"en": "I have not seen a neighbor yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todavía no has visto a un vecino."}, "text": {"en": "You have not seen a neighbor yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él todavía no ha visto a un vecino."}, "text": {"en": "He has not seen a neighbor yet."}},
+          "She": {"sentence": {"es": "Ella todavía no ha visto a un vecino."}, "text": {"en": "She has not seen a neighbor yet."}},
+          "YouFormal": {"sentence": {"es": "Usted todavía no ha visto a un vecino."}, "text": {"en": "You have not seen a neighbor yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todavía no hemos visto a un vecino."}, "text": {"en": "We have not seen a neighbor yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todavía no habéis visto a un vecino."}, "text": {"en": "You all have not seen a neighbor yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todavía no han visto a un vecino."}, "text": {"en": "They have not seen a neighbor yet."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes todavía no han visto a un vecino."}, "text": {"en": "You all have not seen a neighbor yet."}}
         }
       }
     ],
     "preterite": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo vi a una persona ayer."
-            },
-            "text": {
-              "en": "I saw a person yesterday."
-            }
-          }
+          "I": {"sentence": {"es": "Ayer, yo vi a una persona."}, "text": {"en": "Yesterday, I saw a person."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú viste a una persona ayer."
-            },
-            "text": {
-              "en": "You saw a person yesterday."
-            }
-          }
+          "You": {"sentence": {"es": "El lunes pasado, tú viste a una persona."}, "text": {"en": "Last Monday, you saw a person."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él vio a una persona ayer."
-            },
-            "text": {
-              "en": "He saw a person yesterday."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella vio a una persona ayer."
-            },
-            "text": {
-              "en": "She saw a person yesterday."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted vio a una persona ayer."
-            },
-            "text": {
-              "en": "You saw a person yesterday."
-            }
-          }
+          "He": {"sentence": {"es": "La semana pasada, él vio a una persona."}, "text": {"en": "Last week, he saw a person."}},
+          "She": {"sentence": {"es": "Hace dos días, ella vio a una persona."}, "text": {"en": "Two days ago, she saw a person."}},
+          "YouFormal": {"sentence": {"es": "El otro día, usted vio a una persona."}, "text": {"en": "The other day, you saw a person."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros vimos a una persona ayer."
-            },
-            "text": {
-              "en": "We saw a person yesterday."
-            }
-          }
+          "We": {"sentence": {"es": "Anoche, nosotros vimos a una persona."}, "text": {"en": "Last night, we saw a person."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros visteis a una persona ayer."
-            },
-            "text": {
-              "en": "You saw a person yesterday."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Ayer, vosotros visteis a una persona."}, "text": {"en": "Yesterday, you all saw a person."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos vieron a una persona ayer."
-            },
-            "text": {
-              "en": "They saw a person yesterday."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes vieron a una persona ayer."
-            },
-            "text": {
-              "en": "You saw a person yesterday."
-            }
-          }
+          "They": {"sentence": {"es": "El lunes pasado, ellos vieron a una persona."}, "text": {"en": "Last Monday, they saw a person."}},
+          "YouPluralFormal": {"sentence": {"es": "La semana pasada, ustedes vieron a una persona."}, "text": {"en": "Last week, you all saw a person."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "El lunes pasado, vi a Ana."}, "text": {"en": "Last Monday, I saw Ana."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Viste a Ana la semana pasada?"}, "text": {"en": "Did you see Ana last week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él vio a Ana hace dos días?"}, "text": {"en": "Did he see Ana two days ago?"}},
+          "She": {"sentence": {"es": "¿Ella vio a Ana el otro día?"}, "text": {"en": "Did she see Ana the other day?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted vio a Ana anoche?"}, "text": {"en": "Did you see Ana last night?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Vimos a Ana ayer?"}, "text": {"en": "Did we see Ana yesterday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Visteis a Ana el lunes pasado?"}, "text": {"en": "Did you all see Ana last Monday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Vieron a Ana la semana pasada?"}, "text": {"en": "Did they see Ana last week?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes vieron a Ana hace dos días?"}, "text": {"en": "Did you all see Ana two days ago?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "La semana pasada, no vi a un vecino."}, "text": {"en": "Last week, I did not see a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Hace dos días, no viste a un vecino."}, "text": {"en": "Two days ago, you did not see a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "El otro día, él no vio a un vecino."}, "text": {"en": "The other day, he did not see a neighbor."}},
+          "She": {"sentence": {"es": "Anoche, ella no vio a un vecino."}, "text": {"en": "Last night, she did not see a neighbor."}},
+          "YouFormal": {"sentence": {"es": "Ayer, usted no vio a un vecino."}, "text": {"en": "Yesterday, you did not see a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "El lunes pasado, no vimos a un vecino."}, "text": {"en": "Last Monday, we did not see a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "La semana pasada, no visteis a un vecino."}, "text": {"en": "Last week, you all did not see a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Hace dos días, no vieron a un vecino."}, "text": {"en": "Two days ago, they did not see a neighbor."}},
+          "YouPluralFormal": {"sentence": {"es": "El otro día, ustedes no vieron a un vecino."}, "text": {"en": "The other day, you all did not see a neighbor."}}
+        }
+      }
+    ],
+    "imperfectIndicative": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Antes, yo veía a una persona."}, "text": {"en": "In the past, I used to see a person."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En aquella época, tú veías a una persona."}, "text": {"en": "Back then, you used to see a person."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Por aquel entonces, él veía a una persona."}, "text": {"en": "At that time, he used to see a person."}},
+          "She": {"sentence": {"es": "Todos los días en aquella época, ella veía a una persona."}, "text": {"en": "Every day back then, she used to see a person."}},
+          "YouFormal": {"sentence": {"es": "Antes, usted veía a una persona."}, "text": {"en": "In the past, you used to see a person."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En aquella época, nosotros veíamos a una persona."}, "text": {"en": "Back then, we used to see a person."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Por aquel entonces, vosotros veíais a una persona."}, "text": {"en": "At that time, you all used to see a person."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todos los días en aquella época, ellos veían a una persona."}, "text": {"en": "Every day back then, they used to see a person."}},
+          "YouPluralFormal": {"sentence": {"es": "Antes, ustedes veían a una persona."}, "text": {"en": "In the past, you all used to see a person."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En aquella época, veía a Ana."}, "text": {"en": "Back then, I used to see Ana."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Veías a Ana por aquel entonces?"}, "text": {"en": "Did you use to see Ana at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él veía a Ana todos los días en aquella época?"}, "text": {"en": "Did he use to see Ana every day back then?"}},
+          "She": {"sentence": {"es": "¿Ella veía a Ana antes?"}, "text": {"en": "Did she use to see Ana in the past?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted veía a Ana en aquella época?"}, "text": {"en": "Did you use to see Ana back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Veíamos a Ana por aquel entonces?"}, "text": {"en": "Did we use to see Ana at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Veíais a Ana todos los días en aquella época?"}, "text": {"en": "Did you all use to see Ana every day back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Veían a Ana antes?"}, "text": {"en": "Did they use to see Ana in the past?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes veían a Ana en aquella época?"}, "text": {"en": "Did you all use to see Ana back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Por aquel entonces, no veía a un vecino."}, "text": {"en": "At that time, I did not use to see a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todos los días en aquella época, no veías a un vecino."}, "text": {"en": "Every day back then, you did not use to see a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Antes, él no veía a un vecino."}, "text": {"en": "In the past, he did not use to see a neighbor."}},
+          "She": {"sentence": {"es": "En aquella época, ella no veía a un vecino."}, "text": {"en": "Back then, she did not use to see a neighbor."}},
+          "YouFormal": {"sentence": {"es": "Por aquel entonces, usted no veía a un vecino."}, "text": {"en": "At that time, you did not use to see a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todos los días en aquella época, no veíamos a un vecino."}, "text": {"en": "Every day back then, we did not use to see a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Antes, no veíais a un vecino."}, "text": {"en": "In the past, you all did not use to see a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En aquella época, no veían a un vecino."}, "text": {"en": "Back then, they did not use to see a neighbor."}},
+          "YouPluralFormal": {"sentence": {"es": "Por aquel entonces, ustedes no veían a un vecino."}, "text": {"en": "At that time, you all did not use to see a neighbor."}}
+        }
+      }
+    ],
+    "nearFuture": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Mañana, yo voy a ver a una persona."}, "text": {"en": "Tomorrow, I am going to see a person."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Esta tarde, tú vas a ver a una persona."}, "text": {"en": "This afternoon, you are going to see a person."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Dentro de un rato, él va a ver a una persona."}, "text": {"en": "In a little while, he is going to see a person."}},
+          "She": {"sentence": {"es": "Este fin de semana, ella va a ver a una persona."}, "text": {"en": "This weekend, she is going to see a person."}},
+          "YouFormal": {"sentence": {"es": "En unos minutos, usted va a ver a una persona."}, "text": {"en": "In a few minutes, you are going to see a person."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Mañana, nosotros vamos a ver a una persona."}, "text": {"en": "Tomorrow, we are going to see a person."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta tarde, vosotros vais a ver a una persona."}, "text": {"en": "This afternoon, you all are going to see a person."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Dentro de un rato, ellos van a ver a una persona."}, "text": {"en": "In a little while, they are going to see a person."}},
+          "YouPluralFormal": {"sentence": {"es": "Este fin de semana, ustedes van a ver a una persona."}, "text": {"en": "This weekend, you all are going to see a person."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta tarde, voy a ver a Ana."}, "text": {"en": "This afternoon, I am going to see Ana."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Vas a ver a Ana dentro de un rato?"}, "text": {"en": "Are you going to see Ana in a little while?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él va a ver a Ana este fin de semana?"}, "text": {"en": "Is he going to see Ana this weekend?"}},
+          "She": {"sentence": {"es": "¿Ella va a ver a Ana en unos minutos?"}, "text": {"en": "Is she going to see Ana in a few minutes?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted va a ver a Ana mañana?"}, "text": {"en": "Are you going to see Ana tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Vamos a ver a Ana esta tarde?"}, "text": {"en": "Are we going to see Ana this afternoon?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Vais a ver a Ana dentro de un rato?"}, "text": {"en": "Are you all going to see Ana in a little while?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Van a ver a Ana este fin de semana?"}, "text": {"en": "Are they going to see Ana this weekend?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes van a ver a Ana en unos minutos?"}, "text": {"en": "Are you all going to see Ana in a few minutes?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Dentro de un rato, no voy a ver a un vecino."}, "text": {"en": "In a little while, I am not going to see a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Este fin de semana, no vas a ver a un vecino."}, "text": {"en": "This weekend, you are not going to see a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En unos minutos, él no va a ver a un vecino."}, "text": {"en": "In a few minutes, he is not going to see a neighbor."}},
+          "She": {"sentence": {"es": "Mañana, ella no va a ver a un vecino."}, "text": {"en": "Tomorrow, she is not going to see a neighbor."}},
+          "YouFormal": {"sentence": {"es": "Esta tarde, usted no va a ver a un vecino."}, "text": {"en": "This afternoon, you are not going to see a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Dentro de un rato, no vamos a ver a un vecino."}, "text": {"en": "In a little while, we are not going to see a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Este fin de semana, no vais a ver a un vecino."}, "text": {"en": "This weekend, you all are not going to see a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En unos minutos, no van a ver a un vecino."}, "text": {"en": "In a few minutes, they are not going to see a neighbor."}},
+          "YouPluralFormal": {"sentence": {"es": "Mañana, ustedes no van a ver a un vecino."}, "text": {"en": "Tomorrow, you all are not going to see a neighbor."}}
         }
       }
     ],
     "futureSimple": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo veré a una persona mañana."
-            },
-            "text": {
-              "en": "I will see a person tomorrow."
-            }
-          }
+          "I": {"sentence": {"es": "Esta noche, yo veré a una persona."}, "text": {"en": "Tonight, I will see a person."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú verás a una persona mañana."
-            },
-            "text": {
-              "en": "You will see a person tomorrow."
-            }
-          }
+          "You": {"sentence": {"es": "Mañana, tú verás a una persona."}, "text": {"en": "Tomorrow, you will see a person."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él verá a una persona mañana."
-            },
-            "text": {
-              "en": "He will see a person tomorrow."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella verá a una persona mañana."
-            },
-            "text": {
-              "en": "She will see a person tomorrow."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted verá a una persona mañana."
-            },
-            "text": {
-              "en": "You will see a person tomorrow."
-            }
-          }
+          "He": {"sentence": {"es": "La semana que viene, él verá a una persona."}, "text": {"en": "Next week, he will see a person."}},
+          "She": {"sentence": {"es": "Más tarde, ella verá a una persona."}, "text": {"en": "Later, she will see a person."}},
+          "YouFormal": {"sentence": {"es": "Dentro de dos días, usted verá a una persona."}, "text": {"en": "In two days, you will see a person."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros veremos a una persona mañana."
-            },
-            "text": {
-              "en": "We will see a person tomorrow."
-            }
-          }
+          "We": {"sentence": {"es": "Esta noche, nosotros veremos a una persona."}, "text": {"en": "Tonight, we will see a person."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros veréis a una persona mañana."
-            },
-            "text": {
-              "en": "You will see a person tomorrow."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Mañana, vosotros veréis a una persona."}, "text": {"en": "Tomorrow, you all will see a person."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos verán a una persona mañana."
-            },
-            "text": {
-              "en": "They will see a person tomorrow."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes verán a una persona mañana."
-            },
-            "text": {
-              "en": "You will see a person tomorrow."
-            }
-          }
+          "They": {"sentence": {"es": "La semana que viene, ellos verán a una persona."}, "text": {"en": "Next week, they will see a person."}},
+          "YouPluralFormal": {"sentence": {"es": "Más tarde, ustedes verán a una persona."}, "text": {"en": "Later, you all will see a person."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Mañana, veré a Ana."}, "text": {"en": "Tomorrow, I will see Ana."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Verás a Ana la semana que viene?"}, "text": {"en": "Will you see Ana next week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él verá a Ana más tarde?"}, "text": {"en": "Will he see Ana later?"}},
+          "She": {"sentence": {"es": "¿Ella verá a Ana dentro de dos días?"}, "text": {"en": "Will she see Ana in two days?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted verá a Ana esta noche?"}, "text": {"en": "Will you see Ana tonight?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Veremos a Ana mañana?"}, "text": {"en": "Will we see Ana tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Veréis a Ana la semana que viene?"}, "text": {"en": "Will you all see Ana next week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Verán a Ana más tarde?"}, "text": {"en": "Will they see Ana later?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes verán a Ana dentro de dos días?"}, "text": {"en": "Will you all see Ana in two days?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "La semana que viene, no veré a un vecino."}, "text": {"en": "Next week, I will not see a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Más tarde, no verás a un vecino."}, "text": {"en": "Later, you will not see a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Dentro de dos días, él no verá a un vecino."}, "text": {"en": "In two days, he will not see a neighbor."}},
+          "She": {"sentence": {"es": "Esta noche, ella no verá a un vecino."}, "text": {"en": "Tonight, she will not see a neighbor."}},
+          "YouFormal": {"sentence": {"es": "Mañana, usted no verá a un vecino."}, "text": {"en": "Tomorrow, you will not see a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "La semana que viene, no veremos a un vecino."}, "text": {"en": "Next week, we will not see a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Más tarde, no veréis a un vecino."}, "text": {"en": "Later, you all will not see a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Dentro de dos días, no verán a un vecino."}, "text": {"en": "In two days, they will not see a neighbor."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta noche, ustedes no verán a un vecino."}, "text": {"en": "Tonight, you all will not see a neighbor."}}
+        }
+      }
+    ],
+    "conditionalSimple": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En ese caso, yo vería a una persona."}, "text": {"en": "In that case, I would see a person."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Si fuera posible, tú verías a una persona."}, "text": {"en": "If possible, you would see a person."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Con más tiempo, él vería a una persona."}, "text": {"en": "With more time, he would see a person."}},
+          "She": {"sentence": {"es": "En ese caso, ella vería a una persona."}, "text": {"en": "In that case, she would see a person."}},
+          "YouFormal": {"sentence": {"es": "Si fuera posible, usted vería a una persona."}, "text": {"en": "If possible, you would see a person."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Con más tiempo, nosotros veríamos a una persona."}, "text": {"en": "With more time, we would see a person."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En ese caso, vosotros veríais a una persona."}, "text": {"en": "In that case, you all would see a person."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Si fuera posible, ellos verían a una persona."}, "text": {"en": "If possible, they would see a person."}},
+          "YouPluralFormal": {"sentence": {"es": "Con más tiempo, ustedes verían a una persona."}, "text": {"en": "With more time, you all would see a person."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Si fuera posible, vería a Ana."}, "text": {"en": "If possible, I would see Ana."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Verías a Ana con más tiempo?"}, "text": {"en": "Would you see Ana with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él vería a Ana en ese caso?"}, "text": {"en": "Would he see Ana in that case?"}},
+          "She": {"sentence": {"es": "¿Ella vería a Ana si fuera posible?"}, "text": {"en": "Would she see Ana if possible?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted vería a Ana con más tiempo?"}, "text": {"en": "Would you see Ana with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Veríamos a Ana en ese caso?"}, "text": {"en": "Would we see Ana in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Veríais a Ana si fuera posible?"}, "text": {"en": "Would you all see Ana if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Verían a Ana con más tiempo?"}, "text": {"en": "Would they see Ana with more time?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes verían a Ana en ese caso?"}, "text": {"en": "Would you all see Ana in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Con más tiempo, no vería a un vecino."}, "text": {"en": "With more time, I would not see a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En ese caso, no verías a un vecino."}, "text": {"en": "In that case, you would not see a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Si fuera posible, él no vería a un vecino."}, "text": {"en": "If possible, he would not see a neighbor."}},
+          "She": {"sentence": {"es": "Con más tiempo, ella no vería a un vecino."}, "text": {"en": "With more time, she would not see a neighbor."}},
+          "YouFormal": {"sentence": {"es": "En ese caso, usted no vería a un vecino."}, "text": {"en": "In that case, you would not see a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Si fuera posible, no veríamos a un vecino."}, "text": {"en": "If possible, we would not see a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Con más tiempo, no veríais a un vecino."}, "text": {"en": "With more time, you all would not see a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En ese caso, no verían a un vecino."}, "text": {"en": "In that case, they would not see a neighbor."}},
+          "YouPluralFormal": {"sentence": {"es": "Si fuera posible, ustedes no verían a un vecino."}, "text": {"en": "If possible, you all would not see a neighbor."}}
+        }
+      }
+    ],
+    "presentSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Es importante que yo vea a una persona."}, "text": {"en": "It is important for me to see a person."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Es importante que tú veas a una persona."}, "text": {"en": "It is important for you to see a person."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Es importante que él vea a una persona."}, "text": {"en": "It is important for him to see a person."}},
+          "She": {"sentence": {"es": "Es importante que ella vea a una persona."}, "text": {"en": "It is important for her to see a person."}},
+          "YouFormal": {"sentence": {"es": "Es importante que usted vea a una persona."}, "text": {"en": "It is important for you to see a person."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Es importante que nosotros veamos a una persona."}, "text": {"en": "It is important for us to see a person."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Es importante que vosotros veáis a una persona."}, "text": {"en": "It is important for you all to see a person."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Es importante que ellos vean a una persona."}, "text": {"en": "It is important for them to see a person."}},
+          "YouPluralFormal": {"sentence": {"es": "Es importante que ustedes vean a una persona."}, "text": {"en": "It is important for you all to see a person."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Es necesario que vea a Ana?"}, "text": {"en": "Is it necessary for me to see Ana?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Es necesario que veas a Ana?"}, "text": {"en": "Is it necessary for you to see Ana?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Es necesario que él vea a Ana?"}, "text": {"en": "Is it necessary for him to see Ana?"}},
+          "She": {"sentence": {"es": "¿Es necesario que ella vea a Ana?"}, "text": {"en": "Is it necessary for her to see Ana?"}},
+          "YouFormal": {"sentence": {"es": "¿Es necesario que usted vea a Ana?"}, "text": {"en": "Is it necessary for you to see Ana?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Es necesario que veamos a Ana?"}, "text": {"en": "Is it necessary for us to see Ana?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Es necesario que veáis a Ana?"}, "text": {"en": "Is it necessary for you all to see Ana?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Es necesario que vean a Ana?"}, "text": {"en": "Is it necessary for them to see Ana?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Es necesario que ustedes vean a Ana?"}, "text": {"en": "Is it necessary for you all to see Ana?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No es necesario que vea a un vecino."}, "text": {"en": "It is not necessary for me to see a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No es necesario que veas a un vecino."}, "text": {"en": "It is not necessary for you to see a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No es necesario que él vea a un vecino."}, "text": {"en": "It is not necessary for him to see a neighbor."}},
+          "She": {"sentence": {"es": "No es necesario que ella vea a un vecino."}, "text": {"en": "It is not necessary for her to see a neighbor."}},
+          "YouFormal": {"sentence": {"es": "No es necesario que usted vea a un vecino."}, "text": {"en": "It is not necessary for you to see a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No es necesario que veamos a un vecino."}, "text": {"en": "It is not necessary for us to see a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No es necesario que veáis a un vecino."}, "text": {"en": "It is not necessary for you all to see a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No es necesario que vean a un vecino."}, "text": {"en": "It is not necessary for them to see a neighbor."}},
+          "YouPluralFormal": {"sentence": {"es": "No es necesario que ustedes vean a un vecino."}, "text": {"en": "It is not necessary for you all to see a neighbor."}}
+        }
+      }
+    ],
+    "imperfectSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Era importante que yo viera a una persona."}, "text": {"en": "It was important for me to see a person."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Era importante que tú vieras a una persona."}, "text": {"en": "It was important for you to see a person."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Era importante que él viera a una persona."}, "text": {"en": "It was important for him to see a person."}},
+          "She": {"sentence": {"es": "Era importante que ella viera a una persona."}, "text": {"en": "It was important for her to see a person."}},
+          "YouFormal": {"sentence": {"es": "Era importante que usted viera a una persona."}, "text": {"en": "It was important for you to see a person."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Era importante que nosotros viéramos a una persona."}, "text": {"en": "It was important for us to see a person."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Era importante que vosotros vierais a una persona."}, "text": {"en": "It was important for you all to see a person."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Era importante que ellos vieran a una persona."}, "text": {"en": "It was important for them to see a person."}},
+          "YouPluralFormal": {"sentence": {"es": "Era importante que ustedes vieran a una persona."}, "text": {"en": "It was important for you all to see a person."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Era necesario que viera a Ana?"}, "text": {"en": "Was it necessary for me to see Ana?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Era necesario que vieras a Ana?"}, "text": {"en": "Was it necessary for you to see Ana?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Era necesario que él viera a Ana?"}, "text": {"en": "Was it necessary for him to see Ana?"}},
+          "She": {"sentence": {"es": "¿Era necesario que ella viera a Ana?"}, "text": {"en": "Was it necessary for her to see Ana?"}},
+          "YouFormal": {"sentence": {"es": "¿Era necesario que usted viera a Ana?"}, "text": {"en": "Was it necessary for you to see Ana?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Era necesario que viéramos a Ana?"}, "text": {"en": "Was it necessary for us to see Ana?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Era necesario que vierais a Ana?"}, "text": {"en": "Was it necessary for you all to see Ana?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Era necesario que vieran a Ana?"}, "text": {"en": "Was it necessary for them to see Ana?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Era necesario que ustedes vieran a Ana?"}, "text": {"en": "Was it necessary for you all to see Ana?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No era necesario que viera a un vecino."}, "text": {"en": "It was not necessary for me to see a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No era necesario que vieras a un vecino."}, "text": {"en": "It was not necessary for you to see a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No era necesario que él viera a un vecino."}, "text": {"en": "It was not necessary for him to see a neighbor."}},
+          "She": {"sentence": {"es": "No era necesario que ella viera a un vecino."}, "text": {"en": "It was not necessary for her to see a neighbor."}},
+          "YouFormal": {"sentence": {"es": "No era necesario que usted viera a un vecino."}, "text": {"en": "It was not necessary for you to see a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No era necesario que viéramos a un vecino."}, "text": {"en": "It was not necessary for us to see a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No era necesario que vierais a un vecino."}, "text": {"en": "It was not necessary for you all to see a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No era necesario que vieran a un vecino."}, "text": {"en": "It was not necessary for them to see a neighbor."}},
+          "YouPluralFormal": {"sentence": {"es": "No era necesario que ustedes vieran a un vecino."}, "text": {"en": "It was not necessary for you all to see a neighbor."}}
         }
       }
     ]

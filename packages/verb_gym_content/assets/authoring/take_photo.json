@@ -9,477 +9,1408 @@
     "meaning": {
       "en": {
         "short": "to take a photo",
-        "description": "Practice to take a photo in present, past, and future sentences."
+        "description": "Practice this meaning in varied everyday contexts and verb forms."
       },
       "es": {
         "short": "sacar una foto",
-        "description": "Practicar sacar una foto en frases de presente, pasado y futuro."
+        "description": "Practica este significado en situaciones cotidianas y distintas formas verbales."
       }
     }
-  },
+  }
+,
   "examples": {
     "presentIndicative": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo saco una foto."
-            },
-            "text": {
-              "en": "I take a photo."
-            }
-          }
+          "I": {"sentence": {"es": "A veces, yo saco una foto."}, "text": {"en": "Sometimes, I take a photo."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú sacas una foto."
-            },
-            "text": {
-              "en": "You take a photo."
-            }
-          }
+          "You": {"sentence": {"es": "Por lo general, tú sacas una foto."}, "text": {"en": "Usually, you take a photo."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él saca una foto."
-            },
-            "text": {
-              "en": "He takes a photo."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella saca una foto."
-            },
-            "text": {
-              "en": "She takes a photo."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted saca una foto."
-            },
-            "text": {
-              "en": "You take a photo."
-            }
-          }
+          "He": {"sentence": {"es": "Normalmente, él saca una foto."}, "text": {"en": "Normally, he takes a photo."}},
+          "She": {"sentence": {"es": "A menudo, ella saca una foto."}, "text": {"en": "Often, she takes a photo."}},
+          "YouFormal": {"sentence": {"es": "A veces, usted saca una foto."}, "text": {"en": "Sometimes, you take a photo."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros sacamos una foto."
-            },
-            "text": {
-              "en": "We take a photo."
-            }
-          }
+          "We": {"sentence": {"es": "Por lo general, nosotros sacamos una foto."}, "text": {"en": "Usually, we take a photo."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros sacáis una foto."
-            },
-            "text": {
-              "en": "You take a photo."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Normalmente, vosotros sacáis una foto."}, "text": {"en": "Normally, you all take a photo."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos sacan una foto."
-            },
-            "text": {
-              "en": "They take a photo."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes sacan una foto."
-            },
-            "text": {
-              "en": "You take a photo."
-            }
-          }
+          "They": {"sentence": {"es": "A menudo, ellos sacan una foto."}, "text": {"en": "Often, they take a photo."}},
+          "YouPluralFormal": {"sentence": {"es": "A veces, ustedes sacan una foto."}, "text": {"en": "Sometimes, you all take a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Por lo general, saco una foto de la playa."}, "text": {"en": "Usually, I take a photo of the beach."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Sacas una foto de la playa?"}, "text": {"en": "Do you take a photo of the beach?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él saca una foto de la playa?"}, "text": {"en": "Does he take a photo of the beach?"}},
+          "She": {"sentence": {"es": "¿Ella saca una foto de la playa?"}, "text": {"en": "Does she take a photo of the beach?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted saca una foto de la playa?"}, "text": {"en": "Do you take a photo of the beach?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Sacamos una foto de la playa?"}, "text": {"en": "Do we take a photo of the beach?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Sacáis una foto de la playa?"}, "text": {"en": "Do you all take a photo of the beach?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Sacan una foto de la playa?"}, "text": {"en": "Do they take a photo of the beach?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes sacan una foto de la playa?"}, "text": {"en": "Do you all take a photo of the beach?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Normalmente, no saco una foto del grupo."}, "text": {"en": "Normally, I do not take a group photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "A menudo, no sacas una foto del grupo."}, "text": {"en": "Often, you do not take a group photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "A veces, él no saca una foto del grupo."}, "text": {"en": "Sometimes, he does not take a group photo."}},
+          "She": {"sentence": {"es": "Por lo general, ella no saca una foto del grupo."}, "text": {"en": "Usually, she does not take a group photo."}},
+          "YouFormal": {"sentence": {"es": "Normalmente, usted no saca una foto del grupo."}, "text": {"en": "Normally, you do not take a group photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "A menudo, no sacamos una foto del grupo."}, "text": {"en": "Often, we do not take a group photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "A veces, no sacáis una foto del grupo."}, "text": {"en": "Sometimes, you all do not take a group photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Por lo general, no sacan una foto del grupo."}, "text": {"en": "Usually, they do not take a group photo."}},
+          "YouPluralFormal": {"sentence": {"es": "Normalmente, ustedes no sacan una foto del grupo."}, "text": {"en": "Normally, you all do not take a group photo."}}
+        }
+      }
+    ],
+    "presentPerfect": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta mañana, yo he sacado una foto."}, "text": {"en": "This morning, I have taken a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Últimamente, tú has sacado una foto."}, "text": {"en": "Lately, you have taken a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Hoy, él ha sacado una foto."}, "text": {"en": "Today, he has taken a photo."}},
+          "She": {"sentence": {"es": "Esta semana, ella ha sacado una foto."}, "text": {"en": "This week, she has taken a photo."}},
+          "YouFormal": {"sentence": {"es": "Esta mañana, usted ha sacado una foto."}, "text": {"en": "This morning, you have taken a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Últimamente, nosotros hemos sacado una foto."}, "text": {"en": "Lately, we have taken a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Hoy, vosotros habéis sacado una foto."}, "text": {"en": "Today, you all have taken a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Esta semana, ellos han sacado una foto."}, "text": {"en": "This week, they have taken a photo."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta mañana, ustedes han sacado una foto."}, "text": {"en": "This morning, you all have taken a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Últimamente, he sacado una foto de la playa."}, "text": {"en": "Lately, I have taken a photo of the beach."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Has sacado una foto de la playa hoy?"}, "text": {"en": "Have you taken a photo of the beach today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él ha sacado una foto de la playa esta semana?"}, "text": {"en": "Has he taken a photo of the beach this week?"}},
+          "She": {"sentence": {"es": "¿Ella ha sacado una foto de la playa esta mañana?"}, "text": {"en": "Has she taken a photo of the beach this morning?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted ha sacado una foto de la playa últimamente?"}, "text": {"en": "Have you taken a photo of the beach lately?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Hemos sacado una foto de la playa hoy?"}, "text": {"en": "Have we taken a photo of the beach today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Habéis sacado una foto de la playa esta semana?"}, "text": {"en": "Have you all taken a photo of the beach this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Han sacado una foto de la playa esta mañana?"}, "text": {"en": "Have they taken a photo of the beach this morning?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes han sacado una foto de la playa últimamente?"}, "text": {"en": "Have you all taken a photo of the beach lately?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todavía no he sacado una foto del grupo."}, "text": {"en": "I have not taken a group photo yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todavía no has sacado una foto del grupo."}, "text": {"en": "You have not taken a group photo yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él todavía no ha sacado una foto del grupo."}, "text": {"en": "He has not taken a group photo yet."}},
+          "She": {"sentence": {"es": "Ella todavía no ha sacado una foto del grupo."}, "text": {"en": "She has not taken a group photo yet."}},
+          "YouFormal": {"sentence": {"es": "Usted todavía no ha sacado una foto del grupo."}, "text": {"en": "You have not taken a group photo yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todavía no hemos sacado una foto del grupo."}, "text": {"en": "We have not taken a group photo yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todavía no habéis sacado una foto del grupo."}, "text": {"en": "You all have not taken a group photo yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todavía no han sacado una foto del grupo."}, "text": {"en": "They have not taken a group photo yet."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes todavía no han sacado una foto del grupo."}, "text": {"en": "You all have not taken a group photo yet."}}
         }
       }
     ],
     "preterite": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo saqué una foto ayer."
-            },
-            "text": {
-              "en": "I took a photo yesterday."
-            }
-          }
+          "I": {"sentence": {"es": "El otro día, yo saqué una foto."}, "text": {"en": "The other day, I took a photo."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú sacaste una foto ayer."
-            },
-            "text": {
-              "en": "You took a photo yesterday."
-            }
-          }
+          "You": {"sentence": {"es": "Anoche, tú sacaste una foto."}, "text": {"en": "Last night, you took a photo."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él sacó una foto ayer."
-            },
-            "text": {
-              "en": "He took a photo yesterday."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella sacó una foto ayer."
-            },
-            "text": {
-              "en": "She took a photo yesterday."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted sacó una foto ayer."
-            },
-            "text": {
-              "en": "You took a photo yesterday."
-            }
-          }
+          "He": {"sentence": {"es": "Ayer, él sacó una foto."}, "text": {"en": "Yesterday, he took a photo."}},
+          "She": {"sentence": {"es": "El lunes pasado, ella sacó una foto."}, "text": {"en": "Last Monday, she took a photo."}},
+          "YouFormal": {"sentence": {"es": "La semana pasada, usted sacó una foto."}, "text": {"en": "Last week, you took a photo."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros sacamos una foto ayer."
-            },
-            "text": {
-              "en": "We took a photo yesterday."
-            }
-          }
+          "We": {"sentence": {"es": "Hace dos días, nosotros sacamos una foto."}, "text": {"en": "Two days ago, we took a photo."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros sacasteis una foto ayer."
-            },
-            "text": {
-              "en": "You took a photo yesterday."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "El otro día, vosotros sacasteis una foto."}, "text": {"en": "The other day, you all took a photo."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos sacaron una foto ayer."
-            },
-            "text": {
-              "en": "They took a photo yesterday."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes sacaron una foto ayer."
-            },
-            "text": {
-              "en": "You took a photo yesterday."
-            }
-          }
+          "They": {"sentence": {"es": "Anoche, ellos sacaron una foto."}, "text": {"en": "Last night, they took a photo."}},
+          "YouPluralFormal": {"sentence": {"es": "Ayer, ustedes sacaron una foto."}, "text": {"en": "Yesterday, you all took a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Anoche, saqué una foto de la playa."}, "text": {"en": "Last night, I took a photo of the beach."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Sacaste una foto de la playa ayer?"}, "text": {"en": "Did you take a photo of the beach yesterday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él sacó una foto de la playa el lunes pasado?"}, "text": {"en": "Did he take a photo of the beach last Monday?"}},
+          "She": {"sentence": {"es": "¿Ella sacó una foto de la playa la semana pasada?"}, "text": {"en": "Did she take a photo of the beach last week?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted sacó una foto de la playa hace dos días?"}, "text": {"en": "Did you take a photo of the beach two days ago?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Sacamos una foto de la playa el otro día?"}, "text": {"en": "Did we take a photo of the beach the other day?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Sacasteis una foto de la playa anoche?"}, "text": {"en": "Did you all take a photo of the beach last night?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Sacaron una foto de la playa ayer?"}, "text": {"en": "Did they take a photo of the beach yesterday?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes sacaron una foto de la playa el lunes pasado?"}, "text": {"en": "Did you all take a photo of the beach last Monday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Ayer, no saqué una foto del grupo."}, "text": {"en": "Yesterday, I did not take a group photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "El lunes pasado, no sacaste una foto del grupo."}, "text": {"en": "Last Monday, you did not take a group photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "La semana pasada, él no sacó una foto del grupo."}, "text": {"en": "Last week, he did not take a group photo."}},
+          "She": {"sentence": {"es": "Hace dos días, ella no sacó una foto del grupo."}, "text": {"en": "Two days ago, she did not take a group photo."}},
+          "YouFormal": {"sentence": {"es": "El otro día, usted no sacó una foto del grupo."}, "text": {"en": "The other day, you did not take a group photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Anoche, no sacamos una foto del grupo."}, "text": {"en": "Last night, we did not take a group photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Ayer, no sacasteis una foto del grupo."}, "text": {"en": "Yesterday, you all did not take a group photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "El lunes pasado, no sacaron una foto del grupo."}, "text": {"en": "Last Monday, they did not take a group photo."}},
+          "YouPluralFormal": {"sentence": {"es": "La semana pasada, ustedes no sacaron una foto del grupo."}, "text": {"en": "Last week, you all did not take a group photo."}}
+        }
+      }
+    ],
+    "imperfectIndicative": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Por aquel entonces, yo sacaba una foto."}, "text": {"en": "At that time, I used to take a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todos los días en aquella época, tú sacabas una foto."}, "text": {"en": "Every day back then, you used to take a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Antes, él sacaba una foto."}, "text": {"en": "In the past, he used to take a photo."}},
+          "She": {"sentence": {"es": "En aquella época, ella sacaba una foto."}, "text": {"en": "Back then, she used to take a photo."}},
+          "YouFormal": {"sentence": {"es": "Por aquel entonces, usted sacaba una foto."}, "text": {"en": "At that time, you used to take a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todos los días en aquella época, nosotros sacábamos una foto."}, "text": {"en": "Every day back then, we used to take a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Antes, vosotros sacabais una foto."}, "text": {"en": "In the past, you all used to take a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En aquella época, ellos sacaban una foto."}, "text": {"en": "Back then, they used to take a photo."}},
+          "YouPluralFormal": {"sentence": {"es": "Por aquel entonces, ustedes sacaban una foto."}, "text": {"en": "At that time, you all used to take a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todos los días en aquella época, sacaba una foto de la playa."}, "text": {"en": "Every day back then, I used to take a photo of the beach."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Sacabas una foto de la playa antes?"}, "text": {"en": "Did you use to take a photo of the beach in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él sacaba una foto de la playa en aquella época?"}, "text": {"en": "Did he use to take a photo of the beach back then?"}},
+          "She": {"sentence": {"es": "¿Ella sacaba una foto de la playa por aquel entonces?"}, "text": {"en": "Did she use to take a photo of the beach at that time?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted sacaba una foto de la playa todos los días en aquella época?"}, "text": {"en": "Did you use to take a photo of the beach every day back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Sacábamos una foto de la playa antes?"}, "text": {"en": "Did we use to take a photo of the beach in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Sacabais una foto de la playa en aquella época?"}, "text": {"en": "Did you all use to take a photo of the beach back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Sacaban una foto de la playa por aquel entonces?"}, "text": {"en": "Did they use to take a photo of the beach at that time?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes sacaban una foto de la playa todos los días en aquella época?"}, "text": {"en": "Did you all use to take a photo of the beach every day back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Antes, no sacaba una foto del grupo."}, "text": {"en": "In the past, I did not use to take a group photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En aquella época, no sacabas una foto del grupo."}, "text": {"en": "Back then, you did not use to take a group photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Por aquel entonces, él no sacaba una foto del grupo."}, "text": {"en": "At that time, he did not use to take a group photo."}},
+          "She": {"sentence": {"es": "Todos los días en aquella época, ella no sacaba una foto del grupo."}, "text": {"en": "Every day back then, she did not use to take a group photo."}},
+          "YouFormal": {"sentence": {"es": "Antes, usted no sacaba una foto del grupo."}, "text": {"en": "In the past, you did not use to take a group photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En aquella época, no sacábamos una foto del grupo."}, "text": {"en": "Back then, we did not use to take a group photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Por aquel entonces, no sacabais una foto del grupo."}, "text": {"en": "At that time, you all did not use to take a group photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todos los días en aquella época, no sacaban una foto del grupo."}, "text": {"en": "Every day back then, they did not use to take a group photo."}},
+          "YouPluralFormal": {"sentence": {"es": "Antes, ustedes no sacaban una foto del grupo."}, "text": {"en": "In the past, you all did not use to take a group photo."}}
+        }
+      }
+    ],
+    "nearFuture": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Este fin de semana, yo voy a sacar una foto."}, "text": {"en": "This weekend, I am going to take a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En unos minutos, tú vas a sacar una foto."}, "text": {"en": "In a few minutes, you are going to take a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Mañana, él va a sacar una foto."}, "text": {"en": "Tomorrow, he is going to take a photo."}},
+          "She": {"sentence": {"es": "Esta tarde, ella va a sacar una foto."}, "text": {"en": "This afternoon, she is going to take a photo."}},
+          "YouFormal": {"sentence": {"es": "Dentro de un rato, usted va a sacar una foto."}, "text": {"en": "In a little while, you are going to take a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Este fin de semana, nosotros vamos a sacar una foto."}, "text": {"en": "This weekend, we are going to take a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En unos minutos, vosotros vais a sacar una foto."}, "text": {"en": "In a few minutes, you all are going to take a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Mañana, ellos van a sacar una foto."}, "text": {"en": "Tomorrow, they are going to take a photo."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta tarde, ustedes van a sacar una foto."}, "text": {"en": "This afternoon, you all are going to take a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En unos minutos, voy a sacar una foto de la playa."}, "text": {"en": "In a few minutes, I am going to take a photo of the beach."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Vas a sacar una foto de la playa mañana?"}, "text": {"en": "Are you going to take a photo of the beach tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él va a sacar una foto de la playa esta tarde?"}, "text": {"en": "Is he going to take a photo of the beach this afternoon?"}},
+          "She": {"sentence": {"es": "¿Ella va a sacar una foto de la playa dentro de un rato?"}, "text": {"en": "Is she going to take a photo of the beach in a little while?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted va a sacar una foto de la playa este fin de semana?"}, "text": {"en": "Are you going to take a photo of the beach this weekend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Vamos a sacar una foto de la playa en unos minutos?"}, "text": {"en": "Are we going to take a photo of the beach in a few minutes?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Vais a sacar una foto de la playa mañana?"}, "text": {"en": "Are you all going to take a photo of the beach tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Van a sacar una foto de la playa esta tarde?"}, "text": {"en": "Are they going to take a photo of the beach this afternoon?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes van a sacar una foto de la playa dentro de un rato?"}, "text": {"en": "Are you all going to take a photo of the beach in a little while?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Mañana, no voy a sacar una foto del grupo."}, "text": {"en": "Tomorrow, I am not going to take a group photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Esta tarde, no vas a sacar una foto del grupo."}, "text": {"en": "This afternoon, you are not going to take a group photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Dentro de un rato, él no va a sacar una foto del grupo."}, "text": {"en": "In a little while, he is not going to take a group photo."}},
+          "She": {"sentence": {"es": "Este fin de semana, ella no va a sacar una foto del grupo."}, "text": {"en": "This weekend, she is not going to take a group photo."}},
+          "YouFormal": {"sentence": {"es": "En unos minutos, usted no va a sacar una foto del grupo."}, "text": {"en": "In a few minutes, you are not going to take a group photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Mañana, no vamos a sacar una foto del grupo."}, "text": {"en": "Tomorrow, we are not going to take a group photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta tarde, no vais a sacar una foto del grupo."}, "text": {"en": "This afternoon, you all are not going to take a group photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Dentro de un rato, no van a sacar una foto del grupo."}, "text": {"en": "In a little while, they are not going to take a group photo."}},
+          "YouPluralFormal": {"sentence": {"es": "Este fin de semana, ustedes no van a sacar una foto del grupo."}, "text": {"en": "This weekend, you all are not going to take a group photo."}}
         }
       }
     ],
     "futureSimple": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo sacaré una foto mañana."
-            },
-            "text": {
-              "en": "I will take a photo tomorrow."
-            }
-          }
+          "I": {"sentence": {"es": "Más tarde, yo sacaré una foto."}, "text": {"en": "Later, I will take a photo."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú sacarás una foto mañana."
-            },
-            "text": {
-              "en": "You will take a photo tomorrow."
-            }
-          }
+          "You": {"sentence": {"es": "Dentro de dos días, tú sacarás una foto."}, "text": {"en": "In two days, you will take a photo."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él sacará una foto mañana."
-            },
-            "text": {
-              "en": "He will take a photo tomorrow."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella sacará una foto mañana."
-            },
-            "text": {
-              "en": "She will take a photo tomorrow."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted sacará una foto mañana."
-            },
-            "text": {
-              "en": "You will take a photo tomorrow."
-            }
-          }
+          "He": {"sentence": {"es": "Esta noche, él sacará una foto."}, "text": {"en": "Tonight, he will take a photo."}},
+          "She": {"sentence": {"es": "Mañana, ella sacará una foto."}, "text": {"en": "Tomorrow, she will take a photo."}},
+          "YouFormal": {"sentence": {"es": "La semana que viene, usted sacará una foto."}, "text": {"en": "Next week, you will take a photo."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros sacaremos una foto mañana."
-            },
-            "text": {
-              "en": "We will take a photo tomorrow."
-            }
-          }
+          "We": {"sentence": {"es": "Más tarde, nosotros sacaremos una foto."}, "text": {"en": "Later, we will take a photo."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros sacaréis una foto mañana."
-            },
-            "text": {
-              "en": "You will take a photo tomorrow."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Dentro de dos días, vosotros sacaréis una foto."}, "text": {"en": "In two days, you all will take a photo."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos sacarán una foto mañana."
-            },
-            "text": {
-              "en": "They will take a photo tomorrow."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes sacarán una foto mañana."
-            },
-            "text": {
-              "en": "You will take a photo tomorrow."
-            }
-          }
+          "They": {"sentence": {"es": "Esta noche, ellos sacarán una foto."}, "text": {"en": "Tonight, they will take a photo."}},
+          "YouPluralFormal": {"sentence": {"es": "Mañana, ustedes sacarán una foto."}, "text": {"en": "Tomorrow, you all will take a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Dentro de dos días, sacaré una foto de la playa."}, "text": {"en": "In two days, I will take a photo of the beach."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Sacarás una foto de la playa esta noche?"}, "text": {"en": "Will you take a photo of the beach tonight?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él sacará una foto de la playa mañana?"}, "text": {"en": "Will he take a photo of the beach tomorrow?"}},
+          "She": {"sentence": {"es": "¿Ella sacará una foto de la playa la semana que viene?"}, "text": {"en": "Will she take a photo of the beach next week?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted sacará una foto de la playa más tarde?"}, "text": {"en": "Will you take a photo of the beach later?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Sacaremos una foto de la playa dentro de dos días?"}, "text": {"en": "Will we take a photo of the beach in two days?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Sacaréis una foto de la playa esta noche?"}, "text": {"en": "Will you all take a photo of the beach tonight?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Sacarán una foto de la playa mañana?"}, "text": {"en": "Will they take a photo of the beach tomorrow?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes sacarán una foto de la playa la semana que viene?"}, "text": {"en": "Will you all take a photo of the beach next week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta noche, no sacaré una foto del grupo."}, "text": {"en": "Tonight, I will not take a group photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Mañana, no sacarás una foto del grupo."}, "text": {"en": "Tomorrow, you will not take a group photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "La semana que viene, él no sacará una foto del grupo."}, "text": {"en": "Next week, he will not take a group photo."}},
+          "She": {"sentence": {"es": "Más tarde, ella no sacará una foto del grupo."}, "text": {"en": "Later, she will not take a group photo."}},
+          "YouFormal": {"sentence": {"es": "Dentro de dos días, usted no sacará una foto del grupo."}, "text": {"en": "In two days, you will not take a group photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Esta noche, no sacaremos una foto del grupo."}, "text": {"en": "Tonight, we will not take a group photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Mañana, no sacaréis una foto del grupo."}, "text": {"en": "Tomorrow, you all will not take a group photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "La semana que viene, no sacarán una foto del grupo."}, "text": {"en": "Next week, they will not take a group photo."}},
+          "YouPluralFormal": {"sentence": {"es": "Más tarde, ustedes no sacarán una foto del grupo."}, "text": {"en": "Later, you all will not take a group photo."}}
+        }
+      }
+    ],
+    "conditionalSimple": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Si fuera posible, yo sacaría una foto."}, "text": {"en": "If possible, I would take a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Con más tiempo, tú sacarías una foto."}, "text": {"en": "With more time, you would take a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En ese caso, él sacaría una foto."}, "text": {"en": "In that case, he would take a photo."}},
+          "She": {"sentence": {"es": "Si fuera posible, ella sacaría una foto."}, "text": {"en": "If possible, she would take a photo."}},
+          "YouFormal": {"sentence": {"es": "Con más tiempo, usted sacaría una foto."}, "text": {"en": "With more time, you would take a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En ese caso, nosotros sacaríamos una foto."}, "text": {"en": "In that case, we would take a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Si fuera posible, vosotros sacaríais una foto."}, "text": {"en": "If possible, you all would take a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Con más tiempo, ellos sacarían una foto."}, "text": {"en": "With more time, they would take a photo."}},
+          "YouPluralFormal": {"sentence": {"es": "En ese caso, ustedes sacarían una foto."}, "text": {"en": "In that case, you all would take a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Con más tiempo, sacaría una foto de la playa."}, "text": {"en": "With more time, I would take a photo of the beach."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Sacarías una foto de la playa en ese caso?"}, "text": {"en": "Would you take a photo of the beach in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él sacaría una foto de la playa si fuera posible?"}, "text": {"en": "Would he take a photo of the beach if possible?"}},
+          "She": {"sentence": {"es": "¿Ella sacaría una foto de la playa con más tiempo?"}, "text": {"en": "Would she take a photo of the beach with more time?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted sacaría una foto de la playa en ese caso?"}, "text": {"en": "Would you take a photo of the beach in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Sacaríamos una foto de la playa si fuera posible?"}, "text": {"en": "Would we take a photo of the beach if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Sacaríais una foto de la playa con más tiempo?"}, "text": {"en": "Would you all take a photo of the beach with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Sacarían una foto de la playa en ese caso?"}, "text": {"en": "Would they take a photo of the beach in that case?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes sacarían una foto de la playa si fuera posible?"}, "text": {"en": "Would you all take a photo of the beach if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En ese caso, no sacaría una foto del grupo."}, "text": {"en": "In that case, I would not take a group photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Si fuera posible, no sacarías una foto del grupo."}, "text": {"en": "If possible, you would not take a group photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Con más tiempo, él no sacaría una foto del grupo."}, "text": {"en": "With more time, he would not take a group photo."}},
+          "She": {"sentence": {"es": "En ese caso, ella no sacaría una foto del grupo."}, "text": {"en": "In that case, she would not take a group photo."}},
+          "YouFormal": {"sentence": {"es": "Si fuera posible, usted no sacaría una foto del grupo."}, "text": {"en": "If possible, you would not take a group photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Con más tiempo, no sacaríamos una foto del grupo."}, "text": {"en": "With more time, we would not take a group photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En ese caso, no sacaríais una foto del grupo."}, "text": {"en": "In that case, you all would not take a group photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Si fuera posible, no sacarían una foto del grupo."}, "text": {"en": "If possible, they would not take a group photo."}},
+          "YouPluralFormal": {"sentence": {"es": "Con más tiempo, ustedes no sacarían una foto del grupo."}, "text": {"en": "With more time, you all would not take a group photo."}}
+        }
+      }
+    ],
+    "presentSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Es importante que yo saque una foto."}, "text": {"en": "It is important for me to take a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Es importante que tú saques una foto."}, "text": {"en": "It is important for you to take a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Es importante que él saque una foto."}, "text": {"en": "It is important for him to take a photo."}},
+          "She": {"sentence": {"es": "Es importante que ella saque una foto."}, "text": {"en": "It is important for her to take a photo."}},
+          "YouFormal": {"sentence": {"es": "Es importante que usted saque una foto."}, "text": {"en": "It is important for you to take a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Es importante que nosotros saquemos una foto."}, "text": {"en": "It is important for us to take a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Es importante que vosotros saquéis una foto."}, "text": {"en": "It is important for you all to take a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Es importante que ellos saquen una foto."}, "text": {"en": "It is important for them to take a photo."}},
+          "YouPluralFormal": {"sentence": {"es": "Es importante que ustedes saquen una foto."}, "text": {"en": "It is important for you all to take a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Es necesario que saque una foto de la playa?"}, "text": {"en": "Is it necessary for me to take a photo of the beach?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Es necesario que saques una foto de la playa?"}, "text": {"en": "Is it necessary for you to take a photo of the beach?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Es necesario que él saque una foto de la playa?"}, "text": {"en": "Is it necessary for him to take a photo of the beach?"}},
+          "She": {"sentence": {"es": "¿Es necesario que ella saque una foto de la playa?"}, "text": {"en": "Is it necessary for her to take a photo of the beach?"}},
+          "YouFormal": {"sentence": {"es": "¿Es necesario que usted saque una foto de la playa?"}, "text": {"en": "Is it necessary for you to take a photo of the beach?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Es necesario que saquemos una foto de la playa?"}, "text": {"en": "Is it necessary for us to take a photo of the beach?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Es necesario que saquéis una foto de la playa?"}, "text": {"en": "Is it necessary for you all to take a photo of the beach?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Es necesario que saquen una foto de la playa?"}, "text": {"en": "Is it necessary for them to take a photo of the beach?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Es necesario que ustedes saquen una foto de la playa?"}, "text": {"en": "Is it necessary for you all to take a photo of the beach?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No es necesario que saque una foto del grupo."}, "text": {"en": "It is not necessary for me to take a group photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No es necesario que saques una foto del grupo."}, "text": {"en": "It is not necessary for you to take a group photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No es necesario que él saque una foto del grupo."}, "text": {"en": "It is not necessary for him to take a group photo."}},
+          "She": {"sentence": {"es": "No es necesario que ella saque una foto del grupo."}, "text": {"en": "It is not necessary for her to take a group photo."}},
+          "YouFormal": {"sentence": {"es": "No es necesario que usted saque una foto del grupo."}, "text": {"en": "It is not necessary for you to take a group photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No es necesario que saquemos una foto del grupo."}, "text": {"en": "It is not necessary for us to take a group photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No es necesario que saquéis una foto del grupo."}, "text": {"en": "It is not necessary for you all to take a group photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No es necesario que saquen una foto del grupo."}, "text": {"en": "It is not necessary for them to take a group photo."}},
+          "YouPluralFormal": {"sentence": {"es": "No es necesario que ustedes saquen una foto del grupo."}, "text": {"en": "It is not necessary for you all to take a group photo."}}
+        }
+      }
+    ],
+    "imperfectSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Era importante que yo sacara una foto."}, "text": {"en": "It was important for me to take a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Era importante que tú sacaras una foto."}, "text": {"en": "It was important for you to take a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Era importante que él sacara una foto."}, "text": {"en": "It was important for him to take a photo."}},
+          "She": {"sentence": {"es": "Era importante que ella sacara una foto."}, "text": {"en": "It was important for her to take a photo."}},
+          "YouFormal": {"sentence": {"es": "Era importante que usted sacara una foto."}, "text": {"en": "It was important for you to take a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Era importante que nosotros sacáramos una foto."}, "text": {"en": "It was important for us to take a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Era importante que vosotros sacarais una foto."}, "text": {"en": "It was important for you all to take a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Era importante que ellos sacaran una foto."}, "text": {"en": "It was important for them to take a photo."}},
+          "YouPluralFormal": {"sentence": {"es": "Era importante que ustedes sacaran una foto."}, "text": {"en": "It was important for you all to take a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Era necesario que sacara una foto de la playa?"}, "text": {"en": "Was it necessary for me to take a photo of the beach?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Era necesario que sacaras una foto de la playa?"}, "text": {"en": "Was it necessary for you to take a photo of the beach?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Era necesario que él sacara una foto de la playa?"}, "text": {"en": "Was it necessary for him to take a photo of the beach?"}},
+          "She": {"sentence": {"es": "¿Era necesario que ella sacara una foto de la playa?"}, "text": {"en": "Was it necessary for her to take a photo of the beach?"}},
+          "YouFormal": {"sentence": {"es": "¿Era necesario que usted sacara una foto de la playa?"}, "text": {"en": "Was it necessary for you to take a photo of the beach?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Era necesario que sacáramos una foto de la playa?"}, "text": {"en": "Was it necessary for us to take a photo of the beach?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Era necesario que sacarais una foto de la playa?"}, "text": {"en": "Was it necessary for you all to take a photo of the beach?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Era necesario que sacaran una foto de la playa?"}, "text": {"en": "Was it necessary for them to take a photo of the beach?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Era necesario que ustedes sacaran una foto de la playa?"}, "text": {"en": "Was it necessary for you all to take a photo of the beach?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No era necesario que sacara una foto del grupo."}, "text": {"en": "It was not necessary for me to take a group photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No era necesario que sacaras una foto del grupo."}, "text": {"en": "It was not necessary for you to take a group photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No era necesario que él sacara una foto del grupo."}, "text": {"en": "It was not necessary for him to take a group photo."}},
+          "She": {"sentence": {"es": "No era necesario que ella sacara una foto del grupo."}, "text": {"en": "It was not necessary for her to take a group photo."}},
+          "YouFormal": {"sentence": {"es": "No era necesario que usted sacara una foto del grupo."}, "text": {"en": "It was not necessary for you to take a group photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No era necesario que sacáramos una foto del grupo."}, "text": {"en": "It was not necessary for us to take a group photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No era necesario que sacarais una foto del grupo."}, "text": {"en": "It was not necessary for you all to take a group photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No era necesario que sacaran una foto del grupo."}, "text": {"en": "It was not necessary for them to take a group photo."}},
+          "YouPluralFormal": {"sentence": {"es": "No era necesario que ustedes sacaran una foto del grupo."}, "text": {"en": "It was not necessary for you all to take a group photo."}}
         }
       }
     ]

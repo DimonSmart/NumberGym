@@ -9,477 +9,1459 @@
     "meaning": {
       "en": {
         "short": "to watch a movie",
-        "description": "Practice to watch a movie in present, past, and future sentences."
+        "description": "Practice this meaning in varied everyday contexts and verb forms."
       },
       "es": {
         "short": "ver una película",
-        "description": "Practicar ver una película en frases de presente, pasado y futuro."
+        "description": "Practica este significado en situaciones cotidianas y distintas formas verbales."
       }
     }
-  },
+  }
+,
   "examples": {
     "presentIndicative": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo veo una película."
-            },
-            "text": {
-              "en": "I watch a movie."
-            }
-          }
+          "I": {"sentence": {"es": "A veces, yo veo una película."}, "text": {"en": "Sometimes, I watch a movie."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú ves una película."
-            },
-            "text": {
-              "en": "You watch a movie."
-            }
-          }
+          "You": {"sentence": {"es": "Por lo general, tú ves una película."}, "text": {"en": "Usually, you watch a movie."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él ve una película."
-            },
-            "text": {
-              "en": "He watches a movie."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella ve una película."
-            },
-            "text": {
-              "en": "She watches a movie."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted ve una película."
-            },
-            "text": {
-              "en": "You watch a movie."
-            }
-          }
+          "He": {"sentence": {"es": "Normalmente, él ve una película."}, "text": {"en": "Normally, he watches a movie."}},
+          "She": {"sentence": {"es": "A menudo, ella ve una película."}, "text": {"en": "Often, she watches a movie."}},
+          "YouFormal": {"sentence": {"es": "A veces, usted ve una película."}, "text": {"en": "Sometimes, you watch a movie."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros vemos una película."
-            },
-            "text": {
-              "en": "We watch a movie."
-            }
-          }
+          "We": {"sentence": {"es": "Por lo general, nosotros vemos una película."}, "text": {"en": "Usually, we watch a movie."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros veis una película."
-            },
-            "text": {
-              "en": "You watch a movie."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Normalmente, vosotros veis una película."}, "text": {"en": "Normally, you all watch a movie."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos ven una película."
-            },
-            "text": {
-              "en": "They watch a movie."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes ven una película."
-            },
-            "text": {
-              "en": "You watch a movie."
-            }
-          }
+          "They": {"sentence": {"es": "A menudo, ellos ven una película."}, "text": {"en": "Often, they watch a movie."}},
+          "YouPluralFormal": {"sentence": {"es": "A veces, ustedes ven una película."}, "text": {"en": "Sometimes, you all watch a movie."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Por lo general, veo una serie."}, "text": {"en": "Usually, I watch a series."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Ves una serie?"}, "text": {"en": "Do you watch a series?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él ve una serie?"}, "text": {"en": "Does he watch a series?"}},
+          "She": {"sentence": {"es": "¿Ella ve una serie?"}, "text": {"en": "Does she watch a series?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted ve una serie?"}, "text": {"en": "Do you watch a series?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Vemos una serie?"}, "text": {"en": "Do we watch a series?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Veis una serie?"}, "text": {"en": "Do you all watch a series?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Ven una serie?"}, "text": {"en": "Do they watch a series?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes ven una serie?"}, "text": {"en": "Do you all watch a series?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Normalmente, no veo el partido."}, "text": {"en": "Normally, I do not watch the match."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "A menudo, no ves el partido."}, "text": {"en": "Often, you do not watch the match."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "A veces, él no ve el partido."}, "text": {"en": "Sometimes, he does not watch the match."}},
+          "She": {"sentence": {"es": "Por lo general, ella no ve el partido."}, "text": {"en": "Usually, she does not watch the match."}},
+          "YouFormal": {"sentence": {"es": "Normalmente, usted no ve el partido."}, "text": {"en": "Normally, you do not watch the match."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "A menudo, no vemos el partido."}, "text": {"en": "Often, we do not watch the match."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "A veces, no veis el partido."}, "text": {"en": "Sometimes, you all do not watch the match."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Por lo general, no ven el partido."}, "text": {"en": "Usually, they do not watch the match."}},
+          "YouPluralFormal": {"sentence": {"es": "Normalmente, ustedes no ven el partido."}, "text": {"en": "Normally, you all do not watch the match."}}
+        }
+      }
+    ],
+    "presentPerfect": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta mañana, yo he visto una película."}, "text": {"en": "This morning, I have watched a movie."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Últimamente, tú has visto una película."}, "text": {"en": "Lately, you have watched a movie."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Hoy, él ha visto una película."}, "text": {"en": "Today, he has watched a movie."}},
+          "She": {"sentence": {"es": "Esta semana, ella ha visto una película."}, "text": {"en": "This week, she has watched a movie."}},
+          "YouFormal": {"sentence": {"es": "Esta mañana, usted ha visto una película."}, "text": {"en": "This morning, you have watched a movie."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Últimamente, nosotros hemos visto una película."}, "text": {"en": "Lately, we have watched a movie."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Hoy, vosotros habéis visto una película."}, "text": {"en": "Today, you all have watched a movie."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Esta semana, ellos han visto una película."}, "text": {"en": "This week, they have watched a movie."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta mañana, ustedes han visto una película."}, "text": {"en": "This morning, you all have watched a movie."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Últimamente, he visto una serie."}, "text": {"en": "Lately, I have watched a series."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Has visto una serie hoy?"}, "text": {"en": "Have you watched a series today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él ha visto una serie esta semana?"}, "text": {"en": "Has he watched a series this week?"}},
+          "She": {"sentence": {"es": "¿Ella ha visto una serie esta mañana?"}, "text": {"en": "Has she watched a series this morning?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted ha visto una serie últimamente?"}, "text": {"en": "Have you watched a series lately?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Hemos visto una serie hoy?"}, "text": {"en": "Have we watched a series today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Habéis visto una serie esta semana?"}, "text": {"en": "Have you all watched a series this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Han visto una serie esta mañana?"}, "text": {"en": "Have they watched a series this morning?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes han visto una serie últimamente?"}, "text": {"en": "Have you all watched a series lately?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todavía no he visto el partido."}, "text": {"en": "I have not watched the match yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todavía no has visto el partido."}, "text": {"en": "You have not watched the match yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él todavía no ha visto el partido."}, "text": {"en": "He has not watched the match yet."}},
+          "She": {"sentence": {"es": "Ella todavía no ha visto el partido."}, "text": {"en": "She has not watched the match yet."}},
+          "YouFormal": {"sentence": {"es": "Usted todavía no ha visto el partido."}, "text": {"en": "You have not watched the match yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todavía no hemos visto el partido."}, "text": {"en": "We have not watched the match yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todavía no habéis visto el partido."}, "text": {"en": "You all have not watched the match yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todavía no han visto el partido."}, "text": {"en": "They have not watched the match yet."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes todavía no han visto el partido."}, "text": {"en": "You all have not watched the match yet."}}
         }
       }
     ],
     "preterite": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo vi una película ayer."
-            },
-            "text": {
-              "en": "I watched a movie yesterday."
-            }
-          }
+          "I": {"sentence": {"es": "El otro día, yo vi una película."}, "text": {"en": "The other day, I watched a movie."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú viste una película ayer."
-            },
-            "text": {
-              "en": "You watched a movie yesterday."
-            }
-          }
+          "You": {"sentence": {"es": "Anoche, tú viste una película."}, "text": {"en": "Last night, you watched a movie."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él vio una película ayer."
-            },
-            "text": {
-              "en": "He watched a movie yesterday."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella vio una película ayer."
-            },
-            "text": {
-              "en": "She watched a movie yesterday."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted vio una película ayer."
-            },
-            "text": {
-              "en": "You watched a movie yesterday."
-            }
-          }
+          "He": {"sentence": {"es": "Ayer, él vio una película."}, "text": {"en": "Yesterday, he watched a movie."}},
+          "She": {"sentence": {"es": "El lunes pasado, ella vio una película."}, "text": {"en": "Last Monday, she watched a movie."}},
+          "YouFormal": {"sentence": {"es": "La semana pasada, usted vio una película."}, "text": {"en": "Last week, you watched a movie."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros vimos una película ayer."
-            },
-            "text": {
-              "en": "We watched a movie yesterday."
-            }
-          }
+          "We": {"sentence": {"es": "Hace dos días, nosotros vimos una película."}, "text": {"en": "Two days ago, we watched a movie."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros visteis una película ayer."
-            },
-            "text": {
-              "en": "You watched a movie yesterday."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "El otro día, vosotros visteis una película."}, "text": {"en": "The other day, you all watched a movie."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos vieron una película ayer."
-            },
-            "text": {
-              "en": "They watched a movie yesterday."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes vieron una película ayer."
-            },
-            "text": {
-              "en": "You watched a movie yesterday."
-            }
-          }
+          "They": {"sentence": {"es": "Anoche, ellos vieron una película."}, "text": {"en": "Last night, they watched a movie."}},
+          "YouPluralFormal": {"sentence": {"es": "Ayer, ustedes vieron una película."}, "text": {"en": "Yesterday, you all watched a movie."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Anoche, vi una serie."}, "text": {"en": "Last night, I watched a series."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Viste una serie ayer?"}, "text": {"en": "Did you watch a series yesterday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él vio una serie el lunes pasado?"}, "text": {"en": "Did he watch a series last Monday?"}},
+          "She": {"sentence": {"es": "¿Ella vio una serie la semana pasada?"}, "text": {"en": "Did she watch a series last week?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted vio una serie hace dos días?"}, "text": {"en": "Did you watch a series two days ago?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Vimos una serie el otro día?"}, "text": {"en": "Did we watch a series the other day?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Visteis una serie anoche?"}, "text": {"en": "Did you all watch a series last night?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Vieron una serie ayer?"}, "text": {"en": "Did they watch a series yesterday?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes vieron una serie el lunes pasado?"}, "text": {"en": "Did you all watch a series last Monday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Ayer, no vi el partido."}, "text": {"en": "Yesterday, I did not watch the match."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "El lunes pasado, no viste el partido."}, "text": {"en": "Last Monday, you did not watch the match."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "La semana pasada, él no vio el partido."}, "text": {"en": "Last week, he did not watch the match."}},
+          "She": {"sentence": {"es": "Hace dos días, ella no vio el partido."}, "text": {"en": "Two days ago, she did not watch the match."}},
+          "YouFormal": {"sentence": {"es": "El otro día, usted no vio el partido."}, "text": {"en": "The other day, you did not watch the match."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Anoche, no vimos el partido."}, "text": {"en": "Last night, we did not watch the match."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Ayer, no visteis el partido."}, "text": {"en": "Yesterday, you all did not watch the match."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "El lunes pasado, no vieron el partido."}, "text": {"en": "Last Monday, they did not watch the match."}},
+          "YouPluralFormal": {"sentence": {"es": "La semana pasada, ustedes no vieron el partido."}, "text": {"en": "Last week, you all did not watch the match."}}
+        }
+      }
+    ],
+    "imperfectIndicative": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Por aquel entonces, yo veía una película."}, "text": {"en": "At that time, I used to watch a movie."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todos los días en aquella época, tú veías una película."}, "text": {"en": "Every day back then, you used to watch a movie."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Antes, él veía una película."}, "text": {"en": "In the past, he used to watch a movie."}},
+          "She": {"sentence": {"es": "En aquella época, ella veía una película."}, "text": {"en": "Back then, she used to watch a movie."}},
+          "YouFormal": {"sentence": {"es": "Por aquel entonces, usted veía una película."}, "text": {"en": "At that time, you used to watch a movie."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todos los días en aquella época, nosotros veíamos una película."}, "text": {"en": "Every day back then, we used to watch a movie."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Antes, vosotros veíais una película."}, "text": {"en": "In the past, you all used to watch a movie."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En aquella época, ellos veían una película."}, "text": {"en": "Back then, they used to watch a movie."}},
+          "YouPluralFormal": {"sentence": {"es": "Por aquel entonces, ustedes veían una película."}, "text": {"en": "At that time, you all used to watch a movie."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todos los días en aquella época, veía una serie."}, "text": {"en": "Every day back then, I used to watch a series."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Veías una serie antes?"}, "text": {"en": "Did you use to watch a series in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él veía una serie en aquella época?"}, "text": {"en": "Did he use to watch a series back then?"}},
+          "She": {"sentence": {"es": "¿Ella veía una serie por aquel entonces?"}, "text": {"en": "Did she use to watch a series at that time?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted veía una serie todos los días en aquella época?"}, "text": {"en": "Did you use to watch a series every day back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Veíamos una serie antes?"}, "text": {"en": "Did we use to watch a series in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Veíais una serie en aquella época?"}, "text": {"en": "Did you all use to watch a series back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Veían una serie por aquel entonces?"}, "text": {"en": "Did they use to watch a series at that time?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes veían una serie todos los días en aquella época?"}, "text": {"en": "Did you all use to watch a series every day back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Antes, no veía el partido."}, "text": {"en": "In the past, I did not use to watch the match."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En aquella época, no veías el partido."}, "text": {"en": "Back then, you did not use to watch the match."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Por aquel entonces, él no veía el partido."}, "text": {"en": "At that time, he did not use to watch the match."}},
+          "She": {"sentence": {"es": "Todos los días en aquella época, ella no veía el partido."}, "text": {"en": "Every day back then, she did not use to watch the match."}},
+          "YouFormal": {"sentence": {"es": "Antes, usted no veía el partido."}, "text": {"en": "In the past, you did not use to watch the match."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En aquella época, no veíamos el partido."}, "text": {"en": "Back then, we did not use to watch the match."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Por aquel entonces, no veíais el partido."}, "text": {"en": "At that time, you all did not use to watch the match."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todos los días en aquella época, no veían el partido."}, "text": {"en": "Every day back then, they did not use to watch the match."}},
+          "YouPluralFormal": {"sentence": {"es": "Antes, ustedes no veían el partido."}, "text": {"en": "In the past, you all did not use to watch the match."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Cuando sonó el teléfono, yo veía una película."}, "text": {"en": "When the phone rang, I was watching a movie."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Cuando sonó el teléfono, tú veías una película."}, "text": {"en": "When the phone rang, you were watching a movie."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Cuando sonó el teléfono, él veía una película."}, "text": {"en": "When the phone rang, he was watching a movie."}},
+          "She": {"sentence": {"es": "Cuando sonó el teléfono, ella veía una película."}, "text": {"en": "When the phone rang, she was watching a movie."}},
+          "YouFormal": {"sentence": {"es": "Cuando sonó el teléfono, usted veía una película."}, "text": {"en": "When the phone rang, you were watching a movie."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Cuando sonó el teléfono, nosotros veíamos una película."}, "text": {"en": "When the phone rang, we were watching a movie."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Cuando sonó el teléfono, vosotros veíais una película."}, "text": {"en": "When the phone rang, you all were watching a movie."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Cuando sonó el teléfono, ellos veían una película."}, "text": {"en": "When the phone rang, they were watching a movie."}},
+          "YouPluralFormal": {"sentence": {"es": "Cuando sonó el teléfono, ustedes veían una película."}, "text": {"en": "When the phone rang, you all were watching a movie."}}
+        }
+      }
+    ],
+    "nearFuture": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En unos minutos, yo voy a ver una película."}, "text": {"en": "In a few minutes, I am going to watch a movie."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Mañana, tú vas a ver una película."}, "text": {"en": "Tomorrow, you are going to watch a movie."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Esta tarde, él va a ver una película."}, "text": {"en": "This afternoon, he is going to watch a movie."}},
+          "She": {"sentence": {"es": "Dentro de un rato, ella va a ver una película."}, "text": {"en": "In a little while, she is going to watch a movie."}},
+          "YouFormal": {"sentence": {"es": "Este fin de semana, usted va a ver una película."}, "text": {"en": "This weekend, you are going to watch a movie."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En unos minutos, nosotros vamos a ver una película."}, "text": {"en": "In a few minutes, we are going to watch a movie."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Mañana, vosotros vais a ver una película."}, "text": {"en": "Tomorrow, you all are going to watch a movie."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Esta tarde, ellos van a ver una película."}, "text": {"en": "This afternoon, they are going to watch a movie."}},
+          "YouPluralFormal": {"sentence": {"es": "Dentro de un rato, ustedes van a ver una película."}, "text": {"en": "In a little while, you all are going to watch a movie."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Mañana, voy a ver una serie."}, "text": {"en": "Tomorrow, I am going to watch a series."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Vas a ver una serie esta tarde?"}, "text": {"en": "Are you going to watch a series this afternoon?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él va a ver una serie dentro de un rato?"}, "text": {"en": "Is he going to watch a series in a little while?"}},
+          "She": {"sentence": {"es": "¿Ella va a ver una serie este fin de semana?"}, "text": {"en": "Is she going to watch a series this weekend?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted va a ver una serie en unos minutos?"}, "text": {"en": "Are you going to watch a series in a few minutes?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Vamos a ver una serie mañana?"}, "text": {"en": "Are we going to watch a series tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Vais a ver una serie esta tarde?"}, "text": {"en": "Are you all going to watch a series this afternoon?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Van a ver una serie dentro de un rato?"}, "text": {"en": "Are they going to watch a series in a little while?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes van a ver una serie este fin de semana?"}, "text": {"en": "Are you all going to watch a series this weekend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta tarde, no voy a ver el partido."}, "text": {"en": "This afternoon, I am not going to watch the match."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Dentro de un rato, no vas a ver el partido."}, "text": {"en": "In a little while, you are not going to watch the match."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Este fin de semana, él no va a ver el partido."}, "text": {"en": "This weekend, he is not going to watch the match."}},
+          "She": {"sentence": {"es": "En unos minutos, ella no va a ver el partido."}, "text": {"en": "In a few minutes, she is not going to watch the match."}},
+          "YouFormal": {"sentence": {"es": "Mañana, usted no va a ver el partido."}, "text": {"en": "Tomorrow, you are not going to watch the match."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Esta tarde, no vamos a ver el partido."}, "text": {"en": "This afternoon, we are not going to watch the match."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Dentro de un rato, no vais a ver el partido."}, "text": {"en": "In a little while, you all are not going to watch the match."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Este fin de semana, no van a ver el partido."}, "text": {"en": "This weekend, they are not going to watch the match."}},
+          "YouPluralFormal": {"sentence": {"es": "En unos minutos, ustedes no van a ver el partido."}, "text": {"en": "In a few minutes, you all are not going to watch the match."}}
         }
       }
     ],
     "futureSimple": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo veré una película mañana."
-            },
-            "text": {
-              "en": "I will watch a movie tomorrow."
-            }
-          }
+          "I": {"sentence": {"es": "Dentro de dos días, yo veré una película."}, "text": {"en": "In two days, I will watch a movie."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú verás una película mañana."
-            },
-            "text": {
-              "en": "You will watch a movie tomorrow."
-            }
-          }
+          "You": {"sentence": {"es": "Esta noche, tú verás una película."}, "text": {"en": "Tonight, you will watch a movie."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él verá una película mañana."
-            },
-            "text": {
-              "en": "He will watch a movie tomorrow."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella verá una película mañana."
-            },
-            "text": {
-              "en": "She will watch a movie tomorrow."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted verá una película mañana."
-            },
-            "text": {
-              "en": "You will watch a movie tomorrow."
-            }
-          }
+          "He": {"sentence": {"es": "Mañana, él verá una película."}, "text": {"en": "Tomorrow, he will watch a movie."}},
+          "She": {"sentence": {"es": "La semana que viene, ella verá una película."}, "text": {"en": "Next week, she will watch a movie."}},
+          "YouFormal": {"sentence": {"es": "Más tarde, usted verá una película."}, "text": {"en": "Later, you will watch a movie."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros veremos una película mañana."
-            },
-            "text": {
-              "en": "We will watch a movie tomorrow."
-            }
-          }
+          "We": {"sentence": {"es": "Dentro de dos días, nosotros veremos una película."}, "text": {"en": "In two days, we will watch a movie."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros veréis una película mañana."
-            },
-            "text": {
-              "en": "You will watch a movie tomorrow."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Esta noche, vosotros veréis una película."}, "text": {"en": "Tonight, you all will watch a movie."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos verán una película mañana."
-            },
-            "text": {
-              "en": "They will watch a movie tomorrow."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes verán una película mañana."
-            },
-            "text": {
-              "en": "You will watch a movie tomorrow."
-            }
-          }
+          "They": {"sentence": {"es": "Mañana, ellos verán una película."}, "text": {"en": "Tomorrow, they will watch a movie."}},
+          "YouPluralFormal": {"sentence": {"es": "La semana que viene, ustedes verán una película."}, "text": {"en": "Next week, you all will watch a movie."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta noche, veré una serie."}, "text": {"en": "Tonight, I will watch a series."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Verás una serie mañana?"}, "text": {"en": "Will you watch a series tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él verá una serie la semana que viene?"}, "text": {"en": "Will he watch a series next week?"}},
+          "She": {"sentence": {"es": "¿Ella verá una serie más tarde?"}, "text": {"en": "Will she watch a series later?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted verá una serie dentro de dos días?"}, "text": {"en": "Will you watch a series in two days?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Veremos una serie esta noche?"}, "text": {"en": "Will we watch a series tonight?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Veréis una serie mañana?"}, "text": {"en": "Will you all watch a series tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Verán una serie la semana que viene?"}, "text": {"en": "Will they watch a series next week?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes verán una serie más tarde?"}, "text": {"en": "Will you all watch a series later?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Mañana, no veré el partido."}, "text": {"en": "Tomorrow, I will not watch the match."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "La semana que viene, no verás el partido."}, "text": {"en": "Next week, you will not watch the match."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Más tarde, él no verá el partido."}, "text": {"en": "Later, he will not watch the match."}},
+          "She": {"sentence": {"es": "Dentro de dos días, ella no verá el partido."}, "text": {"en": "In two days, she will not watch the match."}},
+          "YouFormal": {"sentence": {"es": "Esta noche, usted no verá el partido."}, "text": {"en": "Tonight, you will not watch the match."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Mañana, no veremos el partido."}, "text": {"en": "Tomorrow, we will not watch the match."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "La semana que viene, no veréis el partido."}, "text": {"en": "Next week, you all will not watch the match."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Más tarde, no verán el partido."}, "text": {"en": "Later, they will not watch the match."}},
+          "YouPluralFormal": {"sentence": {"es": "Dentro de dos días, ustedes no verán el partido."}, "text": {"en": "In two days, you all will not watch the match."}}
+        }
+      }
+    ],
+    "conditionalSimple": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Si fuera posible, yo vería una película."}, "text": {"en": "If possible, I would watch a movie."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Con más tiempo, tú verías una película."}, "text": {"en": "With more time, you would watch a movie."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En ese caso, él vería una película."}, "text": {"en": "In that case, he would watch a movie."}},
+          "She": {"sentence": {"es": "Si fuera posible, ella vería una película."}, "text": {"en": "If possible, she would watch a movie."}},
+          "YouFormal": {"sentence": {"es": "Con más tiempo, usted vería una película."}, "text": {"en": "With more time, you would watch a movie."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En ese caso, nosotros veríamos una película."}, "text": {"en": "In that case, we would watch a movie."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Si fuera posible, vosotros veríais una película."}, "text": {"en": "If possible, you all would watch a movie."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Con más tiempo, ellos verían una película."}, "text": {"en": "With more time, they would watch a movie."}},
+          "YouPluralFormal": {"sentence": {"es": "En ese caso, ustedes verían una película."}, "text": {"en": "In that case, you all would watch a movie."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Con más tiempo, vería una serie."}, "text": {"en": "With more time, I would watch a series."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Verías una serie en ese caso?"}, "text": {"en": "Would you watch a series in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él vería una serie si fuera posible?"}, "text": {"en": "Would he watch a series if possible?"}},
+          "She": {"sentence": {"es": "¿Ella vería una serie con más tiempo?"}, "text": {"en": "Would she watch a series with more time?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted vería una serie en ese caso?"}, "text": {"en": "Would you watch a series in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Veríamos una serie si fuera posible?"}, "text": {"en": "Would we watch a series if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Veríais una serie con más tiempo?"}, "text": {"en": "Would you all watch a series with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Verían una serie en ese caso?"}, "text": {"en": "Would they watch a series in that case?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes verían una serie si fuera posible?"}, "text": {"en": "Would you all watch a series if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En ese caso, no vería el partido."}, "text": {"en": "In that case, I would not watch the match."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Si fuera posible, no verías el partido."}, "text": {"en": "If possible, you would not watch the match."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Con más tiempo, él no vería el partido."}, "text": {"en": "With more time, he would not watch the match."}},
+          "She": {"sentence": {"es": "En ese caso, ella no vería el partido."}, "text": {"en": "In that case, she would not watch the match."}},
+          "YouFormal": {"sentence": {"es": "Si fuera posible, usted no vería el partido."}, "text": {"en": "If possible, you would not watch the match."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Con más tiempo, no veríamos el partido."}, "text": {"en": "With more time, we would not watch the match."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En ese caso, no veríais el partido."}, "text": {"en": "In that case, you all would not watch the match."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Si fuera posible, no verían el partido."}, "text": {"en": "If possible, they would not watch the match."}},
+          "YouPluralFormal": {"sentence": {"es": "Con más tiempo, ustedes no verían el partido."}, "text": {"en": "With more time, you all would not watch the match."}}
+        }
+      }
+    ],
+    "presentSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Es importante que yo vea una película."}, "text": {"en": "It is important for me to watch a movie."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Es importante que tú veas una película."}, "text": {"en": "It is important for you to watch a movie."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Es importante que él vea una película."}, "text": {"en": "It is important for him to watch a movie."}},
+          "She": {"sentence": {"es": "Es importante que ella vea una película."}, "text": {"en": "It is important for her to watch a movie."}},
+          "YouFormal": {"sentence": {"es": "Es importante que usted vea una película."}, "text": {"en": "It is important for you to watch a movie."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Es importante que nosotros veamos una película."}, "text": {"en": "It is important for us to watch a movie."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Es importante que vosotros veáis una película."}, "text": {"en": "It is important for you all to watch a movie."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Es importante que ellos vean una película."}, "text": {"en": "It is important for them to watch a movie."}},
+          "YouPluralFormal": {"sentence": {"es": "Es importante que ustedes vean una película."}, "text": {"en": "It is important for you all to watch a movie."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Es necesario que vea una serie?"}, "text": {"en": "Is it necessary for me to watch a series?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Es necesario que veas una serie?"}, "text": {"en": "Is it necessary for you to watch a series?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Es necesario que él vea una serie?"}, "text": {"en": "Is it necessary for him to watch a series?"}},
+          "She": {"sentence": {"es": "¿Es necesario que ella vea una serie?"}, "text": {"en": "Is it necessary for her to watch a series?"}},
+          "YouFormal": {"sentence": {"es": "¿Es necesario que usted vea una serie?"}, "text": {"en": "Is it necessary for you to watch a series?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Es necesario que veamos una serie?"}, "text": {"en": "Is it necessary for us to watch a series?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Es necesario que veáis una serie?"}, "text": {"en": "Is it necessary for you all to watch a series?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Es necesario que vean una serie?"}, "text": {"en": "Is it necessary for them to watch a series?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Es necesario que ustedes vean una serie?"}, "text": {"en": "Is it necessary for you all to watch a series?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No es necesario que vea el partido."}, "text": {"en": "It is not necessary for me to watch the match."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No es necesario que veas el partido."}, "text": {"en": "It is not necessary for you to watch the match."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No es necesario que él vea el partido."}, "text": {"en": "It is not necessary for him to watch the match."}},
+          "She": {"sentence": {"es": "No es necesario que ella vea el partido."}, "text": {"en": "It is not necessary for her to watch the match."}},
+          "YouFormal": {"sentence": {"es": "No es necesario que usted vea el partido."}, "text": {"en": "It is not necessary for you to watch the match."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No es necesario que veamos el partido."}, "text": {"en": "It is not necessary for us to watch the match."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No es necesario que veáis el partido."}, "text": {"en": "It is not necessary for you all to watch the match."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No es necesario que vean el partido."}, "text": {"en": "It is not necessary for them to watch the match."}},
+          "YouPluralFormal": {"sentence": {"es": "No es necesario que ustedes vean el partido."}, "text": {"en": "It is not necessary for you all to watch the match."}}
+        }
+      }
+    ],
+    "imperfectSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Era importante que yo viera una película."}, "text": {"en": "It was important for me to watch a movie."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Era importante que tú vieras una película."}, "text": {"en": "It was important for you to watch a movie."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Era importante que él viera una película."}, "text": {"en": "It was important for him to watch a movie."}},
+          "She": {"sentence": {"es": "Era importante que ella viera una película."}, "text": {"en": "It was important for her to watch a movie."}},
+          "YouFormal": {"sentence": {"es": "Era importante que usted viera una película."}, "text": {"en": "It was important for you to watch a movie."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Era importante que nosotros viéramos una película."}, "text": {"en": "It was important for us to watch a movie."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Era importante que vosotros vierais una película."}, "text": {"en": "It was important for you all to watch a movie."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Era importante que ellos vieran una película."}, "text": {"en": "It was important for them to watch a movie."}},
+          "YouPluralFormal": {"sentence": {"es": "Era importante que ustedes vieran una película."}, "text": {"en": "It was important for you all to watch a movie."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Era necesario que viera una serie?"}, "text": {"en": "Was it necessary for me to watch a series?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Era necesario que vieras una serie?"}, "text": {"en": "Was it necessary for you to watch a series?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Era necesario que él viera una serie?"}, "text": {"en": "Was it necessary for him to watch a series?"}},
+          "She": {"sentence": {"es": "¿Era necesario que ella viera una serie?"}, "text": {"en": "Was it necessary for her to watch a series?"}},
+          "YouFormal": {"sentence": {"es": "¿Era necesario que usted viera una serie?"}, "text": {"en": "Was it necessary for you to watch a series?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Era necesario que viéramos una serie?"}, "text": {"en": "Was it necessary for us to watch a series?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Era necesario que vierais una serie?"}, "text": {"en": "Was it necessary for you all to watch a series?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Era necesario que vieran una serie?"}, "text": {"en": "Was it necessary for them to watch a series?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Era necesario que ustedes vieran una serie?"}, "text": {"en": "Was it necessary for you all to watch a series?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No era necesario que viera el partido."}, "text": {"en": "It was not necessary for me to watch the match."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No era necesario que vieras el partido."}, "text": {"en": "It was not necessary for you to watch the match."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No era necesario que él viera el partido."}, "text": {"en": "It was not necessary for him to watch the match."}},
+          "She": {"sentence": {"es": "No era necesario que ella viera el partido."}, "text": {"en": "It was not necessary for her to watch the match."}},
+          "YouFormal": {"sentence": {"es": "No era necesario que usted viera el partido."}, "text": {"en": "It was not necessary for you to watch the match."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No era necesario que viéramos el partido."}, "text": {"en": "It was not necessary for us to watch the match."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No era necesario que vierais el partido."}, "text": {"en": "It was not necessary for you all to watch the match."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No era necesario que vieran el partido."}, "text": {"en": "It was not necessary for them to watch the match."}},
+          "YouPluralFormal": {"sentence": {"es": "No era necesario que ustedes vieran el partido."}, "text": {"en": "It was not necessary for you all to watch the match."}}
         }
       }
     ]

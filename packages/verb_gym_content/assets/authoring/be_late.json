@@ -8,478 +8,1409 @@
     "id": "be_late",
     "meaning": {
       "en": {
-        "short": "to be late",
-        "description": "Practice to be late in present, past, and future sentences."
+        "short": "to arrive late",
+        "description": "Practice this meaning in varied everyday contexts and verb forms."
       },
       "es": {
         "short": "llegar tarde",
-        "description": "Practicar llegar tarde en frases de presente, pasado y futuro."
+        "description": "Practica este significado en situaciones cotidianas y distintas formas verbales."
       }
     }
-  },
+  }
+,
   "examples": {
     "presentIndicative": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo llego tarde."
-            },
-            "text": {
-              "en": "I am late."
-            }
-          }
+          "I": {"sentence": {"es": "Normalmente, yo llego tarde."}, "text": {"en": "Normally, I arrive late."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú llegas tarde."
-            },
-            "text": {
-              "en": "You are late."
-            }
-          }
+          "You": {"sentence": {"es": "A menudo, tú llegas tarde."}, "text": {"en": "Often, you arrive late."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él llega tarde."
-            },
-            "text": {
-              "en": "He is late."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella llega tarde."
-            },
-            "text": {
-              "en": "She is late."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted llega tarde."
-            },
-            "text": {
-              "en": "You are late."
-            }
-          }
+          "He": {"sentence": {"es": "A veces, él llega tarde."}, "text": {"en": "Sometimes, he arrives late."}},
+          "She": {"sentence": {"es": "Por lo general, ella llega tarde."}, "text": {"en": "Usually, she arrives late."}},
+          "YouFormal": {"sentence": {"es": "Normalmente, usted llega tarde."}, "text": {"en": "Normally, you arrive late."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros llegamos tarde."
-            },
-            "text": {
-              "en": "We are late."
-            }
-          }
+          "We": {"sentence": {"es": "A menudo, nosotros llegamos tarde."}, "text": {"en": "Often, we arrive late."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros llegáis tarde."
-            },
-            "text": {
-              "en": "You are late."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "A veces, vosotros llegáis tarde."}, "text": {"en": "Sometimes, you all arrive late."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos llegan tarde."
-            },
-            "text": {
-              "en": "They are late."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes llegan tarde."
-            },
-            "text": {
-              "en": "You are late."
-            }
-          }
+          "They": {"sentence": {"es": "Por lo general, ellos llegan tarde."}, "text": {"en": "Usually, they arrive late."}},
+          "YouPluralFormal": {"sentence": {"es": "Normalmente, ustedes llegan tarde."}, "text": {"en": "Normally, you all arrive late."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "A menudo, llego tarde a la reunión."}, "text": {"en": "Often, I arrive late for the meeting."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Llegas tarde a la reunión?"}, "text": {"en": "Do you arrive late for the meeting?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él llega tarde a la reunión?"}, "text": {"en": "Does he arrive late for the meeting?"}},
+          "She": {"sentence": {"es": "¿Ella llega tarde a la reunión?"}, "text": {"en": "Does she arrive late for the meeting?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted llega tarde a la reunión?"}, "text": {"en": "Do you arrive late for the meeting?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Llegamos tarde a la reunión?"}, "text": {"en": "Do we arrive late for the meeting?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Llegáis tarde a la reunión?"}, "text": {"en": "Do you all arrive late for the meeting?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Llegan tarde a la reunión?"}, "text": {"en": "Do they arrive late for the meeting?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes llegan tarde a la reunión?"}, "text": {"en": "Do you all arrive late for the meeting?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "A veces, no llego después de las nueve."}, "text": {"en": "Sometimes, I do not arrive after nine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Por lo general, no llegas después de las nueve."}, "text": {"en": "Usually, you do not arrive after nine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Normalmente, él no llega después de las nueve."}, "text": {"en": "Normally, he does not arrive after nine."}},
+          "She": {"sentence": {"es": "A menudo, ella no llega después de las nueve."}, "text": {"en": "Often, she does not arrive after nine."}},
+          "YouFormal": {"sentence": {"es": "A veces, usted no llega después de las nueve."}, "text": {"en": "Sometimes, you do not arrive after nine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Por lo general, no llegamos después de las nueve."}, "text": {"en": "Usually, we do not arrive after nine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Normalmente, no llegáis después de las nueve."}, "text": {"en": "Normally, you all do not arrive after nine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "A menudo, no llegan después de las nueve."}, "text": {"en": "Often, they do not arrive after nine."}},
+          "YouPluralFormal": {"sentence": {"es": "A veces, ustedes no llegan después de las nueve."}, "text": {"en": "Sometimes, you all do not arrive after nine."}}
+        }
+      }
+    ],
+    "presentPerfect": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Hoy, yo he llegado tarde."}, "text": {"en": "Today, I have arrived late."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Esta semana, tú has llegado tarde."}, "text": {"en": "This week, you have arrived late."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Esta mañana, él ha llegado tarde."}, "text": {"en": "This morning, he has arrived late."}},
+          "She": {"sentence": {"es": "Últimamente, ella ha llegado tarde."}, "text": {"en": "Lately, she has arrived late."}},
+          "YouFormal": {"sentence": {"es": "Hoy, usted ha llegado tarde."}, "text": {"en": "Today, you have arrived late."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Esta semana, nosotros hemos llegado tarde."}, "text": {"en": "This week, we have arrived late."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta mañana, vosotros habéis llegado tarde."}, "text": {"en": "This morning, you all have arrived late."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Últimamente, ellos han llegado tarde."}, "text": {"en": "Lately, they have arrived late."}},
+          "YouPluralFormal": {"sentence": {"es": "Hoy, ustedes han llegado tarde."}, "text": {"en": "Today, you all have arrived late."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta semana, he llegado tarde a la reunión."}, "text": {"en": "This week, I have arrived late for the meeting."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Has llegado tarde a la reunión esta mañana?"}, "text": {"en": "Have you arrived late for the meeting this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él ha llegado tarde a la reunión últimamente?"}, "text": {"en": "Has he arrived late for the meeting lately?"}},
+          "She": {"sentence": {"es": "¿Ella ha llegado tarde a la reunión hoy?"}, "text": {"en": "Has she arrived late for the meeting today?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted ha llegado tarde a la reunión esta semana?"}, "text": {"en": "Have you arrived late for the meeting this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Hemos llegado tarde a la reunión esta mañana?"}, "text": {"en": "Have we arrived late for the meeting this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Habéis llegado tarde a la reunión últimamente?"}, "text": {"en": "Have you all arrived late for the meeting lately?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Han llegado tarde a la reunión hoy?"}, "text": {"en": "Have they arrived late for the meeting today?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes han llegado tarde a la reunión esta semana?"}, "text": {"en": "Have you all arrived late for the meeting this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todavía no he llegado después de las nueve."}, "text": {"en": "I have not arrived after nine yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todavía no has llegado después de las nueve."}, "text": {"en": "You have not arrived after nine yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él todavía no ha llegado después de las nueve."}, "text": {"en": "He has not arrived after nine yet."}},
+          "She": {"sentence": {"es": "Ella todavía no ha llegado después de las nueve."}, "text": {"en": "She has not arrived after nine yet."}},
+          "YouFormal": {"sentence": {"es": "Usted todavía no ha llegado después de las nueve."}, "text": {"en": "You have not arrived after nine yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todavía no hemos llegado después de las nueve."}, "text": {"en": "We have not arrived after nine yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todavía no habéis llegado después de las nueve."}, "text": {"en": "You all have not arrived after nine yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todavía no han llegado después de las nueve."}, "text": {"en": "They have not arrived after nine yet."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes todavía no han llegado después de las nueve."}, "text": {"en": "You all have not arrived after nine yet."}}
         }
       }
     ],
     "preterite": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo llegué tarde ayer."
-            },
-            "text": {
-              "en": "I was late yesterday."
-            }
-          }
+          "I": {"sentence": {"es": "Ayer, yo llegué tarde."}, "text": {"en": "Yesterday, I arrived late."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú llegaste tarde ayer."
-            },
-            "text": {
-              "en": "You were late yesterday."
-            }
-          }
+          "You": {"sentence": {"es": "El lunes pasado, tú llegaste tarde."}, "text": {"en": "Last Monday, you arrived late."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él llegó tarde ayer."
-            },
-            "text": {
-              "en": "He was late yesterday."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella llegó tarde ayer."
-            },
-            "text": {
-              "en": "She was late yesterday."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted llegó tarde ayer."
-            },
-            "text": {
-              "en": "You were late yesterday."
-            }
-          }
+          "He": {"sentence": {"es": "La semana pasada, él llegó tarde."}, "text": {"en": "Last week, he arrived late."}},
+          "She": {"sentence": {"es": "Hace dos días, ella llegó tarde."}, "text": {"en": "Two days ago, she arrived late."}},
+          "YouFormal": {"sentence": {"es": "El otro día, usted llegó tarde."}, "text": {"en": "The other day, you arrived late."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros llegamos tarde ayer."
-            },
-            "text": {
-              "en": "We were late yesterday."
-            }
-          }
+          "We": {"sentence": {"es": "Anoche, nosotros llegamos tarde."}, "text": {"en": "Last night, we arrived late."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros llegasteis tarde ayer."
-            },
-            "text": {
-              "en": "You were late yesterday."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Ayer, vosotros llegasteis tarde."}, "text": {"en": "Yesterday, you all arrived late."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos llegaron tarde ayer."
-            },
-            "text": {
-              "en": "They were late yesterday."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes llegaron tarde ayer."
-            },
-            "text": {
-              "en": "You were late yesterday."
-            }
-          }
+          "They": {"sentence": {"es": "El lunes pasado, ellos llegaron tarde."}, "text": {"en": "Last Monday, they arrived late."}},
+          "YouPluralFormal": {"sentence": {"es": "La semana pasada, ustedes llegaron tarde."}, "text": {"en": "Last week, you all arrived late."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "El lunes pasado, llegué tarde a la reunión."}, "text": {"en": "Last Monday, I arrived late for the meeting."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Llegaste tarde a la reunión la semana pasada?"}, "text": {"en": "Did you arrive late for the meeting last week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él llegó tarde a la reunión hace dos días?"}, "text": {"en": "Did he arrive late for the meeting two days ago?"}},
+          "She": {"sentence": {"es": "¿Ella llegó tarde a la reunión el otro día?"}, "text": {"en": "Did she arrive late for the meeting the other day?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted llegó tarde a la reunión anoche?"}, "text": {"en": "Did you arrive late for the meeting last night?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Llegamos tarde a la reunión ayer?"}, "text": {"en": "Did we arrive late for the meeting yesterday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Llegasteis tarde a la reunión el lunes pasado?"}, "text": {"en": "Did you all arrive late for the meeting last Monday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Llegaron tarde a la reunión la semana pasada?"}, "text": {"en": "Did they arrive late for the meeting last week?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes llegaron tarde a la reunión hace dos días?"}, "text": {"en": "Did you all arrive late for the meeting two days ago?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "La semana pasada, no llegué después de las nueve."}, "text": {"en": "Last week, I did not arrive after nine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Hace dos días, no llegaste después de las nueve."}, "text": {"en": "Two days ago, you did not arrive after nine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "El otro día, él no llegó después de las nueve."}, "text": {"en": "The other day, he did not arrive after nine."}},
+          "She": {"sentence": {"es": "Anoche, ella no llegó después de las nueve."}, "text": {"en": "Last night, she did not arrive after nine."}},
+          "YouFormal": {"sentence": {"es": "Ayer, usted no llegó después de las nueve."}, "text": {"en": "Yesterday, you did not arrive after nine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "El lunes pasado, no llegamos después de las nueve."}, "text": {"en": "Last Monday, we did not arrive after nine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "La semana pasada, no llegasteis después de las nueve."}, "text": {"en": "Last week, you all did not arrive after nine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Hace dos días, no llegaron después de las nueve."}, "text": {"en": "Two days ago, they did not arrive after nine."}},
+          "YouPluralFormal": {"sentence": {"es": "El otro día, ustedes no llegaron después de las nueve."}, "text": {"en": "The other day, you all did not arrive after nine."}}
+        }
+      }
+    ],
+    "imperfectIndicative": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Antes, yo llegaba tarde."}, "text": {"en": "In the past, I used to arrive late."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En aquella época, tú llegabas tarde."}, "text": {"en": "Back then, you used to arrive late."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Por aquel entonces, él llegaba tarde."}, "text": {"en": "At that time, he used to arrive late."}},
+          "She": {"sentence": {"es": "Todos los días en aquella época, ella llegaba tarde."}, "text": {"en": "Every day back then, she used to arrive late."}},
+          "YouFormal": {"sentence": {"es": "Antes, usted llegaba tarde."}, "text": {"en": "In the past, you used to arrive late."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En aquella época, nosotros llegábamos tarde."}, "text": {"en": "Back then, we used to arrive late."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Por aquel entonces, vosotros llegabais tarde."}, "text": {"en": "At that time, you all used to arrive late."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todos los días en aquella época, ellos llegaban tarde."}, "text": {"en": "Every day back then, they used to arrive late."}},
+          "YouPluralFormal": {"sentence": {"es": "Antes, ustedes llegaban tarde."}, "text": {"en": "In the past, you all used to arrive late."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En aquella época, llegaba tarde a la reunión."}, "text": {"en": "Back then, I used to arrive late for the meeting."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Llegabas tarde a la reunión por aquel entonces?"}, "text": {"en": "Did you use to arrive late for the meeting at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él llegaba tarde a la reunión todos los días en aquella época?"}, "text": {"en": "Did he use to arrive late for the meeting every day back then?"}},
+          "She": {"sentence": {"es": "¿Ella llegaba tarde a la reunión antes?"}, "text": {"en": "Did she use to arrive late for the meeting in the past?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted llegaba tarde a la reunión en aquella época?"}, "text": {"en": "Did you use to arrive late for the meeting back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Llegábamos tarde a la reunión por aquel entonces?"}, "text": {"en": "Did we use to arrive late for the meeting at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Llegabais tarde a la reunión todos los días en aquella época?"}, "text": {"en": "Did you all use to arrive late for the meeting every day back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Llegaban tarde a la reunión antes?"}, "text": {"en": "Did they use to arrive late for the meeting in the past?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes llegaban tarde a la reunión en aquella época?"}, "text": {"en": "Did you all use to arrive late for the meeting back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Por aquel entonces, no llegaba después de las nueve."}, "text": {"en": "At that time, I did not use to arrive after nine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todos los días en aquella época, no llegabas después de las nueve."}, "text": {"en": "Every day back then, you did not use to arrive after nine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Antes, él no llegaba después de las nueve."}, "text": {"en": "In the past, he did not use to arrive after nine."}},
+          "She": {"sentence": {"es": "En aquella época, ella no llegaba después de las nueve."}, "text": {"en": "Back then, she did not use to arrive after nine."}},
+          "YouFormal": {"sentence": {"es": "Por aquel entonces, usted no llegaba después de las nueve."}, "text": {"en": "At that time, you did not use to arrive after nine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todos los días en aquella época, no llegábamos después de las nueve."}, "text": {"en": "Every day back then, we did not use to arrive after nine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Antes, no llegabais después de las nueve."}, "text": {"en": "In the past, you all did not use to arrive after nine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En aquella época, no llegaban después de las nueve."}, "text": {"en": "Back then, they did not use to arrive after nine."}},
+          "YouPluralFormal": {"sentence": {"es": "Por aquel entonces, ustedes no llegaban después de las nueve."}, "text": {"en": "At that time, you all did not use to arrive after nine."}}
+        }
+      }
+    ],
+    "nearFuture": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Dentro de un rato, yo voy a llegar tarde."}, "text": {"en": "In a little while, I am going to arrive late."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Este fin de semana, tú vas a llegar tarde."}, "text": {"en": "This weekend, you are going to arrive late."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En unos minutos, él va a llegar tarde."}, "text": {"en": "In a few minutes, he is going to arrive late."}},
+          "She": {"sentence": {"es": "Mañana, ella va a llegar tarde."}, "text": {"en": "Tomorrow, she is going to arrive late."}},
+          "YouFormal": {"sentence": {"es": "Esta tarde, usted va a llegar tarde."}, "text": {"en": "This afternoon, you are going to arrive late."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Dentro de un rato, nosotros vamos a llegar tarde."}, "text": {"en": "In a little while, we are going to arrive late."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Este fin de semana, vosotros vais a llegar tarde."}, "text": {"en": "This weekend, you all are going to arrive late."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En unos minutos, ellos van a llegar tarde."}, "text": {"en": "In a few minutes, they are going to arrive late."}},
+          "YouPluralFormal": {"sentence": {"es": "Mañana, ustedes van a llegar tarde."}, "text": {"en": "Tomorrow, you all are going to arrive late."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Este fin de semana, voy a llegar tarde a la reunión."}, "text": {"en": "This weekend, I am going to arrive late for the meeting."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Vas a llegar tarde a la reunión en unos minutos?"}, "text": {"en": "Are you going to arrive late for the meeting in a few minutes?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él va a llegar tarde a la reunión mañana?"}, "text": {"en": "Is he going to arrive late for the meeting tomorrow?"}},
+          "She": {"sentence": {"es": "¿Ella va a llegar tarde a la reunión esta tarde?"}, "text": {"en": "Is she going to arrive late for the meeting this afternoon?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted va a llegar tarde a la reunión dentro de un rato?"}, "text": {"en": "Are you going to arrive late for the meeting in a little while?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Vamos a llegar tarde a la reunión este fin de semana?"}, "text": {"en": "Are we going to arrive late for the meeting this weekend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Vais a llegar tarde a la reunión en unos minutos?"}, "text": {"en": "Are you all going to arrive late for the meeting in a few minutes?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Van a llegar tarde a la reunión mañana?"}, "text": {"en": "Are they going to arrive late for the meeting tomorrow?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes van a llegar tarde a la reunión esta tarde?"}, "text": {"en": "Are you all going to arrive late for the meeting this afternoon?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En unos minutos, no voy a llegar después de las nueve."}, "text": {"en": "In a few minutes, I am not going to arrive after nine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Mañana, no vas a llegar después de las nueve."}, "text": {"en": "Tomorrow, you are not going to arrive after nine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Esta tarde, él no va a llegar después de las nueve."}, "text": {"en": "This afternoon, he is not going to arrive after nine."}},
+          "She": {"sentence": {"es": "Dentro de un rato, ella no va a llegar después de las nueve."}, "text": {"en": "In a little while, she is not going to arrive after nine."}},
+          "YouFormal": {"sentence": {"es": "Este fin de semana, usted no va a llegar después de las nueve."}, "text": {"en": "This weekend, you are not going to arrive after nine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En unos minutos, no vamos a llegar después de las nueve."}, "text": {"en": "In a few minutes, we are not going to arrive after nine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Mañana, no vais a llegar después de las nueve."}, "text": {"en": "Tomorrow, you all are not going to arrive after nine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Esta tarde, no van a llegar después de las nueve."}, "text": {"en": "This afternoon, they are not going to arrive after nine."}},
+          "YouPluralFormal": {"sentence": {"es": "Dentro de un rato, ustedes no van a llegar después de las nueve."}, "text": {"en": "In a little while, you all are not going to arrive after nine."}}
         }
       }
     ],
     "futureSimple": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo llegaré tarde mañana."
-            },
-            "text": {
-              "en": "I will be late tomorrow."
-            }
-          }
+          "I": {"sentence": {"es": "La semana que viene, yo llegaré tarde."}, "text": {"en": "Next week, I will arrive late."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú llegarás tarde mañana."
-            },
-            "text": {
-              "en": "You will be late tomorrow."
-            }
-          }
+          "You": {"sentence": {"es": "Más tarde, tú llegarás tarde."}, "text": {"en": "Later, you will arrive late."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él llegará tarde mañana."
-            },
-            "text": {
-              "en": "He will be late tomorrow."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella llegará tarde mañana."
-            },
-            "text": {
-              "en": "She will be late tomorrow."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted llegará tarde mañana."
-            },
-            "text": {
-              "en": "You will be late tomorrow."
-            }
-          }
+          "He": {"sentence": {"es": "Dentro de dos días, él llegará tarde."}, "text": {"en": "In two days, he will arrive late."}},
+          "She": {"sentence": {"es": "Esta noche, ella llegará tarde."}, "text": {"en": "Tonight, she will arrive late."}},
+          "YouFormal": {"sentence": {"es": "Mañana, usted llegará tarde."}, "text": {"en": "Tomorrow, you will arrive late."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros llegaremos tarde mañana."
-            },
-            "text": {
-              "en": "We will be late tomorrow."
-            }
-          }
+          "We": {"sentence": {"es": "La semana que viene, nosotros llegaremos tarde."}, "text": {"en": "Next week, we will arrive late."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros llegaréis tarde mañana."
-            },
-            "text": {
-              "en": "You will be late tomorrow."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Más tarde, vosotros llegaréis tarde."}, "text": {"en": "Later, you all will arrive late."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos llegarán tarde mañana."
-            },
-            "text": {
-              "en": "They will be late tomorrow."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes llegarán tarde mañana."
-            },
-            "text": {
-              "en": "You will be late tomorrow."
-            }
-          }
+          "They": {"sentence": {"es": "Dentro de dos días, ellos llegarán tarde."}, "text": {"en": "In two days, they will arrive late."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta noche, ustedes llegarán tarde."}, "text": {"en": "Tonight, you all will arrive late."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Más tarde, llegaré tarde a la reunión."}, "text": {"en": "Later, I will arrive late for the meeting."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Llegarás tarde a la reunión dentro de dos días?"}, "text": {"en": "Will you arrive late for the meeting in two days?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él llegará tarde a la reunión esta noche?"}, "text": {"en": "Will he arrive late for the meeting tonight?"}},
+          "She": {"sentence": {"es": "¿Ella llegará tarde a la reunión mañana?"}, "text": {"en": "Will she arrive late for the meeting tomorrow?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted llegará tarde a la reunión la semana que viene?"}, "text": {"en": "Will you arrive late for the meeting next week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Llegaremos tarde a la reunión más tarde?"}, "text": {"en": "Will we arrive late for the meeting later?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Llegaréis tarde a la reunión dentro de dos días?"}, "text": {"en": "Will you all arrive late for the meeting in two days?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Llegarán tarde a la reunión esta noche?"}, "text": {"en": "Will they arrive late for the meeting tonight?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes llegarán tarde a la reunión mañana?"}, "text": {"en": "Will you all arrive late for the meeting tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Dentro de dos días, no llegaré después de las nueve."}, "text": {"en": "In two days, I will not arrive after nine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Esta noche, no llegarás después de las nueve."}, "text": {"en": "Tonight, you will not arrive after nine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Mañana, él no llegará después de las nueve."}, "text": {"en": "Tomorrow, he will not arrive after nine."}},
+          "She": {"sentence": {"es": "La semana que viene, ella no llegará después de las nueve."}, "text": {"en": "Next week, she will not arrive after nine."}},
+          "YouFormal": {"sentence": {"es": "Más tarde, usted no llegará después de las nueve."}, "text": {"en": "Later, you will not arrive after nine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Dentro de dos días, no llegaremos después de las nueve."}, "text": {"en": "In two days, we will not arrive after nine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta noche, no llegaréis después de las nueve."}, "text": {"en": "Tonight, you all will not arrive after nine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Mañana, no llegarán después de las nueve."}, "text": {"en": "Tomorrow, they will not arrive after nine."}},
+          "YouPluralFormal": {"sentence": {"es": "La semana que viene, ustedes no llegarán después de las nueve."}, "text": {"en": "Next week, you all will not arrive after nine."}}
+        }
+      }
+    ],
+    "conditionalSimple": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En ese caso, yo llegaría tarde."}, "text": {"en": "In that case, I would arrive late."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Si fuera posible, tú llegarías tarde."}, "text": {"en": "If possible, you would arrive late."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Con más tiempo, él llegaría tarde."}, "text": {"en": "With more time, he would arrive late."}},
+          "She": {"sentence": {"es": "En ese caso, ella llegaría tarde."}, "text": {"en": "In that case, she would arrive late."}},
+          "YouFormal": {"sentence": {"es": "Si fuera posible, usted llegaría tarde."}, "text": {"en": "If possible, you would arrive late."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Con más tiempo, nosotros llegaríamos tarde."}, "text": {"en": "With more time, we would arrive late."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En ese caso, vosotros llegaríais tarde."}, "text": {"en": "In that case, you all would arrive late."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Si fuera posible, ellos llegarían tarde."}, "text": {"en": "If possible, they would arrive late."}},
+          "YouPluralFormal": {"sentence": {"es": "Con más tiempo, ustedes llegarían tarde."}, "text": {"en": "With more time, you all would arrive late."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Si fuera posible, llegaría tarde a la reunión."}, "text": {"en": "If possible, I would arrive late for the meeting."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Llegarías tarde a la reunión con más tiempo?"}, "text": {"en": "Would you arrive late for the meeting with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él llegaría tarde a la reunión en ese caso?"}, "text": {"en": "Would he arrive late for the meeting in that case?"}},
+          "She": {"sentence": {"es": "¿Ella llegaría tarde a la reunión si fuera posible?"}, "text": {"en": "Would she arrive late for the meeting if possible?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted llegaría tarde a la reunión con más tiempo?"}, "text": {"en": "Would you arrive late for the meeting with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Llegaríamos tarde a la reunión en ese caso?"}, "text": {"en": "Would we arrive late for the meeting in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Llegaríais tarde a la reunión si fuera posible?"}, "text": {"en": "Would you all arrive late for the meeting if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Llegarían tarde a la reunión con más tiempo?"}, "text": {"en": "Would they arrive late for the meeting with more time?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes llegarían tarde a la reunión en ese caso?"}, "text": {"en": "Would you all arrive late for the meeting in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Con más tiempo, no llegaría después de las nueve."}, "text": {"en": "With more time, I would not arrive after nine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En ese caso, no llegarías después de las nueve."}, "text": {"en": "In that case, you would not arrive after nine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Si fuera posible, él no llegaría después de las nueve."}, "text": {"en": "If possible, he would not arrive after nine."}},
+          "She": {"sentence": {"es": "Con más tiempo, ella no llegaría después de las nueve."}, "text": {"en": "With more time, she would not arrive after nine."}},
+          "YouFormal": {"sentence": {"es": "En ese caso, usted no llegaría después de las nueve."}, "text": {"en": "In that case, you would not arrive after nine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Si fuera posible, no llegaríamos después de las nueve."}, "text": {"en": "If possible, we would not arrive after nine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Con más tiempo, no llegaríais después de las nueve."}, "text": {"en": "With more time, you all would not arrive after nine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En ese caso, no llegarían después de las nueve."}, "text": {"en": "In that case, they would not arrive after nine."}},
+          "YouPluralFormal": {"sentence": {"es": "Si fuera posible, ustedes no llegarían después de las nueve."}, "text": {"en": "If possible, you all would not arrive after nine."}}
+        }
+      }
+    ],
+    "presentSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Es importante que yo llegue tarde."}, "text": {"en": "It is important for me to arrive late."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Es importante que tú llegues tarde."}, "text": {"en": "It is important for you to arrive late."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Es importante que él llegue tarde."}, "text": {"en": "It is important for him to arrive late."}},
+          "She": {"sentence": {"es": "Es importante que ella llegue tarde."}, "text": {"en": "It is important for her to arrive late."}},
+          "YouFormal": {"sentence": {"es": "Es importante que usted llegue tarde."}, "text": {"en": "It is important for you to arrive late."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Es importante que nosotros lleguemos tarde."}, "text": {"en": "It is important for us to arrive late."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Es importante que vosotros lleguéis tarde."}, "text": {"en": "It is important for you all to arrive late."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Es importante que ellos lleguen tarde."}, "text": {"en": "It is important for them to arrive late."}},
+          "YouPluralFormal": {"sentence": {"es": "Es importante que ustedes lleguen tarde."}, "text": {"en": "It is important for you all to arrive late."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Es necesario que llegue tarde a la reunión?"}, "text": {"en": "Is it necessary for me to arrive late for the meeting?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Es necesario que llegues tarde a la reunión?"}, "text": {"en": "Is it necessary for you to arrive late for the meeting?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Es necesario que él llegue tarde a la reunión?"}, "text": {"en": "Is it necessary for him to arrive late for the meeting?"}},
+          "She": {"sentence": {"es": "¿Es necesario que ella llegue tarde a la reunión?"}, "text": {"en": "Is it necessary for her to arrive late for the meeting?"}},
+          "YouFormal": {"sentence": {"es": "¿Es necesario que usted llegue tarde a la reunión?"}, "text": {"en": "Is it necessary for you to arrive late for the meeting?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Es necesario que lleguemos tarde a la reunión?"}, "text": {"en": "Is it necessary for us to arrive late for the meeting?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Es necesario que lleguéis tarde a la reunión?"}, "text": {"en": "Is it necessary for you all to arrive late for the meeting?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Es necesario que lleguen tarde a la reunión?"}, "text": {"en": "Is it necessary for them to arrive late for the meeting?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Es necesario que ustedes lleguen tarde a la reunión?"}, "text": {"en": "Is it necessary for you all to arrive late for the meeting?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No es necesario que llegue después de las nueve."}, "text": {"en": "It is not necessary for me to arrive after nine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No es necesario que llegues después de las nueve."}, "text": {"en": "It is not necessary for you to arrive after nine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No es necesario que él llegue después de las nueve."}, "text": {"en": "It is not necessary for him to arrive after nine."}},
+          "She": {"sentence": {"es": "No es necesario que ella llegue después de las nueve."}, "text": {"en": "It is not necessary for her to arrive after nine."}},
+          "YouFormal": {"sentence": {"es": "No es necesario que usted llegue después de las nueve."}, "text": {"en": "It is not necessary for you to arrive after nine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No es necesario que lleguemos después de las nueve."}, "text": {"en": "It is not necessary for us to arrive after nine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No es necesario que lleguéis después de las nueve."}, "text": {"en": "It is not necessary for you all to arrive after nine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No es necesario que lleguen después de las nueve."}, "text": {"en": "It is not necessary for them to arrive after nine."}},
+          "YouPluralFormal": {"sentence": {"es": "No es necesario que ustedes lleguen después de las nueve."}, "text": {"en": "It is not necessary for you all to arrive after nine."}}
+        }
+      }
+    ],
+    "imperfectSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Era importante que yo llegara tarde."}, "text": {"en": "It was important for me to arrive late."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Era importante que tú llegaras tarde."}, "text": {"en": "It was important for you to arrive late."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Era importante que él llegara tarde."}, "text": {"en": "It was important for him to arrive late."}},
+          "She": {"sentence": {"es": "Era importante que ella llegara tarde."}, "text": {"en": "It was important for her to arrive late."}},
+          "YouFormal": {"sentence": {"es": "Era importante que usted llegara tarde."}, "text": {"en": "It was important for you to arrive late."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Era importante que nosotros llegáramos tarde."}, "text": {"en": "It was important for us to arrive late."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Era importante que vosotros llegarais tarde."}, "text": {"en": "It was important for you all to arrive late."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Era importante que ellos llegaran tarde."}, "text": {"en": "It was important for them to arrive late."}},
+          "YouPluralFormal": {"sentence": {"es": "Era importante que ustedes llegaran tarde."}, "text": {"en": "It was important for you all to arrive late."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Era necesario que llegara tarde a la reunión?"}, "text": {"en": "Was it necessary for me to arrive late for the meeting?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Era necesario que llegaras tarde a la reunión?"}, "text": {"en": "Was it necessary for you to arrive late for the meeting?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Era necesario que él llegara tarde a la reunión?"}, "text": {"en": "Was it necessary for him to arrive late for the meeting?"}},
+          "She": {"sentence": {"es": "¿Era necesario que ella llegara tarde a la reunión?"}, "text": {"en": "Was it necessary for her to arrive late for the meeting?"}},
+          "YouFormal": {"sentence": {"es": "¿Era necesario que usted llegara tarde a la reunión?"}, "text": {"en": "Was it necessary for you to arrive late for the meeting?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Era necesario que llegáramos tarde a la reunión?"}, "text": {"en": "Was it necessary for us to arrive late for the meeting?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Era necesario que llegarais tarde a la reunión?"}, "text": {"en": "Was it necessary for you all to arrive late for the meeting?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Era necesario que llegaran tarde a la reunión?"}, "text": {"en": "Was it necessary for them to arrive late for the meeting?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Era necesario que ustedes llegaran tarde a la reunión?"}, "text": {"en": "Was it necessary for you all to arrive late for the meeting?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No era necesario que llegara después de las nueve."}, "text": {"en": "It was not necessary for me to arrive after nine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No era necesario que llegaras después de las nueve."}, "text": {"en": "It was not necessary for you to arrive after nine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No era necesario que él llegara después de las nueve."}, "text": {"en": "It was not necessary for him to arrive after nine."}},
+          "She": {"sentence": {"es": "No era necesario que ella llegara después de las nueve."}, "text": {"en": "It was not necessary for her to arrive after nine."}},
+          "YouFormal": {"sentence": {"es": "No era necesario que usted llegara después de las nueve."}, "text": {"en": "It was not necessary for you to arrive after nine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No era necesario que llegáramos después de las nueve."}, "text": {"en": "It was not necessary for us to arrive after nine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No era necesario que llegarais después de las nueve."}, "text": {"en": "It was not necessary for you all to arrive after nine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No era necesario que llegaran después de las nueve."}, "text": {"en": "It was not necessary for them to arrive after nine."}},
+          "YouPluralFormal": {"sentence": {"es": "No era necesario que ustedes llegaran después de las nueve."}, "text": {"en": "It was not necessary for you all to arrive after nine."}}
         }
       }
     ]

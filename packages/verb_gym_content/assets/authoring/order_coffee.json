@@ -9,477 +9,1408 @@
     "meaning": {
       "en": {
         "short": "to order coffee",
-        "description": "Practice to order coffee in present, past, and future sentences."
+        "description": "Practice this meaning in varied everyday contexts and verb forms."
       },
       "es": {
         "short": "pedir un café",
-        "description": "Practicar pedir un café en frases de presente, pasado y futuro."
+        "description": "Practica este significado en situaciones cotidianas y distintas formas verbales."
       }
     }
-  },
+  }
+,
   "examples": {
     "presentIndicative": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo pido un café."
-            },
-            "text": {
-              "en": "I order coffee."
-            }
-          }
+          "I": {"sentence": {"es": "A menudo, yo pido un café."}, "text": {"en": "Often, I order coffee."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú pides un café."
-            },
-            "text": {
-              "en": "You order coffee."
-            }
-          }
+          "You": {"sentence": {"es": "A veces, tú pides un café."}, "text": {"en": "Sometimes, you order coffee."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él pide un café."
-            },
-            "text": {
-              "en": "He orders coffee."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella pide un café."
-            },
-            "text": {
-              "en": "She orders coffee."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted pide un café."
-            },
-            "text": {
-              "en": "You order coffee."
-            }
-          }
+          "He": {"sentence": {"es": "Por lo general, él pide un café."}, "text": {"en": "Usually, he orders coffee."}},
+          "She": {"sentence": {"es": "Normalmente, ella pide un café."}, "text": {"en": "Normally, she orders coffee."}},
+          "YouFormal": {"sentence": {"es": "A menudo, usted pide un café."}, "text": {"en": "Often, you order coffee."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros pedimos un café."
-            },
-            "text": {
-              "en": "We order coffee."
-            }
-          }
+          "We": {"sentence": {"es": "A veces, nosotros pedimos un café."}, "text": {"en": "Sometimes, we order coffee."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros pedís un café."
-            },
-            "text": {
-              "en": "You order coffee."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Por lo general, vosotros pedís un café."}, "text": {"en": "Usually, you all order coffee."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos piden un café."
-            },
-            "text": {
-              "en": "They order coffee."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes piden un café."
-            },
-            "text": {
-              "en": "You order coffee."
-            }
-          }
+          "They": {"sentence": {"es": "Normalmente, ellos piden un café."}, "text": {"en": "Normally, they order coffee."}},
+          "YouPluralFormal": {"sentence": {"es": "A menudo, ustedes piden un café."}, "text": {"en": "Often, you all order coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "A veces, pido un café con leche."}, "text": {"en": "Sometimes, I order a coffee with milk."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Pides un café con leche?"}, "text": {"en": "Do you order a coffee with milk?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él pide un café con leche?"}, "text": {"en": "Does he order a coffee with milk?"}},
+          "She": {"sentence": {"es": "¿Ella pide un café con leche?"}, "text": {"en": "Does she order a coffee with milk?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted pide un café con leche?"}, "text": {"en": "Do you order a coffee with milk?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Pedimos un café con leche?"}, "text": {"en": "Do we order a coffee with milk?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Pedís un café con leche?"}, "text": {"en": "Do you all order a coffee with milk?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Piden un café con leche?"}, "text": {"en": "Do they order a coffee with milk?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes piden un café con leche?"}, "text": {"en": "Do you all order a coffee with milk?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Por lo general, no pido un descafeinado."}, "text": {"en": "Usually, I do not order a decaf coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Normalmente, no pides un descafeinado."}, "text": {"en": "Normally, you do not order a decaf coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "A menudo, él no pide un descafeinado."}, "text": {"en": "Often, he does not order a decaf coffee."}},
+          "She": {"sentence": {"es": "A veces, ella no pide un descafeinado."}, "text": {"en": "Sometimes, she does not order a decaf coffee."}},
+          "YouFormal": {"sentence": {"es": "Por lo general, usted no pide un descafeinado."}, "text": {"en": "Usually, you do not order a decaf coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Normalmente, no pedimos un descafeinado."}, "text": {"en": "Normally, we do not order a decaf coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "A menudo, no pedís un descafeinado."}, "text": {"en": "Often, you all do not order a decaf coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "A veces, no piden un descafeinado."}, "text": {"en": "Sometimes, they do not order a decaf coffee."}},
+          "YouPluralFormal": {"sentence": {"es": "Por lo general, ustedes no piden un descafeinado."}, "text": {"en": "Usually, you all do not order a decaf coffee."}}
+        }
+      }
+    ],
+    "presentPerfect": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta semana, yo he pedido un café."}, "text": {"en": "This week, I have ordered coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Esta mañana, tú has pedido un café."}, "text": {"en": "This morning, you have ordered coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Últimamente, él ha pedido un café."}, "text": {"en": "Lately, he has ordered coffee."}},
+          "She": {"sentence": {"es": "Hoy, ella ha pedido un café."}, "text": {"en": "Today, she has ordered coffee."}},
+          "YouFormal": {"sentence": {"es": "Esta semana, usted ha pedido un café."}, "text": {"en": "This week, you have ordered coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Esta mañana, nosotros hemos pedido un café."}, "text": {"en": "This morning, we have ordered coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Últimamente, vosotros habéis pedido un café."}, "text": {"en": "Lately, you all have ordered coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Hoy, ellos han pedido un café."}, "text": {"en": "Today, they have ordered coffee."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta semana, ustedes han pedido un café."}, "text": {"en": "This week, you all have ordered coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta mañana, he pedido un café con leche."}, "text": {"en": "This morning, I have ordered a coffee with milk."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Has pedido un café con leche últimamente?"}, "text": {"en": "Have you ordered a coffee with milk lately?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él ha pedido un café con leche hoy?"}, "text": {"en": "Has he ordered a coffee with milk today?"}},
+          "She": {"sentence": {"es": "¿Ella ha pedido un café con leche esta semana?"}, "text": {"en": "Has she ordered a coffee with milk this week?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted ha pedido un café con leche esta mañana?"}, "text": {"en": "Have you ordered a coffee with milk this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Hemos pedido un café con leche últimamente?"}, "text": {"en": "Have we ordered a coffee with milk lately?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Habéis pedido un café con leche hoy?"}, "text": {"en": "Have you all ordered a coffee with milk today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Han pedido un café con leche esta semana?"}, "text": {"en": "Have they ordered a coffee with milk this week?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes han pedido un café con leche esta mañana?"}, "text": {"en": "Have you all ordered a coffee with milk this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todavía no he pedido un descafeinado."}, "text": {"en": "I have not ordered a decaf coffee yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todavía no has pedido un descafeinado."}, "text": {"en": "You have not ordered a decaf coffee yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él todavía no ha pedido un descafeinado."}, "text": {"en": "He has not ordered a decaf coffee yet."}},
+          "She": {"sentence": {"es": "Ella todavía no ha pedido un descafeinado."}, "text": {"en": "She has not ordered a decaf coffee yet."}},
+          "YouFormal": {"sentence": {"es": "Usted todavía no ha pedido un descafeinado."}, "text": {"en": "You have not ordered a decaf coffee yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todavía no hemos pedido un descafeinado."}, "text": {"en": "We have not ordered a decaf coffee yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todavía no habéis pedido un descafeinado."}, "text": {"en": "You all have not ordered a decaf coffee yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todavía no han pedido un descafeinado."}, "text": {"en": "They have not ordered a decaf coffee yet."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes todavía no han pedido un descafeinado."}, "text": {"en": "You all have not ordered a decaf coffee yet."}}
         }
       }
     ],
     "preterite": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo pedí un café ayer."
-            },
-            "text": {
-              "en": "I ordered coffee yesterday."
-            }
-          }
+          "I": {"sentence": {"es": "El lunes pasado, yo pedí un café."}, "text": {"en": "Last Monday, I ordered coffee."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú pediste un café ayer."
-            },
-            "text": {
-              "en": "You ordered coffee yesterday."
-            }
-          }
+          "You": {"sentence": {"es": "La semana pasada, tú pediste un café."}, "text": {"en": "Last week, you ordered coffee."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él pidió un café ayer."
-            },
-            "text": {
-              "en": "He ordered coffee yesterday."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella pidió un café ayer."
-            },
-            "text": {
-              "en": "She ordered coffee yesterday."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted pidió un café ayer."
-            },
-            "text": {
-              "en": "You ordered coffee yesterday."
-            }
-          }
+          "He": {"sentence": {"es": "Hace dos días, él pidió un café."}, "text": {"en": "Two days ago, he ordered coffee."}},
+          "She": {"sentence": {"es": "El otro día, ella pidió un café."}, "text": {"en": "The other day, she ordered coffee."}},
+          "YouFormal": {"sentence": {"es": "Anoche, usted pidió un café."}, "text": {"en": "Last night, you ordered coffee."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros pedimos un café ayer."
-            },
-            "text": {
-              "en": "We ordered coffee yesterday."
-            }
-          }
+          "We": {"sentence": {"es": "Ayer, nosotros pedimos un café."}, "text": {"en": "Yesterday, we ordered coffee."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros pedisteis un café ayer."
-            },
-            "text": {
-              "en": "You ordered coffee yesterday."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "El lunes pasado, vosotros pedisteis un café."}, "text": {"en": "Last Monday, you all ordered coffee."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos pidieron un café ayer."
-            },
-            "text": {
-              "en": "They ordered coffee yesterday."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes pidieron un café ayer."
-            },
-            "text": {
-              "en": "You ordered coffee yesterday."
-            }
-          }
+          "They": {"sentence": {"es": "La semana pasada, ellos pidieron un café."}, "text": {"en": "Last week, they ordered coffee."}},
+          "YouPluralFormal": {"sentence": {"es": "Hace dos días, ustedes pidieron un café."}, "text": {"en": "Two days ago, you all ordered coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "La semana pasada, pedí un café con leche."}, "text": {"en": "Last week, I ordered a coffee with milk."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Pediste un café con leche hace dos días?"}, "text": {"en": "Did you order a coffee with milk two days ago?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él pidió un café con leche el otro día?"}, "text": {"en": "Did he order a coffee with milk the other day?"}},
+          "She": {"sentence": {"es": "¿Ella pidió un café con leche anoche?"}, "text": {"en": "Did she order a coffee with milk last night?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted pidió un café con leche ayer?"}, "text": {"en": "Did you order a coffee with milk yesterday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Pedimos un café con leche el lunes pasado?"}, "text": {"en": "Did we order a coffee with milk last Monday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Pedisteis un café con leche la semana pasada?"}, "text": {"en": "Did you all order a coffee with milk last week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Pidieron un café con leche hace dos días?"}, "text": {"en": "Did they order a coffee with milk two days ago?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes pidieron un café con leche el otro día?"}, "text": {"en": "Did you all order a coffee with milk the other day?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Hace dos días, no pedí un descafeinado."}, "text": {"en": "Two days ago, I did not order a decaf coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "El otro día, no pediste un descafeinado."}, "text": {"en": "The other day, you did not order a decaf coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Anoche, él no pidió un descafeinado."}, "text": {"en": "Last night, he did not order a decaf coffee."}},
+          "She": {"sentence": {"es": "Ayer, ella no pidió un descafeinado."}, "text": {"en": "Yesterday, she did not order a decaf coffee."}},
+          "YouFormal": {"sentence": {"es": "El lunes pasado, usted no pidió un descafeinado."}, "text": {"en": "Last Monday, you did not order a decaf coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "La semana pasada, no pedimos un descafeinado."}, "text": {"en": "Last week, we did not order a decaf coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Hace dos días, no pedisteis un descafeinado."}, "text": {"en": "Two days ago, you all did not order a decaf coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "El otro día, no pidieron un descafeinado."}, "text": {"en": "The other day, they did not order a decaf coffee."}},
+          "YouPluralFormal": {"sentence": {"es": "Anoche, ustedes no pidieron un descafeinado."}, "text": {"en": "Last night, you all did not order a decaf coffee."}}
+        }
+      }
+    ],
+    "imperfectIndicative": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En aquella época, yo pedía un café."}, "text": {"en": "Back then, I used to order coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Por aquel entonces, tú pedías un café."}, "text": {"en": "At that time, you used to order coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Todos los días en aquella época, él pedía un café."}, "text": {"en": "Every day back then, he used to order coffee."}},
+          "She": {"sentence": {"es": "Antes, ella pedía un café."}, "text": {"en": "In the past, she used to order coffee."}},
+          "YouFormal": {"sentence": {"es": "En aquella época, usted pedía un café."}, "text": {"en": "Back then, you used to order coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Por aquel entonces, nosotros pedíamos un café."}, "text": {"en": "At that time, we used to order coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todos los días en aquella época, vosotros pedíais un café."}, "text": {"en": "Every day back then, you all used to order coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Antes, ellos pedían un café."}, "text": {"en": "In the past, they used to order coffee."}},
+          "YouPluralFormal": {"sentence": {"es": "En aquella época, ustedes pedían un café."}, "text": {"en": "Back then, you all used to order coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Por aquel entonces, pedía un café con leche."}, "text": {"en": "At that time, I used to order a coffee with milk."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Pedías un café con leche todos los días en aquella época?"}, "text": {"en": "Did you use to order a coffee with milk every day back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él pedía un café con leche antes?"}, "text": {"en": "Did he use to order a coffee with milk in the past?"}},
+          "She": {"sentence": {"es": "¿Ella pedía un café con leche en aquella época?"}, "text": {"en": "Did she use to order a coffee with milk back then?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted pedía un café con leche por aquel entonces?"}, "text": {"en": "Did you use to order a coffee with milk at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Pedíamos un café con leche todos los días en aquella época?"}, "text": {"en": "Did we use to order a coffee with milk every day back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Pedíais un café con leche antes?"}, "text": {"en": "Did you all use to order a coffee with milk in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Pedían un café con leche en aquella época?"}, "text": {"en": "Did they use to order a coffee with milk back then?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes pedían un café con leche por aquel entonces?"}, "text": {"en": "Did you all use to order a coffee with milk at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todos los días en aquella época, no pedía un descafeinado."}, "text": {"en": "Every day back then, I did not use to order a decaf coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Antes, no pedías un descafeinado."}, "text": {"en": "In the past, you did not use to order a decaf coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En aquella época, él no pedía un descafeinado."}, "text": {"en": "Back then, he did not use to order a decaf coffee."}},
+          "She": {"sentence": {"es": "Por aquel entonces, ella no pedía un descafeinado."}, "text": {"en": "At that time, she did not use to order a decaf coffee."}},
+          "YouFormal": {"sentence": {"es": "Todos los días en aquella época, usted no pedía un descafeinado."}, "text": {"en": "Every day back then, you did not use to order a decaf coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Antes, no pedíamos un descafeinado."}, "text": {"en": "In the past, we did not use to order a decaf coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En aquella época, no pedíais un descafeinado."}, "text": {"en": "Back then, you all did not use to order a decaf coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Por aquel entonces, no pedían un descafeinado."}, "text": {"en": "At that time, they did not use to order a decaf coffee."}},
+          "YouPluralFormal": {"sentence": {"es": "Todos los días en aquella época, ustedes no pedían un descafeinado."}, "text": {"en": "Every day back then, you all did not use to order a decaf coffee."}}
+        }
+      }
+    ],
+    "nearFuture": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En unos minutos, yo voy a pedir un café."}, "text": {"en": "In a few minutes, I am going to order coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Mañana, tú vas a pedir un café."}, "text": {"en": "Tomorrow, you are going to order coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Esta tarde, él va a pedir un café."}, "text": {"en": "This afternoon, he is going to order coffee."}},
+          "She": {"sentence": {"es": "Dentro de un rato, ella va a pedir un café."}, "text": {"en": "In a little while, she is going to order coffee."}},
+          "YouFormal": {"sentence": {"es": "Este fin de semana, usted va a pedir un café."}, "text": {"en": "This weekend, you are going to order coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En unos minutos, nosotros vamos a pedir un café."}, "text": {"en": "In a few minutes, we are going to order coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Mañana, vosotros vais a pedir un café."}, "text": {"en": "Tomorrow, you all are going to order coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Esta tarde, ellos van a pedir un café."}, "text": {"en": "This afternoon, they are going to order coffee."}},
+          "YouPluralFormal": {"sentence": {"es": "Dentro de un rato, ustedes van a pedir un café."}, "text": {"en": "In a little while, you all are going to order coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Mañana, voy a pedir un café con leche."}, "text": {"en": "Tomorrow, I am going to order a coffee with milk."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Vas a pedir un café con leche esta tarde?"}, "text": {"en": "Are you going to order a coffee with milk this afternoon?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él va a pedir un café con leche dentro de un rato?"}, "text": {"en": "Is he going to order a coffee with milk in a little while?"}},
+          "She": {"sentence": {"es": "¿Ella va a pedir un café con leche este fin de semana?"}, "text": {"en": "Is she going to order a coffee with milk this weekend?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted va a pedir un café con leche en unos minutos?"}, "text": {"en": "Are you going to order a coffee with milk in a few minutes?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Vamos a pedir un café con leche mañana?"}, "text": {"en": "Are we going to order a coffee with milk tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Vais a pedir un café con leche esta tarde?"}, "text": {"en": "Are you all going to order a coffee with milk this afternoon?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Van a pedir un café con leche dentro de un rato?"}, "text": {"en": "Are they going to order a coffee with milk in a little while?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes van a pedir un café con leche este fin de semana?"}, "text": {"en": "Are you all going to order a coffee with milk this weekend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta tarde, no voy a pedir un descafeinado."}, "text": {"en": "This afternoon, I am not going to order a decaf coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Dentro de un rato, no vas a pedir un descafeinado."}, "text": {"en": "In a little while, you are not going to order a decaf coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Este fin de semana, él no va a pedir un descafeinado."}, "text": {"en": "This weekend, he is not going to order a decaf coffee."}},
+          "She": {"sentence": {"es": "En unos minutos, ella no va a pedir un descafeinado."}, "text": {"en": "In a few minutes, she is not going to order a decaf coffee."}},
+          "YouFormal": {"sentence": {"es": "Mañana, usted no va a pedir un descafeinado."}, "text": {"en": "Tomorrow, you are not going to order a decaf coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Esta tarde, no vamos a pedir un descafeinado."}, "text": {"en": "This afternoon, we are not going to order a decaf coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Dentro de un rato, no vais a pedir un descafeinado."}, "text": {"en": "In a little while, you all are not going to order a decaf coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Este fin de semana, no van a pedir un descafeinado."}, "text": {"en": "This weekend, they are not going to order a decaf coffee."}},
+          "YouPluralFormal": {"sentence": {"es": "En unos minutos, ustedes no van a pedir un descafeinado."}, "text": {"en": "In a few minutes, you all are not going to order a decaf coffee."}}
         }
       }
     ],
     "futureSimple": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo pediré un café mañana."
-            },
-            "text": {
-              "en": "I will order coffee tomorrow."
-            }
-          }
+          "I": {"sentence": {"es": "Dentro de dos días, yo pediré un café."}, "text": {"en": "In two days, I will order coffee."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú pedirás un café mañana."
-            },
-            "text": {
-              "en": "You will order coffee tomorrow."
-            }
-          }
+          "You": {"sentence": {"es": "Esta noche, tú pedirás un café."}, "text": {"en": "Tonight, you will order coffee."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él pedirá un café mañana."
-            },
-            "text": {
-              "en": "He will order coffee tomorrow."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella pedirá un café mañana."
-            },
-            "text": {
-              "en": "She will order coffee tomorrow."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted pedirá un café mañana."
-            },
-            "text": {
-              "en": "You will order coffee tomorrow."
-            }
-          }
+          "He": {"sentence": {"es": "Mañana, él pedirá un café."}, "text": {"en": "Tomorrow, he will order coffee."}},
+          "She": {"sentence": {"es": "La semana que viene, ella pedirá un café."}, "text": {"en": "Next week, she will order coffee."}},
+          "YouFormal": {"sentence": {"es": "Más tarde, usted pedirá un café."}, "text": {"en": "Later, you will order coffee."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros pediremos un café mañana."
-            },
-            "text": {
-              "en": "We will order coffee tomorrow."
-            }
-          }
+          "We": {"sentence": {"es": "Dentro de dos días, nosotros pediremos un café."}, "text": {"en": "In two days, we will order coffee."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros pediréis un café mañana."
-            },
-            "text": {
-              "en": "You will order coffee tomorrow."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Esta noche, vosotros pediréis un café."}, "text": {"en": "Tonight, you all will order coffee."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos pedirán un café mañana."
-            },
-            "text": {
-              "en": "They will order coffee tomorrow."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes pedirán un café mañana."
-            },
-            "text": {
-              "en": "You will order coffee tomorrow."
-            }
-          }
+          "They": {"sentence": {"es": "Mañana, ellos pedirán un café."}, "text": {"en": "Tomorrow, they will order coffee."}},
+          "YouPluralFormal": {"sentence": {"es": "La semana que viene, ustedes pedirán un café."}, "text": {"en": "Next week, you all will order coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta noche, pediré un café con leche."}, "text": {"en": "Tonight, I will order a coffee with milk."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Pedirás un café con leche mañana?"}, "text": {"en": "Will you order a coffee with milk tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él pedirá un café con leche la semana que viene?"}, "text": {"en": "Will he order a coffee with milk next week?"}},
+          "She": {"sentence": {"es": "¿Ella pedirá un café con leche más tarde?"}, "text": {"en": "Will she order a coffee with milk later?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted pedirá un café con leche dentro de dos días?"}, "text": {"en": "Will you order a coffee with milk in two days?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Pediremos un café con leche esta noche?"}, "text": {"en": "Will we order a coffee with milk tonight?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Pediréis un café con leche mañana?"}, "text": {"en": "Will you all order a coffee with milk tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Pedirán un café con leche la semana que viene?"}, "text": {"en": "Will they order a coffee with milk next week?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes pedirán un café con leche más tarde?"}, "text": {"en": "Will you all order a coffee with milk later?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Mañana, no pediré un descafeinado."}, "text": {"en": "Tomorrow, I will not order a decaf coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "La semana que viene, no pedirás un descafeinado."}, "text": {"en": "Next week, you will not order a decaf coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Más tarde, él no pedirá un descafeinado."}, "text": {"en": "Later, he will not order a decaf coffee."}},
+          "She": {"sentence": {"es": "Dentro de dos días, ella no pedirá un descafeinado."}, "text": {"en": "In two days, she will not order a decaf coffee."}},
+          "YouFormal": {"sentence": {"es": "Esta noche, usted no pedirá un descafeinado."}, "text": {"en": "Tonight, you will not order a decaf coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Mañana, no pediremos un descafeinado."}, "text": {"en": "Tomorrow, we will not order a decaf coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "La semana que viene, no pediréis un descafeinado."}, "text": {"en": "Next week, you all will not order a decaf coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Más tarde, no pedirán un descafeinado."}, "text": {"en": "Later, they will not order a decaf coffee."}},
+          "YouPluralFormal": {"sentence": {"es": "Dentro de dos días, ustedes no pedirán un descafeinado."}, "text": {"en": "In two days, you all will not order a decaf coffee."}}
+        }
+      }
+    ],
+    "conditionalSimple": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Si fuera posible, yo pediría un café."}, "text": {"en": "If possible, I would order coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Con más tiempo, tú pedirías un café."}, "text": {"en": "With more time, you would order coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En ese caso, él pediría un café."}, "text": {"en": "In that case, he would order coffee."}},
+          "She": {"sentence": {"es": "Si fuera posible, ella pediría un café."}, "text": {"en": "If possible, she would order coffee."}},
+          "YouFormal": {"sentence": {"es": "Con más tiempo, usted pediría un café."}, "text": {"en": "With more time, you would order coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En ese caso, nosotros pediríamos un café."}, "text": {"en": "In that case, we would order coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Si fuera posible, vosotros pediríais un café."}, "text": {"en": "If possible, you all would order coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Con más tiempo, ellos pedirían un café."}, "text": {"en": "With more time, they would order coffee."}},
+          "YouPluralFormal": {"sentence": {"es": "En ese caso, ustedes pedirían un café."}, "text": {"en": "In that case, you all would order coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Con más tiempo, pediría un café con leche."}, "text": {"en": "With more time, I would order a coffee with milk."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Pedirías un café con leche en ese caso?"}, "text": {"en": "Would you order a coffee with milk in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él pediría un café con leche si fuera posible?"}, "text": {"en": "Would he order a coffee with milk if possible?"}},
+          "She": {"sentence": {"es": "¿Ella pediría un café con leche con más tiempo?"}, "text": {"en": "Would she order a coffee with milk with more time?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted pediría un café con leche en ese caso?"}, "text": {"en": "Would you order a coffee with milk in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Pediríamos un café con leche si fuera posible?"}, "text": {"en": "Would we order a coffee with milk if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Pediríais un café con leche con más tiempo?"}, "text": {"en": "Would you all order a coffee with milk with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Pedirían un café con leche en ese caso?"}, "text": {"en": "Would they order a coffee with milk in that case?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes pedirían un café con leche si fuera posible?"}, "text": {"en": "Would you all order a coffee with milk if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En ese caso, no pediría un descafeinado."}, "text": {"en": "In that case, I would not order a decaf coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Si fuera posible, no pedirías un descafeinado."}, "text": {"en": "If possible, you would not order a decaf coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Con más tiempo, él no pediría un descafeinado."}, "text": {"en": "With more time, he would not order a decaf coffee."}},
+          "She": {"sentence": {"es": "En ese caso, ella no pediría un descafeinado."}, "text": {"en": "In that case, she would not order a decaf coffee."}},
+          "YouFormal": {"sentence": {"es": "Si fuera posible, usted no pediría un descafeinado."}, "text": {"en": "If possible, you would not order a decaf coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Con más tiempo, no pediríamos un descafeinado."}, "text": {"en": "With more time, we would not order a decaf coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En ese caso, no pediríais un descafeinado."}, "text": {"en": "In that case, you all would not order a decaf coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Si fuera posible, no pedirían un descafeinado."}, "text": {"en": "If possible, they would not order a decaf coffee."}},
+          "YouPluralFormal": {"sentence": {"es": "Con más tiempo, ustedes no pedirían un descafeinado."}, "text": {"en": "With more time, you all would not order a decaf coffee."}}
+        }
+      }
+    ],
+    "presentSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Es importante que yo pida un café."}, "text": {"en": "It is important for me to order coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Es importante que tú pidas un café."}, "text": {"en": "It is important for you to order coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Es importante que él pida un café."}, "text": {"en": "It is important for him to order coffee."}},
+          "She": {"sentence": {"es": "Es importante que ella pida un café."}, "text": {"en": "It is important for her to order coffee."}},
+          "YouFormal": {"sentence": {"es": "Es importante que usted pida un café."}, "text": {"en": "It is important for you to order coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Es importante que nosotros pidamos un café."}, "text": {"en": "It is important for us to order coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Es importante que vosotros pidáis un café."}, "text": {"en": "It is important for you all to order coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Es importante que ellos pidan un café."}, "text": {"en": "It is important for them to order coffee."}},
+          "YouPluralFormal": {"sentence": {"es": "Es importante que ustedes pidan un café."}, "text": {"en": "It is important for you all to order coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Es necesario que pida un café con leche?"}, "text": {"en": "Is it necessary for me to order a coffee with milk?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Es necesario que pidas un café con leche?"}, "text": {"en": "Is it necessary for you to order a coffee with milk?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Es necesario que él pida un café con leche?"}, "text": {"en": "Is it necessary for him to order a coffee with milk?"}},
+          "She": {"sentence": {"es": "¿Es necesario que ella pida un café con leche?"}, "text": {"en": "Is it necessary for her to order a coffee with milk?"}},
+          "YouFormal": {"sentence": {"es": "¿Es necesario que usted pida un café con leche?"}, "text": {"en": "Is it necessary for you to order a coffee with milk?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Es necesario que pidamos un café con leche?"}, "text": {"en": "Is it necessary for us to order a coffee with milk?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Es necesario que pidáis un café con leche?"}, "text": {"en": "Is it necessary for you all to order a coffee with milk?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Es necesario que pidan un café con leche?"}, "text": {"en": "Is it necessary for them to order a coffee with milk?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Es necesario que ustedes pidan un café con leche?"}, "text": {"en": "Is it necessary for you all to order a coffee with milk?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No es necesario que pida un descafeinado."}, "text": {"en": "It is not necessary for me to order a decaf coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No es necesario que pidas un descafeinado."}, "text": {"en": "It is not necessary for you to order a decaf coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No es necesario que él pida un descafeinado."}, "text": {"en": "It is not necessary for him to order a decaf coffee."}},
+          "She": {"sentence": {"es": "No es necesario que ella pida un descafeinado."}, "text": {"en": "It is not necessary for her to order a decaf coffee."}},
+          "YouFormal": {"sentence": {"es": "No es necesario que usted pida un descafeinado."}, "text": {"en": "It is not necessary for you to order a decaf coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No es necesario que pidamos un descafeinado."}, "text": {"en": "It is not necessary for us to order a decaf coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No es necesario que pidáis un descafeinado."}, "text": {"en": "It is not necessary for you all to order a decaf coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No es necesario que pidan un descafeinado."}, "text": {"en": "It is not necessary for them to order a decaf coffee."}},
+          "YouPluralFormal": {"sentence": {"es": "No es necesario que ustedes pidan un descafeinado."}, "text": {"en": "It is not necessary for you all to order a decaf coffee."}}
+        }
+      }
+    ],
+    "imperfectSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Era importante que yo pidiera un café."}, "text": {"en": "It was important for me to order coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Era importante que tú pidieras un café."}, "text": {"en": "It was important for you to order coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Era importante que él pidiera un café."}, "text": {"en": "It was important for him to order coffee."}},
+          "She": {"sentence": {"es": "Era importante que ella pidiera un café."}, "text": {"en": "It was important for her to order coffee."}},
+          "YouFormal": {"sentence": {"es": "Era importante que usted pidiera un café."}, "text": {"en": "It was important for you to order coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Era importante que nosotros pidiéramos un café."}, "text": {"en": "It was important for us to order coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Era importante que vosotros pidierais un café."}, "text": {"en": "It was important for you all to order coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Era importante que ellos pidieran un café."}, "text": {"en": "It was important for them to order coffee."}},
+          "YouPluralFormal": {"sentence": {"es": "Era importante que ustedes pidieran un café."}, "text": {"en": "It was important for you all to order coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Era necesario que pidiera un café con leche?"}, "text": {"en": "Was it necessary for me to order a coffee with milk?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Era necesario que pidieras un café con leche?"}, "text": {"en": "Was it necessary for you to order a coffee with milk?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Era necesario que él pidiera un café con leche?"}, "text": {"en": "Was it necessary for him to order a coffee with milk?"}},
+          "She": {"sentence": {"es": "¿Era necesario que ella pidiera un café con leche?"}, "text": {"en": "Was it necessary for her to order a coffee with milk?"}},
+          "YouFormal": {"sentence": {"es": "¿Era necesario que usted pidiera un café con leche?"}, "text": {"en": "Was it necessary for you to order a coffee with milk?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Era necesario que pidiéramos un café con leche?"}, "text": {"en": "Was it necessary for us to order a coffee with milk?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Era necesario que pidierais un café con leche?"}, "text": {"en": "Was it necessary for you all to order a coffee with milk?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Era necesario que pidieran un café con leche?"}, "text": {"en": "Was it necessary for them to order a coffee with milk?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Era necesario que ustedes pidieran un café con leche?"}, "text": {"en": "Was it necessary for you all to order a coffee with milk?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No era necesario que pidiera un descafeinado."}, "text": {"en": "It was not necessary for me to order a decaf coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No era necesario que pidieras un descafeinado."}, "text": {"en": "It was not necessary for you to order a decaf coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No era necesario que él pidiera un descafeinado."}, "text": {"en": "It was not necessary for him to order a decaf coffee."}},
+          "She": {"sentence": {"es": "No era necesario que ella pidiera un descafeinado."}, "text": {"en": "It was not necessary for her to order a decaf coffee."}},
+          "YouFormal": {"sentence": {"es": "No era necesario que usted pidiera un descafeinado."}, "text": {"en": "It was not necessary for you to order a decaf coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No era necesario que pidiéramos un descafeinado."}, "text": {"en": "It was not necessary for us to order a decaf coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No era necesario que pidierais un descafeinado."}, "text": {"en": "It was not necessary for you all to order a decaf coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No era necesario que pidieran un descafeinado."}, "text": {"en": "It was not necessary for them to order a decaf coffee."}},
+          "YouPluralFormal": {"sentence": {"es": "No era necesario que ustedes pidieran un descafeinado."}, "text": {"en": "It was not necessary for you all to order a decaf coffee."}}
         }
       }
     ]

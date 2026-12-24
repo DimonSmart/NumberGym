@@ -9,477 +9,1459 @@
     "meaning": {
       "en": {
         "short": "to teach a word",
-        "description": "Practice to teach a word in present, past, and future sentences."
+        "description": "Practice this meaning in varied everyday contexts and verb forms."
       },
       "es": {
         "short": "enseñar una palabra",
-        "description": "Practicar enseñar una palabra en frases de presente, pasado y futuro."
+        "description": "Practica este significado en situaciones cotidianas y distintas formas verbales."
       }
     }
-  },
+  }
+,
   "examples": {
     "presentIndicative": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo enseño una palabra."
-            },
-            "text": {
-              "en": "I teach a word."
-            }
-          }
+          "I": {"sentence": {"es": "Normalmente, yo enseño una palabra."}, "text": {"en": "Normally, I teach a word."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú enseñas una palabra."
-            },
-            "text": {
-              "en": "You teach a word."
-            }
-          }
+          "You": {"sentence": {"es": "A menudo, tú enseñas una palabra."}, "text": {"en": "Often, you teach a word."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él enseña una palabra."
-            },
-            "text": {
-              "en": "He teaches a word."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella enseña una palabra."
-            },
-            "text": {
-              "en": "She teaches a word."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted enseña una palabra."
-            },
-            "text": {
-              "en": "You teach a word."
-            }
-          }
+          "He": {"sentence": {"es": "A veces, él enseña una palabra."}, "text": {"en": "Sometimes, he teaches a word."}},
+          "She": {"sentence": {"es": "Por lo general, ella enseña una palabra."}, "text": {"en": "Usually, she teaches a word."}},
+          "YouFormal": {"sentence": {"es": "Normalmente, usted enseña una palabra."}, "text": {"en": "Normally, you teach a word."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros enseñamos una palabra."
-            },
-            "text": {
-              "en": "We teach a word."
-            }
-          }
+          "We": {"sentence": {"es": "A menudo, nosotros enseñamos una palabra."}, "text": {"en": "Often, we teach a word."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros enseñáis una palabra."
-            },
-            "text": {
-              "en": "You teach a word."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "A veces, vosotros enseñáis una palabra."}, "text": {"en": "Sometimes, you all teach a word."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos enseñan una palabra."
-            },
-            "text": {
-              "en": "They teach a word."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes enseñan una palabra."
-            },
-            "text": {
-              "en": "You teach a word."
-            }
-          }
+          "They": {"sentence": {"es": "Por lo general, ellos enseñan una palabra."}, "text": {"en": "Usually, they teach a word."}},
+          "YouPluralFormal": {"sentence": {"es": "Normalmente, ustedes enseñan una palabra."}, "text": {"en": "Normally, you all teach a word."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "A menudo, enseño una regla."}, "text": {"en": "Often, I teach a rule."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Enseñas una regla?"}, "text": {"en": "Do you teach a rule?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él enseña una regla?"}, "text": {"en": "Does he teach a rule?"}},
+          "She": {"sentence": {"es": "¿Ella enseña una regla?"}, "text": {"en": "Does she teach a rule?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted enseña una regla?"}, "text": {"en": "Do you teach a rule?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Enseñamos una regla?"}, "text": {"en": "Do we teach a rule?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Enseñáis una regla?"}, "text": {"en": "Do you all teach a rule?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Enseñan una regla?"}, "text": {"en": "Do they teach a rule?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes enseñan una regla?"}, "text": {"en": "Do you all teach a rule?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "A veces, no enseño español."}, "text": {"en": "Sometimes, I do not teach Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Por lo general, no enseñas español."}, "text": {"en": "Usually, you do not teach Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Normalmente, él no enseña español."}, "text": {"en": "Normally, he does not teach Spanish."}},
+          "She": {"sentence": {"es": "A menudo, ella no enseña español."}, "text": {"en": "Often, she does not teach Spanish."}},
+          "YouFormal": {"sentence": {"es": "A veces, usted no enseña español."}, "text": {"en": "Sometimes, you do not teach Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Por lo general, no enseñamos español."}, "text": {"en": "Usually, we do not teach Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Normalmente, no enseñáis español."}, "text": {"en": "Normally, you all do not teach Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "A menudo, no enseñan español."}, "text": {"en": "Often, they do not teach Spanish."}},
+          "YouPluralFormal": {"sentence": {"es": "A veces, ustedes no enseñan español."}, "text": {"en": "Sometimes, you all do not teach Spanish."}}
+        }
+      }
+    ],
+    "presentPerfect": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Hoy, yo he enseñado una palabra."}, "text": {"en": "Today, I have taught a word."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Esta semana, tú has enseñado una palabra."}, "text": {"en": "This week, you have taught a word."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Esta mañana, él ha enseñado una palabra."}, "text": {"en": "This morning, he has taught a word."}},
+          "She": {"sentence": {"es": "Últimamente, ella ha enseñado una palabra."}, "text": {"en": "Lately, she has taught a word."}},
+          "YouFormal": {"sentence": {"es": "Hoy, usted ha enseñado una palabra."}, "text": {"en": "Today, you have taught a word."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Esta semana, nosotros hemos enseñado una palabra."}, "text": {"en": "This week, we have taught a word."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta mañana, vosotros habéis enseñado una palabra."}, "text": {"en": "This morning, you all have taught a word."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Últimamente, ellos han enseñado una palabra."}, "text": {"en": "Lately, they have taught a word."}},
+          "YouPluralFormal": {"sentence": {"es": "Hoy, ustedes han enseñado una palabra."}, "text": {"en": "Today, you all have taught a word."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta semana, he enseñado una regla."}, "text": {"en": "This week, I have taught a rule."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Has enseñado una regla esta mañana?"}, "text": {"en": "Have you taught a rule this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él ha enseñado una regla últimamente?"}, "text": {"en": "Has he taught a rule lately?"}},
+          "She": {"sentence": {"es": "¿Ella ha enseñado una regla hoy?"}, "text": {"en": "Has she taught a rule today?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted ha enseñado una regla esta semana?"}, "text": {"en": "Have you taught a rule this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Hemos enseñado una regla esta mañana?"}, "text": {"en": "Have we taught a rule this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Habéis enseñado una regla últimamente?"}, "text": {"en": "Have you all taught a rule lately?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Han enseñado una regla hoy?"}, "text": {"en": "Have they taught a rule today?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes han enseñado una regla esta semana?"}, "text": {"en": "Have you all taught a rule this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todavía no he enseñado español."}, "text": {"en": "I have not taught Spanish yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todavía no has enseñado español."}, "text": {"en": "You have not taught Spanish yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él todavía no ha enseñado español."}, "text": {"en": "He has not taught Spanish yet."}},
+          "She": {"sentence": {"es": "Ella todavía no ha enseñado español."}, "text": {"en": "She has not taught Spanish yet."}},
+          "YouFormal": {"sentence": {"es": "Usted todavía no ha enseñado español."}, "text": {"en": "You have not taught Spanish yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todavía no hemos enseñado español."}, "text": {"en": "We have not taught Spanish yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todavía no habéis enseñado español."}, "text": {"en": "You all have not taught Spanish yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todavía no han enseñado español."}, "text": {"en": "They have not taught Spanish yet."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes todavía no han enseñado español."}, "text": {"en": "You all have not taught Spanish yet."}}
         }
       }
     ],
     "preterite": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo enseñé una palabra ayer."
-            },
-            "text": {
-              "en": "I taught a word yesterday."
-            }
-          }
+          "I": {"sentence": {"es": "El otro día, yo enseñé una palabra."}, "text": {"en": "The other day, I taught a word."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú enseñaste una palabra ayer."
-            },
-            "text": {
-              "en": "You taught a word yesterday."
-            }
-          }
+          "You": {"sentence": {"es": "Anoche, tú enseñaste una palabra."}, "text": {"en": "Last night, you taught a word."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él enseñó una palabra ayer."
-            },
-            "text": {
-              "en": "He taught a word yesterday."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella enseñó una palabra ayer."
-            },
-            "text": {
-              "en": "She taught a word yesterday."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted enseñó una palabra ayer."
-            },
-            "text": {
-              "en": "You taught a word yesterday."
-            }
-          }
+          "He": {"sentence": {"es": "Ayer, él enseñó una palabra."}, "text": {"en": "Yesterday, he taught a word."}},
+          "She": {"sentence": {"es": "El lunes pasado, ella enseñó una palabra."}, "text": {"en": "Last Monday, she taught a word."}},
+          "YouFormal": {"sentence": {"es": "La semana pasada, usted enseñó una palabra."}, "text": {"en": "Last week, you taught a word."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros enseñamos una palabra ayer."
-            },
-            "text": {
-              "en": "We taught a word yesterday."
-            }
-          }
+          "We": {"sentence": {"es": "Hace dos días, nosotros enseñamos una palabra."}, "text": {"en": "Two days ago, we taught a word."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros enseñasteis una palabra ayer."
-            },
-            "text": {
-              "en": "You taught a word yesterday."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "El otro día, vosotros enseñasteis una palabra."}, "text": {"en": "The other day, you all taught a word."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos enseñaron una palabra ayer."
-            },
-            "text": {
-              "en": "They taught a word yesterday."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes enseñaron una palabra ayer."
-            },
-            "text": {
-              "en": "You taught a word yesterday."
-            }
-          }
+          "They": {"sentence": {"es": "Anoche, ellos enseñaron una palabra."}, "text": {"en": "Last night, they taught a word."}},
+          "YouPluralFormal": {"sentence": {"es": "Ayer, ustedes enseñaron una palabra."}, "text": {"en": "Yesterday, you all taught a word."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Anoche, enseñé una regla."}, "text": {"en": "Last night, I taught a rule."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Enseñaste una regla ayer?"}, "text": {"en": "Did you teach a rule yesterday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él enseñó una regla el lunes pasado?"}, "text": {"en": "Did he teach a rule last Monday?"}},
+          "She": {"sentence": {"es": "¿Ella enseñó una regla la semana pasada?"}, "text": {"en": "Did she teach a rule last week?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted enseñó una regla hace dos días?"}, "text": {"en": "Did you teach a rule two days ago?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Enseñamos una regla el otro día?"}, "text": {"en": "Did we teach a rule the other day?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Enseñasteis una regla anoche?"}, "text": {"en": "Did you all teach a rule last night?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Enseñaron una regla ayer?"}, "text": {"en": "Did they teach a rule yesterday?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes enseñaron una regla el lunes pasado?"}, "text": {"en": "Did you all teach a rule last Monday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Ayer, no enseñé español."}, "text": {"en": "Yesterday, I did not teach Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "El lunes pasado, no enseñaste español."}, "text": {"en": "Last Monday, you did not teach Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "La semana pasada, él no enseñó español."}, "text": {"en": "Last week, he did not teach Spanish."}},
+          "She": {"sentence": {"es": "Hace dos días, ella no enseñó español."}, "text": {"en": "Two days ago, she did not teach Spanish."}},
+          "YouFormal": {"sentence": {"es": "El otro día, usted no enseñó español."}, "text": {"en": "The other day, you did not teach Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Anoche, no enseñamos español."}, "text": {"en": "Last night, we did not teach Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Ayer, no enseñasteis español."}, "text": {"en": "Yesterday, you all did not teach Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "El lunes pasado, no enseñaron español."}, "text": {"en": "Last Monday, they did not teach Spanish."}},
+          "YouPluralFormal": {"sentence": {"es": "La semana pasada, ustedes no enseñaron español."}, "text": {"en": "Last week, you all did not teach Spanish."}}
+        }
+      }
+    ],
+    "imperfectIndicative": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Antes, yo enseñaba una palabra."}, "text": {"en": "In the past, I used to teach a word."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En aquella época, tú enseñabas una palabra."}, "text": {"en": "Back then, you used to teach a word."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Por aquel entonces, él enseñaba una palabra."}, "text": {"en": "At that time, he used to teach a word."}},
+          "She": {"sentence": {"es": "Todos los días en aquella época, ella enseñaba una palabra."}, "text": {"en": "Every day back then, she used to teach a word."}},
+          "YouFormal": {"sentence": {"es": "Antes, usted enseñaba una palabra."}, "text": {"en": "In the past, you used to teach a word."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En aquella época, nosotros enseñábamos una palabra."}, "text": {"en": "Back then, we used to teach a word."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Por aquel entonces, vosotros enseñabais una palabra."}, "text": {"en": "At that time, you all used to teach a word."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todos los días en aquella época, ellos enseñaban una palabra."}, "text": {"en": "Every day back then, they used to teach a word."}},
+          "YouPluralFormal": {"sentence": {"es": "Antes, ustedes enseñaban una palabra."}, "text": {"en": "In the past, you all used to teach a word."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En aquella época, enseñaba una regla."}, "text": {"en": "Back then, I used to teach a rule."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Enseñabas una regla por aquel entonces?"}, "text": {"en": "Did you use to teach a rule at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él enseñaba una regla todos los días en aquella época?"}, "text": {"en": "Did he use to teach a rule every day back then?"}},
+          "She": {"sentence": {"es": "¿Ella enseñaba una regla antes?"}, "text": {"en": "Did she use to teach a rule in the past?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted enseñaba una regla en aquella época?"}, "text": {"en": "Did you use to teach a rule back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Enseñábamos una regla por aquel entonces?"}, "text": {"en": "Did we use to teach a rule at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Enseñabais una regla todos los días en aquella época?"}, "text": {"en": "Did you all use to teach a rule every day back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Enseñaban una regla antes?"}, "text": {"en": "Did they use to teach a rule in the past?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes enseñaban una regla en aquella época?"}, "text": {"en": "Did you all use to teach a rule back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Por aquel entonces, no enseñaba español."}, "text": {"en": "At that time, I did not use to teach Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todos los días en aquella época, no enseñabas español."}, "text": {"en": "Every day back then, you did not use to teach Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Antes, él no enseñaba español."}, "text": {"en": "In the past, he did not use to teach Spanish."}},
+          "She": {"sentence": {"es": "En aquella época, ella no enseñaba español."}, "text": {"en": "Back then, she did not use to teach Spanish."}},
+          "YouFormal": {"sentence": {"es": "Por aquel entonces, usted no enseñaba español."}, "text": {"en": "At that time, you did not use to teach Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todos los días en aquella época, no enseñábamos español."}, "text": {"en": "Every day back then, we did not use to teach Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Antes, no enseñabais español."}, "text": {"en": "In the past, you all did not use to teach Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En aquella época, no enseñaban español."}, "text": {"en": "Back then, they did not use to teach Spanish."}},
+          "YouPluralFormal": {"sentence": {"es": "Por aquel entonces, ustedes no enseñaban español."}, "text": {"en": "At that time, you all did not use to teach Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Cuando sonó el teléfono, yo enseñaba una palabra."}, "text": {"en": "When the phone rang, I was teaching a word."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Cuando sonó el teléfono, tú enseñabas una palabra."}, "text": {"en": "When the phone rang, you were teaching a word."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Cuando sonó el teléfono, él enseñaba una palabra."}, "text": {"en": "When the phone rang, he was teaching a word."}},
+          "She": {"sentence": {"es": "Cuando sonó el teléfono, ella enseñaba una palabra."}, "text": {"en": "When the phone rang, she was teaching a word."}},
+          "YouFormal": {"sentence": {"es": "Cuando sonó el teléfono, usted enseñaba una palabra."}, "text": {"en": "When the phone rang, you were teaching a word."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Cuando sonó el teléfono, nosotros enseñábamos una palabra."}, "text": {"en": "When the phone rang, we were teaching a word."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Cuando sonó el teléfono, vosotros enseñabais una palabra."}, "text": {"en": "When the phone rang, you all were teaching a word."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Cuando sonó el teléfono, ellos enseñaban una palabra."}, "text": {"en": "When the phone rang, they were teaching a word."}},
+          "YouPluralFormal": {"sentence": {"es": "Cuando sonó el teléfono, ustedes enseñaban una palabra."}, "text": {"en": "When the phone rang, you all were teaching a word."}}
+        }
+      }
+    ],
+    "nearFuture": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Mañana, yo voy a enseñar una palabra."}, "text": {"en": "Tomorrow, I am going to teach a word."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Esta tarde, tú vas a enseñar una palabra."}, "text": {"en": "This afternoon, you are going to teach a word."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Dentro de un rato, él va a enseñar una palabra."}, "text": {"en": "In a little while, he is going to teach a word."}},
+          "She": {"sentence": {"es": "Este fin de semana, ella va a enseñar una palabra."}, "text": {"en": "This weekend, she is going to teach a word."}},
+          "YouFormal": {"sentence": {"es": "En unos minutos, usted va a enseñar una palabra."}, "text": {"en": "In a few minutes, you are going to teach a word."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Mañana, nosotros vamos a enseñar una palabra."}, "text": {"en": "Tomorrow, we are going to teach a word."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta tarde, vosotros vais a enseñar una palabra."}, "text": {"en": "This afternoon, you all are going to teach a word."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Dentro de un rato, ellos van a enseñar una palabra."}, "text": {"en": "In a little while, they are going to teach a word."}},
+          "YouPluralFormal": {"sentence": {"es": "Este fin de semana, ustedes van a enseñar una palabra."}, "text": {"en": "This weekend, you all are going to teach a word."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta tarde, voy a enseñar una regla."}, "text": {"en": "This afternoon, I am going to teach a rule."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Vas a enseñar una regla dentro de un rato?"}, "text": {"en": "Are you going to teach a rule in a little while?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él va a enseñar una regla este fin de semana?"}, "text": {"en": "Is he going to teach a rule this weekend?"}},
+          "She": {"sentence": {"es": "¿Ella va a enseñar una regla en unos minutos?"}, "text": {"en": "Is she going to teach a rule in a few minutes?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted va a enseñar una regla mañana?"}, "text": {"en": "Are you going to teach a rule tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Vamos a enseñar una regla esta tarde?"}, "text": {"en": "Are we going to teach a rule this afternoon?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Vais a enseñar una regla dentro de un rato?"}, "text": {"en": "Are you all going to teach a rule in a little while?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Van a enseñar una regla este fin de semana?"}, "text": {"en": "Are they going to teach a rule this weekend?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes van a enseñar una regla en unos minutos?"}, "text": {"en": "Are you all going to teach a rule in a few minutes?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Dentro de un rato, no voy a enseñar español."}, "text": {"en": "In a little while, I am not going to teach Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Este fin de semana, no vas a enseñar español."}, "text": {"en": "This weekend, you are not going to teach Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En unos minutos, él no va a enseñar español."}, "text": {"en": "In a few minutes, he is not going to teach Spanish."}},
+          "She": {"sentence": {"es": "Mañana, ella no va a enseñar español."}, "text": {"en": "Tomorrow, she is not going to teach Spanish."}},
+          "YouFormal": {"sentence": {"es": "Esta tarde, usted no va a enseñar español."}, "text": {"en": "This afternoon, you are not going to teach Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Dentro de un rato, no vamos a enseñar español."}, "text": {"en": "In a little while, we are not going to teach Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Este fin de semana, no vais a enseñar español."}, "text": {"en": "This weekend, you all are not going to teach Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En unos minutos, no van a enseñar español."}, "text": {"en": "In a few minutes, they are not going to teach Spanish."}},
+          "YouPluralFormal": {"sentence": {"es": "Mañana, ustedes no van a enseñar español."}, "text": {"en": "Tomorrow, you all are not going to teach Spanish."}}
         }
       }
     ],
     "futureSimple": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo enseñaré una palabra mañana."
-            },
-            "text": {
-              "en": "I will teach a word tomorrow."
-            }
-          }
+          "I": {"sentence": {"es": "Esta noche, yo enseñaré una palabra."}, "text": {"en": "Tonight, I will teach a word."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú enseñarás una palabra mañana."
-            },
-            "text": {
-              "en": "You will teach a word tomorrow."
-            }
-          }
+          "You": {"sentence": {"es": "Mañana, tú enseñarás una palabra."}, "text": {"en": "Tomorrow, you will teach a word."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él enseñará una palabra mañana."
-            },
-            "text": {
-              "en": "He will teach a word tomorrow."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella enseñará una palabra mañana."
-            },
-            "text": {
-              "en": "She will teach a word tomorrow."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted enseñará una palabra mañana."
-            },
-            "text": {
-              "en": "You will teach a word tomorrow."
-            }
-          }
+          "He": {"sentence": {"es": "La semana que viene, él enseñará una palabra."}, "text": {"en": "Next week, he will teach a word."}},
+          "She": {"sentence": {"es": "Más tarde, ella enseñará una palabra."}, "text": {"en": "Later, she will teach a word."}},
+          "YouFormal": {"sentence": {"es": "Dentro de dos días, usted enseñará una palabra."}, "text": {"en": "In two days, you will teach a word."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros enseñaremos una palabra mañana."
-            },
-            "text": {
-              "en": "We will teach a word tomorrow."
-            }
-          }
+          "We": {"sentence": {"es": "Esta noche, nosotros enseñaremos una palabra."}, "text": {"en": "Tonight, we will teach a word."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros enseñaréis una palabra mañana."
-            },
-            "text": {
-              "en": "You will teach a word tomorrow."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Mañana, vosotros enseñaréis una palabra."}, "text": {"en": "Tomorrow, you all will teach a word."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos enseñarán una palabra mañana."
-            },
-            "text": {
-              "en": "They will teach a word tomorrow."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes enseñarán una palabra mañana."
-            },
-            "text": {
-              "en": "You will teach a word tomorrow."
-            }
-          }
+          "They": {"sentence": {"es": "La semana que viene, ellos enseñarán una palabra."}, "text": {"en": "Next week, they will teach a word."}},
+          "YouPluralFormal": {"sentence": {"es": "Más tarde, ustedes enseñarán una palabra."}, "text": {"en": "Later, you all will teach a word."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Mañana, enseñaré una regla."}, "text": {"en": "Tomorrow, I will teach a rule."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Enseñarás una regla la semana que viene?"}, "text": {"en": "Will you teach a rule next week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él enseñará una regla más tarde?"}, "text": {"en": "Will he teach a rule later?"}},
+          "She": {"sentence": {"es": "¿Ella enseñará una regla dentro de dos días?"}, "text": {"en": "Will she teach a rule in two days?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted enseñará una regla esta noche?"}, "text": {"en": "Will you teach a rule tonight?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Enseñaremos una regla mañana?"}, "text": {"en": "Will we teach a rule tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Enseñaréis una regla la semana que viene?"}, "text": {"en": "Will you all teach a rule next week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Enseñarán una regla más tarde?"}, "text": {"en": "Will they teach a rule later?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes enseñarán una regla dentro de dos días?"}, "text": {"en": "Will you all teach a rule in two days?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "La semana que viene, no enseñaré español."}, "text": {"en": "Next week, I will not teach Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Más tarde, no enseñarás español."}, "text": {"en": "Later, you will not teach Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Dentro de dos días, él no enseñará español."}, "text": {"en": "In two days, he will not teach Spanish."}},
+          "She": {"sentence": {"es": "Esta noche, ella no enseñará español."}, "text": {"en": "Tonight, she will not teach Spanish."}},
+          "YouFormal": {"sentence": {"es": "Mañana, usted no enseñará español."}, "text": {"en": "Tomorrow, you will not teach Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "La semana que viene, no enseñaremos español."}, "text": {"en": "Next week, we will not teach Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Más tarde, no enseñaréis español."}, "text": {"en": "Later, you all will not teach Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Dentro de dos días, no enseñarán español."}, "text": {"en": "In two days, they will not teach Spanish."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta noche, ustedes no enseñarán español."}, "text": {"en": "Tonight, you all will not teach Spanish."}}
+        }
+      }
+    ],
+    "conditionalSimple": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Si fuera posible, yo enseñaría una palabra."}, "text": {"en": "If possible, I would teach a word."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Con más tiempo, tú enseñarías una palabra."}, "text": {"en": "With more time, you would teach a word."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En ese caso, él enseñaría una palabra."}, "text": {"en": "In that case, he would teach a word."}},
+          "She": {"sentence": {"es": "Si fuera posible, ella enseñaría una palabra."}, "text": {"en": "If possible, she would teach a word."}},
+          "YouFormal": {"sentence": {"es": "Con más tiempo, usted enseñaría una palabra."}, "text": {"en": "With more time, you would teach a word."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En ese caso, nosotros enseñaríamos una palabra."}, "text": {"en": "In that case, we would teach a word."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Si fuera posible, vosotros enseñaríais una palabra."}, "text": {"en": "If possible, you all would teach a word."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Con más tiempo, ellos enseñarían una palabra."}, "text": {"en": "With more time, they would teach a word."}},
+          "YouPluralFormal": {"sentence": {"es": "En ese caso, ustedes enseñarían una palabra."}, "text": {"en": "In that case, you all would teach a word."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Con más tiempo, enseñaría una regla."}, "text": {"en": "With more time, I would teach a rule."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Enseñarías una regla en ese caso?"}, "text": {"en": "Would you teach a rule in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él enseñaría una regla si fuera posible?"}, "text": {"en": "Would he teach a rule if possible?"}},
+          "She": {"sentence": {"es": "¿Ella enseñaría una regla con más tiempo?"}, "text": {"en": "Would she teach a rule with more time?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted enseñaría una regla en ese caso?"}, "text": {"en": "Would you teach a rule in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Enseñaríamos una regla si fuera posible?"}, "text": {"en": "Would we teach a rule if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Enseñaríais una regla con más tiempo?"}, "text": {"en": "Would you all teach a rule with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Enseñarían una regla en ese caso?"}, "text": {"en": "Would they teach a rule in that case?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes enseñarían una regla si fuera posible?"}, "text": {"en": "Would you all teach a rule if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En ese caso, no enseñaría español."}, "text": {"en": "In that case, I would not teach Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Si fuera posible, no enseñarías español."}, "text": {"en": "If possible, you would not teach Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Con más tiempo, él no enseñaría español."}, "text": {"en": "With more time, he would not teach Spanish."}},
+          "She": {"sentence": {"es": "En ese caso, ella no enseñaría español."}, "text": {"en": "In that case, she would not teach Spanish."}},
+          "YouFormal": {"sentence": {"es": "Si fuera posible, usted no enseñaría español."}, "text": {"en": "If possible, you would not teach Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Con más tiempo, no enseñaríamos español."}, "text": {"en": "With more time, we would not teach Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En ese caso, no enseñaríais español."}, "text": {"en": "In that case, you all would not teach Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Si fuera posible, no enseñarían español."}, "text": {"en": "If possible, they would not teach Spanish."}},
+          "YouPluralFormal": {"sentence": {"es": "Con más tiempo, ustedes no enseñarían español."}, "text": {"en": "With more time, you all would not teach Spanish."}}
+        }
+      }
+    ],
+    "presentSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Es importante que yo enseñe una palabra."}, "text": {"en": "It is important for me to teach a word."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Es importante que tú enseñes una palabra."}, "text": {"en": "It is important for you to teach a word."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Es importante que él enseñe una palabra."}, "text": {"en": "It is important for him to teach a word."}},
+          "She": {"sentence": {"es": "Es importante que ella enseñe una palabra."}, "text": {"en": "It is important for her to teach a word."}},
+          "YouFormal": {"sentence": {"es": "Es importante que usted enseñe una palabra."}, "text": {"en": "It is important for you to teach a word."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Es importante que nosotros enseñemos una palabra."}, "text": {"en": "It is important for us to teach a word."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Es importante que vosotros enseñéis una palabra."}, "text": {"en": "It is important for you all to teach a word."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Es importante que ellos enseñen una palabra."}, "text": {"en": "It is important for them to teach a word."}},
+          "YouPluralFormal": {"sentence": {"es": "Es importante que ustedes enseñen una palabra."}, "text": {"en": "It is important for you all to teach a word."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Es necesario que enseñe una regla?"}, "text": {"en": "Is it necessary for me to teach a rule?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Es necesario que enseñes una regla?"}, "text": {"en": "Is it necessary for you to teach a rule?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Es necesario que él enseñe una regla?"}, "text": {"en": "Is it necessary for him to teach a rule?"}},
+          "She": {"sentence": {"es": "¿Es necesario que ella enseñe una regla?"}, "text": {"en": "Is it necessary for her to teach a rule?"}},
+          "YouFormal": {"sentence": {"es": "¿Es necesario que usted enseñe una regla?"}, "text": {"en": "Is it necessary for you to teach a rule?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Es necesario que enseñemos una regla?"}, "text": {"en": "Is it necessary for us to teach a rule?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Es necesario que enseñéis una regla?"}, "text": {"en": "Is it necessary for you all to teach a rule?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Es necesario que enseñen una regla?"}, "text": {"en": "Is it necessary for them to teach a rule?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Es necesario que ustedes enseñen una regla?"}, "text": {"en": "Is it necessary for you all to teach a rule?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No es necesario que enseñe español."}, "text": {"en": "It is not necessary for me to teach Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No es necesario que enseñes español."}, "text": {"en": "It is not necessary for you to teach Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No es necesario que él enseñe español."}, "text": {"en": "It is not necessary for him to teach Spanish."}},
+          "She": {"sentence": {"es": "No es necesario que ella enseñe español."}, "text": {"en": "It is not necessary for her to teach Spanish."}},
+          "YouFormal": {"sentence": {"es": "No es necesario que usted enseñe español."}, "text": {"en": "It is not necessary for you to teach Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No es necesario que enseñemos español."}, "text": {"en": "It is not necessary for us to teach Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No es necesario que enseñéis español."}, "text": {"en": "It is not necessary for you all to teach Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No es necesario que enseñen español."}, "text": {"en": "It is not necessary for them to teach Spanish."}},
+          "YouPluralFormal": {"sentence": {"es": "No es necesario que ustedes enseñen español."}, "text": {"en": "It is not necessary for you all to teach Spanish."}}
+        }
+      }
+    ],
+    "imperfectSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Era importante que yo enseñara una palabra."}, "text": {"en": "It was important for me to teach a word."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Era importante que tú enseñaras una palabra."}, "text": {"en": "It was important for you to teach a word."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Era importante que él enseñara una palabra."}, "text": {"en": "It was important for him to teach a word."}},
+          "She": {"sentence": {"es": "Era importante que ella enseñara una palabra."}, "text": {"en": "It was important for her to teach a word."}},
+          "YouFormal": {"sentence": {"es": "Era importante que usted enseñara una palabra."}, "text": {"en": "It was important for you to teach a word."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Era importante que nosotros enseñáramos una palabra."}, "text": {"en": "It was important for us to teach a word."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Era importante que vosotros enseñarais una palabra."}, "text": {"en": "It was important for you all to teach a word."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Era importante que ellos enseñaran una palabra."}, "text": {"en": "It was important for them to teach a word."}},
+          "YouPluralFormal": {"sentence": {"es": "Era importante que ustedes enseñaran una palabra."}, "text": {"en": "It was important for you all to teach a word."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Era necesario que enseñara una regla?"}, "text": {"en": "Was it necessary for me to teach a rule?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Era necesario que enseñaras una regla?"}, "text": {"en": "Was it necessary for you to teach a rule?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Era necesario que él enseñara una regla?"}, "text": {"en": "Was it necessary for him to teach a rule?"}},
+          "She": {"sentence": {"es": "¿Era necesario que ella enseñara una regla?"}, "text": {"en": "Was it necessary for her to teach a rule?"}},
+          "YouFormal": {"sentence": {"es": "¿Era necesario que usted enseñara una regla?"}, "text": {"en": "Was it necessary for you to teach a rule?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Era necesario que enseñáramos una regla?"}, "text": {"en": "Was it necessary for us to teach a rule?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Era necesario que enseñarais una regla?"}, "text": {"en": "Was it necessary for you all to teach a rule?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Era necesario que enseñaran una regla?"}, "text": {"en": "Was it necessary for them to teach a rule?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Era necesario que ustedes enseñaran una regla?"}, "text": {"en": "Was it necessary for you all to teach a rule?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No era necesario que enseñara español."}, "text": {"en": "It was not necessary for me to teach Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No era necesario que enseñaras español."}, "text": {"en": "It was not necessary for you to teach Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No era necesario que él enseñara español."}, "text": {"en": "It was not necessary for him to teach Spanish."}},
+          "She": {"sentence": {"es": "No era necesario que ella enseñara español."}, "text": {"en": "It was not necessary for her to teach Spanish."}},
+          "YouFormal": {"sentence": {"es": "No era necesario que usted enseñara español."}, "text": {"en": "It was not necessary for you to teach Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No era necesario que enseñáramos español."}, "text": {"en": "It was not necessary for us to teach Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No era necesario que enseñarais español."}, "text": {"en": "It was not necessary for you all to teach Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No era necesario que enseñaran español."}, "text": {"en": "It was not necessary for them to teach Spanish."}},
+          "YouPluralFormal": {"sentence": {"es": "No era necesario que ustedes enseñaran español."}, "text": {"en": "It was not necessary for you all to teach Spanish."}}
         }
       }
     ]

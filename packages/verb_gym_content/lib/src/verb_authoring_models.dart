@@ -192,6 +192,7 @@ class VerbTenseIds {
   static const String presentPerfect = 'presentPerfect';
   static const String preterite = 'preterite';
   static const String imperfectIndicative = 'imperfectIndicative';
+  static const String nearFuture = 'nearFuture';
   static const String futureSimple = 'futureSimple';
   static const String conditionalSimple = 'conditionalSimple';
   static const String presentSubjunctive = 'presentSubjunctive';
@@ -202,6 +203,7 @@ class VerbTenseIds {
     presentPerfect,
     preterite,
     imperfectIndicative,
+    nearFuture,
     futureSimple,
     conditionalSimple,
     presentSubjunctive,

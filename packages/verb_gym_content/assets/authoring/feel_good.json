@@ -9,477 +9,1408 @@
     "meaning": {
       "en": {
         "short": "to feel good",
-        "description": "Practice to feel good in present, past, and future sentences."
+        "description": "Practice this meaning in varied everyday contexts and verb forms."
       },
       "es": {
         "short": "sentirse bien",
-        "description": "Practicar sentirse bien en frases de presente, pasado y futuro."
+        "description": "Practica este significado en situaciones cotidianas y distintas formas verbales."
       }
     }
-  },
+  }
+,
   "examples": {
     "presentIndicative": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo me siento bien."
-            },
-            "text": {
-              "en": "I feel good."
-            }
-          }
+          "I": {"sentence": {"es": "Yo me siento bien."}, "text": {"en": "I feel good."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú te sientes bien."
-            },
-            "text": {
-              "en": "You feel good."
-            }
-          }
+          "You": {"sentence": {"es": "Tú te sientes bien."}, "text": {"en": "You feel good."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él se siente bien."
-            },
-            "text": {
-              "en": "He feels good."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella se siente bien."
-            },
-            "text": {
-              "en": "She feels good."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted se siente bien."
-            },
-            "text": {
-              "en": "You feel good."
-            }
-          }
+          "He": {"sentence": {"es": "Él se siente bien."}, "text": {"en": "He feels good."}},
+          "She": {"sentence": {"es": "Ella se siente bien."}, "text": {"en": "She feels good."}},
+          "YouFormal": {"sentence": {"es": "Usted se siente bien."}, "text": {"en": "You feel good."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros nos sentimos bien."
-            },
-            "text": {
-              "en": "We feel good."
-            }
-          }
+          "We": {"sentence": {"es": "Nosotros nos sentimos bien."}, "text": {"en": "We feel good."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros os sentís bien."
-            },
-            "text": {
-              "en": "You feel good."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Vosotros os sentís bien."}, "text": {"en": "You all feel good."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos se sienten bien."
-            },
-            "text": {
-              "en": "They feel good."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes se sienten bien."
-            },
-            "text": {
-              "en": "You feel good."
-            }
-          }
+          "They": {"sentence": {"es": "Ellos se sienten bien."}, "text": {"en": "They feel good."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes se sienten bien."}, "text": {"en": "You all feel good."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Me siento mucho mejor."}, "text": {"en": "I feel much better."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Te sientes mucho mejor?"}, "text": {"en": "Do you feel much better?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él se siente mucho mejor?"}, "text": {"en": "Does he feel much better?"}},
+          "She": {"sentence": {"es": "¿Ella se siente mucho mejor?"}, "text": {"en": "Does she feel much better?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted se siente mucho mejor?"}, "text": {"en": "Do you feel much better?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Nos sentimos mucho mejor?"}, "text": {"en": "Do we feel much better?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Os sentís mucho mejor?"}, "text": {"en": "Do you all feel much better?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Se sienten mucho mejor?"}, "text": {"en": "Do they feel much better?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes se sienten mucho mejor?"}, "text": {"en": "Do you all feel much better?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No me siento tranquilo."}, "text": {"en": "I do not feel calm."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No te sientes tranquilo."}, "text": {"en": "You do not feel calm."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él no se siente tranquilo."}, "text": {"en": "He does not feel calm."}},
+          "She": {"sentence": {"es": "Ella no se siente tranquila."}, "text": {"en": "She does not feel calm."}},
+          "YouFormal": {"sentence": {"es": "Usted no se siente tranquilo."}, "text": {"en": "You do not feel calm."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No nos sentimos tranquilos."}, "text": {"en": "We do not feel calm."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No os sentís tranquilos."}, "text": {"en": "You all do not feel calm."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No se sienten tranquilos."}, "text": {"en": "They do not feel calm."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes no se sienten tranquilos."}, "text": {"en": "You all do not feel calm."}}
+        }
+      }
+    ],
+    "presentPerfect": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Hoy, yo me he sentido bien."}, "text": {"en": "Today, I have felt good."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Esta semana, tú te has sentido bien."}, "text": {"en": "This week, you have felt good."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Esta mañana, él se ha sentido bien."}, "text": {"en": "This morning, he has felt good."}},
+          "She": {"sentence": {"es": "Últimamente, ella se ha sentido bien."}, "text": {"en": "Lately, she has felt good."}},
+          "YouFormal": {"sentence": {"es": "Hoy, usted se ha sentido bien."}, "text": {"en": "Today, you have felt good."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Esta semana, nosotros nos hemos sentido bien."}, "text": {"en": "This week, we have felt good."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta mañana, vosotros os habéis sentido bien."}, "text": {"en": "This morning, you all have felt good."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Últimamente, ellos se han sentido bien."}, "text": {"en": "Lately, they have felt good."}},
+          "YouPluralFormal": {"sentence": {"es": "Hoy, ustedes se han sentido bien."}, "text": {"en": "Today, you all have felt good."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta semana, me he sentido mucho mejor."}, "text": {"en": "This week, I have felt much better."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Te has sentido mucho mejor esta mañana?"}, "text": {"en": "Have you felt much better this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él se ha sentido mucho mejor últimamente?"}, "text": {"en": "Has he felt much better lately?"}},
+          "She": {"sentence": {"es": "¿Ella se ha sentido mucho mejor hoy?"}, "text": {"en": "Has she felt much better today?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted se ha sentido mucho mejor esta semana?"}, "text": {"en": "Have you felt much better this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Nos hemos sentido mucho mejor esta mañana?"}, "text": {"en": "Have we felt much better this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Os habéis sentido mucho mejor últimamente?"}, "text": {"en": "Have you all felt much better lately?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Se han sentido mucho mejor hoy?"}, "text": {"en": "Have they felt much better today?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes se han sentido mucho mejor esta semana?"}, "text": {"en": "Have you all felt much better this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todavía no me he sentido tranquilo."}, "text": {"en": "I have not felt calm yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todavía no te has sentido tranquilo."}, "text": {"en": "You have not felt calm yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él todavía no se ha sentido tranquilo."}, "text": {"en": "He has not felt calm yet."}},
+          "She": {"sentence": {"es": "Ella todavía no se ha sentido tranquila."}, "text": {"en": "She has not felt calm yet."}},
+          "YouFormal": {"sentence": {"es": "Usted todavía no se ha sentido tranquilo."}, "text": {"en": "You have not felt calm yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todavía no nos hemos sentido tranquilos."}, "text": {"en": "We have not felt calm yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todavía no os habéis sentido tranquilos."}, "text": {"en": "You all have not felt calm yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todavía no se han sentido tranquilos."}, "text": {"en": "They have not felt calm yet."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes todavía no se han sentido tranquilos."}, "text": {"en": "You all have not felt calm yet."}}
         }
       }
     ],
     "preterite": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo me sentí bien ayer."
-            },
-            "text": {
-              "en": "I felt good yesterday."
-            }
-          }
+          "I": {"sentence": {"es": "La semana pasada, yo me sentí bien."}, "text": {"en": "Last week, I felt good."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú te sentiste bien ayer."
-            },
-            "text": {
-              "en": "You felt good yesterday."
-            }
-          }
+          "You": {"sentence": {"es": "Hace dos días, tú te sentiste bien."}, "text": {"en": "Two days ago, you felt good."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él se sintió bien ayer."
-            },
-            "text": {
-              "en": "He felt good yesterday."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella se sintió bien ayer."
-            },
-            "text": {
-              "en": "She felt good yesterday."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted se sintió bien ayer."
-            },
-            "text": {
-              "en": "You felt good yesterday."
-            }
-          }
+          "He": {"sentence": {"es": "El otro día, él se sintió bien."}, "text": {"en": "The other day, he felt good."}},
+          "She": {"sentence": {"es": "Anoche, ella se sintió bien."}, "text": {"en": "Last night, she felt good."}},
+          "YouFormal": {"sentence": {"es": "Ayer, usted se sintió bien."}, "text": {"en": "Yesterday, you felt good."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros nos sentimos bien ayer."
-            },
-            "text": {
-              "en": "We felt good yesterday."
-            }
-          }
+          "We": {"sentence": {"es": "El lunes pasado, nosotros nos sentimos bien."}, "text": {"en": "Last Monday, we felt good."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros os sentisteis bien ayer."
-            },
-            "text": {
-              "en": "You felt good yesterday."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "La semana pasada, vosotros os sentisteis bien."}, "text": {"en": "Last week, you all felt good."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos se sintieron bien ayer."
-            },
-            "text": {
-              "en": "They felt good yesterday."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes se sintieron bien ayer."
-            },
-            "text": {
-              "en": "You felt good yesterday."
-            }
-          }
+          "They": {"sentence": {"es": "Hace dos días, ellos se sintieron bien."}, "text": {"en": "Two days ago, they felt good."}},
+          "YouPluralFormal": {"sentence": {"es": "El otro día, ustedes se sintieron bien."}, "text": {"en": "The other day, you all felt good."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Hace dos días, me sentí mucho mejor."}, "text": {"en": "Two days ago, I felt much better."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Te sentiste mucho mejor el otro día?"}, "text": {"en": "Did you feel much better the other day?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él se sintió mucho mejor anoche?"}, "text": {"en": "Did he feel much better last night?"}},
+          "She": {"sentence": {"es": "¿Ella se sintió mucho mejor ayer?"}, "text": {"en": "Did she feel much better yesterday?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted se sintió mucho mejor el lunes pasado?"}, "text": {"en": "Did you feel much better last Monday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Nos sentimos mucho mejor la semana pasada?"}, "text": {"en": "Did we feel much better last week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Os sentisteis mucho mejor hace dos días?"}, "text": {"en": "Did you all feel much better two days ago?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Se sintieron mucho mejor el otro día?"}, "text": {"en": "Did they feel much better the other day?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes se sintieron mucho mejor anoche?"}, "text": {"en": "Did you all feel much better last night?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "El otro día, no me sentí tranquilo."}, "text": {"en": "The other day, I did not feel calm."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Anoche, no te sentiste tranquilo."}, "text": {"en": "Last night, you did not feel calm."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Ayer, él no se sintió tranquilo."}, "text": {"en": "Yesterday, he did not feel calm."}},
+          "She": {"sentence": {"es": "El lunes pasado, ella no se sintió tranquila."}, "text": {"en": "Last Monday, she did not feel calm."}},
+          "YouFormal": {"sentence": {"es": "La semana pasada, usted no se sintió tranquilo."}, "text": {"en": "Last week, you did not feel calm."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Hace dos días, no nos sentimos tranquilos."}, "text": {"en": "Two days ago, we did not feel calm."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "El otro día, no os sentisteis tranquilos."}, "text": {"en": "The other day, you all did not feel calm."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Anoche, no se sintieron tranquilos."}, "text": {"en": "Last night, they did not feel calm."}},
+          "YouPluralFormal": {"sentence": {"es": "Ayer, ustedes no se sintieron tranquilos."}, "text": {"en": "Yesterday, you all did not feel calm."}}
+        }
+      }
+    ],
+    "imperfectIndicative": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Antes, yo me sentía bien."}, "text": {"en": "In the past, I felt good."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En aquella época, tú te sentías bien."}, "text": {"en": "Back then, you felt good."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Por aquel entonces, él se sentía bien."}, "text": {"en": "At that time, he felt good."}},
+          "She": {"sentence": {"es": "Todos los días en aquella época, ella se sentía bien."}, "text": {"en": "Every day back then, she felt good."}},
+          "YouFormal": {"sentence": {"es": "Antes, usted se sentía bien."}, "text": {"en": "In the past, you felt good."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En aquella época, nosotros nos sentíamos bien."}, "text": {"en": "Back then, we felt good."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Por aquel entonces, vosotros os sentíais bien."}, "text": {"en": "At that time, you all felt good."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todos los días en aquella época, ellos se sentían bien."}, "text": {"en": "Every day back then, they felt good."}},
+          "YouPluralFormal": {"sentence": {"es": "Antes, ustedes se sentían bien."}, "text": {"en": "In the past, you all felt good."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En aquella época, me sentía mucho mejor."}, "text": {"en": "Back then, I felt much better."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Te sentías mucho mejor por aquel entonces?"}, "text": {"en": "Did you feel much better at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él se sentía mucho mejor todos los días en aquella época?"}, "text": {"en": "Did he feel much better every day back then?"}},
+          "She": {"sentence": {"es": "¿Ella se sentía mucho mejor antes?"}, "text": {"en": "Did she feel much better in the past?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted se sentía mucho mejor en aquella época?"}, "text": {"en": "Did you feel much better back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Nos sentíamos mucho mejor por aquel entonces?"}, "text": {"en": "Did we feel much better at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Os sentíais mucho mejor todos los días en aquella época?"}, "text": {"en": "Did you all feel much better every day back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Se sentían mucho mejor antes?"}, "text": {"en": "Did they feel much better in the past?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes se sentían mucho mejor en aquella época?"}, "text": {"en": "Did you all feel much better back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Por aquel entonces, no me sentía tranquilo."}, "text": {"en": "At that time, I did not feel calm."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todos los días en aquella época, no te sentías tranquilo."}, "text": {"en": "Every day back then, you did not feel calm."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Antes, él no se sentía tranquilo."}, "text": {"en": "In the past, he did not feel calm."}},
+          "She": {"sentence": {"es": "En aquella época, ella no se sentía tranquila."}, "text": {"en": "Back then, she did not feel calm."}},
+          "YouFormal": {"sentence": {"es": "Por aquel entonces, usted no se sentía tranquilo."}, "text": {"en": "At that time, you did not feel calm."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todos los días en aquella época, no nos sentíamos tranquilos."}, "text": {"en": "Every day back then, we did not feel calm."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Antes, no os sentíais tranquilos."}, "text": {"en": "In the past, you all did not feel calm."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En aquella época, no se sentían tranquilos."}, "text": {"en": "Back then, they did not feel calm."}},
+          "YouPluralFormal": {"sentence": {"es": "Por aquel entonces, ustedes no se sentían tranquilos."}, "text": {"en": "At that time, you all did not feel calm."}}
+        }
+      }
+    ],
+    "nearFuture": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Este fin de semana, yo me voy a sentir bien."}, "text": {"en": "This weekend, I am going to feel good."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En unos minutos, tú te vas a sentir bien."}, "text": {"en": "In a few minutes, you are going to feel good."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Mañana, él se va a sentir bien."}, "text": {"en": "Tomorrow, he is going to feel good."}},
+          "She": {"sentence": {"es": "Esta tarde, ella se va a sentir bien."}, "text": {"en": "This afternoon, she is going to feel good."}},
+          "YouFormal": {"sentence": {"es": "Dentro de un rato, usted se va a sentir bien."}, "text": {"en": "In a little while, you are going to feel good."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Este fin de semana, nosotros nos vamos a sentir bien."}, "text": {"en": "This weekend, we are going to feel good."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En unos minutos, vosotros os vais a sentir bien."}, "text": {"en": "In a few minutes, you all are going to feel good."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Mañana, ellos se van a sentir bien."}, "text": {"en": "Tomorrow, they are going to feel good."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta tarde, ustedes se van a sentir bien."}, "text": {"en": "This afternoon, you all are going to feel good."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En unos minutos, me voy a sentir mucho mejor."}, "text": {"en": "In a few minutes, I am going to feel much better."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Te vas a sentir mucho mejor mañana?"}, "text": {"en": "Are you going to feel much better tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él se va a sentir mucho mejor esta tarde?"}, "text": {"en": "Is he going to feel much better this afternoon?"}},
+          "She": {"sentence": {"es": "¿Ella se va a sentir mucho mejor dentro de un rato?"}, "text": {"en": "Is she going to feel much better in a little while?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted se va a sentir mucho mejor este fin de semana?"}, "text": {"en": "Are you going to feel much better this weekend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Nos vamos a sentir mucho mejor en unos minutos?"}, "text": {"en": "Are we going to feel much better in a few minutes?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Os vais a sentir mucho mejor mañana?"}, "text": {"en": "Are you all going to feel much better tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Se van a sentir mucho mejor esta tarde?"}, "text": {"en": "Are they going to feel much better this afternoon?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes se van a sentir mucho mejor dentro de un rato?"}, "text": {"en": "Are you all going to feel much better in a little while?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Mañana, no me voy a sentir tranquilo."}, "text": {"en": "Tomorrow, I am not going to feel calm."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Esta tarde, no te vas a sentir tranquilo."}, "text": {"en": "This afternoon, you are not going to feel calm."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Dentro de un rato, él no se va a sentir tranquilo."}, "text": {"en": "In a little while, he is not going to feel calm."}},
+          "She": {"sentence": {"es": "Este fin de semana, ella no se va a sentir tranquila."}, "text": {"en": "This weekend, she is not going to feel calm."}},
+          "YouFormal": {"sentence": {"es": "En unos minutos, usted no se va a sentir tranquilo."}, "text": {"en": "In a few minutes, you are not going to feel calm."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Mañana, no nos vamos a sentir tranquilos."}, "text": {"en": "Tomorrow, we are not going to feel calm."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta tarde, no os vais a sentir tranquilos."}, "text": {"en": "This afternoon, you all are not going to feel calm."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Dentro de un rato, no se van a sentir tranquilos."}, "text": {"en": "In a little while, they are not going to feel calm."}},
+          "YouPluralFormal": {"sentence": {"es": "Este fin de semana, ustedes no se van a sentir tranquilos."}, "text": {"en": "This weekend, you all are not going to feel calm."}}
         }
       }
     ],
     "futureSimple": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo me sentiré bien mañana."
-            },
-            "text": {
-              "en": "I will feel good tomorrow."
-            }
-          }
+          "I": {"sentence": {"es": "Más tarde, yo me sentiré bien."}, "text": {"en": "Later, I will feel good."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú te sentirás bien mañana."
-            },
-            "text": {
-              "en": "You will feel good tomorrow."
-            }
-          }
+          "You": {"sentence": {"es": "Dentro de dos días, tú te sentirás bien."}, "text": {"en": "In two days, you will feel good."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él se sentirá bien mañana."
-            },
-            "text": {
-              "en": "He will feel good tomorrow."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella se sentirá bien mañana."
-            },
-            "text": {
-              "en": "She will feel good tomorrow."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted se sentirá bien mañana."
-            },
-            "text": {
-              "en": "You will feel good tomorrow."
-            }
-          }
+          "He": {"sentence": {"es": "Esta noche, él se sentirá bien."}, "text": {"en": "Tonight, he will feel good."}},
+          "She": {"sentence": {"es": "Mañana, ella se sentirá bien."}, "text": {"en": "Tomorrow, she will feel good."}},
+          "YouFormal": {"sentence": {"es": "La semana que viene, usted se sentirá bien."}, "text": {"en": "Next week, you will feel good."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros nos sentiremos bien mañana."
-            },
-            "text": {
-              "en": "We will feel good tomorrow."
-            }
-          }
+          "We": {"sentence": {"es": "Más tarde, nosotros nos sentiremos bien."}, "text": {"en": "Later, we will feel good."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros os sentiréis bien mañana."
-            },
-            "text": {
-              "en": "You will feel good tomorrow."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Dentro de dos días, vosotros os sentiréis bien."}, "text": {"en": "In two days, you all will feel good."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos se sentirán bien mañana."
-            },
-            "text": {
-              "en": "They will feel good tomorrow."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes se sentirán bien mañana."
-            },
-            "text": {
-              "en": "You will feel good tomorrow."
-            }
-          }
+          "They": {"sentence": {"es": "Esta noche, ellos se sentirán bien."}, "text": {"en": "Tonight, they will feel good."}},
+          "YouPluralFormal": {"sentence": {"es": "Mañana, ustedes se sentirán bien."}, "text": {"en": "Tomorrow, you all will feel good."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Dentro de dos días, me sentiré mucho mejor."}, "text": {"en": "In two days, I will feel much better."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Te sentirás mucho mejor esta noche?"}, "text": {"en": "Will you feel much better tonight?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él se sentirá mucho mejor mañana?"}, "text": {"en": "Will he feel much better tomorrow?"}},
+          "She": {"sentence": {"es": "¿Ella se sentirá mucho mejor la semana que viene?"}, "text": {"en": "Will she feel much better next week?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted se sentirá mucho mejor más tarde?"}, "text": {"en": "Will you feel much better later?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Nos sentiremos mucho mejor dentro de dos días?"}, "text": {"en": "Will we feel much better in two days?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Os sentiréis mucho mejor esta noche?"}, "text": {"en": "Will you all feel much better tonight?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Se sentirán mucho mejor mañana?"}, "text": {"en": "Will they feel much better tomorrow?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes se sentirán mucho mejor la semana que viene?"}, "text": {"en": "Will you all feel much better next week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta noche, no me sentiré tranquilo."}, "text": {"en": "Tonight, I will not feel calm."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Mañana, no te sentirás tranquilo."}, "text": {"en": "Tomorrow, you will not feel calm."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "La semana que viene, él no se sentirá tranquilo."}, "text": {"en": "Next week, he will not feel calm."}},
+          "She": {"sentence": {"es": "Más tarde, ella no se sentirá tranquila."}, "text": {"en": "Later, she will not feel calm."}},
+          "YouFormal": {"sentence": {"es": "Dentro de dos días, usted no se sentirá tranquilo."}, "text": {"en": "In two days, you will not feel calm."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Esta noche, no nos sentiremos tranquilos."}, "text": {"en": "Tonight, we will not feel calm."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Mañana, no os sentiréis tranquilos."}, "text": {"en": "Tomorrow, you all will not feel calm."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "La semana que viene, no se sentirán tranquilos."}, "text": {"en": "Next week, they will not feel calm."}},
+          "YouPluralFormal": {"sentence": {"es": "Más tarde, ustedes no se sentirán tranquilos."}, "text": {"en": "Later, you all will not feel calm."}}
+        }
+      }
+    ],
+    "conditionalSimple": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Con más tiempo, yo me sentiría bien."}, "text": {"en": "With more time, I would feel good."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En ese caso, tú te sentirías bien."}, "text": {"en": "In that case, you would feel good."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Si fuera posible, él se sentiría bien."}, "text": {"en": "If possible, he would feel good."}},
+          "She": {"sentence": {"es": "Con más tiempo, ella se sentiría bien."}, "text": {"en": "With more time, she would feel good."}},
+          "YouFormal": {"sentence": {"es": "En ese caso, usted se sentiría bien."}, "text": {"en": "In that case, you would feel good."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Si fuera posible, nosotros nos sentiríamos bien."}, "text": {"en": "If possible, we would feel good."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Con más tiempo, vosotros os sentiríais bien."}, "text": {"en": "With more time, you all would feel good."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En ese caso, ellos se sentirían bien."}, "text": {"en": "In that case, they would feel good."}},
+          "YouPluralFormal": {"sentence": {"es": "Si fuera posible, ustedes se sentirían bien."}, "text": {"en": "If possible, you all would feel good."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En ese caso, me sentiría mucho mejor."}, "text": {"en": "In that case, I would feel much better."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Te sentirías mucho mejor si fuera posible?"}, "text": {"en": "Would you feel much better if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él se sentiría mucho mejor con más tiempo?"}, "text": {"en": "Would he feel much better with more time?"}},
+          "She": {"sentence": {"es": "¿Ella se sentiría mucho mejor en ese caso?"}, "text": {"en": "Would she feel much better in that case?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted se sentiría mucho mejor si fuera posible?"}, "text": {"en": "Would you feel much better if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Nos sentiríamos mucho mejor con más tiempo?"}, "text": {"en": "Would we feel much better with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Os sentiríais mucho mejor en ese caso?"}, "text": {"en": "Would you all feel much better in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Se sentirían mucho mejor si fuera posible?"}, "text": {"en": "Would they feel much better if possible?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes se sentirían mucho mejor con más tiempo?"}, "text": {"en": "Would you all feel much better with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Si fuera posible, no me sentiría tranquilo."}, "text": {"en": "If possible, I would not feel calm."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Con más tiempo, no te sentirías tranquilo."}, "text": {"en": "With more time, you would not feel calm."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En ese caso, él no se sentiría tranquilo."}, "text": {"en": "In that case, he would not feel calm."}},
+          "She": {"sentence": {"es": "Si fuera posible, ella no se sentiría tranquila."}, "text": {"en": "If possible, she would not feel calm."}},
+          "YouFormal": {"sentence": {"es": "Con más tiempo, usted no se sentiría tranquilo."}, "text": {"en": "With more time, you would not feel calm."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En ese caso, no nos sentiríamos tranquilos."}, "text": {"en": "In that case, we would not feel calm."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Si fuera posible, no os sentiríais tranquilos."}, "text": {"en": "If possible, you all would not feel calm."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Con más tiempo, no se sentirían tranquilos."}, "text": {"en": "With more time, they would not feel calm."}},
+          "YouPluralFormal": {"sentence": {"es": "En ese caso, ustedes no se sentirían tranquilos."}, "text": {"en": "In that case, you all would not feel calm."}}
+        }
+      }
+    ],
+    "presentSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Es importante que yo me sienta bien."}, "text": {"en": "It is important for me to feel good."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Es importante que tú te sientas bien."}, "text": {"en": "It is important for you to feel good."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Es importante que él se sienta bien."}, "text": {"en": "It is important for him to feel good."}},
+          "She": {"sentence": {"es": "Es importante que ella se sienta bien."}, "text": {"en": "It is important for her to feel good."}},
+          "YouFormal": {"sentence": {"es": "Es importante que usted se sienta bien."}, "text": {"en": "It is important for you to feel good."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Es importante que nosotros nos sintamos bien."}, "text": {"en": "It is important for us to feel good."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Es importante que vosotros os sintáis bien."}, "text": {"en": "It is important for you all to feel good."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Es importante que ellos se sientan bien."}, "text": {"en": "It is important for them to feel good."}},
+          "YouPluralFormal": {"sentence": {"es": "Es importante que ustedes se sientan bien."}, "text": {"en": "It is important for you all to feel good."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Es necesario que me sienta mucho mejor?"}, "text": {"en": "Is it necessary for me to feel much better?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Es necesario que te sientas mucho mejor?"}, "text": {"en": "Is it necessary for you to feel much better?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Es necesario que él se sienta mucho mejor?"}, "text": {"en": "Is it necessary for him to feel much better?"}},
+          "She": {"sentence": {"es": "¿Es necesario que ella se sienta mucho mejor?"}, "text": {"en": "Is it necessary for her to feel much better?"}},
+          "YouFormal": {"sentence": {"es": "¿Es necesario que usted se sienta mucho mejor?"}, "text": {"en": "Is it necessary for you to feel much better?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Es necesario que nos sintamos mucho mejor?"}, "text": {"en": "Is it necessary for us to feel much better?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Es necesario que os sintáis mucho mejor?"}, "text": {"en": "Is it necessary for you all to feel much better?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Es necesario que se sientan mucho mejor?"}, "text": {"en": "Is it necessary for them to feel much better?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Es necesario que ustedes se sientan mucho mejor?"}, "text": {"en": "Is it necessary for you all to feel much better?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No es necesario que me sienta tranquilo."}, "text": {"en": "It is not necessary for me to feel calm."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No es necesario que te sientas tranquilo."}, "text": {"en": "It is not necessary for you to feel calm."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No es necesario que él se sienta tranquilo."}, "text": {"en": "It is not necessary for him to feel calm."}},
+          "She": {"sentence": {"es": "No es necesario que ella se sienta tranquila."}, "text": {"en": "It is not necessary for her to feel calm."}},
+          "YouFormal": {"sentence": {"es": "No es necesario que usted se sienta tranquilo."}, "text": {"en": "It is not necessary for you to feel calm."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No es necesario que nos sintamos tranquilos."}, "text": {"en": "It is not necessary for us to feel calm."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No es necesario que os sintáis tranquilos."}, "text": {"en": "It is not necessary for you all to feel calm."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No es necesario que se sientan tranquilos."}, "text": {"en": "It is not necessary for them to feel calm."}},
+          "YouPluralFormal": {"sentence": {"es": "No es necesario que ustedes se sientan tranquilos."}, "text": {"en": "It is not necessary for you all to feel calm."}}
+        }
+      }
+    ],
+    "imperfectSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Era importante que yo me sintiera bien."}, "text": {"en": "It was important for me to feel good."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Era importante que tú te sintieras bien."}, "text": {"en": "It was important for you to feel good."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Era importante que él se sintiera bien."}, "text": {"en": "It was important for him to feel good."}},
+          "She": {"sentence": {"es": "Era importante que ella se sintiera bien."}, "text": {"en": "It was important for her to feel good."}},
+          "YouFormal": {"sentence": {"es": "Era importante que usted se sintiera bien."}, "text": {"en": "It was important for you to feel good."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Era importante que nosotros nos sintiéramos bien."}, "text": {"en": "It was important for us to feel good."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Era importante que vosotros os sintierais bien."}, "text": {"en": "It was important for you all to feel good."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Era importante que ellos se sintieran bien."}, "text": {"en": "It was important for them to feel good."}},
+          "YouPluralFormal": {"sentence": {"es": "Era importante que ustedes se sintieran bien."}, "text": {"en": "It was important for you all to feel good."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Era necesario que me sintiera mucho mejor?"}, "text": {"en": "Was it necessary for me to feel much better?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Era necesario que te sintieras mucho mejor?"}, "text": {"en": "Was it necessary for you to feel much better?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Era necesario que él se sintiera mucho mejor?"}, "text": {"en": "Was it necessary for him to feel much better?"}},
+          "She": {"sentence": {"es": "¿Era necesario que ella se sintiera mucho mejor?"}, "text": {"en": "Was it necessary for her to feel much better?"}},
+          "YouFormal": {"sentence": {"es": "¿Era necesario que usted se sintiera mucho mejor?"}, "text": {"en": "Was it necessary for you to feel much better?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Era necesario que nos sintiéramos mucho mejor?"}, "text": {"en": "Was it necessary for us to feel much better?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Era necesario que os sintierais mucho mejor?"}, "text": {"en": "Was it necessary for you all to feel much better?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Era necesario que se sintieran mucho mejor?"}, "text": {"en": "Was it necessary for them to feel much better?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Era necesario que ustedes se sintieran mucho mejor?"}, "text": {"en": "Was it necessary for you all to feel much better?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No era necesario que me sintiera tranquilo."}, "text": {"en": "It was not necessary for me to feel calm."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No era necesario que te sintieras tranquilo."}, "text": {"en": "It was not necessary for you to feel calm."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No era necesario que él se sintiera tranquilo."}, "text": {"en": "It was not necessary for him to feel calm."}},
+          "She": {"sentence": {"es": "No era necesario que ella se sintiera tranquila."}, "text": {"en": "It was not necessary for her to feel calm."}},
+          "YouFormal": {"sentence": {"es": "No era necesario que usted se sintiera tranquilo."}, "text": {"en": "It was not necessary for you to feel calm."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No era necesario que nos sintiéramos tranquilos."}, "text": {"en": "It was not necessary for us to feel calm."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No era necesario que os sintierais tranquilos."}, "text": {"en": "It was not necessary for you all to feel calm."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No era necesario que se sintieran tranquilos."}, "text": {"en": "It was not necessary for them to feel calm."}},
+          "YouPluralFormal": {"sentence": {"es": "No era necesario que ustedes se sintieran tranquilos."}, "text": {"en": "It was not necessary for you all to feel calm."}}
         }
       }
     ]

@@ -9,477 +9,1459 @@
     "meaning": {
       "en": {
         "short": "to run in the park",
-        "description": "Practice to run in the park in present, past, and future sentences."
+        "description": "Practice this meaning in varied everyday contexts and verb forms."
       },
       "es": {
         "short": "correr en el parque",
-        "description": "Practicar correr en el parque en frases de presente, pasado y futuro."
+        "description": "Practica este significado en situaciones cotidianas y distintas formas verbales."
       }
     }
-  },
+  }
+,
   "examples": {
     "presentIndicative": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo corro en el parque."
-            },
-            "text": {
-              "en": "I run in the park."
-            }
-          }
+          "I": {"sentence": {"es": "A menudo, yo corro en el parque."}, "text": {"en": "Often, I run in the park."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú corres en el parque."
-            },
-            "text": {
-              "en": "You run in the park."
-            }
-          }
+          "You": {"sentence": {"es": "A veces, tú corres en el parque."}, "text": {"en": "Sometimes, you run in the park."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él corre en el parque."
-            },
-            "text": {
-              "en": "He runs in the park."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella corre en el parque."
-            },
-            "text": {
-              "en": "She runs in the park."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted corre en el parque."
-            },
-            "text": {
-              "en": "You run in the park."
-            }
-          }
+          "He": {"sentence": {"es": "Por lo general, él corre en el parque."}, "text": {"en": "Usually, he runs in the park."}},
+          "She": {"sentence": {"es": "Normalmente, ella corre en el parque."}, "text": {"en": "Normally, she runs in the park."}},
+          "YouFormal": {"sentence": {"es": "A menudo, usted corre en el parque."}, "text": {"en": "Often, you run in the park."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros corremos en el parque."
-            },
-            "text": {
-              "en": "We run in the park."
-            }
-          }
+          "We": {"sentence": {"es": "A veces, nosotros corremos en el parque."}, "text": {"en": "Sometimes, we run in the park."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros corréis en el parque."
-            },
-            "text": {
-              "en": "You run in the park."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Por lo general, vosotros corréis en el parque."}, "text": {"en": "Usually, you all run in the park."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos corren en el parque."
-            },
-            "text": {
-              "en": "They run in the park."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes corren en el parque."
-            },
-            "text": {
-              "en": "You run in the park."
-            }
-          }
+          "They": {"sentence": {"es": "Normalmente, ellos corren en el parque."}, "text": {"en": "Normally, they run in the park."}},
+          "YouPluralFormal": {"sentence": {"es": "A menudo, ustedes corren en el parque."}, "text": {"en": "Often, you all run in the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "A veces, corro por la playa."}, "text": {"en": "Sometimes, I run along the beach."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Corres por la playa?"}, "text": {"en": "Do you run along the beach?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él corre por la playa?"}, "text": {"en": "Does he run along the beach?"}},
+          "She": {"sentence": {"es": "¿Ella corre por la playa?"}, "text": {"en": "Does she run along the beach?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted corre por la playa?"}, "text": {"en": "Do you run along the beach?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Corremos por la playa?"}, "text": {"en": "Do we run along the beach?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Corréis por la playa?"}, "text": {"en": "Do you all run along the beach?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Corren por la playa?"}, "text": {"en": "Do they run along the beach?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes corren por la playa?"}, "text": {"en": "Do you all run along the beach?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Por lo general, no corro cinco kilómetros."}, "text": {"en": "Usually, I do not run five kilometers."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Normalmente, no corres cinco kilómetros."}, "text": {"en": "Normally, you do not run five kilometers."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "A menudo, él no corre cinco kilómetros."}, "text": {"en": "Often, he does not run five kilometers."}},
+          "She": {"sentence": {"es": "A veces, ella no corre cinco kilómetros."}, "text": {"en": "Sometimes, she does not run five kilometers."}},
+          "YouFormal": {"sentence": {"es": "Por lo general, usted no corre cinco kilómetros."}, "text": {"en": "Usually, you do not run five kilometers."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Normalmente, no corremos cinco kilómetros."}, "text": {"en": "Normally, we do not run five kilometers."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "A menudo, no corréis cinco kilómetros."}, "text": {"en": "Often, you all do not run five kilometers."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "A veces, no corren cinco kilómetros."}, "text": {"en": "Sometimes, they do not run five kilometers."}},
+          "YouPluralFormal": {"sentence": {"es": "Por lo general, ustedes no corren cinco kilómetros."}, "text": {"en": "Usually, you all do not run five kilometers."}}
+        }
+      }
+    ],
+    "presentPerfect": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta semana, yo he corrido en el parque."}, "text": {"en": "This week, I have run in the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Esta mañana, tú has corrido en el parque."}, "text": {"en": "This morning, you have run in the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Últimamente, él ha corrido en el parque."}, "text": {"en": "Lately, he has run in the park."}},
+          "She": {"sentence": {"es": "Hoy, ella ha corrido en el parque."}, "text": {"en": "Today, she has run in the park."}},
+          "YouFormal": {"sentence": {"es": "Esta semana, usted ha corrido en el parque."}, "text": {"en": "This week, you have run in the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Esta mañana, nosotros hemos corrido en el parque."}, "text": {"en": "This morning, we have run in the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Últimamente, vosotros habéis corrido en el parque."}, "text": {"en": "Lately, you all have run in the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Hoy, ellos han corrido en el parque."}, "text": {"en": "Today, they have run in the park."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta semana, ustedes han corrido en el parque."}, "text": {"en": "This week, you all have run in the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta mañana, he corrido por la playa."}, "text": {"en": "This morning, I have run along the beach."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Has corrido por la playa últimamente?"}, "text": {"en": "Have you run along the beach lately?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él ha corrido por la playa hoy?"}, "text": {"en": "Has he run along the beach today?"}},
+          "She": {"sentence": {"es": "¿Ella ha corrido por la playa esta semana?"}, "text": {"en": "Has she run along the beach this week?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted ha corrido por la playa esta mañana?"}, "text": {"en": "Have you run along the beach this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Hemos corrido por la playa últimamente?"}, "text": {"en": "Have we run along the beach lately?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Habéis corrido por la playa hoy?"}, "text": {"en": "Have you all run along the beach today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Han corrido por la playa esta semana?"}, "text": {"en": "Have they run along the beach this week?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes han corrido por la playa esta mañana?"}, "text": {"en": "Have you all run along the beach this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todavía no he corrido cinco kilómetros."}, "text": {"en": "I have not run five kilometers yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todavía no has corrido cinco kilómetros."}, "text": {"en": "You have not run five kilometers yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él todavía no ha corrido cinco kilómetros."}, "text": {"en": "He has not run five kilometers yet."}},
+          "She": {"sentence": {"es": "Ella todavía no ha corrido cinco kilómetros."}, "text": {"en": "She has not run five kilometers yet."}},
+          "YouFormal": {"sentence": {"es": "Usted todavía no ha corrido cinco kilómetros."}, "text": {"en": "You have not run five kilometers yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todavía no hemos corrido cinco kilómetros."}, "text": {"en": "We have not run five kilometers yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todavía no habéis corrido cinco kilómetros."}, "text": {"en": "You all have not run five kilometers yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todavía no han corrido cinco kilómetros."}, "text": {"en": "They have not run five kilometers yet."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes todavía no han corrido cinco kilómetros."}, "text": {"en": "You all have not run five kilometers yet."}}
         }
       }
     ],
     "preterite": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo corrí en el parque ayer."
-            },
-            "text": {
-              "en": "I ran in the park yesterday."
-            }
-          }
+          "I": {"sentence": {"es": "Anoche, yo corrí en el parque."}, "text": {"en": "Last night, I ran in the park."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú corriste en el parque ayer."
-            },
-            "text": {
-              "en": "You ran in the park yesterday."
-            }
-          }
+          "You": {"sentence": {"es": "Ayer, tú corriste en el parque."}, "text": {"en": "Yesterday, you ran in the park."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él corrió en el parque ayer."
-            },
-            "text": {
-              "en": "He ran in the park yesterday."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella corrió en el parque ayer."
-            },
-            "text": {
-              "en": "She ran in the park yesterday."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted corrió en el parque ayer."
-            },
-            "text": {
-              "en": "You ran in the park yesterday."
-            }
-          }
+          "He": {"sentence": {"es": "El lunes pasado, él corrió en el parque."}, "text": {"en": "Last Monday, he ran in the park."}},
+          "She": {"sentence": {"es": "La semana pasada, ella corrió en el parque."}, "text": {"en": "Last week, she ran in the park."}},
+          "YouFormal": {"sentence": {"es": "Hace dos días, usted corrió en el parque."}, "text": {"en": "Two days ago, you ran in the park."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros corrimos en el parque ayer."
-            },
-            "text": {
-              "en": "We ran in the park yesterday."
-            }
-          }
+          "We": {"sentence": {"es": "El otro día, nosotros corrimos en el parque."}, "text": {"en": "The other day, we ran in the park."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros corristeis en el parque ayer."
-            },
-            "text": {
-              "en": "You ran in the park yesterday."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Anoche, vosotros corristeis en el parque."}, "text": {"en": "Last night, you all ran in the park."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos corrieron en el parque ayer."
-            },
-            "text": {
-              "en": "They ran in the park yesterday."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes corrieron en el parque ayer."
-            },
-            "text": {
-              "en": "You ran in the park yesterday."
-            }
-          }
+          "They": {"sentence": {"es": "Ayer, ellos corrieron en el parque."}, "text": {"en": "Yesterday, they ran in the park."}},
+          "YouPluralFormal": {"sentence": {"es": "El lunes pasado, ustedes corrieron en el parque."}, "text": {"en": "Last Monday, you all ran in the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Ayer, corrí por la playa."}, "text": {"en": "Yesterday, I ran along the beach."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Corriste por la playa el lunes pasado?"}, "text": {"en": "Did you run along the beach last Monday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él corrió por la playa la semana pasada?"}, "text": {"en": "Did he run along the beach last week?"}},
+          "She": {"sentence": {"es": "¿Ella corrió por la playa hace dos días?"}, "text": {"en": "Did she run along the beach two days ago?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted corrió por la playa el otro día?"}, "text": {"en": "Did you run along the beach the other day?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Corrimos por la playa anoche?"}, "text": {"en": "Did we run along the beach last night?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Corristeis por la playa ayer?"}, "text": {"en": "Did you all run along the beach yesterday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Corrieron por la playa el lunes pasado?"}, "text": {"en": "Did they run along the beach last Monday?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes corrieron por la playa la semana pasada?"}, "text": {"en": "Did you all run along the beach last week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "El lunes pasado, no corrí cinco kilómetros."}, "text": {"en": "Last Monday, I did not run five kilometers."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "La semana pasada, no corriste cinco kilómetros."}, "text": {"en": "Last week, you did not run five kilometers."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Hace dos días, él no corrió cinco kilómetros."}, "text": {"en": "Two days ago, he did not run five kilometers."}},
+          "She": {"sentence": {"es": "El otro día, ella no corrió cinco kilómetros."}, "text": {"en": "The other day, she did not run five kilometers."}},
+          "YouFormal": {"sentence": {"es": "Anoche, usted no corrió cinco kilómetros."}, "text": {"en": "Last night, you did not run five kilometers."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Ayer, no corrimos cinco kilómetros."}, "text": {"en": "Yesterday, we did not run five kilometers."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "El lunes pasado, no corristeis cinco kilómetros."}, "text": {"en": "Last Monday, you all did not run five kilometers."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "La semana pasada, no corrieron cinco kilómetros."}, "text": {"en": "Last week, they did not run five kilometers."}},
+          "YouPluralFormal": {"sentence": {"es": "Hace dos días, ustedes no corrieron cinco kilómetros."}, "text": {"en": "Two days ago, you all did not run five kilometers."}}
+        }
+      }
+    ],
+    "imperfectIndicative": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En aquella época, yo corría en el parque."}, "text": {"en": "Back then, I used to run in the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Por aquel entonces, tú corrías en el parque."}, "text": {"en": "At that time, you used to run in the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Todos los días en aquella época, él corría en el parque."}, "text": {"en": "Every day back then, he used to run in the park."}},
+          "She": {"sentence": {"es": "Antes, ella corría en el parque."}, "text": {"en": "In the past, she used to run in the park."}},
+          "YouFormal": {"sentence": {"es": "En aquella época, usted corría en el parque."}, "text": {"en": "Back then, you used to run in the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Por aquel entonces, nosotros corríamos en el parque."}, "text": {"en": "At that time, we used to run in the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todos los días en aquella época, vosotros corríais en el parque."}, "text": {"en": "Every day back then, you all used to run in the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Antes, ellos corrían en el parque."}, "text": {"en": "In the past, they used to run in the park."}},
+          "YouPluralFormal": {"sentence": {"es": "En aquella época, ustedes corrían en el parque."}, "text": {"en": "Back then, you all used to run in the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Por aquel entonces, corría por la playa."}, "text": {"en": "At that time, I used to run along the beach."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Corrías por la playa todos los días en aquella época?"}, "text": {"en": "Did you use to run along the beach every day back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él corría por la playa antes?"}, "text": {"en": "Did he use to run along the beach in the past?"}},
+          "She": {"sentence": {"es": "¿Ella corría por la playa en aquella época?"}, "text": {"en": "Did she use to run along the beach back then?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted corría por la playa por aquel entonces?"}, "text": {"en": "Did you use to run along the beach at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Corríamos por la playa todos los días en aquella época?"}, "text": {"en": "Did we use to run along the beach every day back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Corríais por la playa antes?"}, "text": {"en": "Did you all use to run along the beach in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Corrían por la playa en aquella época?"}, "text": {"en": "Did they use to run along the beach back then?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes corrían por la playa por aquel entonces?"}, "text": {"en": "Did you all use to run along the beach at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todos los días en aquella época, no corría cinco kilómetros."}, "text": {"en": "Every day back then, I did not use to run five kilometers."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Antes, no corrías cinco kilómetros."}, "text": {"en": "In the past, you did not use to run five kilometers."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En aquella época, él no corría cinco kilómetros."}, "text": {"en": "Back then, he did not use to run five kilometers."}},
+          "She": {"sentence": {"es": "Por aquel entonces, ella no corría cinco kilómetros."}, "text": {"en": "At that time, she did not use to run five kilometers."}},
+          "YouFormal": {"sentence": {"es": "Todos los días en aquella época, usted no corría cinco kilómetros."}, "text": {"en": "Every day back then, you did not use to run five kilometers."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Antes, no corríamos cinco kilómetros."}, "text": {"en": "In the past, we did not use to run five kilometers."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En aquella época, no corríais cinco kilómetros."}, "text": {"en": "Back then, you all did not use to run five kilometers."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Por aquel entonces, no corrían cinco kilómetros."}, "text": {"en": "At that time, they did not use to run five kilometers."}},
+          "YouPluralFormal": {"sentence": {"es": "Todos los días en aquella época, ustedes no corrían cinco kilómetros."}, "text": {"en": "Every day back then, you all did not use to run five kilometers."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Cuando sonó el teléfono, yo corría en el parque."}, "text": {"en": "When the phone rang, I was running in the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Cuando sonó el teléfono, tú corrías en el parque."}, "text": {"en": "When the phone rang, you were running in the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Cuando sonó el teléfono, él corría en el parque."}, "text": {"en": "When the phone rang, he was running in the park."}},
+          "She": {"sentence": {"es": "Cuando sonó el teléfono, ella corría en el parque."}, "text": {"en": "When the phone rang, she was running in the park."}},
+          "YouFormal": {"sentence": {"es": "Cuando sonó el teléfono, usted corría en el parque."}, "text": {"en": "When the phone rang, you were running in the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Cuando sonó el teléfono, nosotros corríamos en el parque."}, "text": {"en": "When the phone rang, we were running in the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Cuando sonó el teléfono, vosotros corríais en el parque."}, "text": {"en": "When the phone rang, you all were running in the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Cuando sonó el teléfono, ellos corrían en el parque."}, "text": {"en": "When the phone rang, they were running in the park."}},
+          "YouPluralFormal": {"sentence": {"es": "Cuando sonó el teléfono, ustedes corrían en el parque."}, "text": {"en": "When the phone rang, you all were running in the park."}}
+        }
+      }
+    ],
+    "nearFuture": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Este fin de semana, yo voy a correr en el parque."}, "text": {"en": "This weekend, I am going to run in the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En unos minutos, tú vas a correr en el parque."}, "text": {"en": "In a few minutes, you are going to run in the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Mañana, él va a correr en el parque."}, "text": {"en": "Tomorrow, he is going to run in the park."}},
+          "She": {"sentence": {"es": "Esta tarde, ella va a correr en el parque."}, "text": {"en": "This afternoon, she is going to run in the park."}},
+          "YouFormal": {"sentence": {"es": "Dentro de un rato, usted va a correr en el parque."}, "text": {"en": "In a little while, you are going to run in the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Este fin de semana, nosotros vamos a correr en el parque."}, "text": {"en": "This weekend, we are going to run in the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En unos minutos, vosotros vais a correr en el parque."}, "text": {"en": "In a few minutes, you all are going to run in the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Mañana, ellos van a correr en el parque."}, "text": {"en": "Tomorrow, they are going to run in the park."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta tarde, ustedes van a correr en el parque."}, "text": {"en": "This afternoon, you all are going to run in the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En unos minutos, voy a correr por la playa."}, "text": {"en": "In a few minutes, I am going to run along the beach."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Vas a correr por la playa mañana?"}, "text": {"en": "Are you going to run along the beach tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él va a correr por la playa esta tarde?"}, "text": {"en": "Is he going to run along the beach this afternoon?"}},
+          "She": {"sentence": {"es": "¿Ella va a correr por la playa dentro de un rato?"}, "text": {"en": "Is she going to run along the beach in a little while?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted va a correr por la playa este fin de semana?"}, "text": {"en": "Are you going to run along the beach this weekend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Vamos a correr por la playa en unos minutos?"}, "text": {"en": "Are we going to run along the beach in a few minutes?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Vais a correr por la playa mañana?"}, "text": {"en": "Are you all going to run along the beach tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Van a correr por la playa esta tarde?"}, "text": {"en": "Are they going to run along the beach this afternoon?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes van a correr por la playa dentro de un rato?"}, "text": {"en": "Are you all going to run along the beach in a little while?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Mañana, no voy a correr cinco kilómetros."}, "text": {"en": "Tomorrow, I am not going to run five kilometers."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Esta tarde, no vas a correr cinco kilómetros."}, "text": {"en": "This afternoon, you are not going to run five kilometers."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Dentro de un rato, él no va a correr cinco kilómetros."}, "text": {"en": "In a little while, he is not going to run five kilometers."}},
+          "She": {"sentence": {"es": "Este fin de semana, ella no va a correr cinco kilómetros."}, "text": {"en": "This weekend, she is not going to run five kilometers."}},
+          "YouFormal": {"sentence": {"es": "En unos minutos, usted no va a correr cinco kilómetros."}, "text": {"en": "In a few minutes, you are not going to run five kilometers."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Mañana, no vamos a correr cinco kilómetros."}, "text": {"en": "Tomorrow, we are not going to run five kilometers."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta tarde, no vais a correr cinco kilómetros."}, "text": {"en": "This afternoon, you all are not going to run five kilometers."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Dentro de un rato, no van a correr cinco kilómetros."}, "text": {"en": "In a little while, they are not going to run five kilometers."}},
+          "YouPluralFormal": {"sentence": {"es": "Este fin de semana, ustedes no van a correr cinco kilómetros."}, "text": {"en": "This weekend, you all are not going to run five kilometers."}}
         }
       }
     ],
     "futureSimple": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo correré en el parque mañana."
-            },
-            "text": {
-              "en": "I will run in the park tomorrow."
-            }
-          }
+          "I": {"sentence": {"es": "Más tarde, yo correré en el parque."}, "text": {"en": "Later, I will run in the park."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú correrás en el parque mañana."
-            },
-            "text": {
-              "en": "You will run in the park tomorrow."
-            }
-          }
+          "You": {"sentence": {"es": "Dentro de dos días, tú correrás en el parque."}, "text": {"en": "In two days, you will run in the park."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él correrá en el parque mañana."
-            },
-            "text": {
-              "en": "He will run in the park tomorrow."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella correrá en el parque mañana."
-            },
-            "text": {
-              "en": "She will run in the park tomorrow."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted correrá en el parque mañana."
-            },
-            "text": {
-              "en": "You will run in the park tomorrow."
-            }
-          }
+          "He": {"sentence": {"es": "Esta noche, él correrá en el parque."}, "text": {"en": "Tonight, he will run in the park."}},
+          "She": {"sentence": {"es": "Mañana, ella correrá en el parque."}, "text": {"en": "Tomorrow, she will run in the park."}},
+          "YouFormal": {"sentence": {"es": "La semana que viene, usted correrá en el parque."}, "text": {"en": "Next week, you will run in the park."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros correremos en el parque mañana."
-            },
-            "text": {
-              "en": "We will run in the park tomorrow."
-            }
-          }
+          "We": {"sentence": {"es": "Más tarde, nosotros correremos en el parque."}, "text": {"en": "Later, we will run in the park."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros correréis en el parque mañana."
-            },
-            "text": {
-              "en": "You will run in the park tomorrow."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Dentro de dos días, vosotros correréis en el parque."}, "text": {"en": "In two days, you all will run in the park."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos correrán en el parque mañana."
-            },
-            "text": {
-              "en": "They will run in the park tomorrow."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes correrán en el parque mañana."
-            },
-            "text": {
-              "en": "You will run in the park tomorrow."
-            }
-          }
+          "They": {"sentence": {"es": "Esta noche, ellos correrán en el parque."}, "text": {"en": "Tonight, they will run in the park."}},
+          "YouPluralFormal": {"sentence": {"es": "Mañana, ustedes correrán en el parque."}, "text": {"en": "Tomorrow, you all will run in the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Dentro de dos días, correré por la playa."}, "text": {"en": "In two days, I will run along the beach."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Correrás por la playa esta noche?"}, "text": {"en": "Will you run along the beach tonight?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él correrá por la playa mañana?"}, "text": {"en": "Will he run along the beach tomorrow?"}},
+          "She": {"sentence": {"es": "¿Ella correrá por la playa la semana que viene?"}, "text": {"en": "Will she run along the beach next week?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted correrá por la playa más tarde?"}, "text": {"en": "Will you run along the beach later?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Correremos por la playa dentro de dos días?"}, "text": {"en": "Will we run along the beach in two days?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Correréis por la playa esta noche?"}, "text": {"en": "Will you all run along the beach tonight?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Correrán por la playa mañana?"}, "text": {"en": "Will they run along the beach tomorrow?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes correrán por la playa la semana que viene?"}, "text": {"en": "Will you all run along the beach next week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta noche, no correré cinco kilómetros."}, "text": {"en": "Tonight, I will not run five kilometers."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Mañana, no correrás cinco kilómetros."}, "text": {"en": "Tomorrow, you will not run five kilometers."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "La semana que viene, él no correrá cinco kilómetros."}, "text": {"en": "Next week, he will not run five kilometers."}},
+          "She": {"sentence": {"es": "Más tarde, ella no correrá cinco kilómetros."}, "text": {"en": "Later, she will not run five kilometers."}},
+          "YouFormal": {"sentence": {"es": "Dentro de dos días, usted no correrá cinco kilómetros."}, "text": {"en": "In two days, you will not run five kilometers."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Esta noche, no correremos cinco kilómetros."}, "text": {"en": "Tonight, we will not run five kilometers."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Mañana, no correréis cinco kilómetros."}, "text": {"en": "Tomorrow, you all will not run five kilometers."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "La semana que viene, no correrán cinco kilómetros."}, "text": {"en": "Next week, they will not run five kilometers."}},
+          "YouPluralFormal": {"sentence": {"es": "Más tarde, ustedes no correrán cinco kilómetros."}, "text": {"en": "Later, you all will not run five kilometers."}}
+        }
+      }
+    ],
+    "conditionalSimple": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Con más tiempo, yo correría en el parque."}, "text": {"en": "With more time, I would run in the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En ese caso, tú correrías en el parque."}, "text": {"en": "In that case, you would run in the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Si fuera posible, él correría en el parque."}, "text": {"en": "If possible, he would run in the park."}},
+          "She": {"sentence": {"es": "Con más tiempo, ella correría en el parque."}, "text": {"en": "With more time, she would run in the park."}},
+          "YouFormal": {"sentence": {"es": "En ese caso, usted correría en el parque."}, "text": {"en": "In that case, you would run in the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Si fuera posible, nosotros correríamos en el parque."}, "text": {"en": "If possible, we would run in the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Con más tiempo, vosotros correríais en el parque."}, "text": {"en": "With more time, you all would run in the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En ese caso, ellos correrían en el parque."}, "text": {"en": "In that case, they would run in the park."}},
+          "YouPluralFormal": {"sentence": {"es": "Si fuera posible, ustedes correrían en el parque."}, "text": {"en": "If possible, you all would run in the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En ese caso, correría por la playa."}, "text": {"en": "In that case, I would run along the beach."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Correrías por la playa si fuera posible?"}, "text": {"en": "Would you run along the beach if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él correría por la playa con más tiempo?"}, "text": {"en": "Would he run along the beach with more time?"}},
+          "She": {"sentence": {"es": "¿Ella correría por la playa en ese caso?"}, "text": {"en": "Would she run along the beach in that case?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted correría por la playa si fuera posible?"}, "text": {"en": "Would you run along the beach if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Correríamos por la playa con más tiempo?"}, "text": {"en": "Would we run along the beach with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Correríais por la playa en ese caso?"}, "text": {"en": "Would you all run along the beach in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Correrían por la playa si fuera posible?"}, "text": {"en": "Would they run along the beach if possible?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes correrían por la playa con más tiempo?"}, "text": {"en": "Would you all run along the beach with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Si fuera posible, no correría cinco kilómetros."}, "text": {"en": "If possible, I would not run five kilometers."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Con más tiempo, no correrías cinco kilómetros."}, "text": {"en": "With more time, you would not run five kilometers."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En ese caso, él no correría cinco kilómetros."}, "text": {"en": "In that case, he would not run five kilometers."}},
+          "She": {"sentence": {"es": "Si fuera posible, ella no correría cinco kilómetros."}, "text": {"en": "If possible, she would not run five kilometers."}},
+          "YouFormal": {"sentence": {"es": "Con más tiempo, usted no correría cinco kilómetros."}, "text": {"en": "With more time, you would not run five kilometers."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En ese caso, no correríamos cinco kilómetros."}, "text": {"en": "In that case, we would not run five kilometers."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Si fuera posible, no correríais cinco kilómetros."}, "text": {"en": "If possible, you all would not run five kilometers."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Con más tiempo, no correrían cinco kilómetros."}, "text": {"en": "With more time, they would not run five kilometers."}},
+          "YouPluralFormal": {"sentence": {"es": "En ese caso, ustedes no correrían cinco kilómetros."}, "text": {"en": "In that case, you all would not run five kilometers."}}
+        }
+      }
+    ],
+    "presentSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Es importante que yo corra en el parque."}, "text": {"en": "It is important for me to run in the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Es importante que tú corras en el parque."}, "text": {"en": "It is important for you to run in the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Es importante que él corra en el parque."}, "text": {"en": "It is important for him to run in the park."}},
+          "She": {"sentence": {"es": "Es importante que ella corra en el parque."}, "text": {"en": "It is important for her to run in the park."}},
+          "YouFormal": {"sentence": {"es": "Es importante que usted corra en el parque."}, "text": {"en": "It is important for you to run in the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Es importante que nosotros corramos en el parque."}, "text": {"en": "It is important for us to run in the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Es importante que vosotros corráis en el parque."}, "text": {"en": "It is important for you all to run in the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Es importante que ellos corran en el parque."}, "text": {"en": "It is important for them to run in the park."}},
+          "YouPluralFormal": {"sentence": {"es": "Es importante que ustedes corran en el parque."}, "text": {"en": "It is important for you all to run in the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Es necesario que corra por la playa?"}, "text": {"en": "Is it necessary for me to run along the beach?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Es necesario que corras por la playa?"}, "text": {"en": "Is it necessary for you to run along the beach?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Es necesario que él corra por la playa?"}, "text": {"en": "Is it necessary for him to run along the beach?"}},
+          "She": {"sentence": {"es": "¿Es necesario que ella corra por la playa?"}, "text": {"en": "Is it necessary for her to run along the beach?"}},
+          "YouFormal": {"sentence": {"es": "¿Es necesario que usted corra por la playa?"}, "text": {"en": "Is it necessary for you to run along the beach?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Es necesario que corramos por la playa?"}, "text": {"en": "Is it necessary for us to run along the beach?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Es necesario que corráis por la playa?"}, "text": {"en": "Is it necessary for you all to run along the beach?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Es necesario que corran por la playa?"}, "text": {"en": "Is it necessary for them to run along the beach?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Es necesario que ustedes corran por la playa?"}, "text": {"en": "Is it necessary for you all to run along the beach?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No es necesario que corra cinco kilómetros."}, "text": {"en": "It is not necessary for me to run five kilometers."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No es necesario que corras cinco kilómetros."}, "text": {"en": "It is not necessary for you to run five kilometers."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No es necesario que él corra cinco kilómetros."}, "text": {"en": "It is not necessary for him to run five kilometers."}},
+          "She": {"sentence": {"es": "No es necesario que ella corra cinco kilómetros."}, "text": {"en": "It is not necessary for her to run five kilometers."}},
+          "YouFormal": {"sentence": {"es": "No es necesario que usted corra cinco kilómetros."}, "text": {"en": "It is not necessary for you to run five kilometers."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No es necesario que corramos cinco kilómetros."}, "text": {"en": "It is not necessary for us to run five kilometers."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No es necesario que corráis cinco kilómetros."}, "text": {"en": "It is not necessary for you all to run five kilometers."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No es necesario que corran cinco kilómetros."}, "text": {"en": "It is not necessary for them to run five kilometers."}},
+          "YouPluralFormal": {"sentence": {"es": "No es necesario que ustedes corran cinco kilómetros."}, "text": {"en": "It is not necessary for you all to run five kilometers."}}
+        }
+      }
+    ],
+    "imperfectSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Era importante que yo corriera en el parque."}, "text": {"en": "It was important for me to run in the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Era importante que tú corrieras en el parque."}, "text": {"en": "It was important for you to run in the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Era importante que él corriera en el parque."}, "text": {"en": "It was important for him to run in the park."}},
+          "She": {"sentence": {"es": "Era importante que ella corriera en el parque."}, "text": {"en": "It was important for her to run in the park."}},
+          "YouFormal": {"sentence": {"es": "Era importante que usted corriera en el parque."}, "text": {"en": "It was important for you to run in the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Era importante que nosotros corriéramos en el parque."}, "text": {"en": "It was important for us to run in the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Era importante que vosotros corrierais en el parque."}, "text": {"en": "It was important for you all to run in the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Era importante que ellos corrieran en el parque."}, "text": {"en": "It was important for them to run in the park."}},
+          "YouPluralFormal": {"sentence": {"es": "Era importante que ustedes corrieran en el parque."}, "text": {"en": "It was important for you all to run in the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Era necesario que corriera por la playa?"}, "text": {"en": "Was it necessary for me to run along the beach?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Era necesario que corrieras por la playa?"}, "text": {"en": "Was it necessary for you to run along the beach?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Era necesario que él corriera por la playa?"}, "text": {"en": "Was it necessary for him to run along the beach?"}},
+          "She": {"sentence": {"es": "¿Era necesario que ella corriera por la playa?"}, "text": {"en": "Was it necessary for her to run along the beach?"}},
+          "YouFormal": {"sentence": {"es": "¿Era necesario que usted corriera por la playa?"}, "text": {"en": "Was it necessary for you to run along the beach?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Era necesario que corriéramos por la playa?"}, "text": {"en": "Was it necessary for us to run along the beach?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Era necesario que corrierais por la playa?"}, "text": {"en": "Was it necessary for you all to run along the beach?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Era necesario que corrieran por la playa?"}, "text": {"en": "Was it necessary for them to run along the beach?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Era necesario que ustedes corrieran por la playa?"}, "text": {"en": "Was it necessary for you all to run along the beach?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No era necesario que corriera cinco kilómetros."}, "text": {"en": "It was not necessary for me to run five kilometers."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No era necesario que corrieras cinco kilómetros."}, "text": {"en": "It was not necessary for you to run five kilometers."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No era necesario que él corriera cinco kilómetros."}, "text": {"en": "It was not necessary for him to run five kilometers."}},
+          "She": {"sentence": {"es": "No era necesario que ella corriera cinco kilómetros."}, "text": {"en": "It was not necessary for her to run five kilometers."}},
+          "YouFormal": {"sentence": {"es": "No era necesario que usted corriera cinco kilómetros."}, "text": {"en": "It was not necessary for you to run five kilometers."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No era necesario que corriéramos cinco kilómetros."}, "text": {"en": "It was not necessary for us to run five kilometers."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No era necesario que corrierais cinco kilómetros."}, "text": {"en": "It was not necessary for you all to run five kilometers."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No era necesario que corrieran cinco kilómetros."}, "text": {"en": "It was not necessary for them to run five kilometers."}},
+          "YouPluralFormal": {"sentence": {"es": "No era necesario que ustedes corrieran cinco kilómetros."}, "text": {"en": "It was not necessary for you all to run five kilometers."}}
         }
       }
     ]

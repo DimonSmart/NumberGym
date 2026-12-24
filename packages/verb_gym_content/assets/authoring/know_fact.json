@@ -8,478 +8,1409 @@
     "id": "know_fact",
     "meaning": {
       "en": {
-        "short": "to know a fact",
-        "description": "Practice to know a fact in present, past, and future sentences."
+        "short": "to know the answer",
+        "description": "Practice this meaning in varied everyday contexts and verb forms."
       },
       "es": {
-        "short": "saber un dato",
-        "description": "Practicar saber un dato en frases de presente, pasado y futuro."
+        "short": "saber la respuesta",
+        "description": "Practica este significado en situaciones cotidianas y distintas formas verbales."
       }
     }
-  },
+  }
+,
   "examples": {
     "presentIndicative": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo sé un dato."
-            },
-            "text": {
-              "en": "I know a fact."
-            }
-          }
+          "I": {"sentence": {"es": "Yo sé la respuesta."}, "text": {"en": "I know the answer."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú sabes un dato."
-            },
-            "text": {
-              "en": "You know a fact."
-            }
-          }
+          "You": {"sentence": {"es": "Tú sabes la respuesta."}, "text": {"en": "You know the answer."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él sabe un dato."
-            },
-            "text": {
-              "en": "He knows a fact."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella sabe un dato."
-            },
-            "text": {
-              "en": "She knows a fact."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted sabe un dato."
-            },
-            "text": {
-              "en": "You know a fact."
-            }
-          }
+          "He": {"sentence": {"es": "Él sabe la respuesta."}, "text": {"en": "He knows the answer."}},
+          "She": {"sentence": {"es": "Ella sabe la respuesta."}, "text": {"en": "She knows the answer."}},
+          "YouFormal": {"sentence": {"es": "Usted sabe la respuesta."}, "text": {"en": "You know the answer."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros sabemos un dato."
-            },
-            "text": {
-              "en": "We know a fact."
-            }
-          }
+          "We": {"sentence": {"es": "Nosotros sabemos la respuesta."}, "text": {"en": "We know the answer."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros sabéis un dato."
-            },
-            "text": {
-              "en": "You know a fact."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Vosotros sabéis la respuesta."}, "text": {"en": "You all know the answer."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos saben un dato."
-            },
-            "text": {
-              "en": "They know a fact."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes saben un dato."
-            },
-            "text": {
-              "en": "You know a fact."
-            }
-          }
+          "They": {"sentence": {"es": "Ellos saben la respuesta."}, "text": {"en": "They know the answer."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes saben la respuesta."}, "text": {"en": "You all know the answer."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Sé el resultado."}, "text": {"en": "I know the result."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Sabes el resultado?"}, "text": {"en": "Do you know the result?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él sabe el resultado?"}, "text": {"en": "Does he know the result?"}},
+          "She": {"sentence": {"es": "¿Ella sabe el resultado?"}, "text": {"en": "Does she know the result?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted sabe el resultado?"}, "text": {"en": "Do you know the result?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Sabemos el resultado?"}, "text": {"en": "Do we know the result?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Sabéis el resultado?"}, "text": {"en": "Do you all know the result?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Saben el resultado?"}, "text": {"en": "Do they know the result?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes saben el resultado?"}, "text": {"en": "Do you all know the result?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No sé la dirección."}, "text": {"en": "I do not know the address."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No sabes la dirección."}, "text": {"en": "You do not know the address."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él no sabe la dirección."}, "text": {"en": "He does not know the address."}},
+          "She": {"sentence": {"es": "Ella no sabe la dirección."}, "text": {"en": "She does not know the address."}},
+          "YouFormal": {"sentence": {"es": "Usted no sabe la dirección."}, "text": {"en": "You do not know the address."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No sabemos la dirección."}, "text": {"en": "We do not know the address."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No sabéis la dirección."}, "text": {"en": "You all do not know the address."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No saben la dirección."}, "text": {"en": "They do not know the address."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes no saben la dirección."}, "text": {"en": "You all do not know the address."}}
+        }
+      }
+    ],
+    "presentPerfect": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Últimamente, yo he sabido la respuesta."}, "text": {"en": "Lately, I have found out the answer."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Hoy, tú has sabido la respuesta."}, "text": {"en": "Today, you have found out the answer."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Esta semana, él ha sabido la respuesta."}, "text": {"en": "This week, he has found out the answer."}},
+          "She": {"sentence": {"es": "Esta mañana, ella ha sabido la respuesta."}, "text": {"en": "This morning, she has found out the answer."}},
+          "YouFormal": {"sentence": {"es": "Últimamente, usted ha sabido la respuesta."}, "text": {"en": "Lately, you have found out the answer."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Hoy, nosotros hemos sabido la respuesta."}, "text": {"en": "Today, we have found out the answer."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta semana, vosotros habéis sabido la respuesta."}, "text": {"en": "This week, you all have found out the answer."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Esta mañana, ellos han sabido la respuesta."}, "text": {"en": "This morning, they have found out the answer."}},
+          "YouPluralFormal": {"sentence": {"es": "Últimamente, ustedes han sabido la respuesta."}, "text": {"en": "Lately, you all have found out the answer."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Hoy, he sabido el resultado."}, "text": {"en": "Today, I have found out the result."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Has sabido el resultado esta semana?"}, "text": {"en": "Have you found out the result this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él ha sabido el resultado esta mañana?"}, "text": {"en": "Has he found out the result this morning?"}},
+          "She": {"sentence": {"es": "¿Ella ha sabido el resultado últimamente?"}, "text": {"en": "Has she found out the result lately?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted ha sabido el resultado hoy?"}, "text": {"en": "Have you found out the result today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Hemos sabido el resultado esta semana?"}, "text": {"en": "Have we found out the result this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Habéis sabido el resultado esta mañana?"}, "text": {"en": "Have you all found out the result this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Han sabido el resultado últimamente?"}, "text": {"en": "Have they found out the result lately?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes han sabido el resultado hoy?"}, "text": {"en": "Have you all found out the result today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todavía no he sabido la dirección."}, "text": {"en": "I have not found out the address yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todavía no has sabido la dirección."}, "text": {"en": "You have not found out the address yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él todavía no ha sabido la dirección."}, "text": {"en": "He has not found out the address yet."}},
+          "She": {"sentence": {"es": "Ella todavía no ha sabido la dirección."}, "text": {"en": "She has not found out the address yet."}},
+          "YouFormal": {"sentence": {"es": "Usted todavía no ha sabido la dirección."}, "text": {"en": "You have not found out the address yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todavía no hemos sabido la dirección."}, "text": {"en": "We have not found out the address yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todavía no habéis sabido la dirección."}, "text": {"en": "You all have not found out the address yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todavía no han sabido la dirección."}, "text": {"en": "They have not found out the address yet."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes todavía no han sabido la dirección."}, "text": {"en": "You all have not found out the address yet."}}
         }
       }
     ],
     "preterite": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo supe un dato ayer."
-            },
-            "text": {
-              "en": "I knew a fact yesterday."
-            }
-          }
+          "I": {"sentence": {"es": "Hace dos días, yo supe la respuesta."}, "text": {"en": "Two days ago, I found out the answer."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú supiste un dato ayer."
-            },
-            "text": {
-              "en": "You knew a fact yesterday."
-            }
-          }
+          "You": {"sentence": {"es": "El otro día, tú supiste la respuesta."}, "text": {"en": "The other day, you found out the answer."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él supo un dato ayer."
-            },
-            "text": {
-              "en": "He knew a fact yesterday."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella supo un dato ayer."
-            },
-            "text": {
-              "en": "She knew a fact yesterday."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted supo un dato ayer."
-            },
-            "text": {
-              "en": "You knew a fact yesterday."
-            }
-          }
+          "He": {"sentence": {"es": "Anoche, él supo la respuesta."}, "text": {"en": "Last night, he found out the answer."}},
+          "She": {"sentence": {"es": "Ayer, ella supo la respuesta."}, "text": {"en": "Yesterday, she found out the answer."}},
+          "YouFormal": {"sentence": {"es": "El lunes pasado, usted supo la respuesta."}, "text": {"en": "Last Monday, you found out the answer."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros supimos un dato ayer."
-            },
-            "text": {
-              "en": "We knew a fact yesterday."
-            }
-          }
+          "We": {"sentence": {"es": "La semana pasada, nosotros supimos la respuesta."}, "text": {"en": "Last week, we found out the answer."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros supisteis un dato ayer."
-            },
-            "text": {
-              "en": "You knew a fact yesterday."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Hace dos días, vosotros supisteis la respuesta."}, "text": {"en": "Two days ago, you all found out the answer."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos supieron un dato ayer."
-            },
-            "text": {
-              "en": "They knew a fact yesterday."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes supieron un dato ayer."
-            },
-            "text": {
-              "en": "You knew a fact yesterday."
-            }
-          }
+          "They": {"sentence": {"es": "El otro día, ellos supieron la respuesta."}, "text": {"en": "The other day, they found out the answer."}},
+          "YouPluralFormal": {"sentence": {"es": "Anoche, ustedes supieron la respuesta."}, "text": {"en": "Last night, you all found out the answer."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Supe la verdad por la mañana."}, "text": {"en": "I found out the truth in the morning."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Supiste el resultado anoche?"}, "text": {"en": "Did you find out the result last night?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él supo el resultado ayer?"}, "text": {"en": "Did he find out the result yesterday?"}},
+          "She": {"sentence": {"es": "¿Ella supo el resultado el lunes pasado?"}, "text": {"en": "Did she find out the result last Monday?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted supo el resultado la semana pasada?"}, "text": {"en": "Did you find out the result last week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Supimos el resultado hace dos días?"}, "text": {"en": "Did we find out the result two days ago?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Supisteis el resultado el otro día?"}, "text": {"en": "Did you all find out the result the other day?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Supieron el resultado anoche?"}, "text": {"en": "Did they find out the result last night?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes supieron el resultado ayer?"}, "text": {"en": "Did you all find out the result yesterday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Anoche, no supe la dirección."}, "text": {"en": "Last night, I did not find out the address."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Ayer, no supiste la dirección."}, "text": {"en": "Yesterday, you did not find out the address."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "El lunes pasado, él no supo la dirección."}, "text": {"en": "Last Monday, he did not find out the address."}},
+          "She": {"sentence": {"es": "La semana pasada, ella no supo la dirección."}, "text": {"en": "Last week, she did not find out the address."}},
+          "YouFormal": {"sentence": {"es": "Hace dos días, usted no supo la dirección."}, "text": {"en": "Two days ago, you did not find out the address."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "El otro día, no supimos la dirección."}, "text": {"en": "The other day, we did not find out the address."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Anoche, no supisteis la dirección."}, "text": {"en": "Last night, you all did not find out the address."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Ayer, no supieron la dirección."}, "text": {"en": "Yesterday, they did not find out the address."}},
+          "YouPluralFormal": {"sentence": {"es": "El lunes pasado, ustedes no supieron la dirección."}, "text": {"en": "Last Monday, you all did not find out the address."}}
+        }
+      }
+    ],
+    "imperfectIndicative": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todos los días en aquella época, yo sabía la respuesta."}, "text": {"en": "Every day back then, I knew the answer."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Antes, tú sabías la respuesta."}, "text": {"en": "In the past, you knew the answer."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En aquella época, él sabía la respuesta."}, "text": {"en": "Back then, he knew the answer."}},
+          "She": {"sentence": {"es": "Por aquel entonces, ella sabía la respuesta."}, "text": {"en": "At that time, she knew the answer."}},
+          "YouFormal": {"sentence": {"es": "Todos los días en aquella época, usted sabía la respuesta."}, "text": {"en": "Every day back then, you knew the answer."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Antes, nosotros sabíamos la respuesta."}, "text": {"en": "In the past, we knew the answer."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En aquella época, vosotros sabíais la respuesta."}, "text": {"en": "Back then, you all knew the answer."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Por aquel entonces, ellos sabían la respuesta."}, "text": {"en": "At that time, they knew the answer."}},
+          "YouPluralFormal": {"sentence": {"es": "Todos los días en aquella época, ustedes sabían la respuesta."}, "text": {"en": "Every day back then, you all knew the answer."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No sabía dónde estaba la estación."}, "text": {"en": "I did not know where the station was."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Sabías el resultado en aquella época?"}, "text": {"en": "Did you know the result back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él sabía el resultado por aquel entonces?"}, "text": {"en": "Did he know the result at that time?"}},
+          "She": {"sentence": {"es": "¿Ella sabía el resultado todos los días en aquella época?"}, "text": {"en": "Did she know the result every day back then?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted sabía el resultado antes?"}, "text": {"en": "Did you know the result in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Sabíamos el resultado en aquella época?"}, "text": {"en": "Did we know the result back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Sabíais el resultado por aquel entonces?"}, "text": {"en": "Did you all know the result at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Sabían el resultado todos los días en aquella época?"}, "text": {"en": "Did they know the result every day back then?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes sabían el resultado antes?"}, "text": {"en": "Did you all know the result in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En aquella época, no sabía la dirección."}, "text": {"en": "Back then, I did not know the address."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Por aquel entonces, no sabías la dirección."}, "text": {"en": "At that time, you did not know the address."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Todos los días en aquella época, él no sabía la dirección."}, "text": {"en": "Every day back then, he did not know the address."}},
+          "She": {"sentence": {"es": "Antes, ella no sabía la dirección."}, "text": {"en": "In the past, she did not know the address."}},
+          "YouFormal": {"sentence": {"es": "En aquella época, usted no sabía la dirección."}, "text": {"en": "Back then, you did not know the address."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Por aquel entonces, no sabíamos la dirección."}, "text": {"en": "At that time, we did not know the address."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todos los días en aquella época, no sabíais la dirección."}, "text": {"en": "Every day back then, you all did not know the address."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Antes, no sabían la dirección."}, "text": {"en": "In the past, they did not know the address."}},
+          "YouPluralFormal": {"sentence": {"es": "En aquella época, ustedes no sabían la dirección."}, "text": {"en": "Back then, you all did not know the address."}}
+        }
+      }
+    ],
+    "nearFuture": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Este fin de semana, yo voy a saber la respuesta."}, "text": {"en": "This weekend, I am going to find out the answer."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En unos minutos, tú vas a saber la respuesta."}, "text": {"en": "In a few minutes, you are going to find out the answer."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Mañana, él va a saber la respuesta."}, "text": {"en": "Tomorrow, he is going to find out the answer."}},
+          "She": {"sentence": {"es": "Esta tarde, ella va a saber la respuesta."}, "text": {"en": "This afternoon, she is going to find out the answer."}},
+          "YouFormal": {"sentence": {"es": "Dentro de un rato, usted va a saber la respuesta."}, "text": {"en": "In a little while, you are going to find out the answer."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Este fin de semana, nosotros vamos a saber la respuesta."}, "text": {"en": "This weekend, we are going to find out the answer."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En unos minutos, vosotros vais a saber la respuesta."}, "text": {"en": "In a few minutes, you all are going to find out the answer."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Mañana, ellos van a saber la respuesta."}, "text": {"en": "Tomorrow, they are going to find out the answer."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta tarde, ustedes van a saber la respuesta."}, "text": {"en": "This afternoon, you all are going to find out the answer."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En unos minutos, voy a saber el resultado."}, "text": {"en": "In a few minutes, I am going to find out the result."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Vas a saber el resultado mañana?"}, "text": {"en": "Are you going to find out the result tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él va a saber el resultado esta tarde?"}, "text": {"en": "Is he going to find out the result this afternoon?"}},
+          "She": {"sentence": {"es": "¿Ella va a saber el resultado dentro de un rato?"}, "text": {"en": "Is she going to find out the result in a little while?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted va a saber el resultado este fin de semana?"}, "text": {"en": "Are you going to find out the result this weekend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Vamos a saber el resultado en unos minutos?"}, "text": {"en": "Are we going to find out the result in a few minutes?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Vais a saber el resultado mañana?"}, "text": {"en": "Are you all going to find out the result tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Van a saber el resultado esta tarde?"}, "text": {"en": "Are they going to find out the result this afternoon?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes van a saber el resultado dentro de un rato?"}, "text": {"en": "Are you all going to find out the result in a little while?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Mañana, no voy a saber la dirección."}, "text": {"en": "Tomorrow, I am not going to find out the address."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Esta tarde, no vas a saber la dirección."}, "text": {"en": "This afternoon, you are not going to find out the address."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Dentro de un rato, él no va a saber la dirección."}, "text": {"en": "In a little while, he is not going to find out the address."}},
+          "She": {"sentence": {"es": "Este fin de semana, ella no va a saber la dirección."}, "text": {"en": "This weekend, she is not going to find out the address."}},
+          "YouFormal": {"sentence": {"es": "En unos minutos, usted no va a saber la dirección."}, "text": {"en": "In a few minutes, you are not going to find out the address."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Mañana, no vamos a saber la dirección."}, "text": {"en": "Tomorrow, we are not going to find out the address."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta tarde, no vais a saber la dirección."}, "text": {"en": "This afternoon, you all are not going to find out the address."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Dentro de un rato, no van a saber la dirección."}, "text": {"en": "In a little while, they are not going to find out the address."}},
+          "YouPluralFormal": {"sentence": {"es": "Este fin de semana, ustedes no van a saber la dirección."}, "text": {"en": "This weekend, you all are not going to find out the address."}}
         }
       }
     ],
     "futureSimple": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo sabré un dato mañana."
-            },
-            "text": {
-              "en": "I will know a fact tomorrow."
-            }
-          }
+          "I": {"sentence": {"es": "Más tarde, yo sabré la respuesta."}, "text": {"en": "Later, I will find out the answer."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú sabrás un dato mañana."
-            },
-            "text": {
-              "en": "You will know a fact tomorrow."
-            }
-          }
+          "You": {"sentence": {"es": "Dentro de dos días, tú sabrás la respuesta."}, "text": {"en": "In two days, you will find out the answer."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él sabrá un dato mañana."
-            },
-            "text": {
-              "en": "He will know a fact tomorrow."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella sabrá un dato mañana."
-            },
-            "text": {
-              "en": "She will know a fact tomorrow."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted sabrá un dato mañana."
-            },
-            "text": {
-              "en": "You will know a fact tomorrow."
-            }
-          }
+          "He": {"sentence": {"es": "Esta noche, él sabrá la respuesta."}, "text": {"en": "Tonight, he will find out the answer."}},
+          "She": {"sentence": {"es": "Mañana, ella sabrá la respuesta."}, "text": {"en": "Tomorrow, she will find out the answer."}},
+          "YouFormal": {"sentence": {"es": "La semana que viene, usted sabrá la respuesta."}, "text": {"en": "Next week, you will find out the answer."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros sabremos un dato mañana."
-            },
-            "text": {
-              "en": "We will know a fact tomorrow."
-            }
-          }
+          "We": {"sentence": {"es": "Más tarde, nosotros sabremos la respuesta."}, "text": {"en": "Later, we will find out the answer."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros sabréis un dato mañana."
-            },
-            "text": {
-              "en": "You will know a fact tomorrow."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Dentro de dos días, vosotros sabréis la respuesta."}, "text": {"en": "In two days, you all will find out the answer."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos sabrán un dato mañana."
-            },
-            "text": {
-              "en": "They will know a fact tomorrow."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes sabrán un dato mañana."
-            },
-            "text": {
-              "en": "You will know a fact tomorrow."
-            }
-          }
+          "They": {"sentence": {"es": "Esta noche, ellos sabrán la respuesta."}, "text": {"en": "Tonight, they will find out the answer."}},
+          "YouPluralFormal": {"sentence": {"es": "Mañana, ustedes sabrán la respuesta."}, "text": {"en": "Tomorrow, you all will find out the answer."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Dentro de dos días, sabré el resultado."}, "text": {"en": "In two days, I will find out the result."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Sabrás el resultado esta noche?"}, "text": {"en": "Will you find out the result tonight?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él sabrá el resultado mañana?"}, "text": {"en": "Will he find out the result tomorrow?"}},
+          "She": {"sentence": {"es": "¿Ella sabrá el resultado la semana que viene?"}, "text": {"en": "Will she find out the result next week?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted sabrá el resultado más tarde?"}, "text": {"en": "Will you find out the result later?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Sabremos el resultado dentro de dos días?"}, "text": {"en": "Will we find out the result in two days?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Sabréis el resultado esta noche?"}, "text": {"en": "Will you all find out the result tonight?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Sabrán el resultado mañana?"}, "text": {"en": "Will they find out the result tomorrow?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes sabrán el resultado la semana que viene?"}, "text": {"en": "Will you all find out the result next week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta noche, no sabré la dirección."}, "text": {"en": "Tonight, I will not find out the address."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Mañana, no sabrás la dirección."}, "text": {"en": "Tomorrow, you will not find out the address."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "La semana que viene, él no sabrá la dirección."}, "text": {"en": "Next week, he will not find out the address."}},
+          "She": {"sentence": {"es": "Más tarde, ella no sabrá la dirección."}, "text": {"en": "Later, she will not find out the address."}},
+          "YouFormal": {"sentence": {"es": "Dentro de dos días, usted no sabrá la dirección."}, "text": {"en": "In two days, you will not find out the address."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Esta noche, no sabremos la dirección."}, "text": {"en": "Tonight, we will not find out the address."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Mañana, no sabréis la dirección."}, "text": {"en": "Tomorrow, you all will not find out the address."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "La semana que viene, no sabrán la dirección."}, "text": {"en": "Next week, they will not find out the address."}},
+          "YouPluralFormal": {"sentence": {"es": "Más tarde, ustedes no sabrán la dirección."}, "text": {"en": "Later, you all will not find out the address."}}
+        }
+      }
+    ],
+    "conditionalSimple": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En ese caso, yo sabría la respuesta."}, "text": {"en": "In that case, I would know the answer."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Si fuera posible, tú sabrías la respuesta."}, "text": {"en": "If possible, you would know the answer."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Con más tiempo, él sabría la respuesta."}, "text": {"en": "With more time, he would know the answer."}},
+          "She": {"sentence": {"es": "En ese caso, ella sabría la respuesta."}, "text": {"en": "In that case, she would know the answer."}},
+          "YouFormal": {"sentence": {"es": "Si fuera posible, usted sabría la respuesta."}, "text": {"en": "If possible, you would know the answer."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Con más tiempo, nosotros sabríamos la respuesta."}, "text": {"en": "With more time, we would know the answer."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En ese caso, vosotros sabríais la respuesta."}, "text": {"en": "In that case, you all would know the answer."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Si fuera posible, ellos sabrían la respuesta."}, "text": {"en": "If possible, they would know the answer."}},
+          "YouPluralFormal": {"sentence": {"es": "Con más tiempo, ustedes sabrían la respuesta."}, "text": {"en": "With more time, you all would know the answer."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Si fuera posible, sabría el resultado."}, "text": {"en": "If possible, I would know the result."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Sabrías el resultado con más tiempo?"}, "text": {"en": "Would you know the result with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él sabría el resultado en ese caso?"}, "text": {"en": "Would he know the result in that case?"}},
+          "She": {"sentence": {"es": "¿Ella sabría el resultado si fuera posible?"}, "text": {"en": "Would she know the result if possible?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted sabría el resultado con más tiempo?"}, "text": {"en": "Would you know the result with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Sabríamos el resultado en ese caso?"}, "text": {"en": "Would we know the result in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Sabríais el resultado si fuera posible?"}, "text": {"en": "Would you all know the result if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Sabrían el resultado con más tiempo?"}, "text": {"en": "Would they know the result with more time?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes sabrían el resultado en ese caso?"}, "text": {"en": "Would you all know the result in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Con más tiempo, no sabría la dirección."}, "text": {"en": "With more time, I would not know the address."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En ese caso, no sabrías la dirección."}, "text": {"en": "In that case, you would not know the address."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Si fuera posible, él no sabría la dirección."}, "text": {"en": "If possible, he would not know the address."}},
+          "She": {"sentence": {"es": "Con más tiempo, ella no sabría la dirección."}, "text": {"en": "With more time, she would not know the address."}},
+          "YouFormal": {"sentence": {"es": "En ese caso, usted no sabría la dirección."}, "text": {"en": "In that case, you would not know the address."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Si fuera posible, no sabríamos la dirección."}, "text": {"en": "If possible, we would not know the address."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Con más tiempo, no sabríais la dirección."}, "text": {"en": "With more time, you all would not know the address."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En ese caso, no sabrían la dirección."}, "text": {"en": "In that case, they would not know the address."}},
+          "YouPluralFormal": {"sentence": {"es": "Si fuera posible, ustedes no sabrían la dirección."}, "text": {"en": "If possible, you all would not know the address."}}
+        }
+      }
+    ],
+    "presentSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Es importante que yo sepa la respuesta."}, "text": {"en": "It is important for me to know the answer."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Es importante que tú sepas la respuesta."}, "text": {"en": "It is important for you to know the answer."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Es importante que él sepa la respuesta."}, "text": {"en": "It is important for him to know the answer."}},
+          "She": {"sentence": {"es": "Es importante que ella sepa la respuesta."}, "text": {"en": "It is important for her to know the answer."}},
+          "YouFormal": {"sentence": {"es": "Es importante que usted sepa la respuesta."}, "text": {"en": "It is important for you to know the answer."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Es importante que nosotros sepamos la respuesta."}, "text": {"en": "It is important for us to know the answer."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Es importante que vosotros sepáis la respuesta."}, "text": {"en": "It is important for you all to know the answer."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Es importante que ellos sepan la respuesta."}, "text": {"en": "It is important for them to know the answer."}},
+          "YouPluralFormal": {"sentence": {"es": "Es importante que ustedes sepan la respuesta."}, "text": {"en": "It is important for you all to know the answer."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Es necesario que sepa el resultado?"}, "text": {"en": "Is it necessary for me to know the result?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Es importante que sepas la dirección."}, "text": {"en": "It is important that you know the address."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Es necesario que él sepa el resultado?"}, "text": {"en": "Is it necessary for him to know the result?"}},
+          "She": {"sentence": {"es": "¿Es necesario que ella sepa el resultado?"}, "text": {"en": "Is it necessary for her to know the result?"}},
+          "YouFormal": {"sentence": {"es": "¿Es necesario que usted sepa el resultado?"}, "text": {"en": "Is it necessary for you to know the result?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Es necesario que sepamos el resultado?"}, "text": {"en": "Is it necessary for us to know the result?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Es necesario que sepáis el resultado?"}, "text": {"en": "Is it necessary for you all to know the result?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Es necesario que sepan el resultado?"}, "text": {"en": "Is it necessary for them to know the result?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Es necesario que ustedes sepan el resultado?"}, "text": {"en": "Is it necessary for you all to know the result?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No es necesario que sepa la dirección."}, "text": {"en": "It is not necessary for me to know the address."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No es necesario que sepas la dirección."}, "text": {"en": "It is not necessary for you to know the address."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No es necesario que él sepa la dirección."}, "text": {"en": "It is not necessary for him to know the address."}},
+          "She": {"sentence": {"es": "No es necesario que ella sepa la dirección."}, "text": {"en": "It is not necessary for her to know the address."}},
+          "YouFormal": {"sentence": {"es": "No es necesario que usted sepa la dirección."}, "text": {"en": "It is not necessary for you to know the address."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No es necesario que sepamos la dirección."}, "text": {"en": "It is not necessary for us to know the address."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No es necesario que sepáis la dirección."}, "text": {"en": "It is not necessary for you all to know the address."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No es necesario que sepan la dirección."}, "text": {"en": "It is not necessary for them to know the address."}},
+          "YouPluralFormal": {"sentence": {"es": "No es necesario que ustedes sepan la dirección."}, "text": {"en": "It is not necessary for you all to know the address."}}
+        }
+      }
+    ],
+    "imperfectSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Era importante que yo supiera la respuesta."}, "text": {"en": "It was important for me to know the answer."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Era importante que tú supieras la respuesta."}, "text": {"en": "It was important for you to know the answer."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Era importante que él supiera la respuesta."}, "text": {"en": "It was important for him to know the answer."}},
+          "She": {"sentence": {"es": "Era importante que ella supiera la respuesta."}, "text": {"en": "It was important for her to know the answer."}},
+          "YouFormal": {"sentence": {"es": "Era importante que usted supiera la respuesta."}, "text": {"en": "It was important for you to know the answer."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Era importante que nosotros supiéramos la respuesta."}, "text": {"en": "It was important for us to know the answer."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Era importante que vosotros supierais la respuesta."}, "text": {"en": "It was important for you all to know the answer."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Era importante que ellos supieran la respuesta."}, "text": {"en": "It was important for them to know the answer."}},
+          "YouPluralFormal": {"sentence": {"es": "Era importante que ustedes supieran la respuesta."}, "text": {"en": "It was important for you all to know the answer."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Era necesario que supiera el resultado?"}, "text": {"en": "Was it necessary for me to know the result?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Era necesario que supieras el resultado?"}, "text": {"en": "Was it necessary for you to know the result?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Era necesario que él supiera el resultado?"}, "text": {"en": "Was it necessary for him to know the result?"}},
+          "She": {"sentence": {"es": "¿Era necesario que ella supiera el resultado?"}, "text": {"en": "Was it necessary for her to know the result?"}},
+          "YouFormal": {"sentence": {"es": "¿Era necesario que usted supiera el resultado?"}, "text": {"en": "Was it necessary for you to know the result?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Era necesario que supiéramos el resultado?"}, "text": {"en": "Was it necessary for us to know the result?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Era necesario que supierais el resultado?"}, "text": {"en": "Was it necessary for you all to know the result?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Era necesario que supieran el resultado?"}, "text": {"en": "Was it necessary for them to know the result?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Era necesario que ustedes supieran el resultado?"}, "text": {"en": "Was it necessary for you all to know the result?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No era necesario que supiera la dirección."}, "text": {"en": "It was not necessary for me to know the address."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No era necesario que supieras la dirección."}, "text": {"en": "It was not necessary for you to know the address."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No era necesario que él supiera la dirección."}, "text": {"en": "It was not necessary for him to know the address."}},
+          "She": {"sentence": {"es": "No era necesario que ella supiera la dirección."}, "text": {"en": "It was not necessary for her to know the address."}},
+          "YouFormal": {"sentence": {"es": "No era necesario que usted supiera la dirección."}, "text": {"en": "It was not necessary for you to know the address."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No era necesario que supiéramos la dirección."}, "text": {"en": "It was not necessary for us to know the address."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No era necesario que supierais la dirección."}, "text": {"en": "It was not necessary for you all to know the address."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No era necesario que supieran la dirección."}, "text": {"en": "It was not necessary for them to know the address."}},
+          "YouPluralFormal": {"sentence": {"es": "No era necesario que ustedes supieran la dirección."}, "text": {"en": "It was not necessary for you all to know the address."}}
         }
       }
     ]

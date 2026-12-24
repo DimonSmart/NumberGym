@@ -9,477 +9,1408 @@
     "meaning": {
       "en": {
         "short": "to understand the lesson",
-        "description": "Practice to understand the lesson in present, past, and future sentences."
+        "description": "Practice this meaning in varied everyday contexts and verb forms."
       },
       "es": {
         "short": "entender la lección",
-        "description": "Practicar entender la lección en frases de presente, pasado y futuro."
+        "description": "Practica este significado en situaciones cotidianas y distintas formas verbales."
       }
     }
-  },
+  }
+,
   "examples": {
     "presentIndicative": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo entiendo la lección."
-            },
-            "text": {
-              "en": "I understand the lesson."
-            }
-          }
+          "I": {"sentence": {"es": "Por lo general, yo entiendo la lección."}, "text": {"en": "Usually, I understand the lesson."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú entiendes la lección."
-            },
-            "text": {
-              "en": "You understand the lesson."
-            }
-          }
+          "You": {"sentence": {"es": "Normalmente, tú entiendes la lección."}, "text": {"en": "Normally, you understand the lesson."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él entiende la lección."
-            },
-            "text": {
-              "en": "He understands the lesson."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella entiende la lección."
-            },
-            "text": {
-              "en": "She understands the lesson."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted entiende la lección."
-            },
-            "text": {
-              "en": "You understand the lesson."
-            }
-          }
+          "He": {"sentence": {"es": "A menudo, él entiende la lección."}, "text": {"en": "Often, he understands the lesson."}},
+          "She": {"sentence": {"es": "A veces, ella entiende la lección."}, "text": {"en": "Sometimes, she understands the lesson."}},
+          "YouFormal": {"sentence": {"es": "Por lo general, usted entiende la lección."}, "text": {"en": "Usually, you understand the lesson."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros entendemos la lección."
-            },
-            "text": {
-              "en": "We understand the lesson."
-            }
-          }
+          "We": {"sentence": {"es": "Normalmente, nosotros entendemos la lección."}, "text": {"en": "Normally, we understand the lesson."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros entendéis la lección."
-            },
-            "text": {
-              "en": "You understand the lesson."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "A menudo, vosotros entendéis la lección."}, "text": {"en": "Often, you all understand the lesson."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos entienden la lección."
-            },
-            "text": {
-              "en": "They understand the lesson."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes entienden la lección."
-            },
-            "text": {
-              "en": "You understand the lesson."
-            }
-          }
+          "They": {"sentence": {"es": "A veces, ellos entienden la lección."}, "text": {"en": "Sometimes, they understand the lesson."}},
+          "YouPluralFormal": {"sentence": {"es": "Por lo general, ustedes entienden la lección."}, "text": {"en": "Usually, you all understand the lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Normalmente, entiendo la pregunta."}, "text": {"en": "Normally, I understand the question."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Entiendes la pregunta?"}, "text": {"en": "Do you understand the question?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él entiende la pregunta?"}, "text": {"en": "Does he understand the question?"}},
+          "She": {"sentence": {"es": "¿Ella entiende la pregunta?"}, "text": {"en": "Does she understand the question?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted entiende la pregunta?"}, "text": {"en": "Do you understand the question?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Entendemos la pregunta?"}, "text": {"en": "Do we understand the question?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Entendéis la pregunta?"}, "text": {"en": "Do you all understand the question?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Entienden la pregunta?"}, "text": {"en": "Do they understand the question?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes entienden la pregunta?"}, "text": {"en": "Do you all understand the question?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "A menudo, no entiendo la explicación."}, "text": {"en": "Often, I do not understand the explanation."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "A veces, no entiendes la explicación."}, "text": {"en": "Sometimes, you do not understand the explanation."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Por lo general, él no entiende la explicación."}, "text": {"en": "Usually, he does not understand the explanation."}},
+          "She": {"sentence": {"es": "Normalmente, ella no entiende la explicación."}, "text": {"en": "Normally, she does not understand the explanation."}},
+          "YouFormal": {"sentence": {"es": "A menudo, usted no entiende la explicación."}, "text": {"en": "Often, you do not understand the explanation."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "A veces, no entendemos la explicación."}, "text": {"en": "Sometimes, we do not understand the explanation."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Por lo general, no entendéis la explicación."}, "text": {"en": "Usually, you all do not understand the explanation."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Normalmente, no entienden la explicación."}, "text": {"en": "Normally, they do not understand the explanation."}},
+          "YouPluralFormal": {"sentence": {"es": "A menudo, ustedes no entienden la explicación."}, "text": {"en": "Often, you all do not understand the explanation."}}
+        }
+      }
+    ],
+    "presentPerfect": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Últimamente, yo he entendido la lección."}, "text": {"en": "Lately, I have understood the lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Hoy, tú has entendido la lección."}, "text": {"en": "Today, you have understood the lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Esta semana, él ha entendido la lección."}, "text": {"en": "This week, he has understood the lesson."}},
+          "She": {"sentence": {"es": "Esta mañana, ella ha entendido la lección."}, "text": {"en": "This morning, she has understood the lesson."}},
+          "YouFormal": {"sentence": {"es": "Últimamente, usted ha entendido la lección."}, "text": {"en": "Lately, you have understood the lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Hoy, nosotros hemos entendido la lección."}, "text": {"en": "Today, we have understood the lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta semana, vosotros habéis entendido la lección."}, "text": {"en": "This week, you all have understood the lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Esta mañana, ellos han entendido la lección."}, "text": {"en": "This morning, they have understood the lesson."}},
+          "YouPluralFormal": {"sentence": {"es": "Últimamente, ustedes han entendido la lección."}, "text": {"en": "Lately, you all have understood the lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Hoy, he entendido la pregunta."}, "text": {"en": "Today, I have understood the question."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Has entendido la pregunta esta semana?"}, "text": {"en": "Have you understood the question this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él ha entendido la pregunta esta mañana?"}, "text": {"en": "Has he understood the question this morning?"}},
+          "She": {"sentence": {"es": "¿Ella ha entendido la pregunta últimamente?"}, "text": {"en": "Has she understood the question lately?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted ha entendido la pregunta hoy?"}, "text": {"en": "Have you understood the question today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Hemos entendido la pregunta esta semana?"}, "text": {"en": "Have we understood the question this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Habéis entendido la pregunta esta mañana?"}, "text": {"en": "Have you all understood the question this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Han entendido la pregunta últimamente?"}, "text": {"en": "Have they understood the question lately?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes han entendido la pregunta hoy?"}, "text": {"en": "Have you all understood the question today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todavía no he entendido la explicación."}, "text": {"en": "I have not understood the explanation yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todavía no has entendido la explicación."}, "text": {"en": "You have not understood the explanation yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él todavía no ha entendido la explicación."}, "text": {"en": "He has not understood the explanation yet."}},
+          "She": {"sentence": {"es": "Ella todavía no ha entendido la explicación."}, "text": {"en": "She has not understood the explanation yet."}},
+          "YouFormal": {"sentence": {"es": "Usted todavía no ha entendido la explicación."}, "text": {"en": "You have not understood the explanation yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todavía no hemos entendido la explicación."}, "text": {"en": "We have not understood the explanation yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todavía no habéis entendido la explicación."}, "text": {"en": "You all have not understood the explanation yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todavía no han entendido la explicación."}, "text": {"en": "They have not understood the explanation yet."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes todavía no han entendido la explicación."}, "text": {"en": "You all have not understood the explanation yet."}}
         }
       }
     ],
     "preterite": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo entendí la lección ayer."
-            },
-            "text": {
-              "en": "I understood the lesson yesterday."
-            }
-          }
+          "I": {"sentence": {"es": "Anoche, yo entendí la lección."}, "text": {"en": "Last night, I understood the lesson."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú entendiste la lección ayer."
-            },
-            "text": {
-              "en": "You understood the lesson yesterday."
-            }
-          }
+          "You": {"sentence": {"es": "Ayer, tú entendiste la lección."}, "text": {"en": "Yesterday, you understood the lesson."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él entendió la lección ayer."
-            },
-            "text": {
-              "en": "He understood the lesson yesterday."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella entendió la lección ayer."
-            },
-            "text": {
-              "en": "She understood the lesson yesterday."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted entendió la lección ayer."
-            },
-            "text": {
-              "en": "You understood the lesson yesterday."
-            }
-          }
+          "He": {"sentence": {"es": "El lunes pasado, él entendió la lección."}, "text": {"en": "Last Monday, he understood the lesson."}},
+          "She": {"sentence": {"es": "La semana pasada, ella entendió la lección."}, "text": {"en": "Last week, she understood the lesson."}},
+          "YouFormal": {"sentence": {"es": "Hace dos días, usted entendió la lección."}, "text": {"en": "Two days ago, you understood the lesson."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros entendimos la lección ayer."
-            },
-            "text": {
-              "en": "We understood the lesson yesterday."
-            }
-          }
+          "We": {"sentence": {"es": "El otro día, nosotros entendimos la lección."}, "text": {"en": "The other day, we understood the lesson."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros entendisteis la lección ayer."
-            },
-            "text": {
-              "en": "You understood the lesson yesterday."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Anoche, vosotros entendisteis la lección."}, "text": {"en": "Last night, you all understood the lesson."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos entendieron la lección ayer."
-            },
-            "text": {
-              "en": "They understood the lesson yesterday."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes entendieron la lección ayer."
-            },
-            "text": {
-              "en": "You understood the lesson yesterday."
-            }
-          }
+          "They": {"sentence": {"es": "Ayer, ellos entendieron la lección."}, "text": {"en": "Yesterday, they understood the lesson."}},
+          "YouPluralFormal": {"sentence": {"es": "El lunes pasado, ustedes entendieron la lección."}, "text": {"en": "Last Monday, you all understood the lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Ayer, entendí la pregunta."}, "text": {"en": "Yesterday, I understood the question."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Entendiste la pregunta el lunes pasado?"}, "text": {"en": "Did you understand the question last Monday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él entendió la pregunta la semana pasada?"}, "text": {"en": "Did he understand the question last week?"}},
+          "She": {"sentence": {"es": "¿Ella entendió la pregunta hace dos días?"}, "text": {"en": "Did she understand the question two days ago?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted entendió la pregunta el otro día?"}, "text": {"en": "Did you understand the question the other day?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Entendimos la pregunta anoche?"}, "text": {"en": "Did we understand the question last night?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Entendisteis la pregunta ayer?"}, "text": {"en": "Did you all understand the question yesterday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Entendieron la pregunta el lunes pasado?"}, "text": {"en": "Did they understand the question last Monday?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes entendieron la pregunta la semana pasada?"}, "text": {"en": "Did you all understand the question last week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "El lunes pasado, no entendí la explicación."}, "text": {"en": "Last Monday, I did not understand the explanation."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "La semana pasada, no entendiste la explicación."}, "text": {"en": "Last week, you did not understand the explanation."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Hace dos días, él no entendió la explicación."}, "text": {"en": "Two days ago, he did not understand the explanation."}},
+          "She": {"sentence": {"es": "El otro día, ella no entendió la explicación."}, "text": {"en": "The other day, she did not understand the explanation."}},
+          "YouFormal": {"sentence": {"es": "Anoche, usted no entendió la explicación."}, "text": {"en": "Last night, you did not understand the explanation."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Ayer, no entendimos la explicación."}, "text": {"en": "Yesterday, we did not understand the explanation."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "El lunes pasado, no entendisteis la explicación."}, "text": {"en": "Last Monday, you all did not understand the explanation."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "La semana pasada, no entendieron la explicación."}, "text": {"en": "Last week, they did not understand the explanation."}},
+          "YouPluralFormal": {"sentence": {"es": "Hace dos días, ustedes no entendieron la explicación."}, "text": {"en": "Two days ago, you all did not understand the explanation."}}
+        }
+      }
+    ],
+    "imperfectIndicative": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todos los días en aquella época, yo entendía la lección."}, "text": {"en": "Every day back then, I used to understand the lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Antes, tú entendías la lección."}, "text": {"en": "In the past, you used to understand the lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En aquella época, él entendía la lección."}, "text": {"en": "Back then, he used to understand the lesson."}},
+          "She": {"sentence": {"es": "Por aquel entonces, ella entendía la lección."}, "text": {"en": "At that time, she used to understand the lesson."}},
+          "YouFormal": {"sentence": {"es": "Todos los días en aquella época, usted entendía la lección."}, "text": {"en": "Every day back then, you used to understand the lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Antes, nosotros entendíamos la lección."}, "text": {"en": "In the past, we used to understand the lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En aquella época, vosotros entendíais la lección."}, "text": {"en": "Back then, you all used to understand the lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Por aquel entonces, ellos entendían la lección."}, "text": {"en": "At that time, they used to understand the lesson."}},
+          "YouPluralFormal": {"sentence": {"es": "Todos los días en aquella época, ustedes entendían la lección."}, "text": {"en": "Every day back then, you all used to understand the lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Antes, entendía la pregunta."}, "text": {"en": "In the past, I used to understand the question."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Entendías la pregunta en aquella época?"}, "text": {"en": "Did you use to understand the question back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él entendía la pregunta por aquel entonces?"}, "text": {"en": "Did he use to understand the question at that time?"}},
+          "She": {"sentence": {"es": "¿Ella entendía la pregunta todos los días en aquella época?"}, "text": {"en": "Did she use to understand the question every day back then?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted entendía la pregunta antes?"}, "text": {"en": "Did you use to understand the question in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Entendíamos la pregunta en aquella época?"}, "text": {"en": "Did we use to understand the question back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Entendíais la pregunta por aquel entonces?"}, "text": {"en": "Did you all use to understand the question at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Entendían la pregunta todos los días en aquella época?"}, "text": {"en": "Did they use to understand the question every day back then?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes entendían la pregunta antes?"}, "text": {"en": "Did you all use to understand the question in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En aquella época, no entendía la explicación."}, "text": {"en": "Back then, I did not use to understand the explanation."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Por aquel entonces, no entendías la explicación."}, "text": {"en": "At that time, you did not use to understand the explanation."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Todos los días en aquella época, él no entendía la explicación."}, "text": {"en": "Every day back then, he did not use to understand the explanation."}},
+          "She": {"sentence": {"es": "Antes, ella no entendía la explicación."}, "text": {"en": "In the past, she did not use to understand the explanation."}},
+          "YouFormal": {"sentence": {"es": "En aquella época, usted no entendía la explicación."}, "text": {"en": "Back then, you did not use to understand the explanation."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Por aquel entonces, no entendíamos la explicación."}, "text": {"en": "At that time, we did not use to understand the explanation."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todos los días en aquella época, no entendíais la explicación."}, "text": {"en": "Every day back then, you all did not use to understand the explanation."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Antes, no entendían la explicación."}, "text": {"en": "In the past, they did not use to understand the explanation."}},
+          "YouPluralFormal": {"sentence": {"es": "En aquella época, ustedes no entendían la explicación."}, "text": {"en": "Back then, you all did not use to understand the explanation."}}
+        }
+      }
+    ],
+    "nearFuture": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Mañana, yo voy a entender la lección."}, "text": {"en": "Tomorrow, I am going to understand the lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Esta tarde, tú vas a entender la lección."}, "text": {"en": "This afternoon, you are going to understand the lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Dentro de un rato, él va a entender la lección."}, "text": {"en": "In a little while, he is going to understand the lesson."}},
+          "She": {"sentence": {"es": "Este fin de semana, ella va a entender la lección."}, "text": {"en": "This weekend, she is going to understand the lesson."}},
+          "YouFormal": {"sentence": {"es": "En unos minutos, usted va a entender la lección."}, "text": {"en": "In a few minutes, you are going to understand the lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Mañana, nosotros vamos a entender la lección."}, "text": {"en": "Tomorrow, we are going to understand the lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta tarde, vosotros vais a entender la lección."}, "text": {"en": "This afternoon, you all are going to understand the lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Dentro de un rato, ellos van a entender la lección."}, "text": {"en": "In a little while, they are going to understand the lesson."}},
+          "YouPluralFormal": {"sentence": {"es": "Este fin de semana, ustedes van a entender la lección."}, "text": {"en": "This weekend, you all are going to understand the lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta tarde, voy a entender la pregunta."}, "text": {"en": "This afternoon, I am going to understand the question."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Vas a entender la pregunta dentro de un rato?"}, "text": {"en": "Are you going to understand the question in a little while?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él va a entender la pregunta este fin de semana?"}, "text": {"en": "Is he going to understand the question this weekend?"}},
+          "She": {"sentence": {"es": "¿Ella va a entender la pregunta en unos minutos?"}, "text": {"en": "Is she going to understand the question in a few minutes?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted va a entender la pregunta mañana?"}, "text": {"en": "Are you going to understand the question tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Vamos a entender la pregunta esta tarde?"}, "text": {"en": "Are we going to understand the question this afternoon?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Vais a entender la pregunta dentro de un rato?"}, "text": {"en": "Are you all going to understand the question in a little while?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Van a entender la pregunta este fin de semana?"}, "text": {"en": "Are they going to understand the question this weekend?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes van a entender la pregunta en unos minutos?"}, "text": {"en": "Are you all going to understand the question in a few minutes?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Dentro de un rato, no voy a entender la explicación."}, "text": {"en": "In a little while, I am not going to understand the explanation."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Este fin de semana, no vas a entender la explicación."}, "text": {"en": "This weekend, you are not going to understand the explanation."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En unos minutos, él no va a entender la explicación."}, "text": {"en": "In a few minutes, he is not going to understand the explanation."}},
+          "She": {"sentence": {"es": "Mañana, ella no va a entender la explicación."}, "text": {"en": "Tomorrow, she is not going to understand the explanation."}},
+          "YouFormal": {"sentence": {"es": "Esta tarde, usted no va a entender la explicación."}, "text": {"en": "This afternoon, you are not going to understand the explanation."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Dentro de un rato, no vamos a entender la explicación."}, "text": {"en": "In a little while, we are not going to understand the explanation."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Este fin de semana, no vais a entender la explicación."}, "text": {"en": "This weekend, you all are not going to understand the explanation."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En unos minutos, no van a entender la explicación."}, "text": {"en": "In a few minutes, they are not going to understand the explanation."}},
+          "YouPluralFormal": {"sentence": {"es": "Mañana, ustedes no van a entender la explicación."}, "text": {"en": "Tomorrow, you all are not going to understand the explanation."}}
         }
       }
     ],
     "futureSimple": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo entenderé la lección mañana."
-            },
-            "text": {
-              "en": "I will understand the lesson tomorrow."
-            }
-          }
+          "I": {"sentence": {"es": "Esta noche, yo entenderé la lección."}, "text": {"en": "Tonight, I will understand the lesson."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú entenderás la lección mañana."
-            },
-            "text": {
-              "en": "You will understand the lesson tomorrow."
-            }
-          }
+          "You": {"sentence": {"es": "Mañana, tú entenderás la lección."}, "text": {"en": "Tomorrow, you will understand the lesson."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él entenderá la lección mañana."
-            },
-            "text": {
-              "en": "He will understand the lesson tomorrow."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella entenderá la lección mañana."
-            },
-            "text": {
-              "en": "She will understand the lesson tomorrow."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted entenderá la lección mañana."
-            },
-            "text": {
-              "en": "You will understand the lesson tomorrow."
-            }
-          }
+          "He": {"sentence": {"es": "La semana que viene, él entenderá la lección."}, "text": {"en": "Next week, he will understand the lesson."}},
+          "She": {"sentence": {"es": "Más tarde, ella entenderá la lección."}, "text": {"en": "Later, she will understand the lesson."}},
+          "YouFormal": {"sentence": {"es": "Dentro de dos días, usted entenderá la lección."}, "text": {"en": "In two days, you will understand the lesson."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros entenderemos la lección mañana."
-            },
-            "text": {
-              "en": "We will understand the lesson tomorrow."
-            }
-          }
+          "We": {"sentence": {"es": "Esta noche, nosotros entenderemos la lección."}, "text": {"en": "Tonight, we will understand the lesson."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros entenderéis la lección mañana."
-            },
-            "text": {
-              "en": "You will understand the lesson tomorrow."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Mañana, vosotros entenderéis la lección."}, "text": {"en": "Tomorrow, you all will understand the lesson."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos entenderán la lección mañana."
-            },
-            "text": {
-              "en": "They will understand the lesson tomorrow."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes entenderán la lección mañana."
-            },
-            "text": {
-              "en": "You will understand the lesson tomorrow."
-            }
-          }
+          "They": {"sentence": {"es": "La semana que viene, ellos entenderán la lección."}, "text": {"en": "Next week, they will understand the lesson."}},
+          "YouPluralFormal": {"sentence": {"es": "Más tarde, ustedes entenderán la lección."}, "text": {"en": "Later, you all will understand the lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Mañana, entenderé la pregunta."}, "text": {"en": "Tomorrow, I will understand the question."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Entenderás la pregunta la semana que viene?"}, "text": {"en": "Will you understand the question next week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él entenderá la pregunta más tarde?"}, "text": {"en": "Will he understand the question later?"}},
+          "She": {"sentence": {"es": "¿Ella entenderá la pregunta dentro de dos días?"}, "text": {"en": "Will she understand the question in two days?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted entenderá la pregunta esta noche?"}, "text": {"en": "Will you understand the question tonight?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Entenderemos la pregunta mañana?"}, "text": {"en": "Will we understand the question tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Entenderéis la pregunta la semana que viene?"}, "text": {"en": "Will you all understand the question next week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Entenderán la pregunta más tarde?"}, "text": {"en": "Will they understand the question later?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes entenderán la pregunta dentro de dos días?"}, "text": {"en": "Will you all understand the question in two days?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "La semana que viene, no entenderé la explicación."}, "text": {"en": "Next week, I will not understand the explanation."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Más tarde, no entenderás la explicación."}, "text": {"en": "Later, you will not understand the explanation."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Dentro de dos días, él no entenderá la explicación."}, "text": {"en": "In two days, he will not understand the explanation."}},
+          "She": {"sentence": {"es": "Esta noche, ella no entenderá la explicación."}, "text": {"en": "Tonight, she will not understand the explanation."}},
+          "YouFormal": {"sentence": {"es": "Mañana, usted no entenderá la explicación."}, "text": {"en": "Tomorrow, you will not understand the explanation."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "La semana que viene, no entenderemos la explicación."}, "text": {"en": "Next week, we will not understand the explanation."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Más tarde, no entenderéis la explicación."}, "text": {"en": "Later, you all will not understand the explanation."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Dentro de dos días, no entenderán la explicación."}, "text": {"en": "In two days, they will not understand the explanation."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta noche, ustedes no entenderán la explicación."}, "text": {"en": "Tonight, you all will not understand the explanation."}}
+        }
+      }
+    ],
+    "conditionalSimple": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Con más tiempo, yo entendería la lección."}, "text": {"en": "With more time, I would understand the lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En ese caso, tú entenderías la lección."}, "text": {"en": "In that case, you would understand the lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Si fuera posible, él entendería la lección."}, "text": {"en": "If possible, he would understand the lesson."}},
+          "She": {"sentence": {"es": "Con más tiempo, ella entendería la lección."}, "text": {"en": "With more time, she would understand the lesson."}},
+          "YouFormal": {"sentence": {"es": "En ese caso, usted entendería la lección."}, "text": {"en": "In that case, you would understand the lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Si fuera posible, nosotros entenderíamos la lección."}, "text": {"en": "If possible, we would understand the lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Con más tiempo, vosotros entenderíais la lección."}, "text": {"en": "With more time, you all would understand the lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En ese caso, ellos entenderían la lección."}, "text": {"en": "In that case, they would understand the lesson."}},
+          "YouPluralFormal": {"sentence": {"es": "Si fuera posible, ustedes entenderían la lección."}, "text": {"en": "If possible, you all would understand the lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En ese caso, entendería la pregunta."}, "text": {"en": "In that case, I would understand the question."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Entenderías la pregunta si fuera posible?"}, "text": {"en": "Would you understand the question if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él entendería la pregunta con más tiempo?"}, "text": {"en": "Would he understand the question with more time?"}},
+          "She": {"sentence": {"es": "¿Ella entendería la pregunta en ese caso?"}, "text": {"en": "Would she understand the question in that case?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted entendería la pregunta si fuera posible?"}, "text": {"en": "Would you understand the question if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Entenderíamos la pregunta con más tiempo?"}, "text": {"en": "Would we understand the question with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Entenderíais la pregunta en ese caso?"}, "text": {"en": "Would you all understand the question in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Entenderían la pregunta si fuera posible?"}, "text": {"en": "Would they understand the question if possible?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes entenderían la pregunta con más tiempo?"}, "text": {"en": "Would you all understand the question with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Si fuera posible, no entendería la explicación."}, "text": {"en": "If possible, I would not understand the explanation."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Con más tiempo, no entenderías la explicación."}, "text": {"en": "With more time, you would not understand the explanation."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En ese caso, él no entendería la explicación."}, "text": {"en": "In that case, he would not understand the explanation."}},
+          "She": {"sentence": {"es": "Si fuera posible, ella no entendería la explicación."}, "text": {"en": "If possible, she would not understand the explanation."}},
+          "YouFormal": {"sentence": {"es": "Con más tiempo, usted no entendería la explicación."}, "text": {"en": "With more time, you would not understand the explanation."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En ese caso, no entenderíamos la explicación."}, "text": {"en": "In that case, we would not understand the explanation."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Si fuera posible, no entenderíais la explicación."}, "text": {"en": "If possible, you all would not understand the explanation."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Con más tiempo, no entenderían la explicación."}, "text": {"en": "With more time, they would not understand the explanation."}},
+          "YouPluralFormal": {"sentence": {"es": "En ese caso, ustedes no entenderían la explicación."}, "text": {"en": "In that case, you all would not understand the explanation."}}
+        }
+      }
+    ],
+    "presentSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Es importante que yo entienda la lección."}, "text": {"en": "It is important for me to understand the lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Es importante que tú entiendas la lección."}, "text": {"en": "It is important for you to understand the lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Es importante que él entienda la lección."}, "text": {"en": "It is important for him to understand the lesson."}},
+          "She": {"sentence": {"es": "Es importante que ella entienda la lección."}, "text": {"en": "It is important for her to understand the lesson."}},
+          "YouFormal": {"sentence": {"es": "Es importante que usted entienda la lección."}, "text": {"en": "It is important for you to understand the lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Es importante que nosotros entendamos la lección."}, "text": {"en": "It is important for us to understand the lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Es importante que vosotros entendáis la lección."}, "text": {"en": "It is important for you all to understand the lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Es importante que ellos entiendan la lección."}, "text": {"en": "It is important for them to understand the lesson."}},
+          "YouPluralFormal": {"sentence": {"es": "Es importante que ustedes entiendan la lección."}, "text": {"en": "It is important for you all to understand the lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Es necesario que entienda la pregunta?"}, "text": {"en": "Is it necessary for me to understand the question?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Es necesario que entiendas la pregunta?"}, "text": {"en": "Is it necessary for you to understand the question?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Es necesario que él entienda la pregunta?"}, "text": {"en": "Is it necessary for him to understand the question?"}},
+          "She": {"sentence": {"es": "¿Es necesario que ella entienda la pregunta?"}, "text": {"en": "Is it necessary for her to understand the question?"}},
+          "YouFormal": {"sentence": {"es": "¿Es necesario que usted entienda la pregunta?"}, "text": {"en": "Is it necessary for you to understand the question?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Es necesario que entendamos la pregunta?"}, "text": {"en": "Is it necessary for us to understand the question?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Es necesario que entendáis la pregunta?"}, "text": {"en": "Is it necessary for you all to understand the question?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Es necesario que entiendan la pregunta?"}, "text": {"en": "Is it necessary for them to understand the question?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Es necesario que ustedes entiendan la pregunta?"}, "text": {"en": "Is it necessary for you all to understand the question?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No es necesario que entienda la explicación."}, "text": {"en": "It is not necessary for me to understand the explanation."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No es necesario que entiendas la explicación."}, "text": {"en": "It is not necessary for you to understand the explanation."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No es necesario que él entienda la explicación."}, "text": {"en": "It is not necessary for him to understand the explanation."}},
+          "She": {"sentence": {"es": "No es necesario que ella entienda la explicación."}, "text": {"en": "It is not necessary for her to understand the explanation."}},
+          "YouFormal": {"sentence": {"es": "No es necesario que usted entienda la explicación."}, "text": {"en": "It is not necessary for you to understand the explanation."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No es necesario que entendamos la explicación."}, "text": {"en": "It is not necessary for us to understand the explanation."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No es necesario que entendáis la explicación."}, "text": {"en": "It is not necessary for you all to understand the explanation."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No es necesario que entiendan la explicación."}, "text": {"en": "It is not necessary for them to understand the explanation."}},
+          "YouPluralFormal": {"sentence": {"es": "No es necesario que ustedes entiendan la explicación."}, "text": {"en": "It is not necessary for you all to understand the explanation."}}
+        }
+      }
+    ],
+    "imperfectSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Era importante que yo entendiera la lección."}, "text": {"en": "It was important for me to understand the lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Era importante que tú entendieras la lección."}, "text": {"en": "It was important for you to understand the lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Era importante que él entendiera la lección."}, "text": {"en": "It was important for him to understand the lesson."}},
+          "She": {"sentence": {"es": "Era importante que ella entendiera la lección."}, "text": {"en": "It was important for her to understand the lesson."}},
+          "YouFormal": {"sentence": {"es": "Era importante que usted entendiera la lección."}, "text": {"en": "It was important for you to understand the lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Era importante que nosotros entendiéramos la lección."}, "text": {"en": "It was important for us to understand the lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Era importante que vosotros entendierais la lección."}, "text": {"en": "It was important for you all to understand the lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Era importante que ellos entendieran la lección."}, "text": {"en": "It was important for them to understand the lesson."}},
+          "YouPluralFormal": {"sentence": {"es": "Era importante que ustedes entendieran la lección."}, "text": {"en": "It was important for you all to understand the lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Era necesario que entendiera la pregunta?"}, "text": {"en": "Was it necessary for me to understand the question?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Era necesario que entendieras la pregunta?"}, "text": {"en": "Was it necessary for you to understand the question?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Era necesario que él entendiera la pregunta?"}, "text": {"en": "Was it necessary for him to understand the question?"}},
+          "She": {"sentence": {"es": "¿Era necesario que ella entendiera la pregunta?"}, "text": {"en": "Was it necessary for her to understand the question?"}},
+          "YouFormal": {"sentence": {"es": "¿Era necesario que usted entendiera la pregunta?"}, "text": {"en": "Was it necessary for you to understand the question?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Era necesario que entendiéramos la pregunta?"}, "text": {"en": "Was it necessary for us to understand the question?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Era necesario que entendierais la pregunta?"}, "text": {"en": "Was it necessary for you all to understand the question?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Era necesario que entendieran la pregunta?"}, "text": {"en": "Was it necessary for them to understand the question?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Era necesario que ustedes entendieran la pregunta?"}, "text": {"en": "Was it necessary for you all to understand the question?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No era necesario que entendiera la explicación."}, "text": {"en": "It was not necessary for me to understand the explanation."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No era necesario que entendieras la explicación."}, "text": {"en": "It was not necessary for you to understand the explanation."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No era necesario que él entendiera la explicación."}, "text": {"en": "It was not necessary for him to understand the explanation."}},
+          "She": {"sentence": {"es": "No era necesario que ella entendiera la explicación."}, "text": {"en": "It was not necessary for her to understand the explanation."}},
+          "YouFormal": {"sentence": {"es": "No era necesario que usted entendiera la explicación."}, "text": {"en": "It was not necessary for you to understand the explanation."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No era necesario que entendiéramos la explicación."}, "text": {"en": "It was not necessary for us to understand the explanation."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No era necesario que entendierais la explicación."}, "text": {"en": "It was not necessary for you all to understand the explanation."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No era necesario que entendieran la explicación."}, "text": {"en": "It was not necessary for them to understand the explanation."}},
+          "YouPluralFormal": {"sentence": {"es": "No era necesario que ustedes entendieran la explicación."}, "text": {"en": "It was not necessary for you all to understand the explanation."}}
         }
       }
     ]

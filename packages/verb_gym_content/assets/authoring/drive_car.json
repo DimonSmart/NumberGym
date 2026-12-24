@@ -9,477 +9,1459 @@
     "meaning": {
       "en": {
         "short": "to drive a car",
-        "description": "Practice to drive a car in present, past, and future sentences."
+        "description": "Practice this meaning in varied everyday contexts and verb forms."
       },
       "es": {
         "short": "conducir un coche",
-        "description": "Practicar conducir un coche en frases de presente, pasado y futuro."
+        "description": "Practica este significado en situaciones cotidianas y distintas formas verbales."
       }
     }
-  },
+  }
+,
   "examples": {
     "presentIndicative": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo conduzco un coche."
-            },
-            "text": {
-              "en": "I drive a car."
-            }
-          }
+          "I": {"sentence": {"es": "Por lo general, yo conduzco un coche."}, "text": {"en": "Usually, I drive a car."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú conduces un coche."
-            },
-            "text": {
-              "en": "You drive a car."
-            }
-          }
+          "You": {"sentence": {"es": "Normalmente, tú conduces un coche."}, "text": {"en": "Normally, you drive a car."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él conduce un coche."
-            },
-            "text": {
-              "en": "He drives a car."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella conduce un coche."
-            },
-            "text": {
-              "en": "She drives a car."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted conduce un coche."
-            },
-            "text": {
-              "en": "You drive a car."
-            }
-          }
+          "He": {"sentence": {"es": "A menudo, él conduce un coche."}, "text": {"en": "Often, he drives a car."}},
+          "She": {"sentence": {"es": "A veces, ella conduce un coche."}, "text": {"en": "Sometimes, she drives a car."}},
+          "YouFormal": {"sentence": {"es": "Por lo general, usted conduce un coche."}, "text": {"en": "Usually, you drive a car."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros conducimos un coche."
-            },
-            "text": {
-              "en": "We drive a car."
-            }
-          }
+          "We": {"sentence": {"es": "Normalmente, nosotros conducimos un coche."}, "text": {"en": "Normally, we drive a car."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros conducís un coche."
-            },
-            "text": {
-              "en": "You drive a car."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "A menudo, vosotros conducís un coche."}, "text": {"en": "Often, you all drive a car."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos conducen un coche."
-            },
-            "text": {
-              "en": "They drive a car."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes conducen un coche."
-            },
-            "text": {
-              "en": "You drive a car."
-            }
-          }
+          "They": {"sentence": {"es": "A veces, ellos conducen un coche."}, "text": {"en": "Sometimes, they drive a car."}},
+          "YouPluralFormal": {"sentence": {"es": "Por lo general, ustedes conducen un coche."}, "text": {"en": "Usually, you all drive a car."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Normalmente, conduzco hasta el centro."}, "text": {"en": "Normally, I drive to the city center."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Conduces hasta el centro?"}, "text": {"en": "Do you drive to the city center?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él conduce hasta el centro?"}, "text": {"en": "Does he drive to the city center?"}},
+          "She": {"sentence": {"es": "¿Ella conduce hasta el centro?"}, "text": {"en": "Does she drive to the city center?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted conduce hasta el centro?"}, "text": {"en": "Do you drive to the city center?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Conducimos hasta el centro?"}, "text": {"en": "Do we drive to the city center?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Conducís hasta el centro?"}, "text": {"en": "Do you all drive to the city center?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Conducen hasta el centro?"}, "text": {"en": "Do they drive to the city center?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes conducen hasta el centro?"}, "text": {"en": "Do you all drive to the city center?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "A menudo, no conduzco por la autopista."}, "text": {"en": "Often, I do not drive on the highway."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "A veces, no conduces por la autopista."}, "text": {"en": "Sometimes, you do not drive on the highway."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Por lo general, él no conduce por la autopista."}, "text": {"en": "Usually, he does not drive on the highway."}},
+          "She": {"sentence": {"es": "Normalmente, ella no conduce por la autopista."}, "text": {"en": "Normally, she does not drive on the highway."}},
+          "YouFormal": {"sentence": {"es": "A menudo, usted no conduce por la autopista."}, "text": {"en": "Often, you do not drive on the highway."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "A veces, no conducimos por la autopista."}, "text": {"en": "Sometimes, we do not drive on the highway."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Por lo general, no conducís por la autopista."}, "text": {"en": "Usually, you all do not drive on the highway."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Normalmente, no conducen por la autopista."}, "text": {"en": "Normally, they do not drive on the highway."}},
+          "YouPluralFormal": {"sentence": {"es": "A menudo, ustedes no conducen por la autopista."}, "text": {"en": "Often, you all do not drive on the highway."}}
+        }
+      }
+    ],
+    "presentPerfect": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Últimamente, yo he conducido un coche."}, "text": {"en": "Lately, I have driven a car."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Hoy, tú has conducido un coche."}, "text": {"en": "Today, you have driven a car."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Esta semana, él ha conducido un coche."}, "text": {"en": "This week, he has driven a car."}},
+          "She": {"sentence": {"es": "Esta mañana, ella ha conducido un coche."}, "text": {"en": "This morning, she has driven a car."}},
+          "YouFormal": {"sentence": {"es": "Últimamente, usted ha conducido un coche."}, "text": {"en": "Lately, you have driven a car."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Hoy, nosotros hemos conducido un coche."}, "text": {"en": "Today, we have driven a car."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta semana, vosotros habéis conducido un coche."}, "text": {"en": "This week, you all have driven a car."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Esta mañana, ellos han conducido un coche."}, "text": {"en": "This morning, they have driven a car."}},
+          "YouPluralFormal": {"sentence": {"es": "Últimamente, ustedes han conducido un coche."}, "text": {"en": "Lately, you all have driven a car."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Hoy, he conducido hasta el centro."}, "text": {"en": "Today, I have driven to the city center."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Has conducido hasta el centro esta semana?"}, "text": {"en": "Have you driven to the city center this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él ha conducido hasta el centro esta mañana?"}, "text": {"en": "Has he driven to the city center this morning?"}},
+          "She": {"sentence": {"es": "¿Ella ha conducido hasta el centro últimamente?"}, "text": {"en": "Has she driven to the city center lately?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted ha conducido hasta el centro hoy?"}, "text": {"en": "Have you driven to the city center today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Hemos conducido hasta el centro esta semana?"}, "text": {"en": "Have we driven to the city center this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Habéis conducido hasta el centro esta mañana?"}, "text": {"en": "Have you all driven to the city center this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Han conducido hasta el centro últimamente?"}, "text": {"en": "Have they driven to the city center lately?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes han conducido hasta el centro hoy?"}, "text": {"en": "Have you all driven to the city center today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todavía no he conducido por la autopista."}, "text": {"en": "I have not driven on the highway yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todavía no has conducido por la autopista."}, "text": {"en": "You have not driven on the highway yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él todavía no ha conducido por la autopista."}, "text": {"en": "He has not driven on the highway yet."}},
+          "She": {"sentence": {"es": "Ella todavía no ha conducido por la autopista."}, "text": {"en": "She has not driven on the highway yet."}},
+          "YouFormal": {"sentence": {"es": "Usted todavía no ha conducido por la autopista."}, "text": {"en": "You have not driven on the highway yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todavía no hemos conducido por la autopista."}, "text": {"en": "We have not driven on the highway yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todavía no habéis conducido por la autopista."}, "text": {"en": "You all have not driven on the highway yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todavía no han conducido por la autopista."}, "text": {"en": "They have not driven on the highway yet."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes todavía no han conducido por la autopista."}, "text": {"en": "You all have not driven on the highway yet."}}
         }
       }
     ],
     "preterite": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo conduje un coche ayer."
-            },
-            "text": {
-              "en": "I drove a car yesterday."
-            }
-          }
+          "I": {"sentence": {"es": "Hace dos días, yo conduje un coche."}, "text": {"en": "Two days ago, I drove a car."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú condujiste un coche ayer."
-            },
-            "text": {
-              "en": "You drove a car yesterday."
-            }
-          }
+          "You": {"sentence": {"es": "El otro día, tú condujiste un coche."}, "text": {"en": "The other day, you drove a car."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él condujo un coche ayer."
-            },
-            "text": {
-              "en": "He drove a car yesterday."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella condujo un coche ayer."
-            },
-            "text": {
-              "en": "She drove a car yesterday."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted condujo un coche ayer."
-            },
-            "text": {
-              "en": "You drove a car yesterday."
-            }
-          }
+          "He": {"sentence": {"es": "Anoche, él condujo un coche."}, "text": {"en": "Last night, he drove a car."}},
+          "She": {"sentence": {"es": "Ayer, ella condujo un coche."}, "text": {"en": "Yesterday, she drove a car."}},
+          "YouFormal": {"sentence": {"es": "El lunes pasado, usted condujo un coche."}, "text": {"en": "Last Monday, you drove a car."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros condujimos un coche ayer."
-            },
-            "text": {
-              "en": "We drove a car yesterday."
-            }
-          }
+          "We": {"sentence": {"es": "La semana pasada, nosotros condujimos un coche."}, "text": {"en": "Last week, we drove a car."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros condujisteis un coche ayer."
-            },
-            "text": {
-              "en": "You drove a car yesterday."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Hace dos días, vosotros condujisteis un coche."}, "text": {"en": "Two days ago, you all drove a car."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos condujeron un coche ayer."
-            },
-            "text": {
-              "en": "They drove a car yesterday."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes condujeron un coche ayer."
-            },
-            "text": {
-              "en": "You drove a car yesterday."
-            }
-          }
+          "They": {"sentence": {"es": "El otro día, ellos condujeron un coche."}, "text": {"en": "The other day, they drove a car."}},
+          "YouPluralFormal": {"sentence": {"es": "Anoche, ustedes condujeron un coche."}, "text": {"en": "Last night, you all drove a car."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "El otro día, conduje hasta el centro."}, "text": {"en": "The other day, I drove to the city center."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Condujiste hasta el centro anoche?"}, "text": {"en": "Did you drive to the city center last night?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él condujo hasta el centro ayer?"}, "text": {"en": "Did he drive to the city center yesterday?"}},
+          "She": {"sentence": {"es": "¿Ella condujo hasta el centro el lunes pasado?"}, "text": {"en": "Did she drive to the city center last Monday?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted condujo hasta el centro la semana pasada?"}, "text": {"en": "Did you drive to the city center last week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Condujimos hasta el centro hace dos días?"}, "text": {"en": "Did we drive to the city center two days ago?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Condujisteis hasta el centro el otro día?"}, "text": {"en": "Did you all drive to the city center the other day?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Condujeron hasta el centro anoche?"}, "text": {"en": "Did they drive to the city center last night?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes condujeron hasta el centro ayer?"}, "text": {"en": "Did you all drive to the city center yesterday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Anoche, no conduje por la autopista."}, "text": {"en": "Last night, I did not drive on the highway."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Ayer, no condujiste por la autopista."}, "text": {"en": "Yesterday, you did not drive on the highway."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "El lunes pasado, él no condujo por la autopista."}, "text": {"en": "Last Monday, he did not drive on the highway."}},
+          "She": {"sentence": {"es": "La semana pasada, ella no condujo por la autopista."}, "text": {"en": "Last week, she did not drive on the highway."}},
+          "YouFormal": {"sentence": {"es": "Hace dos días, usted no condujo por la autopista."}, "text": {"en": "Two days ago, you did not drive on the highway."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "El otro día, no condujimos por la autopista."}, "text": {"en": "The other day, we did not drive on the highway."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Anoche, no condujisteis por la autopista."}, "text": {"en": "Last night, you all did not drive on the highway."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Ayer, no condujeron por la autopista."}, "text": {"en": "Yesterday, they did not drive on the highway."}},
+          "YouPluralFormal": {"sentence": {"es": "El lunes pasado, ustedes no condujeron por la autopista."}, "text": {"en": "Last Monday, you all did not drive on the highway."}}
+        }
+      }
+    ],
+    "imperfectIndicative": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todos los días en aquella época, yo conducía un coche."}, "text": {"en": "Every day back then, I used to drive a car."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Antes, tú conducías un coche."}, "text": {"en": "In the past, you used to drive a car."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En aquella época, él conducía un coche."}, "text": {"en": "Back then, he used to drive a car."}},
+          "She": {"sentence": {"es": "Por aquel entonces, ella conducía un coche."}, "text": {"en": "At that time, she used to drive a car."}},
+          "YouFormal": {"sentence": {"es": "Todos los días en aquella época, usted conducía un coche."}, "text": {"en": "Every day back then, you used to drive a car."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Antes, nosotros conducíamos un coche."}, "text": {"en": "In the past, we used to drive a car."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En aquella época, vosotros conducíais un coche."}, "text": {"en": "Back then, you all used to drive a car."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Por aquel entonces, ellos conducían un coche."}, "text": {"en": "At that time, they used to drive a car."}},
+          "YouPluralFormal": {"sentence": {"es": "Todos los días en aquella época, ustedes conducían un coche."}, "text": {"en": "Every day back then, you all used to drive a car."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Antes, conducía hasta el centro."}, "text": {"en": "In the past, I used to drive to the city center."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Conducías hasta el centro en aquella época?"}, "text": {"en": "Did you use to drive to the city center back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él conducía hasta el centro por aquel entonces?"}, "text": {"en": "Did he use to drive to the city center at that time?"}},
+          "She": {"sentence": {"es": "¿Ella conducía hasta el centro todos los días en aquella época?"}, "text": {"en": "Did she use to drive to the city center every day back then?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted conducía hasta el centro antes?"}, "text": {"en": "Did you use to drive to the city center in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Conducíamos hasta el centro en aquella época?"}, "text": {"en": "Did we use to drive to the city center back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Conducíais hasta el centro por aquel entonces?"}, "text": {"en": "Did you all use to drive to the city center at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Conducían hasta el centro todos los días en aquella época?"}, "text": {"en": "Did they use to drive to the city center every day back then?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes conducían hasta el centro antes?"}, "text": {"en": "Did you all use to drive to the city center in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En aquella época, no conducía por la autopista."}, "text": {"en": "Back then, I did not use to drive on the highway."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Por aquel entonces, no conducías por la autopista."}, "text": {"en": "At that time, you did not use to drive on the highway."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Todos los días en aquella época, él no conducía por la autopista."}, "text": {"en": "Every day back then, he did not use to drive on the highway."}},
+          "She": {"sentence": {"es": "Antes, ella no conducía por la autopista."}, "text": {"en": "In the past, she did not use to drive on the highway."}},
+          "YouFormal": {"sentence": {"es": "En aquella época, usted no conducía por la autopista."}, "text": {"en": "Back then, you did not use to drive on the highway."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Por aquel entonces, no conducíamos por la autopista."}, "text": {"en": "At that time, we did not use to drive on the highway."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todos los días en aquella época, no conducíais por la autopista."}, "text": {"en": "Every day back then, you all did not use to drive on the highway."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Antes, no conducían por la autopista."}, "text": {"en": "In the past, they did not use to drive on the highway."}},
+          "YouPluralFormal": {"sentence": {"es": "En aquella época, ustedes no conducían por la autopista."}, "text": {"en": "Back then, you all did not use to drive on the highway."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Cuando sonó el teléfono, yo conducía un coche."}, "text": {"en": "When the phone rang, I was driving a car."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Cuando sonó el teléfono, tú conducías un coche."}, "text": {"en": "When the phone rang, you were driving a car."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Cuando sonó el teléfono, él conducía un coche."}, "text": {"en": "When the phone rang, he was driving a car."}},
+          "She": {"sentence": {"es": "Cuando sonó el teléfono, ella conducía un coche."}, "text": {"en": "When the phone rang, she was driving a car."}},
+          "YouFormal": {"sentence": {"es": "Cuando sonó el teléfono, usted conducía un coche."}, "text": {"en": "When the phone rang, you were driving a car."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Cuando sonó el teléfono, nosotros conducíamos un coche."}, "text": {"en": "When the phone rang, we were driving a car."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Cuando sonó el teléfono, vosotros conducíais un coche."}, "text": {"en": "When the phone rang, you all were driving a car."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Cuando sonó el teléfono, ellos conducían un coche."}, "text": {"en": "When the phone rang, they were driving a car."}},
+          "YouPluralFormal": {"sentence": {"es": "Cuando sonó el teléfono, ustedes conducían un coche."}, "text": {"en": "When the phone rang, you all were driving a car."}}
+        }
+      }
+    ],
+    "nearFuture": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Este fin de semana, yo voy a conducir un coche."}, "text": {"en": "This weekend, I am going to drive a car."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En unos minutos, tú vas a conducir un coche."}, "text": {"en": "In a few minutes, you are going to drive a car."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Mañana, él va a conducir un coche."}, "text": {"en": "Tomorrow, he is going to drive a car."}},
+          "She": {"sentence": {"es": "Esta tarde, ella va a conducir un coche."}, "text": {"en": "This afternoon, she is going to drive a car."}},
+          "YouFormal": {"sentence": {"es": "Dentro de un rato, usted va a conducir un coche."}, "text": {"en": "In a little while, you are going to drive a car."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Este fin de semana, nosotros vamos a conducir un coche."}, "text": {"en": "This weekend, we are going to drive a car."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En unos minutos, vosotros vais a conducir un coche."}, "text": {"en": "In a few minutes, you all are going to drive a car."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Mañana, ellos van a conducir un coche."}, "text": {"en": "Tomorrow, they are going to drive a car."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta tarde, ustedes van a conducir un coche."}, "text": {"en": "This afternoon, you all are going to drive a car."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En unos minutos, voy a conducir hasta el centro."}, "text": {"en": "In a few minutes, I am going to drive to the city center."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Vas a conducir hasta el centro mañana?"}, "text": {"en": "Are you going to drive to the city center tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él va a conducir hasta el centro esta tarde?"}, "text": {"en": "Is he going to drive to the city center this afternoon?"}},
+          "She": {"sentence": {"es": "¿Ella va a conducir hasta el centro dentro de un rato?"}, "text": {"en": "Is she going to drive to the city center in a little while?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted va a conducir hasta el centro este fin de semana?"}, "text": {"en": "Are you going to drive to the city center this weekend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Vamos a conducir hasta el centro en unos minutos?"}, "text": {"en": "Are we going to drive to the city center in a few minutes?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Vais a conducir hasta el centro mañana?"}, "text": {"en": "Are you all going to drive to the city center tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Van a conducir hasta el centro esta tarde?"}, "text": {"en": "Are they going to drive to the city center this afternoon?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes van a conducir hasta el centro dentro de un rato?"}, "text": {"en": "Are you all going to drive to the city center in a little while?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Mañana, no voy a conducir por la autopista."}, "text": {"en": "Tomorrow, I am not going to drive on the highway."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Esta tarde, no vas a conducir por la autopista."}, "text": {"en": "This afternoon, you are not going to drive on the highway."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Dentro de un rato, él no va a conducir por la autopista."}, "text": {"en": "In a little while, he is not going to drive on the highway."}},
+          "She": {"sentence": {"es": "Este fin de semana, ella no va a conducir por la autopista."}, "text": {"en": "This weekend, she is not going to drive on the highway."}},
+          "YouFormal": {"sentence": {"es": "En unos minutos, usted no va a conducir por la autopista."}, "text": {"en": "In a few minutes, you are not going to drive on the highway."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Mañana, no vamos a conducir por la autopista."}, "text": {"en": "Tomorrow, we are not going to drive on the highway."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta tarde, no vais a conducir por la autopista."}, "text": {"en": "This afternoon, you all are not going to drive on the highway."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Dentro de un rato, no van a conducir por la autopista."}, "text": {"en": "In a little while, they are not going to drive on the highway."}},
+          "YouPluralFormal": {"sentence": {"es": "Este fin de semana, ustedes no van a conducir por la autopista."}, "text": {"en": "This weekend, you all are not going to drive on the highway."}}
         }
       }
     ],
     "futureSimple": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo conduciré un coche mañana."
-            },
-            "text": {
-              "en": "I will drive a car tomorrow."
-            }
-          }
+          "I": {"sentence": {"es": "Más tarde, yo conduciré un coche."}, "text": {"en": "Later, I will drive a car."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú conducirás un coche mañana."
-            },
-            "text": {
-              "en": "You will drive a car tomorrow."
-            }
-          }
+          "You": {"sentence": {"es": "Dentro de dos días, tú conducirás un coche."}, "text": {"en": "In two days, you will drive a car."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él conducirá un coche mañana."
-            },
-            "text": {
-              "en": "He will drive a car tomorrow."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella conducirá un coche mañana."
-            },
-            "text": {
-              "en": "She will drive a car tomorrow."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted conducirá un coche mañana."
-            },
-            "text": {
-              "en": "You will drive a car tomorrow."
-            }
-          }
+          "He": {"sentence": {"es": "Esta noche, él conducirá un coche."}, "text": {"en": "Tonight, he will drive a car."}},
+          "She": {"sentence": {"es": "Mañana, ella conducirá un coche."}, "text": {"en": "Tomorrow, she will drive a car."}},
+          "YouFormal": {"sentence": {"es": "La semana que viene, usted conducirá un coche."}, "text": {"en": "Next week, you will drive a car."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros conduciremos un coche mañana."
-            },
-            "text": {
-              "en": "We will drive a car tomorrow."
-            }
-          }
+          "We": {"sentence": {"es": "Más tarde, nosotros conduciremos un coche."}, "text": {"en": "Later, we will drive a car."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros conduciréis un coche mañana."
-            },
-            "text": {
-              "en": "You will drive a car tomorrow."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Dentro de dos días, vosotros conduciréis un coche."}, "text": {"en": "In two days, you all will drive a car."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos conducirán un coche mañana."
-            },
-            "text": {
-              "en": "They will drive a car tomorrow."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes conducirán un coche mañana."
-            },
-            "text": {
-              "en": "You will drive a car tomorrow."
-            }
-          }
+          "They": {"sentence": {"es": "Esta noche, ellos conducirán un coche."}, "text": {"en": "Tonight, they will drive a car."}},
+          "YouPluralFormal": {"sentence": {"es": "Mañana, ustedes conducirán un coche."}, "text": {"en": "Tomorrow, you all will drive a car."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Dentro de dos días, conduciré hasta el centro."}, "text": {"en": "In two days, I will drive to the city center."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Conducirás hasta el centro esta noche?"}, "text": {"en": "Will you drive to the city center tonight?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él conducirá hasta el centro mañana?"}, "text": {"en": "Will he drive to the city center tomorrow?"}},
+          "She": {"sentence": {"es": "¿Ella conducirá hasta el centro la semana que viene?"}, "text": {"en": "Will she drive to the city center next week?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted conducirá hasta el centro más tarde?"}, "text": {"en": "Will you drive to the city center later?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Conduciremos hasta el centro dentro de dos días?"}, "text": {"en": "Will we drive to the city center in two days?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Conduciréis hasta el centro esta noche?"}, "text": {"en": "Will you all drive to the city center tonight?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Conducirán hasta el centro mañana?"}, "text": {"en": "Will they drive to the city center tomorrow?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes conducirán hasta el centro la semana que viene?"}, "text": {"en": "Will you all drive to the city center next week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta noche, no conduciré por la autopista."}, "text": {"en": "Tonight, I will not drive on the highway."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Mañana, no conducirás por la autopista."}, "text": {"en": "Tomorrow, you will not drive on the highway."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "La semana que viene, él no conducirá por la autopista."}, "text": {"en": "Next week, he will not drive on the highway."}},
+          "She": {"sentence": {"es": "Más tarde, ella no conducirá por la autopista."}, "text": {"en": "Later, she will not drive on the highway."}},
+          "YouFormal": {"sentence": {"es": "Dentro de dos días, usted no conducirá por la autopista."}, "text": {"en": "In two days, you will not drive on the highway."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Esta noche, no conduciremos por la autopista."}, "text": {"en": "Tonight, we will not drive on the highway."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Mañana, no conduciréis por la autopista."}, "text": {"en": "Tomorrow, you all will not drive on the highway."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "La semana que viene, no conducirán por la autopista."}, "text": {"en": "Next week, they will not drive on the highway."}},
+          "YouPluralFormal": {"sentence": {"es": "Más tarde, ustedes no conducirán por la autopista."}, "text": {"en": "Later, you all will not drive on the highway."}}
+        }
+      }
+    ],
+    "conditionalSimple": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En ese caso, yo conduciría un coche."}, "text": {"en": "In that case, I would drive a car."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Si fuera posible, tú conducirías un coche."}, "text": {"en": "If possible, you would drive a car."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Con más tiempo, él conduciría un coche."}, "text": {"en": "With more time, he would drive a car."}},
+          "She": {"sentence": {"es": "En ese caso, ella conduciría un coche."}, "text": {"en": "In that case, she would drive a car."}},
+          "YouFormal": {"sentence": {"es": "Si fuera posible, usted conduciría un coche."}, "text": {"en": "If possible, you would drive a car."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Con más tiempo, nosotros conduciríamos un coche."}, "text": {"en": "With more time, we would drive a car."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En ese caso, vosotros conduciríais un coche."}, "text": {"en": "In that case, you all would drive a car."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Si fuera posible, ellos conducirían un coche."}, "text": {"en": "If possible, they would drive a car."}},
+          "YouPluralFormal": {"sentence": {"es": "Con más tiempo, ustedes conducirían un coche."}, "text": {"en": "With more time, you all would drive a car."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Si fuera posible, conduciría hasta el centro."}, "text": {"en": "If possible, I would drive to the city center."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Conducirías hasta el centro con más tiempo?"}, "text": {"en": "Would you drive to the city center with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él conduciría hasta el centro en ese caso?"}, "text": {"en": "Would he drive to the city center in that case?"}},
+          "She": {"sentence": {"es": "¿Ella conduciría hasta el centro si fuera posible?"}, "text": {"en": "Would she drive to the city center if possible?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted conduciría hasta el centro con más tiempo?"}, "text": {"en": "Would you drive to the city center with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Conduciríamos hasta el centro en ese caso?"}, "text": {"en": "Would we drive to the city center in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Conduciríais hasta el centro si fuera posible?"}, "text": {"en": "Would you all drive to the city center if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Conducirían hasta el centro con más tiempo?"}, "text": {"en": "Would they drive to the city center with more time?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes conducirían hasta el centro en ese caso?"}, "text": {"en": "Would you all drive to the city center in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Con más tiempo, no conduciría por la autopista."}, "text": {"en": "With more time, I would not drive on the highway."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En ese caso, no conducirías por la autopista."}, "text": {"en": "In that case, you would not drive on the highway."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Si fuera posible, él no conduciría por la autopista."}, "text": {"en": "If possible, he would not drive on the highway."}},
+          "She": {"sentence": {"es": "Con más tiempo, ella no conduciría por la autopista."}, "text": {"en": "With more time, she would not drive on the highway."}},
+          "YouFormal": {"sentence": {"es": "En ese caso, usted no conduciría por la autopista."}, "text": {"en": "In that case, you would not drive on the highway."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Si fuera posible, no conduciríamos por la autopista."}, "text": {"en": "If possible, we would not drive on the highway."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Con más tiempo, no conduciríais por la autopista."}, "text": {"en": "With more time, you all would not drive on the highway."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En ese caso, no conducirían por la autopista."}, "text": {"en": "In that case, they would not drive on the highway."}},
+          "YouPluralFormal": {"sentence": {"es": "Si fuera posible, ustedes no conducirían por la autopista."}, "text": {"en": "If possible, you all would not drive on the highway."}}
+        }
+      }
+    ],
+    "presentSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Es importante que yo conduzca un coche."}, "text": {"en": "It is important for me to drive a car."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Es importante que tú conduzcas un coche."}, "text": {"en": "It is important for you to drive a car."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Es importante que él conduzca un coche."}, "text": {"en": "It is important for him to drive a car."}},
+          "She": {"sentence": {"es": "Es importante que ella conduzca un coche."}, "text": {"en": "It is important for her to drive a car."}},
+          "YouFormal": {"sentence": {"es": "Es importante que usted conduzca un coche."}, "text": {"en": "It is important for you to drive a car."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Es importante que nosotros conduzcamos un coche."}, "text": {"en": "It is important for us to drive a car."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Es importante que vosotros conduzcáis un coche."}, "text": {"en": "It is important for you all to drive a car."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Es importante que ellos conduzcan un coche."}, "text": {"en": "It is important for them to drive a car."}},
+          "YouPluralFormal": {"sentence": {"es": "Es importante que ustedes conduzcan un coche."}, "text": {"en": "It is important for you all to drive a car."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Es necesario que conduzca hasta el centro?"}, "text": {"en": "Is it necessary for me to drive to the city center?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Es necesario que conduzcas hasta el centro?"}, "text": {"en": "Is it necessary for you to drive to the city center?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Es necesario que él conduzca hasta el centro?"}, "text": {"en": "Is it necessary for him to drive to the city center?"}},
+          "She": {"sentence": {"es": "¿Es necesario que ella conduzca hasta el centro?"}, "text": {"en": "Is it necessary for her to drive to the city center?"}},
+          "YouFormal": {"sentence": {"es": "¿Es necesario que usted conduzca hasta el centro?"}, "text": {"en": "Is it necessary for you to drive to the city center?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Es necesario que conduzcamos hasta el centro?"}, "text": {"en": "Is it necessary for us to drive to the city center?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Es necesario que conduzcáis hasta el centro?"}, "text": {"en": "Is it necessary for you all to drive to the city center?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Es necesario que conduzcan hasta el centro?"}, "text": {"en": "Is it necessary for them to drive to the city center?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Es necesario que ustedes conduzcan hasta el centro?"}, "text": {"en": "Is it necessary for you all to drive to the city center?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No es necesario que conduzca por la autopista."}, "text": {"en": "It is not necessary for me to drive on the highway."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No es necesario que conduzcas por la autopista."}, "text": {"en": "It is not necessary for you to drive on the highway."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No es necesario que él conduzca por la autopista."}, "text": {"en": "It is not necessary for him to drive on the highway."}},
+          "She": {"sentence": {"es": "No es necesario que ella conduzca por la autopista."}, "text": {"en": "It is not necessary for her to drive on the highway."}},
+          "YouFormal": {"sentence": {"es": "No es necesario que usted conduzca por la autopista."}, "text": {"en": "It is not necessary for you to drive on the highway."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No es necesario que conduzcamos por la autopista."}, "text": {"en": "It is not necessary for us to drive on the highway."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No es necesario que conduzcáis por la autopista."}, "text": {"en": "It is not necessary for you all to drive on the highway."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No es necesario que conduzcan por la autopista."}, "text": {"en": "It is not necessary for them to drive on the highway."}},
+          "YouPluralFormal": {"sentence": {"es": "No es necesario que ustedes conduzcan por la autopista."}, "text": {"en": "It is not necessary for you all to drive on the highway."}}
+        }
+      }
+    ],
+    "imperfectSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Era importante que yo condujera un coche."}, "text": {"en": "It was important for me to drive a car."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Era importante que tú condujeras un coche."}, "text": {"en": "It was important for you to drive a car."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Era importante que él condujera un coche."}, "text": {"en": "It was important for him to drive a car."}},
+          "She": {"sentence": {"es": "Era importante que ella condujera un coche."}, "text": {"en": "It was important for her to drive a car."}},
+          "YouFormal": {"sentence": {"es": "Era importante que usted condujera un coche."}, "text": {"en": "It was important for you to drive a car."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Era importante que nosotros condujéramos un coche."}, "text": {"en": "It was important for us to drive a car."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Era importante que vosotros condujerais un coche."}, "text": {"en": "It was important for you all to drive a car."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Era importante que ellos condujeran un coche."}, "text": {"en": "It was important for them to drive a car."}},
+          "YouPluralFormal": {"sentence": {"es": "Era importante que ustedes condujeran un coche."}, "text": {"en": "It was important for you all to drive a car."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Era necesario que condujera hasta el centro?"}, "text": {"en": "Was it necessary for me to drive to the city center?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Era necesario que condujeras hasta el centro?"}, "text": {"en": "Was it necessary for you to drive to the city center?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Era necesario que él condujera hasta el centro?"}, "text": {"en": "Was it necessary for him to drive to the city center?"}},
+          "She": {"sentence": {"es": "¿Era necesario que ella condujera hasta el centro?"}, "text": {"en": "Was it necessary for her to drive to the city center?"}},
+          "YouFormal": {"sentence": {"es": "¿Era necesario que usted condujera hasta el centro?"}, "text": {"en": "Was it necessary for you to drive to the city center?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Era necesario que condujéramos hasta el centro?"}, "text": {"en": "Was it necessary for us to drive to the city center?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Era necesario que condujerais hasta el centro?"}, "text": {"en": "Was it necessary for you all to drive to the city center?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Era necesario que condujeran hasta el centro?"}, "text": {"en": "Was it necessary for them to drive to the city center?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Era necesario que ustedes condujeran hasta el centro?"}, "text": {"en": "Was it necessary for you all to drive to the city center?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No era necesario que condujera por la autopista."}, "text": {"en": "It was not necessary for me to drive on the highway."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No era necesario que condujeras por la autopista."}, "text": {"en": "It was not necessary for you to drive on the highway."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No era necesario que él condujera por la autopista."}, "text": {"en": "It was not necessary for him to drive on the highway."}},
+          "She": {"sentence": {"es": "No era necesario que ella condujera por la autopista."}, "text": {"en": "It was not necessary for her to drive on the highway."}},
+          "YouFormal": {"sentence": {"es": "No era necesario que usted condujera por la autopista."}, "text": {"en": "It was not necessary for you to drive on the highway."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No era necesario que condujéramos por la autopista."}, "text": {"en": "It was not necessary for us to drive on the highway."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No era necesario que condujerais por la autopista."}, "text": {"en": "It was not necessary for you all to drive on the highway."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No era necesario que condujeran por la autopista."}, "text": {"en": "It was not necessary for them to drive on the highway."}},
+          "YouPluralFormal": {"sentence": {"es": "No era necesario que ustedes condujeran por la autopista."}, "text": {"en": "It was not necessary for you all to drive on the highway."}}
         }
       }
     ]

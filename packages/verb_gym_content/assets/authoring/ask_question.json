@@ -8,478 +8,1409 @@
     "id": "ask_question",
     "meaning": {
       "en": {
-        "short": "to ask a question",
-        "description": "Practice to ask a question in present, past, and future sentences."
+        "short": "to ask something",
+        "description": "Practice this meaning in varied everyday contexts and verb forms."
       },
       "es": {
-        "short": "preguntar una pregunta",
-        "description": "Practicar preguntar una pregunta en frases de presente, pasado y futuro."
+        "short": "preguntar algo",
+        "description": "Practica este significado en situaciones cotidianas y distintas formas verbales."
       }
     }
-  },
+  }
+,
   "examples": {
     "presentIndicative": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo pregunto una pregunta."
-            },
-            "text": {
-              "en": "I ask a question."
-            }
-          }
+          "I": {"sentence": {"es": "A veces, yo pregunto algo."}, "text": {"en": "Sometimes, I ask something."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú preguntas una pregunta."
-            },
-            "text": {
-              "en": "You ask a question."
-            }
-          }
+          "You": {"sentence": {"es": "Por lo general, tú preguntas algo."}, "text": {"en": "Usually, you ask something."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él pregunta una pregunta."
-            },
-            "text": {
-              "en": "He asks a question."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella pregunta una pregunta."
-            },
-            "text": {
-              "en": "She asks a question."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted pregunta una pregunta."
-            },
-            "text": {
-              "en": "You ask a question."
-            }
-          }
+          "He": {"sentence": {"es": "Normalmente, él pregunta algo."}, "text": {"en": "Normally, he asks something."}},
+          "She": {"sentence": {"es": "A menudo, ella pregunta algo."}, "text": {"en": "Often, she asks something."}},
+          "YouFormal": {"sentence": {"es": "A veces, usted pregunta algo."}, "text": {"en": "Sometimes, you ask something."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros preguntamos una pregunta."
-            },
-            "text": {
-              "en": "We ask a question."
-            }
-          }
+          "We": {"sentence": {"es": "Por lo general, nosotros preguntamos algo."}, "text": {"en": "Usually, we ask something."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros preguntáis una pregunta."
-            },
-            "text": {
-              "en": "You ask a question."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Normalmente, vosotros preguntáis algo."}, "text": {"en": "Normally, you all ask something."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos preguntan una pregunta."
-            },
-            "text": {
-              "en": "They ask a question."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes preguntan una pregunta."
-            },
-            "text": {
-              "en": "You ask a question."
-            }
-          }
+          "They": {"sentence": {"es": "A menudo, ellos preguntan algo."}, "text": {"en": "Often, they ask something."}},
+          "YouPluralFormal": {"sentence": {"es": "A veces, ustedes preguntan algo."}, "text": {"en": "Sometimes, you all ask something."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Por lo general, pregunto por el precio."}, "text": {"en": "Usually, I ask about the price."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Preguntas por el precio?"}, "text": {"en": "Do you ask about the price?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él pregunta por el precio?"}, "text": {"en": "Does he ask about the price?"}},
+          "She": {"sentence": {"es": "¿Ella pregunta por el precio?"}, "text": {"en": "Does she ask about the price?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted pregunta por el precio?"}, "text": {"en": "Do you ask about the price?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Preguntamos por el precio?"}, "text": {"en": "Do we ask about the price?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Preguntáis por el precio?"}, "text": {"en": "Do you all ask about the price?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Preguntan por el precio?"}, "text": {"en": "Do they ask about the price?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes preguntan por el precio?"}, "text": {"en": "Do you all ask about the price?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Normalmente, no pregunto por la dirección."}, "text": {"en": "Normally, I do not ask for directions."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "A menudo, no preguntas por la dirección."}, "text": {"en": "Often, you do not ask for directions."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "A veces, él no pregunta por la dirección."}, "text": {"en": "Sometimes, he does not ask for directions."}},
+          "She": {"sentence": {"es": "Por lo general, ella no pregunta por la dirección."}, "text": {"en": "Usually, she does not ask for directions."}},
+          "YouFormal": {"sentence": {"es": "Normalmente, usted no pregunta por la dirección."}, "text": {"en": "Normally, you do not ask for directions."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "A menudo, no preguntamos por la dirección."}, "text": {"en": "Often, we do not ask for directions."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "A veces, no preguntáis por la dirección."}, "text": {"en": "Sometimes, you all do not ask for directions."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Por lo general, no preguntan por la dirección."}, "text": {"en": "Usually, they do not ask for directions."}},
+          "YouPluralFormal": {"sentence": {"es": "Normalmente, ustedes no preguntan por la dirección."}, "text": {"en": "Normally, you all do not ask for directions."}}
+        }
+      }
+    ],
+    "presentPerfect": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta mañana, yo he preguntado algo."}, "text": {"en": "This morning, I have asked something."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Últimamente, tú has preguntado algo."}, "text": {"en": "Lately, you have asked something."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Hoy, él ha preguntado algo."}, "text": {"en": "Today, he has asked something."}},
+          "She": {"sentence": {"es": "Esta semana, ella ha preguntado algo."}, "text": {"en": "This week, she has asked something."}},
+          "YouFormal": {"sentence": {"es": "Esta mañana, usted ha preguntado algo."}, "text": {"en": "This morning, you have asked something."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Últimamente, nosotros hemos preguntado algo."}, "text": {"en": "Lately, we have asked something."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Hoy, vosotros habéis preguntado algo."}, "text": {"en": "Today, you all have asked something."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Esta semana, ellos han preguntado algo."}, "text": {"en": "This week, they have asked something."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta mañana, ustedes han preguntado algo."}, "text": {"en": "This morning, you all have asked something."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Últimamente, he preguntado por el precio."}, "text": {"en": "Lately, I have asked about the price."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Has preguntado por el precio hoy?"}, "text": {"en": "Have you asked about the price today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él ha preguntado por el precio esta semana?"}, "text": {"en": "Has he asked about the price this week?"}},
+          "She": {"sentence": {"es": "¿Ella ha preguntado por el precio esta mañana?"}, "text": {"en": "Has she asked about the price this morning?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted ha preguntado por el precio últimamente?"}, "text": {"en": "Have you asked about the price lately?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Hemos preguntado por el precio hoy?"}, "text": {"en": "Have we asked about the price today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Habéis preguntado por el precio esta semana?"}, "text": {"en": "Have you all asked about the price this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Han preguntado por el precio esta mañana?"}, "text": {"en": "Have they asked about the price this morning?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes han preguntado por el precio últimamente?"}, "text": {"en": "Have you all asked about the price lately?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todavía no he preguntado por la dirección."}, "text": {"en": "I have not asked for directions yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todavía no has preguntado por la dirección."}, "text": {"en": "You have not asked for directions yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él todavía no ha preguntado por la dirección."}, "text": {"en": "He has not asked for directions yet."}},
+          "She": {"sentence": {"es": "Ella todavía no ha preguntado por la dirección."}, "text": {"en": "She has not asked for directions yet."}},
+          "YouFormal": {"sentence": {"es": "Usted todavía no ha preguntado por la dirección."}, "text": {"en": "You have not asked for directions yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todavía no hemos preguntado por la dirección."}, "text": {"en": "We have not asked for directions yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todavía no habéis preguntado por la dirección."}, "text": {"en": "You all have not asked for directions yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todavía no han preguntado por la dirección."}, "text": {"en": "They have not asked for directions yet."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes todavía no han preguntado por la dirección."}, "text": {"en": "You all have not asked for directions yet."}}
         }
       }
     ],
     "preterite": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo pregunté una pregunta ayer."
-            },
-            "text": {
-              "en": "I asked a question yesterday."
-            }
-          }
+          "I": {"sentence": {"es": "El otro día, yo pregunté algo."}, "text": {"en": "The other day, I asked something."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú preguntaste una pregunta ayer."
-            },
-            "text": {
-              "en": "You asked a question yesterday."
-            }
-          }
+          "You": {"sentence": {"es": "Anoche, tú preguntaste algo."}, "text": {"en": "Last night, you asked something."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él preguntó una pregunta ayer."
-            },
-            "text": {
-              "en": "He asked a question yesterday."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella preguntó una pregunta ayer."
-            },
-            "text": {
-              "en": "She asked a question yesterday."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted preguntó una pregunta ayer."
-            },
-            "text": {
-              "en": "You asked a question yesterday."
-            }
-          }
+          "He": {"sentence": {"es": "Ayer, él preguntó algo."}, "text": {"en": "Yesterday, he asked something."}},
+          "She": {"sentence": {"es": "El lunes pasado, ella preguntó algo."}, "text": {"en": "Last Monday, she asked something."}},
+          "YouFormal": {"sentence": {"es": "La semana pasada, usted preguntó algo."}, "text": {"en": "Last week, you asked something."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros preguntamos una pregunta ayer."
-            },
-            "text": {
-              "en": "We asked a question yesterday."
-            }
-          }
+          "We": {"sentence": {"es": "Hace dos días, nosotros preguntamos algo."}, "text": {"en": "Two days ago, we asked something."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros preguntasteis una pregunta ayer."
-            },
-            "text": {
-              "en": "You asked a question yesterday."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "El otro día, vosotros preguntasteis algo."}, "text": {"en": "The other day, you all asked something."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos preguntaron una pregunta ayer."
-            },
-            "text": {
-              "en": "They asked a question yesterday."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes preguntaron una pregunta ayer."
-            },
-            "text": {
-              "en": "You asked a question yesterday."
-            }
-          }
+          "They": {"sentence": {"es": "Anoche, ellos preguntaron algo."}, "text": {"en": "Last night, they asked something."}},
+          "YouPluralFormal": {"sentence": {"es": "Ayer, ustedes preguntaron algo."}, "text": {"en": "Yesterday, you all asked something."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Anoche, pregunté por el precio."}, "text": {"en": "Last night, I asked about the price."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Preguntaste por el precio ayer?"}, "text": {"en": "Did you ask about the price yesterday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él preguntó por el precio el lunes pasado?"}, "text": {"en": "Did he ask about the price last Monday?"}},
+          "She": {"sentence": {"es": "¿Ella preguntó por el precio la semana pasada?"}, "text": {"en": "Did she ask about the price last week?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted preguntó por el precio hace dos días?"}, "text": {"en": "Did you ask about the price two days ago?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Preguntamos por el precio el otro día?"}, "text": {"en": "Did we ask about the price the other day?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Preguntasteis por el precio anoche?"}, "text": {"en": "Did you all ask about the price last night?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Preguntaron por el precio ayer?"}, "text": {"en": "Did they ask about the price yesterday?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes preguntaron por el precio el lunes pasado?"}, "text": {"en": "Did you all ask about the price last Monday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Ayer, no pregunté por la dirección."}, "text": {"en": "Yesterday, I did not ask for directions."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "El lunes pasado, no preguntaste por la dirección."}, "text": {"en": "Last Monday, you did not ask for directions."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "La semana pasada, él no preguntó por la dirección."}, "text": {"en": "Last week, he did not ask for directions."}},
+          "She": {"sentence": {"es": "Hace dos días, ella no preguntó por la dirección."}, "text": {"en": "Two days ago, she did not ask for directions."}},
+          "YouFormal": {"sentence": {"es": "El otro día, usted no preguntó por la dirección."}, "text": {"en": "The other day, you did not ask for directions."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Anoche, no preguntamos por la dirección."}, "text": {"en": "Last night, we did not ask for directions."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Ayer, no preguntasteis por la dirección."}, "text": {"en": "Yesterday, you all did not ask for directions."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "El lunes pasado, no preguntaron por la dirección."}, "text": {"en": "Last Monday, they did not ask for directions."}},
+          "YouPluralFormal": {"sentence": {"es": "La semana pasada, ustedes no preguntaron por la dirección."}, "text": {"en": "Last week, you all did not ask for directions."}}
+        }
+      }
+    ],
+    "imperfectIndicative": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Por aquel entonces, yo preguntaba algo."}, "text": {"en": "At that time, I used to ask something."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todos los días en aquella época, tú preguntabas algo."}, "text": {"en": "Every day back then, you used to ask something."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Antes, él preguntaba algo."}, "text": {"en": "In the past, he used to ask something."}},
+          "She": {"sentence": {"es": "En aquella época, ella preguntaba algo."}, "text": {"en": "Back then, she used to ask something."}},
+          "YouFormal": {"sentence": {"es": "Por aquel entonces, usted preguntaba algo."}, "text": {"en": "At that time, you used to ask something."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todos los días en aquella época, nosotros preguntábamos algo."}, "text": {"en": "Every day back then, we used to ask something."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Antes, vosotros preguntabais algo."}, "text": {"en": "In the past, you all used to ask something."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En aquella época, ellos preguntaban algo."}, "text": {"en": "Back then, they used to ask something."}},
+          "YouPluralFormal": {"sentence": {"es": "Por aquel entonces, ustedes preguntaban algo."}, "text": {"en": "At that time, you all used to ask something."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todos los días en aquella época, preguntaba por el precio."}, "text": {"en": "Every day back then, I used to ask about the price."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Preguntabas por el precio antes?"}, "text": {"en": "Did you use to ask about the price in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él preguntaba por el precio en aquella época?"}, "text": {"en": "Did he use to ask about the price back then?"}},
+          "She": {"sentence": {"es": "¿Ella preguntaba por el precio por aquel entonces?"}, "text": {"en": "Did she use to ask about the price at that time?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted preguntaba por el precio todos los días en aquella época?"}, "text": {"en": "Did you use to ask about the price every day back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Preguntábamos por el precio antes?"}, "text": {"en": "Did we use to ask about the price in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Preguntabais por el precio en aquella época?"}, "text": {"en": "Did you all use to ask about the price back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Preguntaban por el precio por aquel entonces?"}, "text": {"en": "Did they use to ask about the price at that time?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes preguntaban por el precio todos los días en aquella época?"}, "text": {"en": "Did you all use to ask about the price every day back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Antes, no preguntaba por la dirección."}, "text": {"en": "In the past, I did not use to ask for directions."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En aquella época, no preguntabas por la dirección."}, "text": {"en": "Back then, you did not use to ask for directions."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Por aquel entonces, él no preguntaba por la dirección."}, "text": {"en": "At that time, he did not use to ask for directions."}},
+          "She": {"sentence": {"es": "Todos los días en aquella época, ella no preguntaba por la dirección."}, "text": {"en": "Every day back then, she did not use to ask for directions."}},
+          "YouFormal": {"sentence": {"es": "Antes, usted no preguntaba por la dirección."}, "text": {"en": "In the past, you did not use to ask for directions."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En aquella época, no preguntábamos por la dirección."}, "text": {"en": "Back then, we did not use to ask for directions."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Por aquel entonces, no preguntabais por la dirección."}, "text": {"en": "At that time, you all did not use to ask for directions."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todos los días en aquella época, no preguntaban por la dirección."}, "text": {"en": "Every day back then, they did not use to ask for directions."}},
+          "YouPluralFormal": {"sentence": {"es": "Antes, ustedes no preguntaban por la dirección."}, "text": {"en": "In the past, you all did not use to ask for directions."}}
+        }
+      }
+    ],
+    "nearFuture": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Dentro de un rato, yo voy a preguntar algo."}, "text": {"en": "In a little while, I am going to ask something."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Este fin de semana, tú vas a preguntar algo."}, "text": {"en": "This weekend, you are going to ask something."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En unos minutos, él va a preguntar algo."}, "text": {"en": "In a few minutes, he is going to ask something."}},
+          "She": {"sentence": {"es": "Mañana, ella va a preguntar algo."}, "text": {"en": "Tomorrow, she is going to ask something."}},
+          "YouFormal": {"sentence": {"es": "Esta tarde, usted va a preguntar algo."}, "text": {"en": "This afternoon, you are going to ask something."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Dentro de un rato, nosotros vamos a preguntar algo."}, "text": {"en": "In a little while, we are going to ask something."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Este fin de semana, vosotros vais a preguntar algo."}, "text": {"en": "This weekend, you all are going to ask something."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En unos minutos, ellos van a preguntar algo."}, "text": {"en": "In a few minutes, they are going to ask something."}},
+          "YouPluralFormal": {"sentence": {"es": "Mañana, ustedes van a preguntar algo."}, "text": {"en": "Tomorrow, you all are going to ask something."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Este fin de semana, voy a preguntar por el precio."}, "text": {"en": "This weekend, I am going to ask about the price."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Vas a preguntar por el precio en unos minutos?"}, "text": {"en": "Are you going to ask about the price in a few minutes?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él va a preguntar por el precio mañana?"}, "text": {"en": "Is he going to ask about the price tomorrow?"}},
+          "She": {"sentence": {"es": "¿Ella va a preguntar por el precio esta tarde?"}, "text": {"en": "Is she going to ask about the price this afternoon?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted va a preguntar por el precio dentro de un rato?"}, "text": {"en": "Are you going to ask about the price in a little while?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Vamos a preguntar por el precio este fin de semana?"}, "text": {"en": "Are we going to ask about the price this weekend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Vais a preguntar por el precio en unos minutos?"}, "text": {"en": "Are you all going to ask about the price in a few minutes?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Van a preguntar por el precio mañana?"}, "text": {"en": "Are they going to ask about the price tomorrow?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes van a preguntar por el precio esta tarde?"}, "text": {"en": "Are you all going to ask about the price this afternoon?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En unos minutos, no voy a preguntar por la dirección."}, "text": {"en": "In a few minutes, I am not going to ask for directions."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Mañana, no vas a preguntar por la dirección."}, "text": {"en": "Tomorrow, you are not going to ask for directions."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Esta tarde, él no va a preguntar por la dirección."}, "text": {"en": "This afternoon, he is not going to ask for directions."}},
+          "She": {"sentence": {"es": "Dentro de un rato, ella no va a preguntar por la dirección."}, "text": {"en": "In a little while, she is not going to ask for directions."}},
+          "YouFormal": {"sentence": {"es": "Este fin de semana, usted no va a preguntar por la dirección."}, "text": {"en": "This weekend, you are not going to ask for directions."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En unos minutos, no vamos a preguntar por la dirección."}, "text": {"en": "In a few minutes, we are not going to ask for directions."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Mañana, no vais a preguntar por la dirección."}, "text": {"en": "Tomorrow, you all are not going to ask for directions."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Esta tarde, no van a preguntar por la dirección."}, "text": {"en": "This afternoon, they are not going to ask for directions."}},
+          "YouPluralFormal": {"sentence": {"es": "Dentro de un rato, ustedes no van a preguntar por la dirección."}, "text": {"en": "In a little while, you all are not going to ask for directions."}}
         }
       }
     ],
     "futureSimple": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo preguntaré una pregunta mañana."
-            },
-            "text": {
-              "en": "I will ask a question tomorrow."
-            }
-          }
+          "I": {"sentence": {"es": "La semana que viene, yo preguntaré algo."}, "text": {"en": "Next week, I will ask something."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú preguntarás una pregunta mañana."
-            },
-            "text": {
-              "en": "You will ask a question tomorrow."
-            }
-          }
+          "You": {"sentence": {"es": "Más tarde, tú preguntarás algo."}, "text": {"en": "Later, you will ask something."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él preguntará una pregunta mañana."
-            },
-            "text": {
-              "en": "He will ask a question tomorrow."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella preguntará una pregunta mañana."
-            },
-            "text": {
-              "en": "She will ask a question tomorrow."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted preguntará una pregunta mañana."
-            },
-            "text": {
-              "en": "You will ask a question tomorrow."
-            }
-          }
+          "He": {"sentence": {"es": "Dentro de dos días, él preguntará algo."}, "text": {"en": "In two days, he will ask something."}},
+          "She": {"sentence": {"es": "Esta noche, ella preguntará algo."}, "text": {"en": "Tonight, she will ask something."}},
+          "YouFormal": {"sentence": {"es": "Mañana, usted preguntará algo."}, "text": {"en": "Tomorrow, you will ask something."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros preguntaremos una pregunta mañana."
-            },
-            "text": {
-              "en": "We will ask a question tomorrow."
-            }
-          }
+          "We": {"sentence": {"es": "La semana que viene, nosotros preguntaremos algo."}, "text": {"en": "Next week, we will ask something."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros preguntaréis una pregunta mañana."
-            },
-            "text": {
-              "en": "You will ask a question tomorrow."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Más tarde, vosotros preguntaréis algo."}, "text": {"en": "Later, you all will ask something."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos preguntarán una pregunta mañana."
-            },
-            "text": {
-              "en": "They will ask a question tomorrow."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes preguntarán una pregunta mañana."
-            },
-            "text": {
-              "en": "You will ask a question tomorrow."
-            }
-          }
+          "They": {"sentence": {"es": "Dentro de dos días, ellos preguntarán algo."}, "text": {"en": "In two days, they will ask something."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta noche, ustedes preguntarán algo."}, "text": {"en": "Tonight, you all will ask something."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Más tarde, preguntaré por el precio."}, "text": {"en": "Later, I will ask about the price."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Preguntarás por el precio dentro de dos días?"}, "text": {"en": "Will you ask about the price in two days?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él preguntará por el precio esta noche?"}, "text": {"en": "Will he ask about the price tonight?"}},
+          "She": {"sentence": {"es": "¿Ella preguntará por el precio mañana?"}, "text": {"en": "Will she ask about the price tomorrow?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted preguntará por el precio la semana que viene?"}, "text": {"en": "Will you ask about the price next week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Preguntaremos por el precio más tarde?"}, "text": {"en": "Will we ask about the price later?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Preguntaréis por el precio dentro de dos días?"}, "text": {"en": "Will you all ask about the price in two days?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Preguntarán por el precio esta noche?"}, "text": {"en": "Will they ask about the price tonight?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes preguntarán por el precio mañana?"}, "text": {"en": "Will you all ask about the price tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Dentro de dos días, no preguntaré por la dirección."}, "text": {"en": "In two days, I will not ask for directions."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Esta noche, no preguntarás por la dirección."}, "text": {"en": "Tonight, you will not ask for directions."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Mañana, él no preguntará por la dirección."}, "text": {"en": "Tomorrow, he will not ask for directions."}},
+          "She": {"sentence": {"es": "La semana que viene, ella no preguntará por la dirección."}, "text": {"en": "Next week, she will not ask for directions."}},
+          "YouFormal": {"sentence": {"es": "Más tarde, usted no preguntará por la dirección."}, "text": {"en": "Later, you will not ask for directions."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Dentro de dos días, no preguntaremos por la dirección."}, "text": {"en": "In two days, we will not ask for directions."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta noche, no preguntaréis por la dirección."}, "text": {"en": "Tonight, you all will not ask for directions."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Mañana, no preguntarán por la dirección."}, "text": {"en": "Tomorrow, they will not ask for directions."}},
+          "YouPluralFormal": {"sentence": {"es": "La semana que viene, ustedes no preguntarán por la dirección."}, "text": {"en": "Next week, you all will not ask for directions."}}
+        }
+      }
+    ],
+    "conditionalSimple": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Si fuera posible, yo preguntaría algo."}, "text": {"en": "If possible, I would ask something."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Con más tiempo, tú preguntarías algo."}, "text": {"en": "With more time, you would ask something."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En ese caso, él preguntaría algo."}, "text": {"en": "In that case, he would ask something."}},
+          "She": {"sentence": {"es": "Si fuera posible, ella preguntaría algo."}, "text": {"en": "If possible, she would ask something."}},
+          "YouFormal": {"sentence": {"es": "Con más tiempo, usted preguntaría algo."}, "text": {"en": "With more time, you would ask something."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En ese caso, nosotros preguntaríamos algo."}, "text": {"en": "In that case, we would ask something."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Si fuera posible, vosotros preguntaríais algo."}, "text": {"en": "If possible, you all would ask something."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Con más tiempo, ellos preguntarían algo."}, "text": {"en": "With more time, they would ask something."}},
+          "YouPluralFormal": {"sentence": {"es": "En ese caso, ustedes preguntarían algo."}, "text": {"en": "In that case, you all would ask something."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Con más tiempo, preguntaría por el precio."}, "text": {"en": "With more time, I would ask about the price."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Preguntarías por el precio en ese caso?"}, "text": {"en": "Would you ask about the price in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él preguntaría por el precio si fuera posible?"}, "text": {"en": "Would he ask about the price if possible?"}},
+          "She": {"sentence": {"es": "¿Ella preguntaría por el precio con más tiempo?"}, "text": {"en": "Would she ask about the price with more time?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted preguntaría por el precio en ese caso?"}, "text": {"en": "Would you ask about the price in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Preguntaríamos por el precio si fuera posible?"}, "text": {"en": "Would we ask about the price if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Preguntaríais por el precio con más tiempo?"}, "text": {"en": "Would you all ask about the price with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Preguntarían por el precio en ese caso?"}, "text": {"en": "Would they ask about the price in that case?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes preguntarían por el precio si fuera posible?"}, "text": {"en": "Would you all ask about the price if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En ese caso, no preguntaría por la dirección."}, "text": {"en": "In that case, I would not ask for directions."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Si fuera posible, no preguntarías por la dirección."}, "text": {"en": "If possible, you would not ask for directions."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Con más tiempo, él no preguntaría por la dirección."}, "text": {"en": "With more time, he would not ask for directions."}},
+          "She": {"sentence": {"es": "En ese caso, ella no preguntaría por la dirección."}, "text": {"en": "In that case, she would not ask for directions."}},
+          "YouFormal": {"sentence": {"es": "Si fuera posible, usted no preguntaría por la dirección."}, "text": {"en": "If possible, you would not ask for directions."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Con más tiempo, no preguntaríamos por la dirección."}, "text": {"en": "With more time, we would not ask for directions."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En ese caso, no preguntaríais por la dirección."}, "text": {"en": "In that case, you all would not ask for directions."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Si fuera posible, no preguntarían por la dirección."}, "text": {"en": "If possible, they would not ask for directions."}},
+          "YouPluralFormal": {"sentence": {"es": "Con más tiempo, ustedes no preguntarían por la dirección."}, "text": {"en": "With more time, you all would not ask for directions."}}
+        }
+      }
+    ],
+    "presentSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Es importante que yo pregunte algo."}, "text": {"en": "It is important for me to ask something."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Es importante que tú preguntes algo."}, "text": {"en": "It is important for you to ask something."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Es importante que él pregunte algo."}, "text": {"en": "It is important for him to ask something."}},
+          "She": {"sentence": {"es": "Es importante que ella pregunte algo."}, "text": {"en": "It is important for her to ask something."}},
+          "YouFormal": {"sentence": {"es": "Es importante que usted pregunte algo."}, "text": {"en": "It is important for you to ask something."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Es importante que nosotros preguntemos algo."}, "text": {"en": "It is important for us to ask something."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Es importante que vosotros preguntéis algo."}, "text": {"en": "It is important for you all to ask something."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Es importante que ellos pregunten algo."}, "text": {"en": "It is important for them to ask something."}},
+          "YouPluralFormal": {"sentence": {"es": "Es importante que ustedes pregunten algo."}, "text": {"en": "It is important for you all to ask something."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Es necesario que pregunte por el precio?"}, "text": {"en": "Is it necessary for me to ask about the price?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Es necesario que preguntes por el precio?"}, "text": {"en": "Is it necessary for you to ask about the price?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Es necesario que él pregunte por el precio?"}, "text": {"en": "Is it necessary for him to ask about the price?"}},
+          "She": {"sentence": {"es": "¿Es necesario que ella pregunte por el precio?"}, "text": {"en": "Is it necessary for her to ask about the price?"}},
+          "YouFormal": {"sentence": {"es": "¿Es necesario que usted pregunte por el precio?"}, "text": {"en": "Is it necessary for you to ask about the price?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Es necesario que preguntemos por el precio?"}, "text": {"en": "Is it necessary for us to ask about the price?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Es necesario que preguntéis por el precio?"}, "text": {"en": "Is it necessary for you all to ask about the price?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Es necesario que pregunten por el precio?"}, "text": {"en": "Is it necessary for them to ask about the price?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Es necesario que ustedes pregunten por el precio?"}, "text": {"en": "Is it necessary for you all to ask about the price?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No es necesario que pregunte por la dirección."}, "text": {"en": "It is not necessary for me to ask for directions."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No es necesario que preguntes por la dirección."}, "text": {"en": "It is not necessary for you to ask for directions."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No es necesario que él pregunte por la dirección."}, "text": {"en": "It is not necessary for him to ask for directions."}},
+          "She": {"sentence": {"es": "No es necesario que ella pregunte por la dirección."}, "text": {"en": "It is not necessary for her to ask for directions."}},
+          "YouFormal": {"sentence": {"es": "No es necesario que usted pregunte por la dirección."}, "text": {"en": "It is not necessary for you to ask for directions."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No es necesario que preguntemos por la dirección."}, "text": {"en": "It is not necessary for us to ask for directions."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No es necesario que preguntéis por la dirección."}, "text": {"en": "It is not necessary for you all to ask for directions."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No es necesario que pregunten por la dirección."}, "text": {"en": "It is not necessary for them to ask for directions."}},
+          "YouPluralFormal": {"sentence": {"es": "No es necesario que ustedes pregunten por la dirección."}, "text": {"en": "It is not necessary for you all to ask for directions."}}
+        }
+      }
+    ],
+    "imperfectSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Era importante que yo preguntara algo."}, "text": {"en": "It was important for me to ask something."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Era importante que tú preguntaras algo."}, "text": {"en": "It was important for you to ask something."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Era importante que él preguntara algo."}, "text": {"en": "It was important for him to ask something."}},
+          "She": {"sentence": {"es": "Era importante que ella preguntara algo."}, "text": {"en": "It was important for her to ask something."}},
+          "YouFormal": {"sentence": {"es": "Era importante que usted preguntara algo."}, "text": {"en": "It was important for you to ask something."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Era importante que nosotros preguntáramos algo."}, "text": {"en": "It was important for us to ask something."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Era importante que vosotros preguntarais algo."}, "text": {"en": "It was important for you all to ask something."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Era importante que ellos preguntaran algo."}, "text": {"en": "It was important for them to ask something."}},
+          "YouPluralFormal": {"sentence": {"es": "Era importante que ustedes preguntaran algo."}, "text": {"en": "It was important for you all to ask something."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Era necesario que preguntara por el precio?"}, "text": {"en": "Was it necessary for me to ask about the price?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Era necesario que preguntaras por el precio?"}, "text": {"en": "Was it necessary for you to ask about the price?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Era necesario que él preguntara por el precio?"}, "text": {"en": "Was it necessary for him to ask about the price?"}},
+          "She": {"sentence": {"es": "¿Era necesario que ella preguntara por el precio?"}, "text": {"en": "Was it necessary for her to ask about the price?"}},
+          "YouFormal": {"sentence": {"es": "¿Era necesario que usted preguntara por el precio?"}, "text": {"en": "Was it necessary for you to ask about the price?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Era necesario que preguntáramos por el precio?"}, "text": {"en": "Was it necessary for us to ask about the price?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Era necesario que preguntarais por el precio?"}, "text": {"en": "Was it necessary for you all to ask about the price?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Era necesario que preguntaran por el precio?"}, "text": {"en": "Was it necessary for them to ask about the price?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Era necesario que ustedes preguntaran por el precio?"}, "text": {"en": "Was it necessary for you all to ask about the price?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No era necesario que preguntara por la dirección."}, "text": {"en": "It was not necessary for me to ask for directions."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No era necesario que preguntaras por la dirección."}, "text": {"en": "It was not necessary for you to ask for directions."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No era necesario que él preguntara por la dirección."}, "text": {"en": "It was not necessary for him to ask for directions."}},
+          "She": {"sentence": {"es": "No era necesario que ella preguntara por la dirección."}, "text": {"en": "It was not necessary for her to ask for directions."}},
+          "YouFormal": {"sentence": {"es": "No era necesario que usted preguntara por la dirección."}, "text": {"en": "It was not necessary for you to ask for directions."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No era necesario que preguntáramos por la dirección."}, "text": {"en": "It was not necessary for us to ask for directions."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No era necesario que preguntarais por la dirección."}, "text": {"en": "It was not necessary for you all to ask for directions."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No era necesario que preguntaran por la dirección."}, "text": {"en": "It was not necessary for them to ask for directions."}},
+          "YouPluralFormal": {"sentence": {"es": "No era necesario que ustedes preguntaran por la dirección."}, "text": {"en": "It was not necessary for you all to ask for directions."}}
         }
       }
     ]

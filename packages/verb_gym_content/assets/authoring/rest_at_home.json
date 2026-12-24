@@ -9,477 +9,1459 @@
     "meaning": {
       "en": {
         "short": "to rest at home",
-        "description": "Practice to rest at home in present, past, and future sentences."
+        "description": "Practice this meaning in varied everyday contexts and verb forms."
       },
       "es": {
         "short": "descansar en casa",
-        "description": "Practicar descansar en casa en frases de presente, pasado y futuro."
+        "description": "Practica este significado en situaciones cotidianas y distintas formas verbales."
       }
     }
-  },
+  }
+,
   "examples": {
     "presentIndicative": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo descanso en casa."
-            },
-            "text": {
-              "en": "I rest at home."
-            }
-          }
+          "I": {"sentence": {"es": "Normalmente, yo descanso en casa."}, "text": {"en": "Normally, I rest at home."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú descansas en casa."
-            },
-            "text": {
-              "en": "You rest at home."
-            }
-          }
+          "You": {"sentence": {"es": "A menudo, tú descansas en casa."}, "text": {"en": "Often, you rest at home."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él descansa en casa."
-            },
-            "text": {
-              "en": "He rests at home."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella descansa en casa."
-            },
-            "text": {
-              "en": "She rests at home."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted descansa en casa."
-            },
-            "text": {
-              "en": "You rest at home."
-            }
-          }
+          "He": {"sentence": {"es": "A veces, él descansa en casa."}, "text": {"en": "Sometimes, he rests at home."}},
+          "She": {"sentence": {"es": "Por lo general, ella descansa en casa."}, "text": {"en": "Usually, she rests at home."}},
+          "YouFormal": {"sentence": {"es": "Normalmente, usted descansa en casa."}, "text": {"en": "Normally, you rest at home."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros descansamos en casa."
-            },
-            "text": {
-              "en": "We rest at home."
-            }
-          }
+          "We": {"sentence": {"es": "A menudo, nosotros descansamos en casa."}, "text": {"en": "Often, we rest at home."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros descansáis en casa."
-            },
-            "text": {
-              "en": "You rest at home."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "A veces, vosotros descansáis en casa."}, "text": {"en": "Sometimes, you all rest at home."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos descansan en casa."
-            },
-            "text": {
-              "en": "They rest at home."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes descansan en casa."
-            },
-            "text": {
-              "en": "You rest at home."
-            }
-          }
+          "They": {"sentence": {"es": "Por lo general, ellos descansan en casa."}, "text": {"en": "Usually, they rest at home."}},
+          "YouPluralFormal": {"sentence": {"es": "Normalmente, ustedes descansan en casa."}, "text": {"en": "Normally, you all rest at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "A menudo, descanso después del trabajo."}, "text": {"en": "Often, I rest after work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Descansas después del trabajo?"}, "text": {"en": "Do you rest after work?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él descansa después del trabajo?"}, "text": {"en": "Does he rest after work?"}},
+          "She": {"sentence": {"es": "¿Ella descansa después del trabajo?"}, "text": {"en": "Does she rest after work?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted descansa después del trabajo?"}, "text": {"en": "Do you rest after work?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Descansamos después del trabajo?"}, "text": {"en": "Do we rest after work?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Descansáis después del trabajo?"}, "text": {"en": "Do you all rest after work?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Descansan después del trabajo?"}, "text": {"en": "Do they rest after work?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes descansan después del trabajo?"}, "text": {"en": "Do you all rest after work?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "A veces, no descanso en el sofá."}, "text": {"en": "Sometimes, I do not rest on the sofa."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Por lo general, no descansas en el sofá."}, "text": {"en": "Usually, you do not rest on the sofa."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Normalmente, él no descansa en el sofá."}, "text": {"en": "Normally, he does not rest on the sofa."}},
+          "She": {"sentence": {"es": "A menudo, ella no descansa en el sofá."}, "text": {"en": "Often, she does not rest on the sofa."}},
+          "YouFormal": {"sentence": {"es": "A veces, usted no descansa en el sofá."}, "text": {"en": "Sometimes, you do not rest on the sofa."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Por lo general, no descansamos en el sofá."}, "text": {"en": "Usually, we do not rest on the sofa."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Normalmente, no descansáis en el sofá."}, "text": {"en": "Normally, you all do not rest on the sofa."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "A menudo, no descansan en el sofá."}, "text": {"en": "Often, they do not rest on the sofa."}},
+          "YouPluralFormal": {"sentence": {"es": "A veces, ustedes no descansan en el sofá."}, "text": {"en": "Sometimes, you all do not rest on the sofa."}}
+        }
+      }
+    ],
+    "presentPerfect": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Hoy, yo he descansado en casa."}, "text": {"en": "Today, I have rested at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Esta semana, tú has descansado en casa."}, "text": {"en": "This week, you have rested at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Esta mañana, él ha descansado en casa."}, "text": {"en": "This morning, he has rested at home."}},
+          "She": {"sentence": {"es": "Últimamente, ella ha descansado en casa."}, "text": {"en": "Lately, she has rested at home."}},
+          "YouFormal": {"sentence": {"es": "Hoy, usted ha descansado en casa."}, "text": {"en": "Today, you have rested at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Esta semana, nosotros hemos descansado en casa."}, "text": {"en": "This week, we have rested at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta mañana, vosotros habéis descansado en casa."}, "text": {"en": "This morning, you all have rested at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Últimamente, ellos han descansado en casa."}, "text": {"en": "Lately, they have rested at home."}},
+          "YouPluralFormal": {"sentence": {"es": "Hoy, ustedes han descansado en casa."}, "text": {"en": "Today, you all have rested at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta semana, he descansado después del trabajo."}, "text": {"en": "This week, I have rested after work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Has descansado después del trabajo esta mañana?"}, "text": {"en": "Have you rested after work this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él ha descansado después del trabajo últimamente?"}, "text": {"en": "Has he rested after work lately?"}},
+          "She": {"sentence": {"es": "¿Ella ha descansado después del trabajo hoy?"}, "text": {"en": "Has she rested after work today?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted ha descansado después del trabajo esta semana?"}, "text": {"en": "Have you rested after work this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Hemos descansado después del trabajo esta mañana?"}, "text": {"en": "Have we rested after work this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Habéis descansado después del trabajo últimamente?"}, "text": {"en": "Have you all rested after work lately?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Han descansado después del trabajo hoy?"}, "text": {"en": "Have they rested after work today?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes han descansado después del trabajo esta semana?"}, "text": {"en": "Have you all rested after work this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todavía no he descansado en el sofá."}, "text": {"en": "I have not rested on the sofa yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todavía no has descansado en el sofá."}, "text": {"en": "You have not rested on the sofa yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él todavía no ha descansado en el sofá."}, "text": {"en": "He has not rested on the sofa yet."}},
+          "She": {"sentence": {"es": "Ella todavía no ha descansado en el sofá."}, "text": {"en": "She has not rested on the sofa yet."}},
+          "YouFormal": {"sentence": {"es": "Usted todavía no ha descansado en el sofá."}, "text": {"en": "You have not rested on the sofa yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todavía no hemos descansado en el sofá."}, "text": {"en": "We have not rested on the sofa yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todavía no habéis descansado en el sofá."}, "text": {"en": "You all have not rested on the sofa yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todavía no han descansado en el sofá."}, "text": {"en": "They have not rested on the sofa yet."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes todavía no han descansado en el sofá."}, "text": {"en": "You all have not rested on the sofa yet."}}
         }
       }
     ],
     "preterite": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo descansé en casa ayer."
-            },
-            "text": {
-              "en": "I rested at home yesterday."
-            }
-          }
+          "I": {"sentence": {"es": "El otro día, yo descansé en casa."}, "text": {"en": "The other day, I rested at home."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú descansaste en casa ayer."
-            },
-            "text": {
-              "en": "You rested at home yesterday."
-            }
-          }
+          "You": {"sentence": {"es": "Anoche, tú descansaste en casa."}, "text": {"en": "Last night, you rested at home."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él descansó en casa ayer."
-            },
-            "text": {
-              "en": "He rested at home yesterday."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella descansó en casa ayer."
-            },
-            "text": {
-              "en": "She rested at home yesterday."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted descansó en casa ayer."
-            },
-            "text": {
-              "en": "You rested at home yesterday."
-            }
-          }
+          "He": {"sentence": {"es": "Ayer, él descansó en casa."}, "text": {"en": "Yesterday, he rested at home."}},
+          "She": {"sentence": {"es": "El lunes pasado, ella descansó en casa."}, "text": {"en": "Last Monday, she rested at home."}},
+          "YouFormal": {"sentence": {"es": "La semana pasada, usted descansó en casa."}, "text": {"en": "Last week, you rested at home."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros descansamos en casa ayer."
-            },
-            "text": {
-              "en": "We rested at home yesterday."
-            }
-          }
+          "We": {"sentence": {"es": "Hace dos días, nosotros descansamos en casa."}, "text": {"en": "Two days ago, we rested at home."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros descansasteis en casa ayer."
-            },
-            "text": {
-              "en": "You rested at home yesterday."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "El otro día, vosotros descansasteis en casa."}, "text": {"en": "The other day, you all rested at home."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos descansaron en casa ayer."
-            },
-            "text": {
-              "en": "They rested at home yesterday."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes descansaron en casa ayer."
-            },
-            "text": {
-              "en": "You rested at home yesterday."
-            }
-          }
+          "They": {"sentence": {"es": "Anoche, ellos descansaron en casa."}, "text": {"en": "Last night, they rested at home."}},
+          "YouPluralFormal": {"sentence": {"es": "Ayer, ustedes descansaron en casa."}, "text": {"en": "Yesterday, you all rested at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Anoche, descansé después del trabajo."}, "text": {"en": "Last night, I rested after work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Descansaste después del trabajo ayer?"}, "text": {"en": "Did you rest after work yesterday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él descansó después del trabajo el lunes pasado?"}, "text": {"en": "Did he rest after work last Monday?"}},
+          "She": {"sentence": {"es": "¿Ella descansó después del trabajo la semana pasada?"}, "text": {"en": "Did she rest after work last week?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted descansó después del trabajo hace dos días?"}, "text": {"en": "Did you rest after work two days ago?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Descansamos después del trabajo el otro día?"}, "text": {"en": "Did we rest after work the other day?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Descansasteis después del trabajo anoche?"}, "text": {"en": "Did you all rest after work last night?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Descansaron después del trabajo ayer?"}, "text": {"en": "Did they rest after work yesterday?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes descansaron después del trabajo el lunes pasado?"}, "text": {"en": "Did you all rest after work last Monday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Ayer, no descansé en el sofá."}, "text": {"en": "Yesterday, I did not rest on the sofa."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "El lunes pasado, no descansaste en el sofá."}, "text": {"en": "Last Monday, you did not rest on the sofa."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "La semana pasada, él no descansó en el sofá."}, "text": {"en": "Last week, he did not rest on the sofa."}},
+          "She": {"sentence": {"es": "Hace dos días, ella no descansó en el sofá."}, "text": {"en": "Two days ago, she did not rest on the sofa."}},
+          "YouFormal": {"sentence": {"es": "El otro día, usted no descansó en el sofá."}, "text": {"en": "The other day, you did not rest on the sofa."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Anoche, no descansamos en el sofá."}, "text": {"en": "Last night, we did not rest on the sofa."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Ayer, no descansasteis en el sofá."}, "text": {"en": "Yesterday, you all did not rest on the sofa."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "El lunes pasado, no descansaron en el sofá."}, "text": {"en": "Last Monday, they did not rest on the sofa."}},
+          "YouPluralFormal": {"sentence": {"es": "La semana pasada, ustedes no descansaron en el sofá."}, "text": {"en": "Last week, you all did not rest on the sofa."}}
+        }
+      }
+    ],
+    "imperfectIndicative": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Antes, yo descansaba en casa."}, "text": {"en": "In the past, I used to rest at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En aquella época, tú descansabas en casa."}, "text": {"en": "Back then, you used to rest at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Por aquel entonces, él descansaba en casa."}, "text": {"en": "At that time, he used to rest at home."}},
+          "She": {"sentence": {"es": "Todos los días en aquella época, ella descansaba en casa."}, "text": {"en": "Every day back then, she used to rest at home."}},
+          "YouFormal": {"sentence": {"es": "Antes, usted descansaba en casa."}, "text": {"en": "In the past, you used to rest at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En aquella época, nosotros descansábamos en casa."}, "text": {"en": "Back then, we used to rest at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Por aquel entonces, vosotros descansabais en casa."}, "text": {"en": "At that time, you all used to rest at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todos los días en aquella época, ellos descansaban en casa."}, "text": {"en": "Every day back then, they used to rest at home."}},
+          "YouPluralFormal": {"sentence": {"es": "Antes, ustedes descansaban en casa."}, "text": {"en": "In the past, you all used to rest at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En aquella época, descansaba después del trabajo."}, "text": {"en": "Back then, I used to rest after work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Descansabas después del trabajo por aquel entonces?"}, "text": {"en": "Did you use to rest after work at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él descansaba después del trabajo todos los días en aquella época?"}, "text": {"en": "Did he use to rest after work every day back then?"}},
+          "She": {"sentence": {"es": "¿Ella descansaba después del trabajo antes?"}, "text": {"en": "Did she use to rest after work in the past?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted descansaba después del trabajo en aquella época?"}, "text": {"en": "Did you use to rest after work back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Descansábamos después del trabajo por aquel entonces?"}, "text": {"en": "Did we use to rest after work at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Descansabais después del trabajo todos los días en aquella época?"}, "text": {"en": "Did you all use to rest after work every day back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Descansaban después del trabajo antes?"}, "text": {"en": "Did they use to rest after work in the past?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes descansaban después del trabajo en aquella época?"}, "text": {"en": "Did you all use to rest after work back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Por aquel entonces, no descansaba en el sofá."}, "text": {"en": "At that time, I did not use to rest on the sofa."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todos los días en aquella época, no descansabas en el sofá."}, "text": {"en": "Every day back then, you did not use to rest on the sofa."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Antes, él no descansaba en el sofá."}, "text": {"en": "In the past, he did not use to rest on the sofa."}},
+          "She": {"sentence": {"es": "En aquella época, ella no descansaba en el sofá."}, "text": {"en": "Back then, she did not use to rest on the sofa."}},
+          "YouFormal": {"sentence": {"es": "Por aquel entonces, usted no descansaba en el sofá."}, "text": {"en": "At that time, you did not use to rest on the sofa."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todos los días en aquella época, no descansábamos en el sofá."}, "text": {"en": "Every day back then, we did not use to rest on the sofa."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Antes, no descansabais en el sofá."}, "text": {"en": "In the past, you all did not use to rest on the sofa."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En aquella época, no descansaban en el sofá."}, "text": {"en": "Back then, they did not use to rest on the sofa."}},
+          "YouPluralFormal": {"sentence": {"es": "Por aquel entonces, ustedes no descansaban en el sofá."}, "text": {"en": "At that time, you all did not use to rest on the sofa."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Cuando sonó el teléfono, yo descansaba en casa."}, "text": {"en": "When the phone rang, I was resting at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Cuando sonó el teléfono, tú descansabas en casa."}, "text": {"en": "When the phone rang, you were resting at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Cuando sonó el teléfono, él descansaba en casa."}, "text": {"en": "When the phone rang, he was resting at home."}},
+          "She": {"sentence": {"es": "Cuando sonó el teléfono, ella descansaba en casa."}, "text": {"en": "When the phone rang, she was resting at home."}},
+          "YouFormal": {"sentence": {"es": "Cuando sonó el teléfono, usted descansaba en casa."}, "text": {"en": "When the phone rang, you were resting at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Cuando sonó el teléfono, nosotros descansábamos en casa."}, "text": {"en": "When the phone rang, we were resting at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Cuando sonó el teléfono, vosotros descansabais en casa."}, "text": {"en": "When the phone rang, you all were resting at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Cuando sonó el teléfono, ellos descansaban en casa."}, "text": {"en": "When the phone rang, they were resting at home."}},
+          "YouPluralFormal": {"sentence": {"es": "Cuando sonó el teléfono, ustedes descansaban en casa."}, "text": {"en": "When the phone rang, you all were resting at home."}}
+        }
+      }
+    ],
+    "nearFuture": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta tarde, yo voy a descansar en casa."}, "text": {"en": "This afternoon, I am going to rest at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Dentro de un rato, tú vas a descansar en casa."}, "text": {"en": "In a little while, you are going to rest at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Este fin de semana, él va a descansar en casa."}, "text": {"en": "This weekend, he is going to rest at home."}},
+          "She": {"sentence": {"es": "En unos minutos, ella va a descansar en casa."}, "text": {"en": "In a few minutes, she is going to rest at home."}},
+          "YouFormal": {"sentence": {"es": "Mañana, usted va a descansar en casa."}, "text": {"en": "Tomorrow, you are going to rest at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Esta tarde, nosotros vamos a descansar en casa."}, "text": {"en": "This afternoon, we are going to rest at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Dentro de un rato, vosotros vais a descansar en casa."}, "text": {"en": "In a little while, you all are going to rest at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Este fin de semana, ellos van a descansar en casa."}, "text": {"en": "This weekend, they are going to rest at home."}},
+          "YouPluralFormal": {"sentence": {"es": "En unos minutos, ustedes van a descansar en casa."}, "text": {"en": "In a few minutes, you all are going to rest at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Dentro de un rato, voy a descansar después del trabajo."}, "text": {"en": "In a little while, I am going to rest after work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Vas a descansar después del trabajo este fin de semana?"}, "text": {"en": "Are you going to rest after work this weekend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él va a descansar después del trabajo en unos minutos?"}, "text": {"en": "Is he going to rest after work in a few minutes?"}},
+          "She": {"sentence": {"es": "¿Ella va a descansar después del trabajo mañana?"}, "text": {"en": "Is she going to rest after work tomorrow?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted va a descansar después del trabajo esta tarde?"}, "text": {"en": "Are you going to rest after work this afternoon?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Vamos a descansar después del trabajo dentro de un rato?"}, "text": {"en": "Are we going to rest after work in a little while?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Vais a descansar después del trabajo este fin de semana?"}, "text": {"en": "Are you all going to rest after work this weekend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Van a descansar después del trabajo en unos minutos?"}, "text": {"en": "Are they going to rest after work in a few minutes?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes van a descansar después del trabajo mañana?"}, "text": {"en": "Are you all going to rest after work tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Este fin de semana, no voy a descansar en el sofá."}, "text": {"en": "This weekend, I am not going to rest on the sofa."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En unos minutos, no vas a descansar en el sofá."}, "text": {"en": "In a few minutes, you are not going to rest on the sofa."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Mañana, él no va a descansar en el sofá."}, "text": {"en": "Tomorrow, he is not going to rest on the sofa."}},
+          "She": {"sentence": {"es": "Esta tarde, ella no va a descansar en el sofá."}, "text": {"en": "This afternoon, she is not going to rest on the sofa."}},
+          "YouFormal": {"sentence": {"es": "Dentro de un rato, usted no va a descansar en el sofá."}, "text": {"en": "In a little while, you are not going to rest on the sofa."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Este fin de semana, no vamos a descansar en el sofá."}, "text": {"en": "This weekend, we are not going to rest on the sofa."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En unos minutos, no vais a descansar en el sofá."}, "text": {"en": "In a few minutes, you all are not going to rest on the sofa."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Mañana, no van a descansar en el sofá."}, "text": {"en": "Tomorrow, they are not going to rest on the sofa."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta tarde, ustedes no van a descansar en el sofá."}, "text": {"en": "This afternoon, you all are not going to rest on the sofa."}}
         }
       }
     ],
     "futureSimple": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo descansaré en casa mañana."
-            },
-            "text": {
-              "en": "I will rest at home tomorrow."
-            }
-          }
+          "I": {"sentence": {"es": "Mañana, yo descansaré en casa."}, "text": {"en": "Tomorrow, I will rest at home."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú descansarás en casa mañana."
-            },
-            "text": {
-              "en": "You will rest at home tomorrow."
-            }
-          }
+          "You": {"sentence": {"es": "La semana que viene, tú descansarás en casa."}, "text": {"en": "Next week, you will rest at home."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él descansará en casa mañana."
-            },
-            "text": {
-              "en": "He will rest at home tomorrow."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella descansará en casa mañana."
-            },
-            "text": {
-              "en": "She will rest at home tomorrow."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted descansará en casa mañana."
-            },
-            "text": {
-              "en": "You will rest at home tomorrow."
-            }
-          }
+          "He": {"sentence": {"es": "Más tarde, él descansará en casa."}, "text": {"en": "Later, he will rest at home."}},
+          "She": {"sentence": {"es": "Dentro de dos días, ella descansará en casa."}, "text": {"en": "In two days, she will rest at home."}},
+          "YouFormal": {"sentence": {"es": "Esta noche, usted descansará en casa."}, "text": {"en": "Tonight, you will rest at home."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros descansaremos en casa mañana."
-            },
-            "text": {
-              "en": "We will rest at home tomorrow."
-            }
-          }
+          "We": {"sentence": {"es": "Mañana, nosotros descansaremos en casa."}, "text": {"en": "Tomorrow, we will rest at home."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros descansaréis en casa mañana."
-            },
-            "text": {
-              "en": "You will rest at home tomorrow."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "La semana que viene, vosotros descansaréis en casa."}, "text": {"en": "Next week, you all will rest at home."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos descansarán en casa mañana."
-            },
-            "text": {
-              "en": "They will rest at home tomorrow."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes descansarán en casa mañana."
-            },
-            "text": {
-              "en": "You will rest at home tomorrow."
-            }
-          }
+          "They": {"sentence": {"es": "Más tarde, ellos descansarán en casa."}, "text": {"en": "Later, they will rest at home."}},
+          "YouPluralFormal": {"sentence": {"es": "Dentro de dos días, ustedes descansarán en casa."}, "text": {"en": "In two days, you all will rest at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "La semana que viene, descansaré después del trabajo."}, "text": {"en": "Next week, I will rest after work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Descansarás después del trabajo más tarde?"}, "text": {"en": "Will you rest after work later?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él descansará después del trabajo dentro de dos días?"}, "text": {"en": "Will he rest after work in two days?"}},
+          "She": {"sentence": {"es": "¿Ella descansará después del trabajo esta noche?"}, "text": {"en": "Will she rest after work tonight?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted descansará después del trabajo mañana?"}, "text": {"en": "Will you rest after work tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Descansaremos después del trabajo la semana que viene?"}, "text": {"en": "Will we rest after work next week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Descansaréis después del trabajo más tarde?"}, "text": {"en": "Will you all rest after work later?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Descansarán después del trabajo dentro de dos días?"}, "text": {"en": "Will they rest after work in two days?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes descansarán después del trabajo esta noche?"}, "text": {"en": "Will you all rest after work tonight?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Más tarde, no descansaré en el sofá."}, "text": {"en": "Later, I will not rest on the sofa."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Dentro de dos días, no descansarás en el sofá."}, "text": {"en": "In two days, you will not rest on the sofa."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Esta noche, él no descansará en el sofá."}, "text": {"en": "Tonight, he will not rest on the sofa."}},
+          "She": {"sentence": {"es": "Mañana, ella no descansará en el sofá."}, "text": {"en": "Tomorrow, she will not rest on the sofa."}},
+          "YouFormal": {"sentence": {"es": "La semana que viene, usted no descansará en el sofá."}, "text": {"en": "Next week, you will not rest on the sofa."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Más tarde, no descansaremos en el sofá."}, "text": {"en": "Later, we will not rest on the sofa."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Dentro de dos días, no descansaréis en el sofá."}, "text": {"en": "In two days, you all will not rest on the sofa."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Esta noche, no descansarán en el sofá."}, "text": {"en": "Tonight, they will not rest on the sofa."}},
+          "YouPluralFormal": {"sentence": {"es": "Mañana, ustedes no descansarán en el sofá."}, "text": {"en": "Tomorrow, you all will not rest on the sofa."}}
+        }
+      }
+    ],
+    "conditionalSimple": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Si fuera posible, yo descansaría en casa."}, "text": {"en": "If possible, I would rest at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Con más tiempo, tú descansarías en casa."}, "text": {"en": "With more time, you would rest at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En ese caso, él descansaría en casa."}, "text": {"en": "In that case, he would rest at home."}},
+          "She": {"sentence": {"es": "Si fuera posible, ella descansaría en casa."}, "text": {"en": "If possible, she would rest at home."}},
+          "YouFormal": {"sentence": {"es": "Con más tiempo, usted descansaría en casa."}, "text": {"en": "With more time, you would rest at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En ese caso, nosotros descansaríamos en casa."}, "text": {"en": "In that case, we would rest at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Si fuera posible, vosotros descansaríais en casa."}, "text": {"en": "If possible, you all would rest at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Con más tiempo, ellos descansarían en casa."}, "text": {"en": "With more time, they would rest at home."}},
+          "YouPluralFormal": {"sentence": {"es": "En ese caso, ustedes descansarían en casa."}, "text": {"en": "In that case, you all would rest at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Con más tiempo, descansaría después del trabajo."}, "text": {"en": "With more time, I would rest after work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Descansarías después del trabajo en ese caso?"}, "text": {"en": "Would you rest after work in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él descansaría después del trabajo si fuera posible?"}, "text": {"en": "Would he rest after work if possible?"}},
+          "She": {"sentence": {"es": "¿Ella descansaría después del trabajo con más tiempo?"}, "text": {"en": "Would she rest after work with more time?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted descansaría después del trabajo en ese caso?"}, "text": {"en": "Would you rest after work in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Descansaríamos después del trabajo si fuera posible?"}, "text": {"en": "Would we rest after work if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Descansaríais después del trabajo con más tiempo?"}, "text": {"en": "Would you all rest after work with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Descansarían después del trabajo en ese caso?"}, "text": {"en": "Would they rest after work in that case?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes descansarían después del trabajo si fuera posible?"}, "text": {"en": "Would you all rest after work if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En ese caso, no descansaría en el sofá."}, "text": {"en": "In that case, I would not rest on the sofa."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Si fuera posible, no descansarías en el sofá."}, "text": {"en": "If possible, you would not rest on the sofa."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Con más tiempo, él no descansaría en el sofá."}, "text": {"en": "With more time, he would not rest on the sofa."}},
+          "She": {"sentence": {"es": "En ese caso, ella no descansaría en el sofá."}, "text": {"en": "In that case, she would not rest on the sofa."}},
+          "YouFormal": {"sentence": {"es": "Si fuera posible, usted no descansaría en el sofá."}, "text": {"en": "If possible, you would not rest on the sofa."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Con más tiempo, no descansaríamos en el sofá."}, "text": {"en": "With more time, we would not rest on the sofa."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En ese caso, no descansaríais en el sofá."}, "text": {"en": "In that case, you all would not rest on the sofa."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Si fuera posible, no descansarían en el sofá."}, "text": {"en": "If possible, they would not rest on the sofa."}},
+          "YouPluralFormal": {"sentence": {"es": "Con más tiempo, ustedes no descansarían en el sofá."}, "text": {"en": "With more time, you all would not rest on the sofa."}}
+        }
+      }
+    ],
+    "presentSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Es importante que yo descanse en casa."}, "text": {"en": "It is important for me to rest at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Es importante que tú descanses en casa."}, "text": {"en": "It is important for you to rest at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Es importante que él descanse en casa."}, "text": {"en": "It is important for him to rest at home."}},
+          "She": {"sentence": {"es": "Es importante que ella descanse en casa."}, "text": {"en": "It is important for her to rest at home."}},
+          "YouFormal": {"sentence": {"es": "Es importante que usted descanse en casa."}, "text": {"en": "It is important for you to rest at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Es importante que nosotros descansemos en casa."}, "text": {"en": "It is important for us to rest at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Es importante que vosotros descanséis en casa."}, "text": {"en": "It is important for you all to rest at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Es importante que ellos descansen en casa."}, "text": {"en": "It is important for them to rest at home."}},
+          "YouPluralFormal": {"sentence": {"es": "Es importante que ustedes descansen en casa."}, "text": {"en": "It is important for you all to rest at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Es necesario que descanse después del trabajo?"}, "text": {"en": "Is it necessary for me to rest after work?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Es necesario que descanses después del trabajo?"}, "text": {"en": "Is it necessary for you to rest after work?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Es necesario que él descanse después del trabajo?"}, "text": {"en": "Is it necessary for him to rest after work?"}},
+          "She": {"sentence": {"es": "¿Es necesario que ella descanse después del trabajo?"}, "text": {"en": "Is it necessary for her to rest after work?"}},
+          "YouFormal": {"sentence": {"es": "¿Es necesario que usted descanse después del trabajo?"}, "text": {"en": "Is it necessary for you to rest after work?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Es necesario que descansemos después del trabajo?"}, "text": {"en": "Is it necessary for us to rest after work?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Es necesario que descanséis después del trabajo?"}, "text": {"en": "Is it necessary for you all to rest after work?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Es necesario que descansen después del trabajo?"}, "text": {"en": "Is it necessary for them to rest after work?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Es necesario que ustedes descansen después del trabajo?"}, "text": {"en": "Is it necessary for you all to rest after work?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No es necesario que descanse en el sofá."}, "text": {"en": "It is not necessary for me to rest on the sofa."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No es necesario que descanses en el sofá."}, "text": {"en": "It is not necessary for you to rest on the sofa."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No es necesario que él descanse en el sofá."}, "text": {"en": "It is not necessary for him to rest on the sofa."}},
+          "She": {"sentence": {"es": "No es necesario que ella descanse en el sofá."}, "text": {"en": "It is not necessary for her to rest on the sofa."}},
+          "YouFormal": {"sentence": {"es": "No es necesario que usted descanse en el sofá."}, "text": {"en": "It is not necessary for you to rest on the sofa."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No es necesario que descansemos en el sofá."}, "text": {"en": "It is not necessary for us to rest on the sofa."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No es necesario que descanséis en el sofá."}, "text": {"en": "It is not necessary for you all to rest on the sofa."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No es necesario que descansen en el sofá."}, "text": {"en": "It is not necessary for them to rest on the sofa."}},
+          "YouPluralFormal": {"sentence": {"es": "No es necesario que ustedes descansen en el sofá."}, "text": {"en": "It is not necessary for you all to rest on the sofa."}}
+        }
+      }
+    ],
+    "imperfectSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Era importante que yo descansara en casa."}, "text": {"en": "It was important for me to rest at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Era importante que tú descansaras en casa."}, "text": {"en": "It was important for you to rest at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Era importante que él descansara en casa."}, "text": {"en": "It was important for him to rest at home."}},
+          "She": {"sentence": {"es": "Era importante que ella descansara en casa."}, "text": {"en": "It was important for her to rest at home."}},
+          "YouFormal": {"sentence": {"es": "Era importante que usted descansara en casa."}, "text": {"en": "It was important for you to rest at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Era importante que nosotros descansáramos en casa."}, "text": {"en": "It was important for us to rest at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Era importante que vosotros descansarais en casa."}, "text": {"en": "It was important for you all to rest at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Era importante que ellos descansaran en casa."}, "text": {"en": "It was important for them to rest at home."}},
+          "YouPluralFormal": {"sentence": {"es": "Era importante que ustedes descansaran en casa."}, "text": {"en": "It was important for you all to rest at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Era necesario que descansara después del trabajo?"}, "text": {"en": "Was it necessary for me to rest after work?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Era necesario que descansaras después del trabajo?"}, "text": {"en": "Was it necessary for you to rest after work?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Era necesario que él descansara después del trabajo?"}, "text": {"en": "Was it necessary for him to rest after work?"}},
+          "She": {"sentence": {"es": "¿Era necesario que ella descansara después del trabajo?"}, "text": {"en": "Was it necessary for her to rest after work?"}},
+          "YouFormal": {"sentence": {"es": "¿Era necesario que usted descansara después del trabajo?"}, "text": {"en": "Was it necessary for you to rest after work?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Era necesario que descansáramos después del trabajo?"}, "text": {"en": "Was it necessary for us to rest after work?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Era necesario que descansarais después del trabajo?"}, "text": {"en": "Was it necessary for you all to rest after work?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Era necesario que descansaran después del trabajo?"}, "text": {"en": "Was it necessary for them to rest after work?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Era necesario que ustedes descansaran después del trabajo?"}, "text": {"en": "Was it necessary for you all to rest after work?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No era necesario que descansara en el sofá."}, "text": {"en": "It was not necessary for me to rest on the sofa."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No era necesario que descansaras en el sofá."}, "text": {"en": "It was not necessary for you to rest on the sofa."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No era necesario que él descansara en el sofá."}, "text": {"en": "It was not necessary for him to rest on the sofa."}},
+          "She": {"sentence": {"es": "No era necesario que ella descansara en el sofá."}, "text": {"en": "It was not necessary for her to rest on the sofa."}},
+          "YouFormal": {"sentence": {"es": "No era necesario que usted descansara en el sofá."}, "text": {"en": "It was not necessary for you to rest on the sofa."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No era necesario que descansáramos en el sofá."}, "text": {"en": "It was not necessary for us to rest on the sofa."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No era necesario que descansarais en el sofá."}, "text": {"en": "It was not necessary for you all to rest on the sofa."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No era necesario que descansaran en el sofá."}, "text": {"en": "It was not necessary for them to rest on the sofa."}},
+          "YouPluralFormal": {"sentence": {"es": "No era necesario que ustedes descansaran en el sofá."}, "text": {"en": "It was not necessary for you all to rest on the sofa."}}
         }
       }
     ]

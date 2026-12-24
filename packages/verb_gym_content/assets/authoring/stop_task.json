@@ -8,478 +8,1409 @@
     "id": "stop_task",
     "meaning": {
       "en": {
-        "short": "to stop a task",
-        "description": "Practice to stop a task in present, past, and future sentences."
+        "short": "to stop the machine",
+        "description": "Practice this meaning in varied everyday contexts and verb forms."
       },
       "es": {
-        "short": "parar una tarea",
-        "description": "Practicar parar una tarea en frases de presente, pasado y futuro."
+        "short": "parar la máquina",
+        "description": "Practica este significado en situaciones cotidianas y distintas formas verbales."
       }
     }
-  },
+  }
+,
   "examples": {
     "presentIndicative": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo paro una tarea."
-            },
-            "text": {
-              "en": "I stop a task."
-            }
-          }
+          "I": {"sentence": {"es": "A menudo, yo paro la máquina."}, "text": {"en": "Often, I stop the machine."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú paras una tarea."
-            },
-            "text": {
-              "en": "You stop a task."
-            }
-          }
+          "You": {"sentence": {"es": "A veces, tú paras la máquina."}, "text": {"en": "Sometimes, you stop the machine."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él para una tarea."
-            },
-            "text": {
-              "en": "He stops a task."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella para una tarea."
-            },
-            "text": {
-              "en": "She stops a task."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted para una tarea."
-            },
-            "text": {
-              "en": "You stop a task."
-            }
-          }
+          "He": {"sentence": {"es": "Por lo general, él para la máquina."}, "text": {"en": "Usually, he stops the machine."}},
+          "She": {"sentence": {"es": "Normalmente, ella para la máquina."}, "text": {"en": "Normally, she stops the machine."}},
+          "YouFormal": {"sentence": {"es": "A menudo, usted para la máquina."}, "text": {"en": "Often, you stop the machine."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros paramos una tarea."
-            },
-            "text": {
-              "en": "We stop a task."
-            }
-          }
+          "We": {"sentence": {"es": "A veces, nosotros paramos la máquina."}, "text": {"en": "Sometimes, we stop the machine."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros paráis una tarea."
-            },
-            "text": {
-              "en": "You stop a task."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Por lo general, vosotros paráis la máquina."}, "text": {"en": "Usually, you all stop the machine."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos paran una tarea."
-            },
-            "text": {
-              "en": "They stop a task."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes paran una tarea."
-            },
-            "text": {
-              "en": "You stop a task."
-            }
-          }
+          "They": {"sentence": {"es": "Normalmente, ellos paran la máquina."}, "text": {"en": "Normally, they stop the machine."}},
+          "YouPluralFormal": {"sentence": {"es": "A menudo, ustedes paran la máquina."}, "text": {"en": "Often, you all stop the machine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "A veces, paro la actividad."}, "text": {"en": "Sometimes, I stop the activity."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Paras la actividad?"}, "text": {"en": "Do you stop the activity?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él para la actividad?"}, "text": {"en": "Does he stop the activity?"}},
+          "She": {"sentence": {"es": "¿Ella para la actividad?"}, "text": {"en": "Does she stop the activity?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted para la actividad?"}, "text": {"en": "Do you stop the activity?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Paramos la actividad?"}, "text": {"en": "Do we stop the activity?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Paráis la actividad?"}, "text": {"en": "Do you all stop the activity?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Paran la actividad?"}, "text": {"en": "Do they stop the activity?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes paran la actividad?"}, "text": {"en": "Do you all stop the activity?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Por lo general, no paro el motor."}, "text": {"en": "Usually, I do not stop the engine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Normalmente, no paras el motor."}, "text": {"en": "Normally, you do not stop the engine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "A menudo, él no para el motor."}, "text": {"en": "Often, he does not stop the engine."}},
+          "She": {"sentence": {"es": "A veces, ella no para el motor."}, "text": {"en": "Sometimes, she does not stop the engine."}},
+          "YouFormal": {"sentence": {"es": "Por lo general, usted no para el motor."}, "text": {"en": "Usually, you do not stop the engine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Normalmente, no paramos el motor."}, "text": {"en": "Normally, we do not stop the engine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "A menudo, no paráis el motor."}, "text": {"en": "Often, you all do not stop the engine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "A veces, no paran el motor."}, "text": {"en": "Sometimes, they do not stop the engine."}},
+          "YouPluralFormal": {"sentence": {"es": "Por lo general, ustedes no paran el motor."}, "text": {"en": "Usually, you all do not stop the engine."}}
+        }
+      }
+    ],
+    "presentPerfect": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta semana, yo he parado la máquina."}, "text": {"en": "This week, I have stopped the machine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Esta mañana, tú has parado la máquina."}, "text": {"en": "This morning, you have stopped the machine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Últimamente, él ha parado la máquina."}, "text": {"en": "Lately, he has stopped the machine."}},
+          "She": {"sentence": {"es": "Hoy, ella ha parado la máquina."}, "text": {"en": "Today, she has stopped the machine."}},
+          "YouFormal": {"sentence": {"es": "Esta semana, usted ha parado la máquina."}, "text": {"en": "This week, you have stopped the machine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Esta mañana, nosotros hemos parado la máquina."}, "text": {"en": "This morning, we have stopped the machine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Últimamente, vosotros habéis parado la máquina."}, "text": {"en": "Lately, you all have stopped the machine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Hoy, ellos han parado la máquina."}, "text": {"en": "Today, they have stopped the machine."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta semana, ustedes han parado la máquina."}, "text": {"en": "This week, you all have stopped the machine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta mañana, he parado la actividad."}, "text": {"en": "This morning, I have stopped the activity."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Has parado la actividad últimamente?"}, "text": {"en": "Have you stopped the activity lately?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él ha parado la actividad hoy?"}, "text": {"en": "Has he stopped the activity today?"}},
+          "She": {"sentence": {"es": "¿Ella ha parado la actividad esta semana?"}, "text": {"en": "Has she stopped the activity this week?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted ha parado la actividad esta mañana?"}, "text": {"en": "Have you stopped the activity this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Hemos parado la actividad últimamente?"}, "text": {"en": "Have we stopped the activity lately?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Habéis parado la actividad hoy?"}, "text": {"en": "Have you all stopped the activity today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Han parado la actividad esta semana?"}, "text": {"en": "Have they stopped the activity this week?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes han parado la actividad esta mañana?"}, "text": {"en": "Have you all stopped the activity this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todavía no he parado el motor."}, "text": {"en": "I have not stopped the engine yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todavía no has parado el motor."}, "text": {"en": "You have not stopped the engine yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él todavía no ha parado el motor."}, "text": {"en": "He has not stopped the engine yet."}},
+          "She": {"sentence": {"es": "Ella todavía no ha parado el motor."}, "text": {"en": "She has not stopped the engine yet."}},
+          "YouFormal": {"sentence": {"es": "Usted todavía no ha parado el motor."}, "text": {"en": "You have not stopped the engine yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todavía no hemos parado el motor."}, "text": {"en": "We have not stopped the engine yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todavía no habéis parado el motor."}, "text": {"en": "You all have not stopped the engine yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todavía no han parado el motor."}, "text": {"en": "They have not stopped the engine yet."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes todavía no han parado el motor."}, "text": {"en": "You all have not stopped the engine yet."}}
         }
       }
     ],
     "preterite": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo paré una tarea ayer."
-            },
-            "text": {
-              "en": "I stopped a task yesterday."
-            }
-          }
+          "I": {"sentence": {"es": "Hace dos días, yo paré la máquina."}, "text": {"en": "Two days ago, I stopped the machine."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú paraste una tarea ayer."
-            },
-            "text": {
-              "en": "You stopped a task yesterday."
-            }
-          }
+          "You": {"sentence": {"es": "El otro día, tú paraste la máquina."}, "text": {"en": "The other day, you stopped the machine."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él paró una tarea ayer."
-            },
-            "text": {
-              "en": "He stopped a task yesterday."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella paró una tarea ayer."
-            },
-            "text": {
-              "en": "She stopped a task yesterday."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted paró una tarea ayer."
-            },
-            "text": {
-              "en": "You stopped a task yesterday."
-            }
-          }
+          "He": {"sentence": {"es": "Anoche, él paró la máquina."}, "text": {"en": "Last night, he stopped the machine."}},
+          "She": {"sentence": {"es": "Ayer, ella paró la máquina."}, "text": {"en": "Yesterday, she stopped the machine."}},
+          "YouFormal": {"sentence": {"es": "El lunes pasado, usted paró la máquina."}, "text": {"en": "Last Monday, you stopped the machine."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros paramos una tarea ayer."
-            },
-            "text": {
-              "en": "We stopped a task yesterday."
-            }
-          }
+          "We": {"sentence": {"es": "La semana pasada, nosotros paramos la máquina."}, "text": {"en": "Last week, we stopped the machine."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros parasteis una tarea ayer."
-            },
-            "text": {
-              "en": "You stopped a task yesterday."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Hace dos días, vosotros parasteis la máquina."}, "text": {"en": "Two days ago, you all stopped the machine."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos pararon una tarea ayer."
-            },
-            "text": {
-              "en": "They stopped a task yesterday."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes pararon una tarea ayer."
-            },
-            "text": {
-              "en": "You stopped a task yesterday."
-            }
-          }
+          "They": {"sentence": {"es": "El otro día, ellos pararon la máquina."}, "text": {"en": "The other day, they stopped the machine."}},
+          "YouPluralFormal": {"sentence": {"es": "Anoche, ustedes pararon la máquina."}, "text": {"en": "Last night, you all stopped the machine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "El otro día, paré la actividad."}, "text": {"en": "The other day, I stopped the activity."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Paraste la actividad anoche?"}, "text": {"en": "Did you stop the activity last night?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él paró la actividad ayer?"}, "text": {"en": "Did he stop the activity yesterday?"}},
+          "She": {"sentence": {"es": "¿Ella paró la actividad el lunes pasado?"}, "text": {"en": "Did she stop the activity last Monday?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted paró la actividad la semana pasada?"}, "text": {"en": "Did you stop the activity last week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Paramos la actividad hace dos días?"}, "text": {"en": "Did we stop the activity two days ago?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Parasteis la actividad el otro día?"}, "text": {"en": "Did you all stop the activity the other day?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Pararon la actividad anoche?"}, "text": {"en": "Did they stop the activity last night?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes pararon la actividad ayer?"}, "text": {"en": "Did you all stop the activity yesterday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Anoche, no paré el motor."}, "text": {"en": "Last night, I did not stop the engine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Ayer, no paraste el motor."}, "text": {"en": "Yesterday, you did not stop the engine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "El lunes pasado, él no paró el motor."}, "text": {"en": "Last Monday, he did not stop the engine."}},
+          "She": {"sentence": {"es": "La semana pasada, ella no paró el motor."}, "text": {"en": "Last week, she did not stop the engine."}},
+          "YouFormal": {"sentence": {"es": "Hace dos días, usted no paró el motor."}, "text": {"en": "Two days ago, you did not stop the engine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "El otro día, no paramos el motor."}, "text": {"en": "The other day, we did not stop the engine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Anoche, no parasteis el motor."}, "text": {"en": "Last night, you all did not stop the engine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Ayer, no pararon el motor."}, "text": {"en": "Yesterday, they did not stop the engine."}},
+          "YouPluralFormal": {"sentence": {"es": "El lunes pasado, ustedes no pararon el motor."}, "text": {"en": "Last Monday, you all did not stop the engine."}}
+        }
+      }
+    ],
+    "imperfectIndicative": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En aquella época, yo paraba la máquina."}, "text": {"en": "Back then, I used to stop the machine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Por aquel entonces, tú parabas la máquina."}, "text": {"en": "At that time, you used to stop the machine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Todos los días en aquella época, él paraba la máquina."}, "text": {"en": "Every day back then, he used to stop the machine."}},
+          "She": {"sentence": {"es": "Antes, ella paraba la máquina."}, "text": {"en": "In the past, she used to stop the machine."}},
+          "YouFormal": {"sentence": {"es": "En aquella época, usted paraba la máquina."}, "text": {"en": "Back then, you used to stop the machine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Por aquel entonces, nosotros parábamos la máquina."}, "text": {"en": "At that time, we used to stop the machine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todos los días en aquella época, vosotros parabais la máquina."}, "text": {"en": "Every day back then, you all used to stop the machine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Antes, ellos paraban la máquina."}, "text": {"en": "In the past, they used to stop the machine."}},
+          "YouPluralFormal": {"sentence": {"es": "En aquella época, ustedes paraban la máquina."}, "text": {"en": "Back then, you all used to stop the machine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Por aquel entonces, paraba la actividad."}, "text": {"en": "At that time, I used to stop the activity."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Parabas la actividad todos los días en aquella época?"}, "text": {"en": "Did you use to stop the activity every day back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él paraba la actividad antes?"}, "text": {"en": "Did he use to stop the activity in the past?"}},
+          "She": {"sentence": {"es": "¿Ella paraba la actividad en aquella época?"}, "text": {"en": "Did she use to stop the activity back then?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted paraba la actividad por aquel entonces?"}, "text": {"en": "Did you use to stop the activity at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Parábamos la actividad todos los días en aquella época?"}, "text": {"en": "Did we use to stop the activity every day back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Parabais la actividad antes?"}, "text": {"en": "Did you all use to stop the activity in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Paraban la actividad en aquella época?"}, "text": {"en": "Did they use to stop the activity back then?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes paraban la actividad por aquel entonces?"}, "text": {"en": "Did you all use to stop the activity at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todos los días en aquella época, no paraba el motor."}, "text": {"en": "Every day back then, I did not use to stop the engine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Antes, no parabas el motor."}, "text": {"en": "In the past, you did not use to stop the engine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En aquella época, él no paraba el motor."}, "text": {"en": "Back then, he did not use to stop the engine."}},
+          "She": {"sentence": {"es": "Por aquel entonces, ella no paraba el motor."}, "text": {"en": "At that time, she did not use to stop the engine."}},
+          "YouFormal": {"sentence": {"es": "Todos los días en aquella época, usted no paraba el motor."}, "text": {"en": "Every day back then, you did not use to stop the engine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Antes, no parábamos el motor."}, "text": {"en": "In the past, we did not use to stop the engine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En aquella época, no parabais el motor."}, "text": {"en": "Back then, you all did not use to stop the engine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Por aquel entonces, no paraban el motor."}, "text": {"en": "At that time, they did not use to stop the engine."}},
+          "YouPluralFormal": {"sentence": {"es": "Todos los días en aquella época, ustedes no paraban el motor."}, "text": {"en": "Every day back then, you all did not use to stop the engine."}}
+        }
+      }
+    ],
+    "nearFuture": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Mañana, yo voy a parar la máquina."}, "text": {"en": "Tomorrow, I am going to stop the machine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Esta tarde, tú vas a parar la máquina."}, "text": {"en": "This afternoon, you are going to stop the machine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Dentro de un rato, él va a parar la máquina."}, "text": {"en": "In a little while, he is going to stop the machine."}},
+          "She": {"sentence": {"es": "Este fin de semana, ella va a parar la máquina."}, "text": {"en": "This weekend, she is going to stop the machine."}},
+          "YouFormal": {"sentence": {"es": "En unos minutos, usted va a parar la máquina."}, "text": {"en": "In a few minutes, you are going to stop the machine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Mañana, nosotros vamos a parar la máquina."}, "text": {"en": "Tomorrow, we are going to stop the machine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta tarde, vosotros vais a parar la máquina."}, "text": {"en": "This afternoon, you all are going to stop the machine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Dentro de un rato, ellos van a parar la máquina."}, "text": {"en": "In a little while, they are going to stop the machine."}},
+          "YouPluralFormal": {"sentence": {"es": "Este fin de semana, ustedes van a parar la máquina."}, "text": {"en": "This weekend, you all are going to stop the machine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta tarde, voy a parar la actividad."}, "text": {"en": "This afternoon, I am going to stop the activity."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Vas a parar la actividad dentro de un rato?"}, "text": {"en": "Are you going to stop the activity in a little while?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él va a parar la actividad este fin de semana?"}, "text": {"en": "Is he going to stop the activity this weekend?"}},
+          "She": {"sentence": {"es": "¿Ella va a parar la actividad en unos minutos?"}, "text": {"en": "Is she going to stop the activity in a few minutes?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted va a parar la actividad mañana?"}, "text": {"en": "Are you going to stop the activity tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Vamos a parar la actividad esta tarde?"}, "text": {"en": "Are we going to stop the activity this afternoon?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Vais a parar la actividad dentro de un rato?"}, "text": {"en": "Are you all going to stop the activity in a little while?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Van a parar la actividad este fin de semana?"}, "text": {"en": "Are they going to stop the activity this weekend?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes van a parar la actividad en unos minutos?"}, "text": {"en": "Are you all going to stop the activity in a few minutes?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Dentro de un rato, no voy a parar el motor."}, "text": {"en": "In a little while, I am not going to stop the engine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Este fin de semana, no vas a parar el motor."}, "text": {"en": "This weekend, you are not going to stop the engine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En unos minutos, él no va a parar el motor."}, "text": {"en": "In a few minutes, he is not going to stop the engine."}},
+          "She": {"sentence": {"es": "Mañana, ella no va a parar el motor."}, "text": {"en": "Tomorrow, she is not going to stop the engine."}},
+          "YouFormal": {"sentence": {"es": "Esta tarde, usted no va a parar el motor."}, "text": {"en": "This afternoon, you are not going to stop the engine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Dentro de un rato, no vamos a parar el motor."}, "text": {"en": "In a little while, we are not going to stop the engine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Este fin de semana, no vais a parar el motor."}, "text": {"en": "This weekend, you all are not going to stop the engine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En unos minutos, no van a parar el motor."}, "text": {"en": "In a few minutes, they are not going to stop the engine."}},
+          "YouPluralFormal": {"sentence": {"es": "Mañana, ustedes no van a parar el motor."}, "text": {"en": "Tomorrow, you all are not going to stop the engine."}}
         }
       }
     ],
     "futureSimple": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo pararé una tarea mañana."
-            },
-            "text": {
-              "en": "I will stop a task tomorrow."
-            }
-          }
+          "I": {"sentence": {"es": "Esta noche, yo pararé la máquina."}, "text": {"en": "Tonight, I will stop the machine."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú pararás una tarea mañana."
-            },
-            "text": {
-              "en": "You will stop a task tomorrow."
-            }
-          }
+          "You": {"sentence": {"es": "Mañana, tú pararás la máquina."}, "text": {"en": "Tomorrow, you will stop the machine."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él parará una tarea mañana."
-            },
-            "text": {
-              "en": "He will stop a task tomorrow."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella parará una tarea mañana."
-            },
-            "text": {
-              "en": "She will stop a task tomorrow."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted parará una tarea mañana."
-            },
-            "text": {
-              "en": "You will stop a task tomorrow."
-            }
-          }
+          "He": {"sentence": {"es": "La semana que viene, él parará la máquina."}, "text": {"en": "Next week, he will stop the machine."}},
+          "She": {"sentence": {"es": "Más tarde, ella parará la máquina."}, "text": {"en": "Later, she will stop the machine."}},
+          "YouFormal": {"sentence": {"es": "Dentro de dos días, usted parará la máquina."}, "text": {"en": "In two days, you will stop the machine."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros pararemos una tarea mañana."
-            },
-            "text": {
-              "en": "We will stop a task tomorrow."
-            }
-          }
+          "We": {"sentence": {"es": "Esta noche, nosotros pararemos la máquina."}, "text": {"en": "Tonight, we will stop the machine."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros pararéis una tarea mañana."
-            },
-            "text": {
-              "en": "You will stop a task tomorrow."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Mañana, vosotros pararéis la máquina."}, "text": {"en": "Tomorrow, you all will stop the machine."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos pararán una tarea mañana."
-            },
-            "text": {
-              "en": "They will stop a task tomorrow."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes pararán una tarea mañana."
-            },
-            "text": {
-              "en": "You will stop a task tomorrow."
-            }
-          }
+          "They": {"sentence": {"es": "La semana que viene, ellos pararán la máquina."}, "text": {"en": "Next week, they will stop the machine."}},
+          "YouPluralFormal": {"sentence": {"es": "Más tarde, ustedes pararán la máquina."}, "text": {"en": "Later, you all will stop the machine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Mañana, pararé la actividad."}, "text": {"en": "Tomorrow, I will stop the activity."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Pararás la actividad la semana que viene?"}, "text": {"en": "Will you stop the activity next week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él parará la actividad más tarde?"}, "text": {"en": "Will he stop the activity later?"}},
+          "She": {"sentence": {"es": "¿Ella parará la actividad dentro de dos días?"}, "text": {"en": "Will she stop the activity in two days?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted parará la actividad esta noche?"}, "text": {"en": "Will you stop the activity tonight?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Pararemos la actividad mañana?"}, "text": {"en": "Will we stop the activity tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Pararéis la actividad la semana que viene?"}, "text": {"en": "Will you all stop the activity next week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Pararán la actividad más tarde?"}, "text": {"en": "Will they stop the activity later?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes pararán la actividad dentro de dos días?"}, "text": {"en": "Will you all stop the activity in two days?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "La semana que viene, no pararé el motor."}, "text": {"en": "Next week, I will not stop the engine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Más tarde, no pararás el motor."}, "text": {"en": "Later, you will not stop the engine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Dentro de dos días, él no parará el motor."}, "text": {"en": "In two days, he will not stop the engine."}},
+          "She": {"sentence": {"es": "Esta noche, ella no parará el motor."}, "text": {"en": "Tonight, she will not stop the engine."}},
+          "YouFormal": {"sentence": {"es": "Mañana, usted no parará el motor."}, "text": {"en": "Tomorrow, you will not stop the engine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "La semana que viene, no pararemos el motor."}, "text": {"en": "Next week, we will not stop the engine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Más tarde, no pararéis el motor."}, "text": {"en": "Later, you all will not stop the engine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Dentro de dos días, no pararán el motor."}, "text": {"en": "In two days, they will not stop the engine."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta noche, ustedes no pararán el motor."}, "text": {"en": "Tonight, you all will not stop the engine."}}
+        }
+      }
+    ],
+    "conditionalSimple": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En ese caso, yo pararía la máquina."}, "text": {"en": "In that case, I would stop the machine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Si fuera posible, tú pararías la máquina."}, "text": {"en": "If possible, you would stop the machine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Con más tiempo, él pararía la máquina."}, "text": {"en": "With more time, he would stop the machine."}},
+          "She": {"sentence": {"es": "En ese caso, ella pararía la máquina."}, "text": {"en": "In that case, she would stop the machine."}},
+          "YouFormal": {"sentence": {"es": "Si fuera posible, usted pararía la máquina."}, "text": {"en": "If possible, you would stop the machine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Con más tiempo, nosotros pararíamos la máquina."}, "text": {"en": "With more time, we would stop the machine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En ese caso, vosotros pararíais la máquina."}, "text": {"en": "In that case, you all would stop the machine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Si fuera posible, ellos pararían la máquina."}, "text": {"en": "If possible, they would stop the machine."}},
+          "YouPluralFormal": {"sentence": {"es": "Con más tiempo, ustedes pararían la máquina."}, "text": {"en": "With more time, you all would stop the machine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Si fuera posible, pararía la actividad."}, "text": {"en": "If possible, I would stop the activity."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Pararías la actividad con más tiempo?"}, "text": {"en": "Would you stop the activity with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él pararía la actividad en ese caso?"}, "text": {"en": "Would he stop the activity in that case?"}},
+          "She": {"sentence": {"es": "¿Ella pararía la actividad si fuera posible?"}, "text": {"en": "Would she stop the activity if possible?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted pararía la actividad con más tiempo?"}, "text": {"en": "Would you stop the activity with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Pararíamos la actividad en ese caso?"}, "text": {"en": "Would we stop the activity in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Pararíais la actividad si fuera posible?"}, "text": {"en": "Would you all stop the activity if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Pararían la actividad con más tiempo?"}, "text": {"en": "Would they stop the activity with more time?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes pararían la actividad en ese caso?"}, "text": {"en": "Would you all stop the activity in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Con más tiempo, no pararía el motor."}, "text": {"en": "With more time, I would not stop the engine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En ese caso, no pararías el motor."}, "text": {"en": "In that case, you would not stop the engine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Si fuera posible, él no pararía el motor."}, "text": {"en": "If possible, he would not stop the engine."}},
+          "She": {"sentence": {"es": "Con más tiempo, ella no pararía el motor."}, "text": {"en": "With more time, she would not stop the engine."}},
+          "YouFormal": {"sentence": {"es": "En ese caso, usted no pararía el motor."}, "text": {"en": "In that case, you would not stop the engine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Si fuera posible, no pararíamos el motor."}, "text": {"en": "If possible, we would not stop the engine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Con más tiempo, no pararíais el motor."}, "text": {"en": "With more time, you all would not stop the engine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En ese caso, no pararían el motor."}, "text": {"en": "In that case, they would not stop the engine."}},
+          "YouPluralFormal": {"sentence": {"es": "Si fuera posible, ustedes no pararían el motor."}, "text": {"en": "If possible, you all would not stop the engine."}}
+        }
+      }
+    ],
+    "presentSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Es importante que yo pare la máquina."}, "text": {"en": "It is important for me to stop the machine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Es importante que tú pares la máquina."}, "text": {"en": "It is important for you to stop the machine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Es importante que él pare la máquina."}, "text": {"en": "It is important for him to stop the machine."}},
+          "She": {"sentence": {"es": "Es importante que ella pare la máquina."}, "text": {"en": "It is important for her to stop the machine."}},
+          "YouFormal": {"sentence": {"es": "Es importante que usted pare la máquina."}, "text": {"en": "It is important for you to stop the machine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Es importante que nosotros paremos la máquina."}, "text": {"en": "It is important for us to stop the machine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Es importante que vosotros paréis la máquina."}, "text": {"en": "It is important for you all to stop the machine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Es importante que ellos paren la máquina."}, "text": {"en": "It is important for them to stop the machine."}},
+          "YouPluralFormal": {"sentence": {"es": "Es importante que ustedes paren la máquina."}, "text": {"en": "It is important for you all to stop the machine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Es necesario que pare la actividad?"}, "text": {"en": "Is it necessary for me to stop the activity?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Es necesario que pares la actividad?"}, "text": {"en": "Is it necessary for you to stop the activity?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Es necesario que él pare la actividad?"}, "text": {"en": "Is it necessary for him to stop the activity?"}},
+          "She": {"sentence": {"es": "¿Es necesario que ella pare la actividad?"}, "text": {"en": "Is it necessary for her to stop the activity?"}},
+          "YouFormal": {"sentence": {"es": "¿Es necesario que usted pare la actividad?"}, "text": {"en": "Is it necessary for you to stop the activity?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Es necesario que paremos la actividad?"}, "text": {"en": "Is it necessary for us to stop the activity?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Es necesario que paréis la actividad?"}, "text": {"en": "Is it necessary for you all to stop the activity?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Es necesario que paren la actividad?"}, "text": {"en": "Is it necessary for them to stop the activity?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Es necesario que ustedes paren la actividad?"}, "text": {"en": "Is it necessary for you all to stop the activity?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No es necesario que pare el motor."}, "text": {"en": "It is not necessary for me to stop the engine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No es necesario que pares el motor."}, "text": {"en": "It is not necessary for you to stop the engine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No es necesario que él pare el motor."}, "text": {"en": "It is not necessary for him to stop the engine."}},
+          "She": {"sentence": {"es": "No es necesario que ella pare el motor."}, "text": {"en": "It is not necessary for her to stop the engine."}},
+          "YouFormal": {"sentence": {"es": "No es necesario que usted pare el motor."}, "text": {"en": "It is not necessary for you to stop the engine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No es necesario que paremos el motor."}, "text": {"en": "It is not necessary for us to stop the engine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No es necesario que paréis el motor."}, "text": {"en": "It is not necessary for you all to stop the engine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No es necesario que paren el motor."}, "text": {"en": "It is not necessary for them to stop the engine."}},
+          "YouPluralFormal": {"sentence": {"es": "No es necesario que ustedes paren el motor."}, "text": {"en": "It is not necessary for you all to stop the engine."}}
+        }
+      }
+    ],
+    "imperfectSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Era importante que yo parara la máquina."}, "text": {"en": "It was important for me to stop the machine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Era importante que tú pararas la máquina."}, "text": {"en": "It was important for you to stop the machine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Era importante que él parara la máquina."}, "text": {"en": "It was important for him to stop the machine."}},
+          "She": {"sentence": {"es": "Era importante que ella parara la máquina."}, "text": {"en": "It was important for her to stop the machine."}},
+          "YouFormal": {"sentence": {"es": "Era importante que usted parara la máquina."}, "text": {"en": "It was important for you to stop the machine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Era importante que nosotros paráramos la máquina."}, "text": {"en": "It was important for us to stop the machine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Era importante que vosotros pararais la máquina."}, "text": {"en": "It was important for you all to stop the machine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Era importante que ellos pararan la máquina."}, "text": {"en": "It was important for them to stop the machine."}},
+          "YouPluralFormal": {"sentence": {"es": "Era importante que ustedes pararan la máquina."}, "text": {"en": "It was important for you all to stop the machine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Era necesario que parara la actividad?"}, "text": {"en": "Was it necessary for me to stop the activity?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Era necesario que pararas la actividad?"}, "text": {"en": "Was it necessary for you to stop the activity?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Era necesario que él parara la actividad?"}, "text": {"en": "Was it necessary for him to stop the activity?"}},
+          "She": {"sentence": {"es": "¿Era necesario que ella parara la actividad?"}, "text": {"en": "Was it necessary for her to stop the activity?"}},
+          "YouFormal": {"sentence": {"es": "¿Era necesario que usted parara la actividad?"}, "text": {"en": "Was it necessary for you to stop the activity?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Era necesario que paráramos la actividad?"}, "text": {"en": "Was it necessary for us to stop the activity?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Era necesario que pararais la actividad?"}, "text": {"en": "Was it necessary for you all to stop the activity?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Era necesario que pararan la actividad?"}, "text": {"en": "Was it necessary for them to stop the activity?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Era necesario que ustedes pararan la actividad?"}, "text": {"en": "Was it necessary for you all to stop the activity?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No era necesario que parara el motor."}, "text": {"en": "It was not necessary for me to stop the engine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No era necesario que pararas el motor."}, "text": {"en": "It was not necessary for you to stop the engine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No era necesario que él parara el motor."}, "text": {"en": "It was not necessary for him to stop the engine."}},
+          "She": {"sentence": {"es": "No era necesario que ella parara el motor."}, "text": {"en": "It was not necessary for her to stop the engine."}},
+          "YouFormal": {"sentence": {"es": "No era necesario que usted parara el motor."}, "text": {"en": "It was not necessary for you to stop the engine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No era necesario que paráramos el motor."}, "text": {"en": "It was not necessary for us to stop the engine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No era necesario que pararais el motor."}, "text": {"en": "It was not necessary for you all to stop the engine."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No era necesario que pararan el motor."}, "text": {"en": "It was not necessary for them to stop the engine."}},
+          "YouPluralFormal": {"sentence": {"es": "No era necesario que ustedes pararan el motor."}, "text": {"en": "It was not necessary for you all to stop the engine."}}
         }
       }
     ]

@@ -202,13 +202,33 @@ class ProgressManager {
             fresh.isEmpty)) {
       unlearnedCards = started;
     } else if (fresh.isNotEmpty) {
-      // Introduce from the easiest available tier, then use weighted repetition.
-      final easiest = fresh
-          .map((c) => c.family.difficultyTier.index)
-          .reduce(min);
-      unlearnedCards = fresh
-          .where((c) => c.family.difficultyTier.index == easiest)
-          .toList();
+      if (_catalog.newCardPolicy == NewCardPolicy.balancedFamilies) {
+        // Fill vacant slots from under-represented eligible families.
+        // Difficulty weights still influence selection among equally represented
+        // families; a large basic family cannot starve the others.
+        final activeByFamily = <String, int>{};
+        for (final card in started) {
+          activeByFamily.update(
+            card.family.storageKey,
+            (n) => n + 1,
+            ifAbsent: () => 1,
+          );
+        }
+        final least = fresh
+            .map((c) => activeByFamily[c.family.storageKey] ?? 0)
+            .reduce(min);
+        unlearnedCards = fresh
+            .where((c) => (activeByFamily[c.family.storageKey] ?? 0) == least)
+            .toList();
+      } else {
+        // NumberGym continues to introduce the simplest material first.
+        final easiest = fresh
+            .map((c) => c.family.difficultyTier.index)
+            .reduce(min);
+        unlearnedCards = fresh
+            .where((c) => c.family.difficultyTier.index == easiest)
+            .toList();
+      }
     }
     return unlearnedCards;
   }

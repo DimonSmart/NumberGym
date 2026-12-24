@@ -9,477 +9,1408 @@
     "meaning": {
       "en": {
         "short": "to wake up",
-        "description": "Practice to wake up in present, past, and future sentences."
+        "description": "Practice this meaning in varied everyday contexts and verb forms."
       },
       "es": {
         "short": "despertarse",
-        "description": "Practicar despertarse en frases de presente, pasado y futuro."
+        "description": "Practica este significado en situaciones cotidianas y distintas formas verbales."
       }
     }
-  },
+  }
+,
   "examples": {
     "presentIndicative": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo me despierto."
-            },
-            "text": {
-              "en": "I wake up."
-            }
-          }
+          "I": {"sentence": {"es": "Por lo general, yo me despierto."}, "text": {"en": "Usually, I wake up."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú te despiertas."
-            },
-            "text": {
-              "en": "You wake up."
-            }
-          }
+          "You": {"sentence": {"es": "Normalmente, tú te despiertas."}, "text": {"en": "Normally, you wake up."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él se despierta."
-            },
-            "text": {
-              "en": "He wakes up."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella se despierta."
-            },
-            "text": {
-              "en": "She wakes up."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted se despierta."
-            },
-            "text": {
-              "en": "You wake up."
-            }
-          }
+          "He": {"sentence": {"es": "A menudo, él se despierta."}, "text": {"en": "Often, he wakes up."}},
+          "She": {"sentence": {"es": "A veces, ella se despierta."}, "text": {"en": "Sometimes, she wakes up."}},
+          "YouFormal": {"sentence": {"es": "Por lo general, usted se despierta."}, "text": {"en": "Usually, you wake up."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros nos despertamos."
-            },
-            "text": {
-              "en": "We wake up."
-            }
-          }
+          "We": {"sentence": {"es": "Normalmente, nosotros nos despertamos."}, "text": {"en": "Normally, we wake up."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros os despertáis."
-            },
-            "text": {
-              "en": "You wake up."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "A menudo, vosotros os despertáis."}, "text": {"en": "Often, you all wake up."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos se despiertan."
-            },
-            "text": {
-              "en": "They wake up."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes se despiertan."
-            },
-            "text": {
-              "en": "You wake up."
-            }
-          }
+          "They": {"sentence": {"es": "A veces, ellos se despiertan."}, "text": {"en": "Sometimes, they wake up."}},
+          "YouPluralFormal": {"sentence": {"es": "Por lo general, ustedes se despiertan."}, "text": {"en": "Usually, you all wake up."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Normalmente, me despierto temprano."}, "text": {"en": "Normally, I wake up early."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Te despiertas temprano?"}, "text": {"en": "Do you wake up early?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él se despierta temprano?"}, "text": {"en": "Does he wake up early?"}},
+          "She": {"sentence": {"es": "¿Ella se despierta temprano?"}, "text": {"en": "Does she wake up early?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted se despierta temprano?"}, "text": {"en": "Do you wake up early?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Nos despertamos temprano?"}, "text": {"en": "Do we wake up early?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Os despertáis temprano?"}, "text": {"en": "Do you all wake up early?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Se despiertan temprano?"}, "text": {"en": "Do they wake up early?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes se despiertan temprano?"}, "text": {"en": "Do you all wake up early?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "A menudo, no me despierto con el despertador."}, "text": {"en": "Often, I do not wake up with the alarm clock."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "A veces, no te despiertas con el despertador."}, "text": {"en": "Sometimes, you do not wake up with the alarm clock."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Por lo general, él no se despierta con el despertador."}, "text": {"en": "Usually, he does not wake up with the alarm clock."}},
+          "She": {"sentence": {"es": "Normalmente, ella no se despierta con el despertador."}, "text": {"en": "Normally, she does not wake up with the alarm clock."}},
+          "YouFormal": {"sentence": {"es": "A menudo, usted no se despierta con el despertador."}, "text": {"en": "Often, you do not wake up with the alarm clock."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "A veces, no nos despertamos con el despertador."}, "text": {"en": "Sometimes, we do not wake up with the alarm clock."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Por lo general, no os despertáis con el despertador."}, "text": {"en": "Usually, you all do not wake up with the alarm clock."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Normalmente, no se despiertan con el despertador."}, "text": {"en": "Normally, they do not wake up with the alarm clock."}},
+          "YouPluralFormal": {"sentence": {"es": "A menudo, ustedes no se despiertan con el despertador."}, "text": {"en": "Often, you all do not wake up with the alarm clock."}}
+        }
+      }
+    ],
+    "presentPerfect": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Últimamente, yo me he despertado."}, "text": {"en": "Lately, I have woken up."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Hoy, tú te has despertado."}, "text": {"en": "Today, you have woken up."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Esta semana, él se ha despertado."}, "text": {"en": "This week, he has woken up."}},
+          "She": {"sentence": {"es": "Esta mañana, ella se ha despertado."}, "text": {"en": "This morning, she has woken up."}},
+          "YouFormal": {"sentence": {"es": "Últimamente, usted se ha despertado."}, "text": {"en": "Lately, you have woken up."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Hoy, nosotros nos hemos despertado."}, "text": {"en": "Today, we have woken up."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta semana, vosotros os habéis despertado."}, "text": {"en": "This week, you all have woken up."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Esta mañana, ellos se han despertado."}, "text": {"en": "This morning, they have woken up."}},
+          "YouPluralFormal": {"sentence": {"es": "Últimamente, ustedes se han despertado."}, "text": {"en": "Lately, you all have woken up."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Hoy, me he despertado temprano."}, "text": {"en": "Today, I have woken up early."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Te has despertado temprano hoy?"}, "text": {"en": "Have you woken up early today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él se ha despertado temprano esta mañana?"}, "text": {"en": "Has he woken up early this morning?"}},
+          "She": {"sentence": {"es": "¿Ella se ha despertado temprano últimamente?"}, "text": {"en": "Has she woken up early lately?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted se ha despertado temprano hoy?"}, "text": {"en": "Have you woken up early today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Nos hemos despertado temprano esta semana?"}, "text": {"en": "Have we woken up early this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Os habéis despertado temprano esta mañana?"}, "text": {"en": "Have you all woken up early this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Se han despertado temprano últimamente?"}, "text": {"en": "Have they woken up early lately?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes se han despertado temprano hoy?"}, "text": {"en": "Have you all woken up early today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todavía no me he despertado con el despertador."}, "text": {"en": "I have not woken up with the alarm clock yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todavía no te has despertado con el despertador."}, "text": {"en": "You have not woken up with the alarm clock yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él todavía no se ha despertado con el despertador."}, "text": {"en": "He has not woken up with the alarm clock yet."}},
+          "She": {"sentence": {"es": "Ella todavía no se ha despertado con el despertador."}, "text": {"en": "She has not woken up with the alarm clock yet."}},
+          "YouFormal": {"sentence": {"es": "Usted todavía no se ha despertado con el despertador."}, "text": {"en": "You have not woken up with the alarm clock yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todavía no nos hemos despertado con el despertador."}, "text": {"en": "We have not woken up with the alarm clock yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todavía no os habéis despertado con el despertador."}, "text": {"en": "You all have not woken up with the alarm clock yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todavía no se han despertado con el despertador."}, "text": {"en": "They have not woken up with the alarm clock yet."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes todavía no se han despertado con el despertador."}, "text": {"en": "You all have not woken up with the alarm clock yet."}}
         }
       }
     ],
     "preterite": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo me desperté ayer."
-            },
-            "text": {
-              "en": "I woke up yesterday."
-            }
-          }
+          "I": {"sentence": {"es": "Hace dos días, yo me desperté."}, "text": {"en": "Two days ago, I woke up."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú te despertaste ayer."
-            },
-            "text": {
-              "en": "You woke up yesterday."
-            }
-          }
+          "You": {"sentence": {"es": "El otro día, tú te despertaste."}, "text": {"en": "The other day, you woke up."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él se despertó ayer."
-            },
-            "text": {
-              "en": "He woke up yesterday."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella se despertó ayer."
-            },
-            "text": {
-              "en": "She woke up yesterday."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted se despertó ayer."
-            },
-            "text": {
-              "en": "You woke up yesterday."
-            }
-          }
+          "He": {"sentence": {"es": "Anoche, él se despertó."}, "text": {"en": "Last night, he woke up."}},
+          "She": {"sentence": {"es": "Ayer, ella se despertó."}, "text": {"en": "Yesterday, she woke up."}},
+          "YouFormal": {"sentence": {"es": "El lunes pasado, usted se despertó."}, "text": {"en": "Last Monday, you woke up."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros nos despertamos ayer."
-            },
-            "text": {
-              "en": "We woke up yesterday."
-            }
-          }
+          "We": {"sentence": {"es": "La semana pasada, nosotros nos despertamos."}, "text": {"en": "Last week, we woke up."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros os despertasteis ayer."
-            },
-            "text": {
-              "en": "You woke up yesterday."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Hace dos días, vosotros os despertasteis."}, "text": {"en": "Two days ago, you all woke up."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos se despertaron ayer."
-            },
-            "text": {
-              "en": "They woke up yesterday."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes se despertaron ayer."
-            },
-            "text": {
-              "en": "You woke up yesterday."
-            }
-          }
+          "They": {"sentence": {"es": "El otro día, ellos se despertaron."}, "text": {"en": "The other day, they woke up."}},
+          "YouPluralFormal": {"sentence": {"es": "Anoche, ustedes se despertaron."}, "text": {"en": "Last night, you all woke up."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Me desperté a las siete."}, "text": {"en": "I woke up at seven."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Te despertaste temprano anoche?"}, "text": {"en": "Did you wake up early last night?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él se despertó temprano ayer?"}, "text": {"en": "Did he wake up early yesterday?"}},
+          "She": {"sentence": {"es": "¿Ella se despertó temprano el lunes pasado?"}, "text": {"en": "Did she wake up early last Monday?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted se despertó temprano la semana pasada?"}, "text": {"en": "Did you wake up early last week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Nos despertamos temprano hace dos días?"}, "text": {"en": "Did we wake up early two days ago?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Os despertasteis temprano el otro día?"}, "text": {"en": "Did you all wake up early the other day?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Se despertaron temprano anoche?"}, "text": {"en": "Did they wake up early last night?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes se despertaron temprano ayer?"}, "text": {"en": "Did you all wake up early yesterday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Anoche, no me desperté con el despertador."}, "text": {"en": "Last night, I did not wake up with the alarm clock."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Ayer, no te despertaste con el despertador."}, "text": {"en": "Yesterday, you did not wake up with the alarm clock."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "El lunes pasado, él no se despertó con el despertador."}, "text": {"en": "Last Monday, he did not wake up with the alarm clock."}},
+          "She": {"sentence": {"es": "La semana pasada, ella no se despertó con el despertador."}, "text": {"en": "Last week, she did not wake up with the alarm clock."}},
+          "YouFormal": {"sentence": {"es": "Hace dos días, usted no se despertó con el despertador."}, "text": {"en": "Two days ago, you did not wake up with the alarm clock."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "El otro día, no nos despertamos con el despertador."}, "text": {"en": "The other day, we did not wake up with the alarm clock."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Anoche, no os despertasteis con el despertador."}, "text": {"en": "Last night, you all did not wake up with the alarm clock."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Ayer, no se despertaron con el despertador."}, "text": {"en": "Yesterday, they did not wake up with the alarm clock."}},
+          "YouPluralFormal": {"sentence": {"es": "El lunes pasado, ustedes no se despertaron con el despertador."}, "text": {"en": "Last Monday, you all did not wake up with the alarm clock."}}
+        }
+      }
+    ],
+    "imperfectIndicative": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todos los días en aquella época, yo me despertaba."}, "text": {"en": "Every day back then, I used to wake up."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Antes, tú te despertabas."}, "text": {"en": "In the past, you used to wake up."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En aquella época, él se despertaba."}, "text": {"en": "Back then, he used to wake up."}},
+          "She": {"sentence": {"es": "Por aquel entonces, ella se despertaba."}, "text": {"en": "At that time, she used to wake up."}},
+          "YouFormal": {"sentence": {"es": "Todos los días en aquella época, usted se despertaba."}, "text": {"en": "Every day back then, you used to wake up."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Antes, nosotros nos despertábamos."}, "text": {"en": "In the past, we used to wake up."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En aquella época, vosotros os despertabais."}, "text": {"en": "Back then, you all used to wake up."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Por aquel entonces, ellos se despertaban."}, "text": {"en": "At that time, they used to wake up."}},
+          "YouPluralFormal": {"sentence": {"es": "Todos los días en aquella época, ustedes se despertaban."}, "text": {"en": "Every day back then, you all used to wake up."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Cuando era estudiante, me despertaba muy tarde."}, "text": {"en": "When I was a student, I used to wake up very late."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Te despertabas temprano en aquella época?"}, "text": {"en": "Did you use to wake up early back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él se despertaba temprano por aquel entonces?"}, "text": {"en": "Did he use to wake up early at that time?"}},
+          "She": {"sentence": {"es": "¿Ella se despertaba temprano todos los días en aquella época?"}, "text": {"en": "Did she use to wake up early every day back then?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted se despertaba temprano antes?"}, "text": {"en": "Did you use to wake up early in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Nos despertábamos temprano en aquella época?"}, "text": {"en": "Did we use to wake up early back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Os despertabais temprano por aquel entonces?"}, "text": {"en": "Did you all use to wake up early at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Se despertaban temprano todos los días en aquella época?"}, "text": {"en": "Did they use to wake up early every day back then?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes se despertaban temprano antes?"}, "text": {"en": "Did you all use to wake up early in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En aquella época, no me despertaba con el despertador."}, "text": {"en": "Back then, I did not use to wake up with the alarm clock."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Por aquel entonces, no te despertabas con el despertador."}, "text": {"en": "At that time, you did not use to wake up with the alarm clock."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Todos los días en aquella época, él no se despertaba con el despertador."}, "text": {"en": "Every day back then, he did not use to wake up with the alarm clock."}},
+          "She": {"sentence": {"es": "Antes, ella no se despertaba con el despertador."}, "text": {"en": "In the past, she did not use to wake up with the alarm clock."}},
+          "YouFormal": {"sentence": {"es": "En aquella época, usted no se despertaba con el despertador."}, "text": {"en": "Back then, you did not use to wake up with the alarm clock."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Por aquel entonces, no nos despertábamos con el despertador."}, "text": {"en": "At that time, we did not use to wake up with the alarm clock."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todos los días en aquella época, no os despertabais con el despertador."}, "text": {"en": "Every day back then, you all did not use to wake up with the alarm clock."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Antes, no se despertaban con el despertador."}, "text": {"en": "In the past, they did not use to wake up with the alarm clock."}},
+          "YouPluralFormal": {"sentence": {"es": "En aquella época, ustedes no se despertaban con el despertador."}, "text": {"en": "Back then, you all did not use to wake up with the alarm clock."}}
+        }
+      }
+    ],
+    "nearFuture": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En unos minutos, yo me voy a despertar."}, "text": {"en": "In a few minutes, I am going to wake up."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Mañana, tú te vas a despertar."}, "text": {"en": "Tomorrow, you are going to wake up."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Esta tarde, él se va a despertar."}, "text": {"en": "This afternoon, he is going to wake up."}},
+          "She": {"sentence": {"es": "Dentro de un rato, ella se va a despertar."}, "text": {"en": "In a little while, she is going to wake up."}},
+          "YouFormal": {"sentence": {"es": "Este fin de semana, usted se va a despertar."}, "text": {"en": "This weekend, you are going to wake up."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En unos minutos, nosotros nos vamos a despertar."}, "text": {"en": "In a few minutes, we are going to wake up."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Mañana, vosotros os vais a despertar."}, "text": {"en": "Tomorrow, you all are going to wake up."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Esta tarde, ellos se van a despertar."}, "text": {"en": "This afternoon, they are going to wake up."}},
+          "YouPluralFormal": {"sentence": {"es": "Dentro de un rato, ustedes se van a despertar."}, "text": {"en": "In a little while, you all are going to wake up."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Mañana, me voy a despertar temprano."}, "text": {"en": "Tomorrow, I am going to wake up early."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Te vas a despertar temprano esta tarde?"}, "text": {"en": "Are you going to wake up early this afternoon?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él se va a despertar temprano dentro de un rato?"}, "text": {"en": "Is he going to wake up early in a little while?"}},
+          "She": {"sentence": {"es": "¿Ella se va a despertar temprano este fin de semana?"}, "text": {"en": "Is she going to wake up early this weekend?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted se va a despertar temprano en unos minutos?"}, "text": {"en": "Are you going to wake up early in a few minutes?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Nos vamos a despertar temprano mañana?"}, "text": {"en": "Are we going to wake up early tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Os vais a despertar temprano esta tarde?"}, "text": {"en": "Are you all going to wake up early this afternoon?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Se van a despertar temprano dentro de un rato?"}, "text": {"en": "Are they going to wake up early in a little while?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes se van a despertar temprano este fin de semana?"}, "text": {"en": "Are you all going to wake up early this weekend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta tarde, no me voy a despertar con el despertador."}, "text": {"en": "This afternoon, I am not going to wake up with the alarm clock."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Dentro de un rato, no te vas a despertar con el despertador."}, "text": {"en": "In a little while, you are not going to wake up with the alarm clock."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Este fin de semana, él no se va a despertar con el despertador."}, "text": {"en": "This weekend, he is not going to wake up with the alarm clock."}},
+          "She": {"sentence": {"es": "En unos minutos, ella no se va a despertar con el despertador."}, "text": {"en": "In a few minutes, she is not going to wake up with the alarm clock."}},
+          "YouFormal": {"sentence": {"es": "Mañana, usted no se va a despertar con el despertador."}, "text": {"en": "Tomorrow, you are not going to wake up with the alarm clock."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Esta tarde, no nos vamos a despertar con el despertador."}, "text": {"en": "This afternoon, we are not going to wake up with the alarm clock."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Dentro de un rato, no os vais a despertar con el despertador."}, "text": {"en": "In a little while, you all are not going to wake up with the alarm clock."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Este fin de semana, no se van a despertar con el despertador."}, "text": {"en": "This weekend, they are not going to wake up with the alarm clock."}},
+          "YouPluralFormal": {"sentence": {"es": "En unos minutos, ustedes no se van a despertar con el despertador."}, "text": {"en": "In a few minutes, you all are not going to wake up with the alarm clock."}}
         }
       }
     ],
     "futureSimple": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo me despertaré mañana."
-            },
-            "text": {
-              "en": "I will wake up tomorrow."
-            }
-          }
+          "I": {"sentence": {"es": "Dentro de dos días, yo me despertaré."}, "text": {"en": "In two days, I will wake up."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú te despertarás mañana."
-            },
-            "text": {
-              "en": "You will wake up tomorrow."
-            }
-          }
+          "You": {"sentence": {"es": "Esta noche, tú te despertarás."}, "text": {"en": "Tonight, you will wake up."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él se despertará mañana."
-            },
-            "text": {
-              "en": "He will wake up tomorrow."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella se despertará mañana."
-            },
-            "text": {
-              "en": "She will wake up tomorrow."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted se despertará mañana."
-            },
-            "text": {
-              "en": "You will wake up tomorrow."
-            }
-          }
+          "He": {"sentence": {"es": "Mañana, él se despertará."}, "text": {"en": "Tomorrow, he will wake up."}},
+          "She": {"sentence": {"es": "La semana que viene, ella se despertará."}, "text": {"en": "Next week, she will wake up."}},
+          "YouFormal": {"sentence": {"es": "Más tarde, usted se despertará."}, "text": {"en": "Later, you will wake up."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros nos despertaremos mañana."
-            },
-            "text": {
-              "en": "We will wake up tomorrow."
-            }
-          }
+          "We": {"sentence": {"es": "Dentro de dos días, nosotros nos despertaremos."}, "text": {"en": "In two days, we will wake up."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros os despertaréis mañana."
-            },
-            "text": {
-              "en": "You will wake up tomorrow."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Esta noche, vosotros os despertaréis."}, "text": {"en": "Tonight, you all will wake up."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos se despertarán mañana."
-            },
-            "text": {
-              "en": "They will wake up tomorrow."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes se despertarán mañana."
-            },
-            "text": {
-              "en": "You will wake up tomorrow."
-            }
-          }
+          "They": {"sentence": {"es": "Mañana, ellos se despertarán."}, "text": {"en": "Tomorrow, they will wake up."}},
+          "YouPluralFormal": {"sentence": {"es": "La semana que viene, ustedes se despertarán."}, "text": {"en": "Next week, you all will wake up."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta noche, me despertaré temprano."}, "text": {"en": "Tonight, I will wake up early."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Te despertarás temprano mañana?"}, "text": {"en": "Will you wake up early tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él se despertará temprano la semana que viene?"}, "text": {"en": "Will he wake up early next week?"}},
+          "She": {"sentence": {"es": "¿Ella se despertará temprano más tarde?"}, "text": {"en": "Will she wake up early later?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted se despertará temprano dentro de dos días?"}, "text": {"en": "Will you wake up early in two days?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Nos despertaremos temprano esta noche?"}, "text": {"en": "Will we wake up early tonight?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Os despertaréis temprano mañana?"}, "text": {"en": "Will you all wake up early tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Se despertarán temprano la semana que viene?"}, "text": {"en": "Will they wake up early next week?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes se despertarán temprano más tarde?"}, "text": {"en": "Will you all wake up early later?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Mañana, no me despertaré con el despertador."}, "text": {"en": "Tomorrow, I will not wake up with the alarm clock."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "La semana que viene, no te despertarás con el despertador."}, "text": {"en": "Next week, you will not wake up with the alarm clock."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Más tarde, él no se despertará con el despertador."}, "text": {"en": "Later, he will not wake up with the alarm clock."}},
+          "She": {"sentence": {"es": "Dentro de dos días, ella no se despertará con el despertador."}, "text": {"en": "In two days, she will not wake up with the alarm clock."}},
+          "YouFormal": {"sentence": {"es": "Esta noche, usted no se despertará con el despertador."}, "text": {"en": "Tonight, you will not wake up with the alarm clock."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Mañana, no nos despertaremos con el despertador."}, "text": {"en": "Tomorrow, we will not wake up with the alarm clock."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "La semana que viene, no os despertaréis con el despertador."}, "text": {"en": "Next week, you all will not wake up with the alarm clock."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Más tarde, no se despertarán con el despertador."}, "text": {"en": "Later, they will not wake up with the alarm clock."}},
+          "YouPluralFormal": {"sentence": {"es": "Dentro de dos días, ustedes no se despertarán con el despertador."}, "text": {"en": "In two days, you all will not wake up with the alarm clock."}}
+        }
+      }
+    ],
+    "conditionalSimple": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En ese caso, yo me despertaría."}, "text": {"en": "In that case, I would wake up."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Si fuera posible, tú te despertarías."}, "text": {"en": "If possible, you would wake up."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Con más tiempo, él se despertaría."}, "text": {"en": "With more time, he would wake up."}},
+          "She": {"sentence": {"es": "En ese caso, ella se despertaría."}, "text": {"en": "In that case, she would wake up."}},
+          "YouFormal": {"sentence": {"es": "Si fuera posible, usted se despertaría."}, "text": {"en": "If possible, you would wake up."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Con más tiempo, nosotros nos despertaríamos."}, "text": {"en": "With more time, we would wake up."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En ese caso, vosotros os despertaríais."}, "text": {"en": "In that case, you all would wake up."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Si fuera posible, ellos se despertarían."}, "text": {"en": "If possible, they would wake up."}},
+          "YouPluralFormal": {"sentence": {"es": "Con más tiempo, ustedes se despertarían."}, "text": {"en": "With more time, you all would wake up."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Si fuera posible, me despertaría temprano."}, "text": {"en": "If possible, I would wake up early."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Te despertarías temprano con más tiempo?"}, "text": {"en": "Would you wake up early with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él se despertaría temprano en ese caso?"}, "text": {"en": "Would he wake up early in that case?"}},
+          "She": {"sentence": {"es": "¿Ella se despertaría temprano si fuera posible?"}, "text": {"en": "Would she wake up early if possible?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted se despertaría temprano con más tiempo?"}, "text": {"en": "Would you wake up early with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Nos despertaríamos temprano en ese caso?"}, "text": {"en": "Would we wake up early in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Os despertaríais temprano si fuera posible?"}, "text": {"en": "Would you all wake up early if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Se despertarían temprano con más tiempo?"}, "text": {"en": "Would they wake up early with more time?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes se despertarían temprano en ese caso?"}, "text": {"en": "Would you all wake up early in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Con más tiempo, no me despertaría con el despertador."}, "text": {"en": "With more time, I would not wake up with the alarm clock."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En ese caso, no te despertarías con el despertador."}, "text": {"en": "In that case, you would not wake up with the alarm clock."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Si fuera posible, él no se despertaría con el despertador."}, "text": {"en": "If possible, he would not wake up with the alarm clock."}},
+          "She": {"sentence": {"es": "Con más tiempo, ella no se despertaría con el despertador."}, "text": {"en": "With more time, she would not wake up with the alarm clock."}},
+          "YouFormal": {"sentence": {"es": "En ese caso, usted no se despertaría con el despertador."}, "text": {"en": "In that case, you would not wake up with the alarm clock."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Si fuera posible, no nos despertaríamos con el despertador."}, "text": {"en": "If possible, we would not wake up with the alarm clock."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Con más tiempo, no os despertaríais con el despertador."}, "text": {"en": "With more time, you all would not wake up with the alarm clock."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En ese caso, no se despertarían con el despertador."}, "text": {"en": "In that case, they would not wake up with the alarm clock."}},
+          "YouPluralFormal": {"sentence": {"es": "Si fuera posible, ustedes no se despertarían con el despertador."}, "text": {"en": "If possible, you all would not wake up with the alarm clock."}}
+        }
+      }
+    ],
+    "presentSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Es importante que yo me despierte."}, "text": {"en": "It is important for me to wake up."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Es importante que tú te despiertes."}, "text": {"en": "It is important for you to wake up."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Es importante que él se despierte."}, "text": {"en": "It is important for him to wake up."}},
+          "She": {"sentence": {"es": "Es importante que ella se despierte."}, "text": {"en": "It is important for her to wake up."}},
+          "YouFormal": {"sentence": {"es": "Es importante que usted se despierte."}, "text": {"en": "It is important for you to wake up."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Es importante que nosotros nos despertemos."}, "text": {"en": "It is important for us to wake up."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Es importante que vosotros os despertéis."}, "text": {"en": "It is important for you all to wake up."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Es importante que ellos se despierten."}, "text": {"en": "It is important for them to wake up."}},
+          "YouPluralFormal": {"sentence": {"es": "Es importante que ustedes se despierten."}, "text": {"en": "It is important for you all to wake up."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Es necesario que me despierte temprano?"}, "text": {"en": "Is it necessary for me to wake up early?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Es necesario que te despiertes temprano?"}, "text": {"en": "Is it necessary for you to wake up early?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Es necesario que él se despierte temprano?"}, "text": {"en": "Is it necessary for him to wake up early?"}},
+          "She": {"sentence": {"es": "¿Es necesario que ella se despierte temprano?"}, "text": {"en": "Is it necessary for her to wake up early?"}},
+          "YouFormal": {"sentence": {"es": "¿Es necesario que usted se despierte temprano?"}, "text": {"en": "Is it necessary for you to wake up early?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Es necesario que nos despertemos temprano?"}, "text": {"en": "Is it necessary for us to wake up early?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Es necesario que os despertéis temprano?"}, "text": {"en": "Is it necessary for you all to wake up early?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Es necesario que se despierten temprano?"}, "text": {"en": "Is it necessary for them to wake up early?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Es necesario que ustedes se despierten temprano?"}, "text": {"en": "Is it necessary for you all to wake up early?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No es necesario que me despierte con el despertador."}, "text": {"en": "It is not necessary for me to wake up with the alarm clock."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No es necesario que te despiertes con el despertador."}, "text": {"en": "It is not necessary for you to wake up with the alarm clock."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No es necesario que él se despierte con el despertador."}, "text": {"en": "It is not necessary for him to wake up with the alarm clock."}},
+          "She": {"sentence": {"es": "No es necesario que ella se despierte con el despertador."}, "text": {"en": "It is not necessary for her to wake up with the alarm clock."}},
+          "YouFormal": {"sentence": {"es": "No es necesario que usted se despierte con el despertador."}, "text": {"en": "It is not necessary for you to wake up with the alarm clock."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No es necesario que nos despertemos con el despertador."}, "text": {"en": "It is not necessary for us to wake up with the alarm clock."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No es necesario que os despertéis con el despertador."}, "text": {"en": "It is not necessary for you all to wake up with the alarm clock."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No es necesario que se despierten con el despertador."}, "text": {"en": "It is not necessary for them to wake up with the alarm clock."}},
+          "YouPluralFormal": {"sentence": {"es": "No es necesario que ustedes se despierten con el despertador."}, "text": {"en": "It is not necessary for you all to wake up with the alarm clock."}}
+        }
+      }
+    ],
+    "imperfectSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Era importante que yo me despertara."}, "text": {"en": "It was important for me to wake up."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Era importante que tú te despertaras."}, "text": {"en": "It was important for you to wake up."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Era importante que él se despertara."}, "text": {"en": "It was important for him to wake up."}},
+          "She": {"sentence": {"es": "Era importante que ella se despertara."}, "text": {"en": "It was important for her to wake up."}},
+          "YouFormal": {"sentence": {"es": "Era importante que usted se despertara."}, "text": {"en": "It was important for you to wake up."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Era importante que nosotros nos despertáramos."}, "text": {"en": "It was important for us to wake up."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Era importante que vosotros os despertarais."}, "text": {"en": "It was important for you all to wake up."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Era importante que ellos se despertaran."}, "text": {"en": "It was important for them to wake up."}},
+          "YouPluralFormal": {"sentence": {"es": "Era importante que ustedes se despertaran."}, "text": {"en": "It was important for you all to wake up."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Era necesario que me despertara temprano?"}, "text": {"en": "Was it necessary for me to wake up early?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Era necesario que te despertaras temprano?"}, "text": {"en": "Was it necessary for you to wake up early?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Era necesario que él se despertara temprano?"}, "text": {"en": "Was it necessary for him to wake up early?"}},
+          "She": {"sentence": {"es": "¿Era necesario que ella se despertara temprano?"}, "text": {"en": "Was it necessary for her to wake up early?"}},
+          "YouFormal": {"sentence": {"es": "¿Era necesario que usted se despertara temprano?"}, "text": {"en": "Was it necessary for you to wake up early?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Era necesario que nos despertáramos temprano?"}, "text": {"en": "Was it necessary for us to wake up early?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Era necesario que os despertarais temprano?"}, "text": {"en": "Was it necessary for you all to wake up early?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Era necesario que se despertaran temprano?"}, "text": {"en": "Was it necessary for them to wake up early?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Era necesario que ustedes se despertaran temprano?"}, "text": {"en": "Was it necessary for you all to wake up early?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No era necesario que me despertara con el despertador."}, "text": {"en": "It was not necessary for me to wake up with the alarm clock."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No era necesario que te despertaras con el despertador."}, "text": {"en": "It was not necessary for you to wake up with the alarm clock."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No era necesario que él se despertara con el despertador."}, "text": {"en": "It was not necessary for him to wake up with the alarm clock."}},
+          "She": {"sentence": {"es": "No era necesario que ella se despertara con el despertador."}, "text": {"en": "It was not necessary for her to wake up with the alarm clock."}},
+          "YouFormal": {"sentence": {"es": "No era necesario que usted se despertara con el despertador."}, "text": {"en": "It was not necessary for you to wake up with the alarm clock."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No era necesario que nos despertáramos con el despertador."}, "text": {"en": "It was not necessary for us to wake up with the alarm clock."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No era necesario que os despertarais con el despertador."}, "text": {"en": "It was not necessary for you all to wake up with the alarm clock."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No era necesario que se despertaran con el despertador."}, "text": {"en": "It was not necessary for them to wake up with the alarm clock."}},
+          "YouPluralFormal": {"sentence": {"es": "No era necesario que ustedes se despertaran con el despertador."}, "text": {"en": "It was not necessary for you all to wake up with the alarm clock."}}
         }
       }
     ]

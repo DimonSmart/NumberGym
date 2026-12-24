@@ -9,477 +9,1408 @@
     "meaning": {
       "en": {
         "short": "to open the door",
-        "description": "Practice to open the door in present, past, and future sentences."
+        "description": "Practice this meaning in varied everyday contexts and verb forms."
       },
       "es": {
         "short": "abrir la puerta",
-        "description": "Practicar abrir la puerta en frases de presente, pasado y futuro."
+        "description": "Practica este significado en situaciones cotidianas y distintas formas verbales."
       }
     }
-  },
+  }
+,
   "examples": {
     "presentIndicative": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo abro la puerta."
-            },
-            "text": {
-              "en": "I open the door."
-            }
-          }
+          "I": {"sentence": {"es": "Normalmente, yo abro la puerta."}, "text": {"en": "Normally, I open the door."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú abres la puerta."
-            },
-            "text": {
-              "en": "You open the door."
-            }
-          }
+          "You": {"sentence": {"es": "A menudo, tú abres la puerta."}, "text": {"en": "Often, you open the door."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él abre la puerta."
-            },
-            "text": {
-              "en": "He opens the door."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella abre la puerta."
-            },
-            "text": {
-              "en": "She opens the door."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted abre la puerta."
-            },
-            "text": {
-              "en": "You open the door."
-            }
-          }
+          "He": {"sentence": {"es": "A veces, él abre la puerta."}, "text": {"en": "Sometimes, he opens the door."}},
+          "She": {"sentence": {"es": "Por lo general, ella abre la puerta."}, "text": {"en": "Usually, she opens the door."}},
+          "YouFormal": {"sentence": {"es": "Normalmente, usted abre la puerta."}, "text": {"en": "Normally, you open the door."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros abrimos la puerta."
-            },
-            "text": {
-              "en": "We open the door."
-            }
-          }
+          "We": {"sentence": {"es": "A menudo, nosotros abrimos la puerta."}, "text": {"en": "Often, we open the door."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros abrís la puerta."
-            },
-            "text": {
-              "en": "You open the door."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "A veces, vosotros abrís la puerta."}, "text": {"en": "Sometimes, you all open the door."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos abren la puerta."
-            },
-            "text": {
-              "en": "They open the door."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes abren la puerta."
-            },
-            "text": {
-              "en": "You open the door."
-            }
-          }
+          "They": {"sentence": {"es": "Por lo general, ellos abren la puerta."}, "text": {"en": "Usually, they open the door."}},
+          "YouPluralFormal": {"sentence": {"es": "Normalmente, ustedes abren la puerta."}, "text": {"en": "Normally, you all open the door."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "A menudo, abro la ventana."}, "text": {"en": "Often, I open the window."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Abres la ventana?"}, "text": {"en": "Do you open the window?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él abre la ventana?"}, "text": {"en": "Does he open the window?"}},
+          "She": {"sentence": {"es": "¿Ella abre la ventana?"}, "text": {"en": "Does she open the window?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted abre la ventana?"}, "text": {"en": "Do you open the window?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Abrimos la ventana?"}, "text": {"en": "Do we open the window?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Abrís la ventana?"}, "text": {"en": "Do you all open the window?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Abren la ventana?"}, "text": {"en": "Do they open the window?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes abren la ventana?"}, "text": {"en": "Do you all open the window?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "A veces, no abro el armario."}, "text": {"en": "Sometimes, I do not open the cupboard."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Por lo general, no abres el armario."}, "text": {"en": "Usually, you do not open the cupboard."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Normalmente, él no abre el armario."}, "text": {"en": "Normally, he does not open the cupboard."}},
+          "She": {"sentence": {"es": "A menudo, ella no abre el armario."}, "text": {"en": "Often, she does not open the cupboard."}},
+          "YouFormal": {"sentence": {"es": "A veces, usted no abre el armario."}, "text": {"en": "Sometimes, you do not open the cupboard."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Por lo general, no abrimos el armario."}, "text": {"en": "Usually, we do not open the cupboard."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Normalmente, no abrís el armario."}, "text": {"en": "Normally, you all do not open the cupboard."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "A menudo, no abren el armario."}, "text": {"en": "Often, they do not open the cupboard."}},
+          "YouPluralFormal": {"sentence": {"es": "A veces, ustedes no abren el armario."}, "text": {"en": "Sometimes, you all do not open the cupboard."}}
+        }
+      }
+    ],
+    "presentPerfect": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Hoy, yo he abierto la puerta."}, "text": {"en": "Today, I have opened the door."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Esta semana, tú has abierto la puerta."}, "text": {"en": "This week, you have opened the door."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Esta mañana, él ha abierto la puerta."}, "text": {"en": "This morning, he has opened the door."}},
+          "She": {"sentence": {"es": "Últimamente, ella ha abierto la puerta."}, "text": {"en": "Lately, she has opened the door."}},
+          "YouFormal": {"sentence": {"es": "Hoy, usted ha abierto la puerta."}, "text": {"en": "Today, you have opened the door."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Esta semana, nosotros hemos abierto la puerta."}, "text": {"en": "This week, we have opened the door."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta mañana, vosotros habéis abierto la puerta."}, "text": {"en": "This morning, you all have opened the door."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Últimamente, ellos han abierto la puerta."}, "text": {"en": "Lately, they have opened the door."}},
+          "YouPluralFormal": {"sentence": {"es": "Hoy, ustedes han abierto la puerta."}, "text": {"en": "Today, you all have opened the door."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta semana, he abierto la ventana."}, "text": {"en": "This week, I have opened the window."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Has abierto la ventana esta mañana?"}, "text": {"en": "Have you opened the window this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él ha abierto la ventana últimamente?"}, "text": {"en": "Has he opened the window lately?"}},
+          "She": {"sentence": {"es": "¿Ella ha abierto la ventana hoy?"}, "text": {"en": "Has she opened the window today?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted ha abierto la ventana esta semana?"}, "text": {"en": "Have you opened the window this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Hemos abierto la ventana esta mañana?"}, "text": {"en": "Have we opened the window this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Habéis abierto la ventana últimamente?"}, "text": {"en": "Have you all opened the window lately?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Han abierto la ventana hoy?"}, "text": {"en": "Have they opened the window today?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes han abierto la ventana esta semana?"}, "text": {"en": "Have you all opened the window this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todavía no he abierto el armario."}, "text": {"en": "I have not opened the cupboard yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todavía no has abierto el armario."}, "text": {"en": "You have not opened the cupboard yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él todavía no ha abierto el armario."}, "text": {"en": "He has not opened the cupboard yet."}},
+          "She": {"sentence": {"es": "Ella todavía no ha abierto el armario."}, "text": {"en": "She has not opened the cupboard yet."}},
+          "YouFormal": {"sentence": {"es": "Usted todavía no ha abierto el armario."}, "text": {"en": "You have not opened the cupboard yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todavía no hemos abierto el armario."}, "text": {"en": "We have not opened the cupboard yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todavía no habéis abierto el armario."}, "text": {"en": "You all have not opened the cupboard yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todavía no han abierto el armario."}, "text": {"en": "They have not opened the cupboard yet."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes todavía no han abierto el armario."}, "text": {"en": "You all have not opened the cupboard yet."}}
         }
       }
     ],
     "preterite": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo abrí la puerta ayer."
-            },
-            "text": {
-              "en": "I opened the door yesterday."
-            }
-          }
+          "I": {"sentence": {"es": "La semana pasada, yo abrí la puerta."}, "text": {"en": "Last week, I opened the door."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú abriste la puerta ayer."
-            },
-            "text": {
-              "en": "You opened the door yesterday."
-            }
-          }
+          "You": {"sentence": {"es": "Hace dos días, tú abriste la puerta."}, "text": {"en": "Two days ago, you opened the door."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él abrió la puerta ayer."
-            },
-            "text": {
-              "en": "He opened the door yesterday."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella abrió la puerta ayer."
-            },
-            "text": {
-              "en": "She opened the door yesterday."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted abrió la puerta ayer."
-            },
-            "text": {
-              "en": "You opened the door yesterday."
-            }
-          }
+          "He": {"sentence": {"es": "El otro día, él abrió la puerta."}, "text": {"en": "The other day, he opened the door."}},
+          "She": {"sentence": {"es": "Anoche, ella abrió la puerta."}, "text": {"en": "Last night, she opened the door."}},
+          "YouFormal": {"sentence": {"es": "Ayer, usted abrió la puerta."}, "text": {"en": "Yesterday, you opened the door."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros abrimos la puerta ayer."
-            },
-            "text": {
-              "en": "We opened the door yesterday."
-            }
-          }
+          "We": {"sentence": {"es": "El lunes pasado, nosotros abrimos la puerta."}, "text": {"en": "Last Monday, we opened the door."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros abristeis la puerta ayer."
-            },
-            "text": {
-              "en": "You opened the door yesterday."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "La semana pasada, vosotros abristeis la puerta."}, "text": {"en": "Last week, you all opened the door."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos abrieron la puerta ayer."
-            },
-            "text": {
-              "en": "They opened the door yesterday."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes abrieron la puerta ayer."
-            },
-            "text": {
-              "en": "You opened the door yesterday."
-            }
-          }
+          "They": {"sentence": {"es": "Hace dos días, ellos abrieron la puerta."}, "text": {"en": "Two days ago, they opened the door."}},
+          "YouPluralFormal": {"sentence": {"es": "El otro día, ustedes abrieron la puerta."}, "text": {"en": "The other day, you all opened the door."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Hace dos días, abrí la ventana."}, "text": {"en": "Two days ago, I opened the window."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Abriste la ventana el otro día?"}, "text": {"en": "Did you open the window the other day?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él abrió la ventana anoche?"}, "text": {"en": "Did he open the window last night?"}},
+          "She": {"sentence": {"es": "¿Ella abrió la ventana ayer?"}, "text": {"en": "Did she open the window yesterday?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted abrió la ventana el lunes pasado?"}, "text": {"en": "Did you open the window last Monday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Abrimos la ventana la semana pasada?"}, "text": {"en": "Did we open the window last week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Abristeis la ventana hace dos días?"}, "text": {"en": "Did you all open the window two days ago?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Abrieron la ventana el otro día?"}, "text": {"en": "Did they open the window the other day?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes abrieron la ventana anoche?"}, "text": {"en": "Did you all open the window last night?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "El otro día, no abrí el armario."}, "text": {"en": "The other day, I did not open the cupboard."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Anoche, no abriste el armario."}, "text": {"en": "Last night, you did not open the cupboard."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Ayer, él no abrió el armario."}, "text": {"en": "Yesterday, he did not open the cupboard."}},
+          "She": {"sentence": {"es": "El lunes pasado, ella no abrió el armario."}, "text": {"en": "Last Monday, she did not open the cupboard."}},
+          "YouFormal": {"sentence": {"es": "La semana pasada, usted no abrió el armario."}, "text": {"en": "Last week, you did not open the cupboard."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Hace dos días, no abrimos el armario."}, "text": {"en": "Two days ago, we did not open the cupboard."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "El otro día, no abristeis el armario."}, "text": {"en": "The other day, you all did not open the cupboard."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Anoche, no abrieron el armario."}, "text": {"en": "Last night, they did not open the cupboard."}},
+          "YouPluralFormal": {"sentence": {"es": "Ayer, ustedes no abrieron el armario."}, "text": {"en": "Yesterday, you all did not open the cupboard."}}
+        }
+      }
+    ],
+    "imperfectIndicative": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Antes, yo abría la puerta."}, "text": {"en": "In the past, I used to open the door."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En aquella época, tú abrías la puerta."}, "text": {"en": "Back then, you used to open the door."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Por aquel entonces, él abría la puerta."}, "text": {"en": "At that time, he used to open the door."}},
+          "She": {"sentence": {"es": "Todos los días en aquella época, ella abría la puerta."}, "text": {"en": "Every day back then, she used to open the door."}},
+          "YouFormal": {"sentence": {"es": "Antes, usted abría la puerta."}, "text": {"en": "In the past, you used to open the door."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En aquella época, nosotros abríamos la puerta."}, "text": {"en": "Back then, we used to open the door."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Por aquel entonces, vosotros abríais la puerta."}, "text": {"en": "At that time, you all used to open the door."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todos los días en aquella época, ellos abrían la puerta."}, "text": {"en": "Every day back then, they used to open the door."}},
+          "YouPluralFormal": {"sentence": {"es": "Antes, ustedes abrían la puerta."}, "text": {"en": "In the past, you all used to open the door."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En aquella época, abría la ventana."}, "text": {"en": "Back then, I used to open the window."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Abrías la ventana por aquel entonces?"}, "text": {"en": "Did you use to open the window at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él abría la ventana todos los días en aquella época?"}, "text": {"en": "Did he use to open the window every day back then?"}},
+          "She": {"sentence": {"es": "¿Ella abría la ventana antes?"}, "text": {"en": "Did she use to open the window in the past?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted abría la ventana en aquella época?"}, "text": {"en": "Did you use to open the window back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Abríamos la ventana por aquel entonces?"}, "text": {"en": "Did we use to open the window at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Abríais la ventana todos los días en aquella época?"}, "text": {"en": "Did you all use to open the window every day back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Abrían la ventana antes?"}, "text": {"en": "Did they use to open the window in the past?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes abrían la ventana en aquella época?"}, "text": {"en": "Did you all use to open the window back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Por aquel entonces, no abría el armario."}, "text": {"en": "At that time, I did not use to open the cupboard."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todos los días en aquella época, no abrías el armario."}, "text": {"en": "Every day back then, you did not use to open the cupboard."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Antes, él no abría el armario."}, "text": {"en": "In the past, he did not use to open the cupboard."}},
+          "She": {"sentence": {"es": "En aquella época, ella no abría el armario."}, "text": {"en": "Back then, she did not use to open the cupboard."}},
+          "YouFormal": {"sentence": {"es": "Por aquel entonces, usted no abría el armario."}, "text": {"en": "At that time, you did not use to open the cupboard."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todos los días en aquella época, no abríamos el armario."}, "text": {"en": "Every day back then, we did not use to open the cupboard."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Antes, no abríais el armario."}, "text": {"en": "In the past, you all did not use to open the cupboard."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En aquella época, no abrían el armario."}, "text": {"en": "Back then, they did not use to open the cupboard."}},
+          "YouPluralFormal": {"sentence": {"es": "Por aquel entonces, ustedes no abrían el armario."}, "text": {"en": "At that time, you all did not use to open the cupboard."}}
+        }
+      }
+    ],
+    "nearFuture": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Este fin de semana, yo voy a abrir la puerta."}, "text": {"en": "This weekend, I am going to open the door."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En unos minutos, tú vas a abrir la puerta."}, "text": {"en": "In a few minutes, you are going to open the door."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Mañana, él va a abrir la puerta."}, "text": {"en": "Tomorrow, he is going to open the door."}},
+          "She": {"sentence": {"es": "Esta tarde, ella va a abrir la puerta."}, "text": {"en": "This afternoon, she is going to open the door."}},
+          "YouFormal": {"sentence": {"es": "Dentro de un rato, usted va a abrir la puerta."}, "text": {"en": "In a little while, you are going to open the door."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Este fin de semana, nosotros vamos a abrir la puerta."}, "text": {"en": "This weekend, we are going to open the door."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En unos minutos, vosotros vais a abrir la puerta."}, "text": {"en": "In a few minutes, you all are going to open the door."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Mañana, ellos van a abrir la puerta."}, "text": {"en": "Tomorrow, they are going to open the door."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta tarde, ustedes van a abrir la puerta."}, "text": {"en": "This afternoon, you all are going to open the door."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En unos minutos, voy a abrir la ventana."}, "text": {"en": "In a few minutes, I am going to open the window."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Vas a abrir la ventana mañana?"}, "text": {"en": "Are you going to open the window tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él va a abrir la ventana esta tarde?"}, "text": {"en": "Is he going to open the window this afternoon?"}},
+          "She": {"sentence": {"es": "¿Ella va a abrir la ventana dentro de un rato?"}, "text": {"en": "Is she going to open the window in a little while?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted va a abrir la ventana este fin de semana?"}, "text": {"en": "Are you going to open the window this weekend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Vamos a abrir la ventana en unos minutos?"}, "text": {"en": "Are we going to open the window in a few minutes?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Vais a abrir la ventana mañana?"}, "text": {"en": "Are you all going to open the window tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Van a abrir la ventana esta tarde?"}, "text": {"en": "Are they going to open the window this afternoon?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes van a abrir la ventana dentro de un rato?"}, "text": {"en": "Are you all going to open the window in a little while?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Mañana, no voy a abrir el armario."}, "text": {"en": "Tomorrow, I am not going to open the cupboard."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Esta tarde, no vas a abrir el armario."}, "text": {"en": "This afternoon, you are not going to open the cupboard."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Dentro de un rato, él no va a abrir el armario."}, "text": {"en": "In a little while, he is not going to open the cupboard."}},
+          "She": {"sentence": {"es": "Este fin de semana, ella no va a abrir el armario."}, "text": {"en": "This weekend, she is not going to open the cupboard."}},
+          "YouFormal": {"sentence": {"es": "En unos minutos, usted no va a abrir el armario."}, "text": {"en": "In a few minutes, you are not going to open the cupboard."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Mañana, no vamos a abrir el armario."}, "text": {"en": "Tomorrow, we are not going to open the cupboard."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta tarde, no vais a abrir el armario."}, "text": {"en": "This afternoon, you all are not going to open the cupboard."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Dentro de un rato, no van a abrir el armario."}, "text": {"en": "In a little while, they are not going to open the cupboard."}},
+          "YouPluralFormal": {"sentence": {"es": "Este fin de semana, ustedes no van a abrir el armario."}, "text": {"en": "This weekend, you all are not going to open the cupboard."}}
         }
       }
     ],
     "futureSimple": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo abriré la puerta mañana."
-            },
-            "text": {
-              "en": "I will open the door tomorrow."
-            }
-          }
+          "I": {"sentence": {"es": "Más tarde, yo abriré la puerta."}, "text": {"en": "Later, I will open the door."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú abrirás la puerta mañana."
-            },
-            "text": {
-              "en": "You will open the door tomorrow."
-            }
-          }
+          "You": {"sentence": {"es": "Dentro de dos días, tú abrirás la puerta."}, "text": {"en": "In two days, you will open the door."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él abrirá la puerta mañana."
-            },
-            "text": {
-              "en": "He will open the door tomorrow."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella abrirá la puerta mañana."
-            },
-            "text": {
-              "en": "She will open the door tomorrow."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted abrirá la puerta mañana."
-            },
-            "text": {
-              "en": "You will open the door tomorrow."
-            }
-          }
+          "He": {"sentence": {"es": "Esta noche, él abrirá la puerta."}, "text": {"en": "Tonight, he will open the door."}},
+          "She": {"sentence": {"es": "Mañana, ella abrirá la puerta."}, "text": {"en": "Tomorrow, she will open the door."}},
+          "YouFormal": {"sentence": {"es": "La semana que viene, usted abrirá la puerta."}, "text": {"en": "Next week, you will open the door."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros abriremos la puerta mañana."
-            },
-            "text": {
-              "en": "We will open the door tomorrow."
-            }
-          }
+          "We": {"sentence": {"es": "Más tarde, nosotros abriremos la puerta."}, "text": {"en": "Later, we will open the door."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros abriréis la puerta mañana."
-            },
-            "text": {
-              "en": "You will open the door tomorrow."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Dentro de dos días, vosotros abriréis la puerta."}, "text": {"en": "In two days, you all will open the door."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos abrirán la puerta mañana."
-            },
-            "text": {
-              "en": "They will open the door tomorrow."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes abrirán la puerta mañana."
-            },
-            "text": {
-              "en": "You will open the door tomorrow."
-            }
-          }
+          "They": {"sentence": {"es": "Esta noche, ellos abrirán la puerta."}, "text": {"en": "Tonight, they will open the door."}},
+          "YouPluralFormal": {"sentence": {"es": "Mañana, ustedes abrirán la puerta."}, "text": {"en": "Tomorrow, you all will open the door."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Dentro de dos días, abriré la ventana."}, "text": {"en": "In two days, I will open the window."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Abrirás la ventana esta noche?"}, "text": {"en": "Will you open the window tonight?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él abrirá la ventana mañana?"}, "text": {"en": "Will he open the window tomorrow?"}},
+          "She": {"sentence": {"es": "¿Ella abrirá la ventana la semana que viene?"}, "text": {"en": "Will she open the window next week?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted abrirá la ventana más tarde?"}, "text": {"en": "Will you open the window later?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Abriremos la ventana dentro de dos días?"}, "text": {"en": "Will we open the window in two days?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Abriréis la ventana esta noche?"}, "text": {"en": "Will you all open the window tonight?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Abrirán la ventana mañana?"}, "text": {"en": "Will they open the window tomorrow?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes abrirán la ventana la semana que viene?"}, "text": {"en": "Will you all open the window next week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta noche, no abriré el armario."}, "text": {"en": "Tonight, I will not open the cupboard."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Mañana, no abrirás el armario."}, "text": {"en": "Tomorrow, you will not open the cupboard."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "La semana que viene, él no abrirá el armario."}, "text": {"en": "Next week, he will not open the cupboard."}},
+          "She": {"sentence": {"es": "Más tarde, ella no abrirá el armario."}, "text": {"en": "Later, she will not open the cupboard."}},
+          "YouFormal": {"sentence": {"es": "Dentro de dos días, usted no abrirá el armario."}, "text": {"en": "In two days, you will not open the cupboard."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Esta noche, no abriremos el armario."}, "text": {"en": "Tonight, we will not open the cupboard."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Mañana, no abriréis el armario."}, "text": {"en": "Tomorrow, you all will not open the cupboard."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "La semana que viene, no abrirán el armario."}, "text": {"en": "Next week, they will not open the cupboard."}},
+          "YouPluralFormal": {"sentence": {"es": "Más tarde, ustedes no abrirán el armario."}, "text": {"en": "Later, you all will not open the cupboard."}}
+        }
+      }
+    ],
+    "conditionalSimple": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Con más tiempo, yo abriría la puerta."}, "text": {"en": "With more time, I would open the door."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En ese caso, tú abrirías la puerta."}, "text": {"en": "In that case, you would open the door."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Si fuera posible, él abriría la puerta."}, "text": {"en": "If possible, he would open the door."}},
+          "She": {"sentence": {"es": "Con más tiempo, ella abriría la puerta."}, "text": {"en": "With more time, she would open the door."}},
+          "YouFormal": {"sentence": {"es": "En ese caso, usted abriría la puerta."}, "text": {"en": "In that case, you would open the door."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Si fuera posible, nosotros abriríamos la puerta."}, "text": {"en": "If possible, we would open the door."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Con más tiempo, vosotros abriríais la puerta."}, "text": {"en": "With more time, you all would open the door."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En ese caso, ellos abrirían la puerta."}, "text": {"en": "In that case, they would open the door."}},
+          "YouPluralFormal": {"sentence": {"es": "Si fuera posible, ustedes abrirían la puerta."}, "text": {"en": "If possible, you all would open the door."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En ese caso, abriría la ventana."}, "text": {"en": "In that case, I would open the window."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Abrirías la ventana si fuera posible?"}, "text": {"en": "Would you open the window if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él abriría la ventana con más tiempo?"}, "text": {"en": "Would he open the window with more time?"}},
+          "She": {"sentence": {"es": "¿Ella abriría la ventana en ese caso?"}, "text": {"en": "Would she open the window in that case?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted abriría la ventana si fuera posible?"}, "text": {"en": "Would you open the window if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Abriríamos la ventana con más tiempo?"}, "text": {"en": "Would we open the window with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Abriríais la ventana en ese caso?"}, "text": {"en": "Would you all open the window in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Abrirían la ventana si fuera posible?"}, "text": {"en": "Would they open the window if possible?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes abrirían la ventana con más tiempo?"}, "text": {"en": "Would you all open the window with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Si fuera posible, no abriría el armario."}, "text": {"en": "If possible, I would not open the cupboard."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Con más tiempo, no abrirías el armario."}, "text": {"en": "With more time, you would not open the cupboard."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En ese caso, él no abriría el armario."}, "text": {"en": "In that case, he would not open the cupboard."}},
+          "She": {"sentence": {"es": "Si fuera posible, ella no abriría el armario."}, "text": {"en": "If possible, she would not open the cupboard."}},
+          "YouFormal": {"sentence": {"es": "Con más tiempo, usted no abriría el armario."}, "text": {"en": "With more time, you would not open the cupboard."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En ese caso, no abriríamos el armario."}, "text": {"en": "In that case, we would not open the cupboard."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Si fuera posible, no abriríais el armario."}, "text": {"en": "If possible, you all would not open the cupboard."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Con más tiempo, no abrirían el armario."}, "text": {"en": "With more time, they would not open the cupboard."}},
+          "YouPluralFormal": {"sentence": {"es": "En ese caso, ustedes no abrirían el armario."}, "text": {"en": "In that case, you all would not open the cupboard."}}
+        }
+      }
+    ],
+    "presentSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Es importante que yo abra la puerta."}, "text": {"en": "It is important for me to open the door."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Es importante que tú abras la puerta."}, "text": {"en": "It is important for you to open the door."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Es importante que él abra la puerta."}, "text": {"en": "It is important for him to open the door."}},
+          "She": {"sentence": {"es": "Es importante que ella abra la puerta."}, "text": {"en": "It is important for her to open the door."}},
+          "YouFormal": {"sentence": {"es": "Es importante que usted abra la puerta."}, "text": {"en": "It is important for you to open the door."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Es importante que nosotros abramos la puerta."}, "text": {"en": "It is important for us to open the door."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Es importante que vosotros abráis la puerta."}, "text": {"en": "It is important for you all to open the door."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Es importante que ellos abran la puerta."}, "text": {"en": "It is important for them to open the door."}},
+          "YouPluralFormal": {"sentence": {"es": "Es importante que ustedes abran la puerta."}, "text": {"en": "It is important for you all to open the door."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Es necesario que abra la ventana?"}, "text": {"en": "Is it necessary for me to open the window?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Es necesario que abras la ventana?"}, "text": {"en": "Is it necessary for you to open the window?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Es necesario que él abra la ventana?"}, "text": {"en": "Is it necessary for him to open the window?"}},
+          "She": {"sentence": {"es": "¿Es necesario que ella abra la ventana?"}, "text": {"en": "Is it necessary for her to open the window?"}},
+          "YouFormal": {"sentence": {"es": "¿Es necesario que usted abra la ventana?"}, "text": {"en": "Is it necessary for you to open the window?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Es necesario que abramos la ventana?"}, "text": {"en": "Is it necessary for us to open the window?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Es necesario que abráis la ventana?"}, "text": {"en": "Is it necessary for you all to open the window?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Es necesario que abran la ventana?"}, "text": {"en": "Is it necessary for them to open the window?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Es necesario que ustedes abran la ventana?"}, "text": {"en": "Is it necessary for you all to open the window?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No es necesario que abra el armario."}, "text": {"en": "It is not necessary for me to open the cupboard."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No es necesario que abras el armario."}, "text": {"en": "It is not necessary for you to open the cupboard."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No es necesario que él abra el armario."}, "text": {"en": "It is not necessary for him to open the cupboard."}},
+          "She": {"sentence": {"es": "No es necesario que ella abra el armario."}, "text": {"en": "It is not necessary for her to open the cupboard."}},
+          "YouFormal": {"sentence": {"es": "No es necesario que usted abra el armario."}, "text": {"en": "It is not necessary for you to open the cupboard."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No es necesario que abramos el armario."}, "text": {"en": "It is not necessary for us to open the cupboard."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No es necesario que abráis el armario."}, "text": {"en": "It is not necessary for you all to open the cupboard."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No es necesario que abran el armario."}, "text": {"en": "It is not necessary for them to open the cupboard."}},
+          "YouPluralFormal": {"sentence": {"es": "No es necesario que ustedes abran el armario."}, "text": {"en": "It is not necessary for you all to open the cupboard."}}
+        }
+      }
+    ],
+    "imperfectSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Era importante que yo abriera la puerta."}, "text": {"en": "It was important for me to open the door."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Era importante que tú abrieras la puerta."}, "text": {"en": "It was important for you to open the door."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Era importante que él abriera la puerta."}, "text": {"en": "It was important for him to open the door."}},
+          "She": {"sentence": {"es": "Era importante que ella abriera la puerta."}, "text": {"en": "It was important for her to open the door."}},
+          "YouFormal": {"sentence": {"es": "Era importante que usted abriera la puerta."}, "text": {"en": "It was important for you to open the door."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Era importante que nosotros abriéramos la puerta."}, "text": {"en": "It was important for us to open the door."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Era importante que vosotros abrierais la puerta."}, "text": {"en": "It was important for you all to open the door."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Era importante que ellos abrieran la puerta."}, "text": {"en": "It was important for them to open the door."}},
+          "YouPluralFormal": {"sentence": {"es": "Era importante que ustedes abrieran la puerta."}, "text": {"en": "It was important for you all to open the door."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Era necesario que abriera la ventana?"}, "text": {"en": "Was it necessary for me to open the window?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Era necesario que abrieras la ventana?"}, "text": {"en": "Was it necessary for you to open the window?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Era necesario que él abriera la ventana?"}, "text": {"en": "Was it necessary for him to open the window?"}},
+          "She": {"sentence": {"es": "¿Era necesario que ella abriera la ventana?"}, "text": {"en": "Was it necessary for her to open the window?"}},
+          "YouFormal": {"sentence": {"es": "¿Era necesario que usted abriera la ventana?"}, "text": {"en": "Was it necessary for you to open the window?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Era necesario que abriéramos la ventana?"}, "text": {"en": "Was it necessary for us to open the window?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Era necesario que abrierais la ventana?"}, "text": {"en": "Was it necessary for you all to open the window?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Era necesario que abrieran la ventana?"}, "text": {"en": "Was it necessary for them to open the window?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Era necesario que ustedes abrieran la ventana?"}, "text": {"en": "Was it necessary for you all to open the window?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No era necesario que abriera el armario."}, "text": {"en": "It was not necessary for me to open the cupboard."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No era necesario que abrieras el armario."}, "text": {"en": "It was not necessary for you to open the cupboard."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No era necesario que él abriera el armario."}, "text": {"en": "It was not necessary for him to open the cupboard."}},
+          "She": {"sentence": {"es": "No era necesario que ella abriera el armario."}, "text": {"en": "It was not necessary for her to open the cupboard."}},
+          "YouFormal": {"sentence": {"es": "No era necesario que usted abriera el armario."}, "text": {"en": "It was not necessary for you to open the cupboard."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No era necesario que abriéramos el armario."}, "text": {"en": "It was not necessary for us to open the cupboard."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No era necesario que abrierais el armario."}, "text": {"en": "It was not necessary for you all to open the cupboard."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No era necesario que abrieran el armario."}, "text": {"en": "It was not necessary for them to open the cupboard."}},
+          "YouPluralFormal": {"sentence": {"es": "No era necesario que ustedes abrieran el armario."}, "text": {"en": "It was not necessary for you all to open the cupboard."}}
         }
       }
     ]

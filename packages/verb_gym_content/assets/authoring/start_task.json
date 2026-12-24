@@ -9,477 +9,1408 @@
     "meaning": {
       "en": {
         "short": "to start a task",
-        "description": "Practice to start a task in present, past, and future sentences."
+        "description": "Practice this meaning in varied everyday contexts and verb forms."
       },
       "es": {
         "short": "empezar una tarea",
-        "description": "Practicar empezar una tarea en frases de presente, pasado y futuro."
+        "description": "Practica este significado en situaciones cotidianas y distintas formas verbales."
       }
     }
-  },
+  }
+,
   "examples": {
     "presentIndicative": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo empiezo una tarea."
-            },
-            "text": {
-              "en": "I start a task."
-            }
-          }
+          "I": {"sentence": {"es": "A veces, yo empiezo una tarea."}, "text": {"en": "Sometimes, I start a task."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú empiezas una tarea."
-            },
-            "text": {
-              "en": "You start a task."
-            }
-          }
+          "You": {"sentence": {"es": "Por lo general, tú empiezas una tarea."}, "text": {"en": "Usually, you start a task."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él empieza una tarea."
-            },
-            "text": {
-              "en": "He starts a task."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella empieza una tarea."
-            },
-            "text": {
-              "en": "She starts a task."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted empieza una tarea."
-            },
-            "text": {
-              "en": "You start a task."
-            }
-          }
+          "He": {"sentence": {"es": "Normalmente, él empieza una tarea."}, "text": {"en": "Normally, he starts a task."}},
+          "She": {"sentence": {"es": "A menudo, ella empieza una tarea."}, "text": {"en": "Often, she starts a task."}},
+          "YouFormal": {"sentence": {"es": "A veces, usted empieza una tarea."}, "text": {"en": "Sometimes, you start a task."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros empezamos una tarea."
-            },
-            "text": {
-              "en": "We start a task."
-            }
-          }
+          "We": {"sentence": {"es": "Por lo general, nosotros empezamos una tarea."}, "text": {"en": "Usually, we start a task."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros empezáis una tarea."
-            },
-            "text": {
-              "en": "You start a task."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Normalmente, vosotros empezáis una tarea."}, "text": {"en": "Normally, you all start a task."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos empiezan una tarea."
-            },
-            "text": {
-              "en": "They start a task."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes empiezan una tarea."
-            },
-            "text": {
-              "en": "You start a task."
-            }
-          }
+          "They": {"sentence": {"es": "A menudo, ellos empiezan una tarea."}, "text": {"en": "Often, they start a task."}},
+          "YouPluralFormal": {"sentence": {"es": "A veces, ustedes empiezan una tarea."}, "text": {"en": "Sometimes, you all start a task."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Por lo general, empiezo la reunión."}, "text": {"en": "Usually, I start the meeting."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Empiezas la reunión?"}, "text": {"en": "Do you start the meeting?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él empieza la reunión?"}, "text": {"en": "Does he start the meeting?"}},
+          "She": {"sentence": {"es": "¿Ella empieza la reunión?"}, "text": {"en": "Does she start the meeting?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted empieza la reunión?"}, "text": {"en": "Do you start the meeting?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Empezamos la reunión?"}, "text": {"en": "Do we start the meeting?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Empezáis la reunión?"}, "text": {"en": "Do you all start the meeting?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Empiezan la reunión?"}, "text": {"en": "Do they start the meeting?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes empiezan la reunión?"}, "text": {"en": "Do you all start the meeting?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Normalmente, no empiezo un nuevo proyecto."}, "text": {"en": "Normally, I do not start a new project."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "A menudo, no empiezas un nuevo proyecto."}, "text": {"en": "Often, you do not start a new project."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "A veces, él no empieza un nuevo proyecto."}, "text": {"en": "Sometimes, he does not start a new project."}},
+          "She": {"sentence": {"es": "Por lo general, ella no empieza un nuevo proyecto."}, "text": {"en": "Usually, she does not start a new project."}},
+          "YouFormal": {"sentence": {"es": "Normalmente, usted no empieza un nuevo proyecto."}, "text": {"en": "Normally, you do not start a new project."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "A menudo, no empezamos un nuevo proyecto."}, "text": {"en": "Often, we do not start a new project."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "A veces, no empezáis un nuevo proyecto."}, "text": {"en": "Sometimes, you all do not start a new project."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Por lo general, no empiezan un nuevo proyecto."}, "text": {"en": "Usually, they do not start a new project."}},
+          "YouPluralFormal": {"sentence": {"es": "Normalmente, ustedes no empiezan un nuevo proyecto."}, "text": {"en": "Normally, you all do not start a new project."}}
+        }
+      }
+    ],
+    "presentPerfect": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta mañana, yo he empezado una tarea."}, "text": {"en": "This morning, I have started a task."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Últimamente, tú has empezado una tarea."}, "text": {"en": "Lately, you have started a task."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Hoy, él ha empezado una tarea."}, "text": {"en": "Today, he has started a task."}},
+          "She": {"sentence": {"es": "Esta semana, ella ha empezado una tarea."}, "text": {"en": "This week, she has started a task."}},
+          "YouFormal": {"sentence": {"es": "Esta mañana, usted ha empezado una tarea."}, "text": {"en": "This morning, you have started a task."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Últimamente, nosotros hemos empezado una tarea."}, "text": {"en": "Lately, we have started a task."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Hoy, vosotros habéis empezado una tarea."}, "text": {"en": "Today, you all have started a task."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Esta semana, ellos han empezado una tarea."}, "text": {"en": "This week, they have started a task."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta mañana, ustedes han empezado una tarea."}, "text": {"en": "This morning, you all have started a task."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Últimamente, he empezado la reunión."}, "text": {"en": "Lately, I have started the meeting."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Has empezado la reunión hoy?"}, "text": {"en": "Have you started the meeting today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él ha empezado la reunión esta semana?"}, "text": {"en": "Has he started the meeting this week?"}},
+          "She": {"sentence": {"es": "¿Ella ha empezado la reunión esta mañana?"}, "text": {"en": "Has she started the meeting this morning?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted ha empezado la reunión últimamente?"}, "text": {"en": "Have you started the meeting lately?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Hemos empezado la reunión hoy?"}, "text": {"en": "Have we started the meeting today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Habéis empezado la reunión esta semana?"}, "text": {"en": "Have you all started the meeting this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Han empezado la reunión esta mañana?"}, "text": {"en": "Have they started the meeting this morning?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes han empezado la reunión últimamente?"}, "text": {"en": "Have you all started the meeting lately?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todavía no he empezado un nuevo proyecto."}, "text": {"en": "I have not started a new project yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todavía no has empezado un nuevo proyecto."}, "text": {"en": "You have not started a new project yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él todavía no ha empezado un nuevo proyecto."}, "text": {"en": "He has not started a new project yet."}},
+          "She": {"sentence": {"es": "Ella todavía no ha empezado un nuevo proyecto."}, "text": {"en": "She has not started a new project yet."}},
+          "YouFormal": {"sentence": {"es": "Usted todavía no ha empezado un nuevo proyecto."}, "text": {"en": "You have not started a new project yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todavía no hemos empezado un nuevo proyecto."}, "text": {"en": "We have not started a new project yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todavía no habéis empezado un nuevo proyecto."}, "text": {"en": "You all have not started a new project yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todavía no han empezado un nuevo proyecto."}, "text": {"en": "They have not started a new project yet."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes todavía no han empezado un nuevo proyecto."}, "text": {"en": "You all have not started a new project yet."}}
         }
       }
     ],
     "preterite": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo empecé una tarea ayer."
-            },
-            "text": {
-              "en": "I started a task yesterday."
-            }
-          }
+          "I": {"sentence": {"es": "Ayer, yo empecé una tarea."}, "text": {"en": "Yesterday, I started a task."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú empezaste una tarea ayer."
-            },
-            "text": {
-              "en": "You started a task yesterday."
-            }
-          }
+          "You": {"sentence": {"es": "El lunes pasado, tú empezaste una tarea."}, "text": {"en": "Last Monday, you started a task."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él empezó una tarea ayer."
-            },
-            "text": {
-              "en": "He started a task yesterday."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella empezó una tarea ayer."
-            },
-            "text": {
-              "en": "She started a task yesterday."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted empezó una tarea ayer."
-            },
-            "text": {
-              "en": "You started a task yesterday."
-            }
-          }
+          "He": {"sentence": {"es": "La semana pasada, él empezó una tarea."}, "text": {"en": "Last week, he started a task."}},
+          "She": {"sentence": {"es": "Hace dos días, ella empezó una tarea."}, "text": {"en": "Two days ago, she started a task."}},
+          "YouFormal": {"sentence": {"es": "El otro día, usted empezó una tarea."}, "text": {"en": "The other day, you started a task."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros empezamos una tarea ayer."
-            },
-            "text": {
-              "en": "We started a task yesterday."
-            }
-          }
+          "We": {"sentence": {"es": "Anoche, nosotros empezamos una tarea."}, "text": {"en": "Last night, we started a task."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros empezasteis una tarea ayer."
-            },
-            "text": {
-              "en": "You started a task yesterday."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Ayer, vosotros empezasteis una tarea."}, "text": {"en": "Yesterday, you all started a task."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos empezaron una tarea ayer."
-            },
-            "text": {
-              "en": "They started a task yesterday."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes empezaron una tarea ayer."
-            },
-            "text": {
-              "en": "You started a task yesterday."
-            }
-          }
+          "They": {"sentence": {"es": "El lunes pasado, ellos empezaron una tarea."}, "text": {"en": "Last Monday, they started a task."}},
+          "YouPluralFormal": {"sentence": {"es": "La semana pasada, ustedes empezaron una tarea."}, "text": {"en": "Last week, you all started a task."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "El lunes pasado, empecé la reunión."}, "text": {"en": "Last Monday, I started the meeting."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Empezaste la reunión la semana pasada?"}, "text": {"en": "Did you start the meeting last week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él empezó la reunión hace dos días?"}, "text": {"en": "Did he start the meeting two days ago?"}},
+          "She": {"sentence": {"es": "¿Ella empezó la reunión el otro día?"}, "text": {"en": "Did she start the meeting the other day?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted empezó la reunión anoche?"}, "text": {"en": "Did you start the meeting last night?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Empezamos la reunión ayer?"}, "text": {"en": "Did we start the meeting yesterday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Empezasteis la reunión el lunes pasado?"}, "text": {"en": "Did you all start the meeting last Monday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Empezaron la reunión la semana pasada?"}, "text": {"en": "Did they start the meeting last week?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes empezaron la reunión hace dos días?"}, "text": {"en": "Did you all start the meeting two days ago?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "La semana pasada, no empecé un nuevo proyecto."}, "text": {"en": "Last week, I did not start a new project."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Hace dos días, no empezaste un nuevo proyecto."}, "text": {"en": "Two days ago, you did not start a new project."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "El otro día, él no empezó un nuevo proyecto."}, "text": {"en": "The other day, he did not start a new project."}},
+          "She": {"sentence": {"es": "Anoche, ella no empezó un nuevo proyecto."}, "text": {"en": "Last night, she did not start a new project."}},
+          "YouFormal": {"sentence": {"es": "Ayer, usted no empezó un nuevo proyecto."}, "text": {"en": "Yesterday, you did not start a new project."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "El lunes pasado, no empezamos un nuevo proyecto."}, "text": {"en": "Last Monday, we did not start a new project."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "La semana pasada, no empezasteis un nuevo proyecto."}, "text": {"en": "Last week, you all did not start a new project."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Hace dos días, no empezaron un nuevo proyecto."}, "text": {"en": "Two days ago, they did not start a new project."}},
+          "YouPluralFormal": {"sentence": {"es": "El otro día, ustedes no empezaron un nuevo proyecto."}, "text": {"en": "The other day, you all did not start a new project."}}
+        }
+      }
+    ],
+    "imperfectIndicative": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Por aquel entonces, yo empezaba una tarea."}, "text": {"en": "At that time, I used to start a task."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todos los días en aquella época, tú empezabas una tarea."}, "text": {"en": "Every day back then, you used to start a task."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Antes, él empezaba una tarea."}, "text": {"en": "In the past, he used to start a task."}},
+          "She": {"sentence": {"es": "En aquella época, ella empezaba una tarea."}, "text": {"en": "Back then, she used to start a task."}},
+          "YouFormal": {"sentence": {"es": "Por aquel entonces, usted empezaba una tarea."}, "text": {"en": "At that time, you used to start a task."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todos los días en aquella época, nosotros empezábamos una tarea."}, "text": {"en": "Every day back then, we used to start a task."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Antes, vosotros empezabais una tarea."}, "text": {"en": "In the past, you all used to start a task."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En aquella época, ellos empezaban una tarea."}, "text": {"en": "Back then, they used to start a task."}},
+          "YouPluralFormal": {"sentence": {"es": "Por aquel entonces, ustedes empezaban una tarea."}, "text": {"en": "At that time, you all used to start a task."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todos los días en aquella época, empezaba la reunión."}, "text": {"en": "Every day back then, I used to start the meeting."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Empezabas la reunión antes?"}, "text": {"en": "Did you use to start the meeting in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él empezaba la reunión en aquella época?"}, "text": {"en": "Did he use to start the meeting back then?"}},
+          "She": {"sentence": {"es": "¿Ella empezaba la reunión por aquel entonces?"}, "text": {"en": "Did she use to start the meeting at that time?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted empezaba la reunión todos los días en aquella época?"}, "text": {"en": "Did you use to start the meeting every day back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Empezábamos la reunión antes?"}, "text": {"en": "Did we use to start the meeting in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Empezabais la reunión en aquella época?"}, "text": {"en": "Did you all use to start the meeting back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Empezaban la reunión por aquel entonces?"}, "text": {"en": "Did they use to start the meeting at that time?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes empezaban la reunión todos los días en aquella época?"}, "text": {"en": "Did you all use to start the meeting every day back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Antes, no empezaba un nuevo proyecto."}, "text": {"en": "In the past, I did not use to start a new project."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En aquella época, no empezabas un nuevo proyecto."}, "text": {"en": "Back then, you did not use to start a new project."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Por aquel entonces, él no empezaba un nuevo proyecto."}, "text": {"en": "At that time, he did not use to start a new project."}},
+          "She": {"sentence": {"es": "Todos los días en aquella época, ella no empezaba un nuevo proyecto."}, "text": {"en": "Every day back then, she did not use to start a new project."}},
+          "YouFormal": {"sentence": {"es": "Antes, usted no empezaba un nuevo proyecto."}, "text": {"en": "In the past, you did not use to start a new project."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En aquella época, no empezábamos un nuevo proyecto."}, "text": {"en": "Back then, we did not use to start a new project."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Por aquel entonces, no empezabais un nuevo proyecto."}, "text": {"en": "At that time, you all did not use to start a new project."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todos los días en aquella época, no empezaban un nuevo proyecto."}, "text": {"en": "Every day back then, they did not use to start a new project."}},
+          "YouPluralFormal": {"sentence": {"es": "Antes, ustedes no empezaban un nuevo proyecto."}, "text": {"en": "In the past, you all did not use to start a new project."}}
+        }
+      }
+    ],
+    "nearFuture": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Dentro de un rato, yo voy a empezar una tarea."}, "text": {"en": "In a little while, I am going to start a task."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Este fin de semana, tú vas a empezar una tarea."}, "text": {"en": "This weekend, you are going to start a task."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En unos minutos, él va a empezar una tarea."}, "text": {"en": "In a few minutes, he is going to start a task."}},
+          "She": {"sentence": {"es": "Mañana, ella va a empezar una tarea."}, "text": {"en": "Tomorrow, she is going to start a task."}},
+          "YouFormal": {"sentence": {"es": "Esta tarde, usted va a empezar una tarea."}, "text": {"en": "This afternoon, you are going to start a task."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Dentro de un rato, nosotros vamos a empezar una tarea."}, "text": {"en": "In a little while, we are going to start a task."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Este fin de semana, vosotros vais a empezar una tarea."}, "text": {"en": "This weekend, you all are going to start a task."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En unos minutos, ellos van a empezar una tarea."}, "text": {"en": "In a few minutes, they are going to start a task."}},
+          "YouPluralFormal": {"sentence": {"es": "Mañana, ustedes van a empezar una tarea."}, "text": {"en": "Tomorrow, you all are going to start a task."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Este fin de semana, voy a empezar la reunión."}, "text": {"en": "This weekend, I am going to start the meeting."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Vas a empezar la reunión en unos minutos?"}, "text": {"en": "Are you going to start the meeting in a few minutes?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él va a empezar la reunión mañana?"}, "text": {"en": "Is he going to start the meeting tomorrow?"}},
+          "She": {"sentence": {"es": "¿Ella va a empezar la reunión esta tarde?"}, "text": {"en": "Is she going to start the meeting this afternoon?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted va a empezar la reunión dentro de un rato?"}, "text": {"en": "Are you going to start the meeting in a little while?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Vamos a empezar la reunión este fin de semana?"}, "text": {"en": "Are we going to start the meeting this weekend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Vais a empezar la reunión en unos minutos?"}, "text": {"en": "Are you all going to start the meeting in a few minutes?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Van a empezar la reunión mañana?"}, "text": {"en": "Are they going to start the meeting tomorrow?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes van a empezar la reunión esta tarde?"}, "text": {"en": "Are you all going to start the meeting this afternoon?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En unos minutos, no voy a empezar un nuevo proyecto."}, "text": {"en": "In a few minutes, I am not going to start a new project."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Mañana, no vas a empezar un nuevo proyecto."}, "text": {"en": "Tomorrow, you are not going to start a new project."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Esta tarde, él no va a empezar un nuevo proyecto."}, "text": {"en": "This afternoon, he is not going to start a new project."}},
+          "She": {"sentence": {"es": "Dentro de un rato, ella no va a empezar un nuevo proyecto."}, "text": {"en": "In a little while, she is not going to start a new project."}},
+          "YouFormal": {"sentence": {"es": "Este fin de semana, usted no va a empezar un nuevo proyecto."}, "text": {"en": "This weekend, you are not going to start a new project."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En unos minutos, no vamos a empezar un nuevo proyecto."}, "text": {"en": "In a few minutes, we are not going to start a new project."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Mañana, no vais a empezar un nuevo proyecto."}, "text": {"en": "Tomorrow, you all are not going to start a new project."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Esta tarde, no van a empezar un nuevo proyecto."}, "text": {"en": "This afternoon, they are not going to start a new project."}},
+          "YouPluralFormal": {"sentence": {"es": "Dentro de un rato, ustedes no van a empezar un nuevo proyecto."}, "text": {"en": "In a little while, you all are not going to start a new project."}}
         }
       }
     ],
     "futureSimple": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo empezaré una tarea mañana."
-            },
-            "text": {
-              "en": "I will start a task tomorrow."
-            }
-          }
+          "I": {"sentence": {"es": "La semana que viene, yo empezaré una tarea."}, "text": {"en": "Next week, I will start a task."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú empezarás una tarea mañana."
-            },
-            "text": {
-              "en": "You will start a task tomorrow."
-            }
-          }
+          "You": {"sentence": {"es": "Más tarde, tú empezarás una tarea."}, "text": {"en": "Later, you will start a task."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él empezará una tarea mañana."
-            },
-            "text": {
-              "en": "He will start a task tomorrow."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella empezará una tarea mañana."
-            },
-            "text": {
-              "en": "She will start a task tomorrow."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted empezará una tarea mañana."
-            },
-            "text": {
-              "en": "You will start a task tomorrow."
-            }
-          }
+          "He": {"sentence": {"es": "Dentro de dos días, él empezará una tarea."}, "text": {"en": "In two days, he will start a task."}},
+          "She": {"sentence": {"es": "Esta noche, ella empezará una tarea."}, "text": {"en": "Tonight, she will start a task."}},
+          "YouFormal": {"sentence": {"es": "Mañana, usted empezará una tarea."}, "text": {"en": "Tomorrow, you will start a task."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros empezaremos una tarea mañana."
-            },
-            "text": {
-              "en": "We will start a task tomorrow."
-            }
-          }
+          "We": {"sentence": {"es": "La semana que viene, nosotros empezaremos una tarea."}, "text": {"en": "Next week, we will start a task."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros empezaréis una tarea mañana."
-            },
-            "text": {
-              "en": "You will start a task tomorrow."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Más tarde, vosotros empezaréis una tarea."}, "text": {"en": "Later, you all will start a task."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos empezarán una tarea mañana."
-            },
-            "text": {
-              "en": "They will start a task tomorrow."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes empezarán una tarea mañana."
-            },
-            "text": {
-              "en": "You will start a task tomorrow."
-            }
-          }
+          "They": {"sentence": {"es": "Dentro de dos días, ellos empezarán una tarea."}, "text": {"en": "In two days, they will start a task."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta noche, ustedes empezarán una tarea."}, "text": {"en": "Tonight, you all will start a task."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Más tarde, empezaré la reunión."}, "text": {"en": "Later, I will start the meeting."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Empezarás la reunión dentro de dos días?"}, "text": {"en": "Will you start the meeting in two days?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él empezará la reunión esta noche?"}, "text": {"en": "Will he start the meeting tonight?"}},
+          "She": {"sentence": {"es": "¿Ella empezará la reunión mañana?"}, "text": {"en": "Will she start the meeting tomorrow?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted empezará la reunión la semana que viene?"}, "text": {"en": "Will you start the meeting next week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Empezaremos la reunión más tarde?"}, "text": {"en": "Will we start the meeting later?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Empezaréis la reunión dentro de dos días?"}, "text": {"en": "Will you all start the meeting in two days?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Empezarán la reunión esta noche?"}, "text": {"en": "Will they start the meeting tonight?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes empezarán la reunión mañana?"}, "text": {"en": "Will you all start the meeting tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Dentro de dos días, no empezaré un nuevo proyecto."}, "text": {"en": "In two days, I will not start a new project."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Esta noche, no empezarás un nuevo proyecto."}, "text": {"en": "Tonight, you will not start a new project."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Mañana, él no empezará un nuevo proyecto."}, "text": {"en": "Tomorrow, he will not start a new project."}},
+          "She": {"sentence": {"es": "La semana que viene, ella no empezará un nuevo proyecto."}, "text": {"en": "Next week, she will not start a new project."}},
+          "YouFormal": {"sentence": {"es": "Más tarde, usted no empezará un nuevo proyecto."}, "text": {"en": "Later, you will not start a new project."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Dentro de dos días, no empezaremos un nuevo proyecto."}, "text": {"en": "In two days, we will not start a new project."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta noche, no empezaréis un nuevo proyecto."}, "text": {"en": "Tonight, you all will not start a new project."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Mañana, no empezarán un nuevo proyecto."}, "text": {"en": "Tomorrow, they will not start a new project."}},
+          "YouPluralFormal": {"sentence": {"es": "La semana que viene, ustedes no empezarán un nuevo proyecto."}, "text": {"en": "Next week, you all will not start a new project."}}
+        }
+      }
+    ],
+    "conditionalSimple": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En ese caso, yo empezaría una tarea."}, "text": {"en": "In that case, I would start a task."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Si fuera posible, tú empezarías una tarea."}, "text": {"en": "If possible, you would start a task."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Con más tiempo, él empezaría una tarea."}, "text": {"en": "With more time, he would start a task."}},
+          "She": {"sentence": {"es": "En ese caso, ella empezaría una tarea."}, "text": {"en": "In that case, she would start a task."}},
+          "YouFormal": {"sentence": {"es": "Si fuera posible, usted empezaría una tarea."}, "text": {"en": "If possible, you would start a task."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Con más tiempo, nosotros empezaríamos una tarea."}, "text": {"en": "With more time, we would start a task."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En ese caso, vosotros empezaríais una tarea."}, "text": {"en": "In that case, you all would start a task."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Si fuera posible, ellos empezarían una tarea."}, "text": {"en": "If possible, they would start a task."}},
+          "YouPluralFormal": {"sentence": {"es": "Con más tiempo, ustedes empezarían una tarea."}, "text": {"en": "With more time, you all would start a task."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Si fuera posible, empezaría la reunión."}, "text": {"en": "If possible, I would start the meeting."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Empezarías la reunión con más tiempo?"}, "text": {"en": "Would you start the meeting with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él empezaría la reunión en ese caso?"}, "text": {"en": "Would he start the meeting in that case?"}},
+          "She": {"sentence": {"es": "¿Ella empezaría la reunión si fuera posible?"}, "text": {"en": "Would she start the meeting if possible?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted empezaría la reunión con más tiempo?"}, "text": {"en": "Would you start the meeting with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Empezaríamos la reunión en ese caso?"}, "text": {"en": "Would we start the meeting in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Empezaríais la reunión si fuera posible?"}, "text": {"en": "Would you all start the meeting if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Empezarían la reunión con más tiempo?"}, "text": {"en": "Would they start the meeting with more time?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes empezarían la reunión en ese caso?"}, "text": {"en": "Would you all start the meeting in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Con más tiempo, no empezaría un nuevo proyecto."}, "text": {"en": "With more time, I would not start a new project."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En ese caso, no empezarías un nuevo proyecto."}, "text": {"en": "In that case, you would not start a new project."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Si fuera posible, él no empezaría un nuevo proyecto."}, "text": {"en": "If possible, he would not start a new project."}},
+          "She": {"sentence": {"es": "Con más tiempo, ella no empezaría un nuevo proyecto."}, "text": {"en": "With more time, she would not start a new project."}},
+          "YouFormal": {"sentence": {"es": "En ese caso, usted no empezaría un nuevo proyecto."}, "text": {"en": "In that case, you would not start a new project."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Si fuera posible, no empezaríamos un nuevo proyecto."}, "text": {"en": "If possible, we would not start a new project."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Con más tiempo, no empezaríais un nuevo proyecto."}, "text": {"en": "With more time, you all would not start a new project."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En ese caso, no empezarían un nuevo proyecto."}, "text": {"en": "In that case, they would not start a new project."}},
+          "YouPluralFormal": {"sentence": {"es": "Si fuera posible, ustedes no empezarían un nuevo proyecto."}, "text": {"en": "If possible, you all would not start a new project."}}
+        }
+      }
+    ],
+    "presentSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Es importante que yo empiece una tarea."}, "text": {"en": "It is important for me to start a task."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Es importante que tú empieces una tarea."}, "text": {"en": "It is important for you to start a task."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Es importante que él empiece una tarea."}, "text": {"en": "It is important for him to start a task."}},
+          "She": {"sentence": {"es": "Es importante que ella empiece una tarea."}, "text": {"en": "It is important for her to start a task."}},
+          "YouFormal": {"sentence": {"es": "Es importante que usted empiece una tarea."}, "text": {"en": "It is important for you to start a task."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Es importante que nosotros empecemos una tarea."}, "text": {"en": "It is important for us to start a task."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Es importante que vosotros empecéis una tarea."}, "text": {"en": "It is important for you all to start a task."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Es importante que ellos empiecen una tarea."}, "text": {"en": "It is important for them to start a task."}},
+          "YouPluralFormal": {"sentence": {"es": "Es importante que ustedes empiecen una tarea."}, "text": {"en": "It is important for you all to start a task."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Es necesario que empiece la reunión?"}, "text": {"en": "Is it necessary for me to start the meeting?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Es necesario que empieces la reunión?"}, "text": {"en": "Is it necessary for you to start the meeting?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Es necesario que él empiece la reunión?"}, "text": {"en": "Is it necessary for him to start the meeting?"}},
+          "She": {"sentence": {"es": "¿Es necesario que ella empiece la reunión?"}, "text": {"en": "Is it necessary for her to start the meeting?"}},
+          "YouFormal": {"sentence": {"es": "¿Es necesario que usted empiece la reunión?"}, "text": {"en": "Is it necessary for you to start the meeting?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Es necesario que empecemos la reunión?"}, "text": {"en": "Is it necessary for us to start the meeting?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Es necesario que empecéis la reunión?"}, "text": {"en": "Is it necessary for you all to start the meeting?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Es necesario que empiecen la reunión?"}, "text": {"en": "Is it necessary for them to start the meeting?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Es necesario que ustedes empiecen la reunión?"}, "text": {"en": "Is it necessary for you all to start the meeting?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No es necesario que empiece un nuevo proyecto."}, "text": {"en": "It is not necessary for me to start a new project."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No es necesario que empieces un nuevo proyecto."}, "text": {"en": "It is not necessary for you to start a new project."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No es necesario que él empiece un nuevo proyecto."}, "text": {"en": "It is not necessary for him to start a new project."}},
+          "She": {"sentence": {"es": "No es necesario que ella empiece un nuevo proyecto."}, "text": {"en": "It is not necessary for her to start a new project."}},
+          "YouFormal": {"sentence": {"es": "No es necesario que usted empiece un nuevo proyecto."}, "text": {"en": "It is not necessary for you to start a new project."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No es necesario que empecemos un nuevo proyecto."}, "text": {"en": "It is not necessary for us to start a new project."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No es necesario que empecéis un nuevo proyecto."}, "text": {"en": "It is not necessary for you all to start a new project."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No es necesario que empiecen un nuevo proyecto."}, "text": {"en": "It is not necessary for them to start a new project."}},
+          "YouPluralFormal": {"sentence": {"es": "No es necesario que ustedes empiecen un nuevo proyecto."}, "text": {"en": "It is not necessary for you all to start a new project."}}
+        }
+      }
+    ],
+    "imperfectSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Era importante que yo empezara una tarea."}, "text": {"en": "It was important for me to start a task."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Era importante que tú empezaras una tarea."}, "text": {"en": "It was important for you to start a task."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Era importante que él empezara una tarea."}, "text": {"en": "It was important for him to start a task."}},
+          "She": {"sentence": {"es": "Era importante que ella empezara una tarea."}, "text": {"en": "It was important for her to start a task."}},
+          "YouFormal": {"sentence": {"es": "Era importante que usted empezara una tarea."}, "text": {"en": "It was important for you to start a task."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Era importante que nosotros empezáramos una tarea."}, "text": {"en": "It was important for us to start a task."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Era importante que vosotros empezarais una tarea."}, "text": {"en": "It was important for you all to start a task."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Era importante que ellos empezaran una tarea."}, "text": {"en": "It was important for them to start a task."}},
+          "YouPluralFormal": {"sentence": {"es": "Era importante que ustedes empezaran una tarea."}, "text": {"en": "It was important for you all to start a task."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Era necesario que empezara la reunión?"}, "text": {"en": "Was it necessary for me to start the meeting?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Era necesario que empezaras la reunión?"}, "text": {"en": "Was it necessary for you to start the meeting?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Era necesario que él empezara la reunión?"}, "text": {"en": "Was it necessary for him to start the meeting?"}},
+          "She": {"sentence": {"es": "¿Era necesario que ella empezara la reunión?"}, "text": {"en": "Was it necessary for her to start the meeting?"}},
+          "YouFormal": {"sentence": {"es": "¿Era necesario que usted empezara la reunión?"}, "text": {"en": "Was it necessary for you to start the meeting?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Era necesario que empezáramos la reunión?"}, "text": {"en": "Was it necessary for us to start the meeting?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Era necesario que empezarais la reunión?"}, "text": {"en": "Was it necessary for you all to start the meeting?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Era necesario que empezaran la reunión?"}, "text": {"en": "Was it necessary for them to start the meeting?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Era necesario que ustedes empezaran la reunión?"}, "text": {"en": "Was it necessary for you all to start the meeting?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No era necesario que empezara un nuevo proyecto."}, "text": {"en": "It was not necessary for me to start a new project."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No era necesario que empezaras un nuevo proyecto."}, "text": {"en": "It was not necessary for you to start a new project."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No era necesario que él empezara un nuevo proyecto."}, "text": {"en": "It was not necessary for him to start a new project."}},
+          "She": {"sentence": {"es": "No era necesario que ella empezara un nuevo proyecto."}, "text": {"en": "It was not necessary for her to start a new project."}},
+          "YouFormal": {"sentence": {"es": "No era necesario que usted empezara un nuevo proyecto."}, "text": {"en": "It was not necessary for you to start a new project."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No era necesario que empezáramos un nuevo proyecto."}, "text": {"en": "It was not necessary for us to start a new project."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No era necesario que empezarais un nuevo proyecto."}, "text": {"en": "It was not necessary for you all to start a new project."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No era necesario que empezaran un nuevo proyecto."}, "text": {"en": "It was not necessary for them to start a new project."}},
+          "YouPluralFormal": {"sentence": {"es": "No era necesario que ustedes empezaran un nuevo proyecto."}, "text": {"en": "It was not necessary for you all to start a new project."}}
         }
       }
     ]

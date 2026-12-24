@@ -9,477 +9,1408 @@
     "meaning": {
       "en": {
         "short": "to prefer coffee",
-        "description": "Practice to prefer coffee in present, past, and future sentences."
+        "description": "Practice this meaning in varied everyday contexts and verb forms."
       },
       "es": {
         "short": "preferir café",
-        "description": "Practicar preferir café en frases de presente, pasado y futuro."
+        "description": "Practica este significado en situaciones cotidianas y distintas formas verbales."
       }
     }
-  },
+  }
+,
   "examples": {
     "presentIndicative": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo prefiero café."
-            },
-            "text": {
-              "en": "I prefer coffee."
-            }
-          }
+          "I": {"sentence": {"es": "Yo prefiero café."}, "text": {"en": "I prefer coffee."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú prefieres café."
-            },
-            "text": {
-              "en": "You prefer coffee."
-            }
-          }
+          "You": {"sentence": {"es": "Tú prefieres café."}, "text": {"en": "You prefer coffee."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él prefiere café."
-            },
-            "text": {
-              "en": "He prefers coffee."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella prefiere café."
-            },
-            "text": {
-              "en": "She prefers coffee."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted prefiere café."
-            },
-            "text": {
-              "en": "You prefer coffee."
-            }
-          }
+          "He": {"sentence": {"es": "Él prefiere café."}, "text": {"en": "He prefers coffee."}},
+          "She": {"sentence": {"es": "Ella prefiere café."}, "text": {"en": "She prefers coffee."}},
+          "YouFormal": {"sentence": {"es": "Usted prefiere café."}, "text": {"en": "You prefer coffee."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros preferimos café."
-            },
-            "text": {
-              "en": "We prefer coffee."
-            }
-          }
+          "We": {"sentence": {"es": "Nosotros preferimos café."}, "text": {"en": "We prefer coffee."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros preferís café."
-            },
-            "text": {
-              "en": "You prefer coffee."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Vosotros preferís café."}, "text": {"en": "You all prefer coffee."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos prefieren café."
-            },
-            "text": {
-              "en": "They prefer coffee."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes prefieren café."
-            },
-            "text": {
-              "en": "You prefer coffee."
-            }
-          }
+          "They": {"sentence": {"es": "Ellos prefieren café."}, "text": {"en": "They prefer coffee."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes prefieren café."}, "text": {"en": "You all prefer coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Prefiero té."}, "text": {"en": "I prefer tea."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Prefieres té?"}, "text": {"en": "Do you prefer tea?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él prefiere té?"}, "text": {"en": "Does he prefer tea?"}},
+          "She": {"sentence": {"es": "¿Ella prefiere té?"}, "text": {"en": "Does she prefer tea?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted prefiere té?"}, "text": {"en": "Do you prefer tea?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Preferimos té?"}, "text": {"en": "Do we prefer tea?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Preferís té?"}, "text": {"en": "Do you all prefer tea?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Prefieren té?"}, "text": {"en": "Do they prefer tea?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes prefieren té?"}, "text": {"en": "Do you all prefer tea?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No prefiero agua sin gas."}, "text": {"en": "I do not prefer still water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No prefieres agua sin gas."}, "text": {"en": "You do not prefer still water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él no prefiere agua sin gas."}, "text": {"en": "He does not prefer still water."}},
+          "She": {"sentence": {"es": "Ella no prefiere agua sin gas."}, "text": {"en": "She does not prefer still water."}},
+          "YouFormal": {"sentence": {"es": "Usted no prefiere agua sin gas."}, "text": {"en": "You do not prefer still water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No preferimos agua sin gas."}, "text": {"en": "We do not prefer still water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No preferís agua sin gas."}, "text": {"en": "You all do not prefer still water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No prefieren agua sin gas."}, "text": {"en": "They do not prefer still water."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes no prefieren agua sin gas."}, "text": {"en": "You all do not prefer still water."}}
+        }
+      }
+    ],
+    "presentPerfect": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta mañana, yo he preferido café."}, "text": {"en": "This morning, I have preferred coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Últimamente, tú has preferido café."}, "text": {"en": "Lately, you have preferred coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Hoy, él ha preferido café."}, "text": {"en": "Today, he has preferred coffee."}},
+          "She": {"sentence": {"es": "Esta semana, ella ha preferido café."}, "text": {"en": "This week, she has preferred coffee."}},
+          "YouFormal": {"sentence": {"es": "Esta mañana, usted ha preferido café."}, "text": {"en": "This morning, you have preferred coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Últimamente, nosotros hemos preferido café."}, "text": {"en": "Lately, we have preferred coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Hoy, vosotros habéis preferido café."}, "text": {"en": "Today, you all have preferred coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Esta semana, ellos han preferido café."}, "text": {"en": "This week, they have preferred coffee."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta mañana, ustedes han preferido café."}, "text": {"en": "This morning, you all have preferred coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Últimamente, he preferido té."}, "text": {"en": "Lately, I have preferred tea."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Has preferido té hoy?"}, "text": {"en": "Have you preferred tea today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él ha preferido té esta semana?"}, "text": {"en": "Has he preferred tea this week?"}},
+          "She": {"sentence": {"es": "¿Ella ha preferido té esta mañana?"}, "text": {"en": "Has she preferred tea this morning?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted ha preferido té últimamente?"}, "text": {"en": "Have you preferred tea lately?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Hemos preferido té hoy?"}, "text": {"en": "Have we preferred tea today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Habéis preferido té esta semana?"}, "text": {"en": "Have you all preferred tea this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Han preferido té esta mañana?"}, "text": {"en": "Have they preferred tea this morning?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes han preferido té últimamente?"}, "text": {"en": "Have you all preferred tea lately?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todavía no he preferido agua sin gas."}, "text": {"en": "I have not preferred still water yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todavía no has preferido agua sin gas."}, "text": {"en": "You have not preferred still water yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él todavía no ha preferido agua sin gas."}, "text": {"en": "He has not preferred still water yet."}},
+          "She": {"sentence": {"es": "Ella todavía no ha preferido agua sin gas."}, "text": {"en": "She has not preferred still water yet."}},
+          "YouFormal": {"sentence": {"es": "Usted todavía no ha preferido agua sin gas."}, "text": {"en": "You have not preferred still water yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todavía no hemos preferido agua sin gas."}, "text": {"en": "We have not preferred still water yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todavía no habéis preferido agua sin gas."}, "text": {"en": "You all have not preferred still water yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todavía no han preferido agua sin gas."}, "text": {"en": "They have not preferred still water yet."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes todavía no han preferido agua sin gas."}, "text": {"en": "You all have not preferred still water yet."}}
         }
       }
     ],
     "preterite": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo preferí café ayer."
-            },
-            "text": {
-              "en": "I preferred coffee yesterday."
-            }
-          }
+          "I": {"sentence": {"es": "Ayer, yo preferí café."}, "text": {"en": "Yesterday, I preferred coffee."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú preferiste café ayer."
-            },
-            "text": {
-              "en": "You preferred coffee yesterday."
-            }
-          }
+          "You": {"sentence": {"es": "El lunes pasado, tú preferiste café."}, "text": {"en": "Last Monday, you preferred coffee."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él prefirió café ayer."
-            },
-            "text": {
-              "en": "He preferred coffee yesterday."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella prefirió café ayer."
-            },
-            "text": {
-              "en": "She preferred coffee yesterday."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted prefirió café ayer."
-            },
-            "text": {
-              "en": "You preferred coffee yesterday."
-            }
-          }
+          "He": {"sentence": {"es": "La semana pasada, él prefirió café."}, "text": {"en": "Last week, he preferred coffee."}},
+          "She": {"sentence": {"es": "Hace dos días, ella prefirió café."}, "text": {"en": "Two days ago, she preferred coffee."}},
+          "YouFormal": {"sentence": {"es": "El otro día, usted prefirió café."}, "text": {"en": "The other day, you preferred coffee."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros preferimos café ayer."
-            },
-            "text": {
-              "en": "We preferred coffee yesterday."
-            }
-          }
+          "We": {"sentence": {"es": "Anoche, nosotros preferimos café."}, "text": {"en": "Last night, we preferred coffee."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros preferisteis café ayer."
-            },
-            "text": {
-              "en": "You preferred coffee yesterday."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Ayer, vosotros preferisteis café."}, "text": {"en": "Yesterday, you all preferred coffee."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos prefirieron café ayer."
-            },
-            "text": {
-              "en": "They preferred coffee yesterday."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes prefirieron café ayer."
-            },
-            "text": {
-              "en": "You preferred coffee yesterday."
-            }
-          }
+          "They": {"sentence": {"es": "El lunes pasado, ellos prefirieron café."}, "text": {"en": "Last Monday, they preferred coffee."}},
+          "YouPluralFormal": {"sentence": {"es": "La semana pasada, ustedes prefirieron café."}, "text": {"en": "Last week, you all preferred coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "El lunes pasado, preferí té."}, "text": {"en": "Last Monday, I preferred tea."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Preferiste té la semana pasada?"}, "text": {"en": "Did you prefer tea last week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él prefirió té hace dos días?"}, "text": {"en": "Did he prefer tea two days ago?"}},
+          "She": {"sentence": {"es": "¿Ella prefirió té el otro día?"}, "text": {"en": "Did she prefer tea the other day?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted prefirió té anoche?"}, "text": {"en": "Did you prefer tea last night?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Preferimos té ayer?"}, "text": {"en": "Did we prefer tea yesterday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Preferisteis té el lunes pasado?"}, "text": {"en": "Did you all prefer tea last Monday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Prefirieron té la semana pasada?"}, "text": {"en": "Did they prefer tea last week?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes prefirieron té hace dos días?"}, "text": {"en": "Did you all prefer tea two days ago?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "La semana pasada, no preferí agua sin gas."}, "text": {"en": "Last week, I did not prefer still water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Hace dos días, no preferiste agua sin gas."}, "text": {"en": "Two days ago, you did not prefer still water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "El otro día, él no prefirió agua sin gas."}, "text": {"en": "The other day, he did not prefer still water."}},
+          "She": {"sentence": {"es": "Anoche, ella no prefirió agua sin gas."}, "text": {"en": "Last night, she did not prefer still water."}},
+          "YouFormal": {"sentence": {"es": "Ayer, usted no prefirió agua sin gas."}, "text": {"en": "Yesterday, you did not prefer still water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "El lunes pasado, no preferimos agua sin gas."}, "text": {"en": "Last Monday, we did not prefer still water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "La semana pasada, no preferisteis agua sin gas."}, "text": {"en": "Last week, you all did not prefer still water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Hace dos días, no prefirieron agua sin gas."}, "text": {"en": "Two days ago, they did not prefer still water."}},
+          "YouPluralFormal": {"sentence": {"es": "El otro día, ustedes no prefirieron agua sin gas."}, "text": {"en": "The other day, you all did not prefer still water."}}
+        }
+      }
+    ],
+    "imperfectIndicative": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Por aquel entonces, yo prefería café."}, "text": {"en": "At that time, I preferred coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todos los días en aquella época, tú preferías café."}, "text": {"en": "Every day back then, you preferred coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Antes, él prefería café."}, "text": {"en": "In the past, he preferred coffee."}},
+          "She": {"sentence": {"es": "En aquella época, ella prefería café."}, "text": {"en": "Back then, she preferred coffee."}},
+          "YouFormal": {"sentence": {"es": "Por aquel entonces, usted prefería café."}, "text": {"en": "At that time, you preferred coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todos los días en aquella época, nosotros preferíamos café."}, "text": {"en": "Every day back then, we preferred coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Antes, vosotros preferíais café."}, "text": {"en": "In the past, you all preferred coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En aquella época, ellos preferían café."}, "text": {"en": "Back then, they preferred coffee."}},
+          "YouPluralFormal": {"sentence": {"es": "Por aquel entonces, ustedes preferían café."}, "text": {"en": "At that time, you all preferred coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todos los días en aquella época, prefería té."}, "text": {"en": "Every day back then, I preferred tea."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Preferías té antes?"}, "text": {"en": "Did you prefer tea in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él prefería té en aquella época?"}, "text": {"en": "Did he prefer tea back then?"}},
+          "She": {"sentence": {"es": "¿Ella prefería té por aquel entonces?"}, "text": {"en": "Did she prefer tea at that time?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted prefería té todos los días en aquella época?"}, "text": {"en": "Did you prefer tea every day back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Preferíamos té antes?"}, "text": {"en": "Did we prefer tea in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Preferíais té en aquella época?"}, "text": {"en": "Did you all prefer tea back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Preferían té por aquel entonces?"}, "text": {"en": "Did they prefer tea at that time?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes preferían té todos los días en aquella época?"}, "text": {"en": "Did you all prefer tea every day back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Antes, no prefería agua sin gas."}, "text": {"en": "In the past, I did not prefer still water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En aquella época, no preferías agua sin gas."}, "text": {"en": "Back then, you did not prefer still water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Por aquel entonces, él no prefería agua sin gas."}, "text": {"en": "At that time, he did not prefer still water."}},
+          "She": {"sentence": {"es": "Todos los días en aquella época, ella no prefería agua sin gas."}, "text": {"en": "Every day back then, she did not prefer still water."}},
+          "YouFormal": {"sentence": {"es": "Antes, usted no prefería agua sin gas."}, "text": {"en": "In the past, you did not prefer still water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En aquella época, no preferíamos agua sin gas."}, "text": {"en": "Back then, we did not prefer still water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Por aquel entonces, no preferíais agua sin gas."}, "text": {"en": "At that time, you all did not prefer still water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todos los días en aquella época, no preferían agua sin gas."}, "text": {"en": "Every day back then, they did not prefer still water."}},
+          "YouPluralFormal": {"sentence": {"es": "Antes, ustedes no preferían agua sin gas."}, "text": {"en": "In the past, you all did not prefer still water."}}
+        }
+      }
+    ],
+    "nearFuture": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Este fin de semana, yo voy a preferir café."}, "text": {"en": "This weekend, I am going to prefer coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En unos minutos, tú vas a preferir café."}, "text": {"en": "In a few minutes, you are going to prefer coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Mañana, él va a preferir café."}, "text": {"en": "Tomorrow, he is going to prefer coffee."}},
+          "She": {"sentence": {"es": "Esta tarde, ella va a preferir café."}, "text": {"en": "This afternoon, she is going to prefer coffee."}},
+          "YouFormal": {"sentence": {"es": "Dentro de un rato, usted va a preferir café."}, "text": {"en": "In a little while, you are going to prefer coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Este fin de semana, nosotros vamos a preferir café."}, "text": {"en": "This weekend, we are going to prefer coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En unos minutos, vosotros vais a preferir café."}, "text": {"en": "In a few minutes, you all are going to prefer coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Mañana, ellos van a preferir café."}, "text": {"en": "Tomorrow, they are going to prefer coffee."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta tarde, ustedes van a preferir café."}, "text": {"en": "This afternoon, you all are going to prefer coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En unos minutos, voy a preferir té."}, "text": {"en": "In a few minutes, I am going to prefer tea."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Vas a preferir té mañana?"}, "text": {"en": "Are you going to prefer tea tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él va a preferir té esta tarde?"}, "text": {"en": "Is he going to prefer tea this afternoon?"}},
+          "She": {"sentence": {"es": "¿Ella va a preferir té dentro de un rato?"}, "text": {"en": "Is she going to prefer tea in a little while?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted va a preferir té este fin de semana?"}, "text": {"en": "Are you going to prefer tea this weekend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Vamos a preferir té en unos minutos?"}, "text": {"en": "Are we going to prefer tea in a few minutes?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Vais a preferir té mañana?"}, "text": {"en": "Are you all going to prefer tea tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Van a preferir té esta tarde?"}, "text": {"en": "Are they going to prefer tea this afternoon?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes van a preferir té dentro de un rato?"}, "text": {"en": "Are you all going to prefer tea in a little while?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Mañana, no voy a preferir agua sin gas."}, "text": {"en": "Tomorrow, I am not going to prefer still water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Esta tarde, no vas a preferir agua sin gas."}, "text": {"en": "This afternoon, you are not going to prefer still water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Dentro de un rato, él no va a preferir agua sin gas."}, "text": {"en": "In a little while, he is not going to prefer still water."}},
+          "She": {"sentence": {"es": "Este fin de semana, ella no va a preferir agua sin gas."}, "text": {"en": "This weekend, she is not going to prefer still water."}},
+          "YouFormal": {"sentence": {"es": "En unos minutos, usted no va a preferir agua sin gas."}, "text": {"en": "In a few minutes, you are not going to prefer still water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Mañana, no vamos a preferir agua sin gas."}, "text": {"en": "Tomorrow, we are not going to prefer still water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta tarde, no vais a preferir agua sin gas."}, "text": {"en": "This afternoon, you all are not going to prefer still water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Dentro de un rato, no van a preferir agua sin gas."}, "text": {"en": "In a little while, they are not going to prefer still water."}},
+          "YouPluralFormal": {"sentence": {"es": "Este fin de semana, ustedes no van a preferir agua sin gas."}, "text": {"en": "This weekend, you all are not going to prefer still water."}}
         }
       }
     ],
     "futureSimple": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo preferiré café mañana."
-            },
-            "text": {
-              "en": "I will prefer coffee tomorrow."
-            }
-          }
+          "I": {"sentence": {"es": "Más tarde, yo preferiré café."}, "text": {"en": "Later, I will prefer coffee."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú preferirás café mañana."
-            },
-            "text": {
-              "en": "You will prefer coffee tomorrow."
-            }
-          }
+          "You": {"sentence": {"es": "Dentro de dos días, tú preferirás café."}, "text": {"en": "In two days, you will prefer coffee."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él preferirá café mañana."
-            },
-            "text": {
-              "en": "He will prefer coffee tomorrow."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella preferirá café mañana."
-            },
-            "text": {
-              "en": "She will prefer coffee tomorrow."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted preferirá café mañana."
-            },
-            "text": {
-              "en": "You will prefer coffee tomorrow."
-            }
-          }
+          "He": {"sentence": {"es": "Esta noche, él preferirá café."}, "text": {"en": "Tonight, he will prefer coffee."}},
+          "She": {"sentence": {"es": "Mañana, ella preferirá café."}, "text": {"en": "Tomorrow, she will prefer coffee."}},
+          "YouFormal": {"sentence": {"es": "La semana que viene, usted preferirá café."}, "text": {"en": "Next week, you will prefer coffee."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros preferiremos café mañana."
-            },
-            "text": {
-              "en": "We will prefer coffee tomorrow."
-            }
-          }
+          "We": {"sentence": {"es": "Más tarde, nosotros preferiremos café."}, "text": {"en": "Later, we will prefer coffee."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros preferiréis café mañana."
-            },
-            "text": {
-              "en": "You will prefer coffee tomorrow."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Dentro de dos días, vosotros preferiréis café."}, "text": {"en": "In two days, you all will prefer coffee."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos preferirán café mañana."
-            },
-            "text": {
-              "en": "They will prefer coffee tomorrow."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes preferirán café mañana."
-            },
-            "text": {
-              "en": "You will prefer coffee tomorrow."
-            }
-          }
+          "They": {"sentence": {"es": "Esta noche, ellos preferirán café."}, "text": {"en": "Tonight, they will prefer coffee."}},
+          "YouPluralFormal": {"sentence": {"es": "Mañana, ustedes preferirán café."}, "text": {"en": "Tomorrow, you all will prefer coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Dentro de dos días, preferiré té."}, "text": {"en": "In two days, I will prefer tea."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Preferirás té esta noche?"}, "text": {"en": "Will you prefer tea tonight?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él preferirá té mañana?"}, "text": {"en": "Will he prefer tea tomorrow?"}},
+          "She": {"sentence": {"es": "¿Ella preferirá té la semana que viene?"}, "text": {"en": "Will she prefer tea next week?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted preferirá té más tarde?"}, "text": {"en": "Will you prefer tea later?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Preferiremos té dentro de dos días?"}, "text": {"en": "Will we prefer tea in two days?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Preferiréis té esta noche?"}, "text": {"en": "Will you all prefer tea tonight?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Preferirán té mañana?"}, "text": {"en": "Will they prefer tea tomorrow?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes preferirán té la semana que viene?"}, "text": {"en": "Will you all prefer tea next week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta noche, no preferiré agua sin gas."}, "text": {"en": "Tonight, I will not prefer still water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Mañana, no preferirás agua sin gas."}, "text": {"en": "Tomorrow, you will not prefer still water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "La semana que viene, él no preferirá agua sin gas."}, "text": {"en": "Next week, he will not prefer still water."}},
+          "She": {"sentence": {"es": "Más tarde, ella no preferirá agua sin gas."}, "text": {"en": "Later, she will not prefer still water."}},
+          "YouFormal": {"sentence": {"es": "Dentro de dos días, usted no preferirá agua sin gas."}, "text": {"en": "In two days, you will not prefer still water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Esta noche, no preferiremos agua sin gas."}, "text": {"en": "Tonight, we will not prefer still water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Mañana, no preferiréis agua sin gas."}, "text": {"en": "Tomorrow, you all will not prefer still water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "La semana que viene, no preferirán agua sin gas."}, "text": {"en": "Next week, they will not prefer still water."}},
+          "YouPluralFormal": {"sentence": {"es": "Más tarde, ustedes no preferirán agua sin gas."}, "text": {"en": "Later, you all will not prefer still water."}}
+        }
+      }
+    ],
+    "conditionalSimple": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En ese caso, yo preferiría café."}, "text": {"en": "In that case, I would prefer coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Si fuera posible, tú preferirías café."}, "text": {"en": "If possible, you would prefer coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Con más tiempo, él preferiría café."}, "text": {"en": "With more time, he would prefer coffee."}},
+          "She": {"sentence": {"es": "En ese caso, ella preferiría café."}, "text": {"en": "In that case, she would prefer coffee."}},
+          "YouFormal": {"sentence": {"es": "Si fuera posible, usted preferiría café."}, "text": {"en": "If possible, you would prefer coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Con más tiempo, nosotros preferiríamos café."}, "text": {"en": "With more time, we would prefer coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En ese caso, vosotros preferiríais café."}, "text": {"en": "In that case, you all would prefer coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Si fuera posible, ellos preferirían café."}, "text": {"en": "If possible, they would prefer coffee."}},
+          "YouPluralFormal": {"sentence": {"es": "Con más tiempo, ustedes preferirían café."}, "text": {"en": "With more time, you all would prefer coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Si fuera posible, preferiría té."}, "text": {"en": "If possible, I would prefer tea."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Preferirías té con más tiempo?"}, "text": {"en": "Would you prefer tea with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él preferiría té en ese caso?"}, "text": {"en": "Would he prefer tea in that case?"}},
+          "She": {"sentence": {"es": "¿Ella preferiría té si fuera posible?"}, "text": {"en": "Would she prefer tea if possible?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted preferiría té con más tiempo?"}, "text": {"en": "Would you prefer tea with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Preferiríamos té en ese caso?"}, "text": {"en": "Would we prefer tea in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Preferiríais té si fuera posible?"}, "text": {"en": "Would you all prefer tea if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Preferirían té con más tiempo?"}, "text": {"en": "Would they prefer tea with more time?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes preferirían té en ese caso?"}, "text": {"en": "Would you all prefer tea in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Con más tiempo, no preferiría agua sin gas."}, "text": {"en": "With more time, I would not prefer still water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En ese caso, no preferirías agua sin gas."}, "text": {"en": "In that case, you would not prefer still water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Si fuera posible, él no preferiría agua sin gas."}, "text": {"en": "If possible, he would not prefer still water."}},
+          "She": {"sentence": {"es": "Con más tiempo, ella no preferiría agua sin gas."}, "text": {"en": "With more time, she would not prefer still water."}},
+          "YouFormal": {"sentence": {"es": "En ese caso, usted no preferiría agua sin gas."}, "text": {"en": "In that case, you would not prefer still water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Si fuera posible, no preferiríamos agua sin gas."}, "text": {"en": "If possible, we would not prefer still water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Con más tiempo, no preferiríais agua sin gas."}, "text": {"en": "With more time, you all would not prefer still water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En ese caso, no preferirían agua sin gas."}, "text": {"en": "In that case, they would not prefer still water."}},
+          "YouPluralFormal": {"sentence": {"es": "Si fuera posible, ustedes no preferirían agua sin gas."}, "text": {"en": "If possible, you all would not prefer still water."}}
+        }
+      }
+    ],
+    "presentSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Es importante que yo prefiera café."}, "text": {"en": "It is important for me to prefer coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Es importante que tú prefieras café."}, "text": {"en": "It is important for you to prefer coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Es importante que él prefiera café."}, "text": {"en": "It is important for him to prefer coffee."}},
+          "She": {"sentence": {"es": "Es importante que ella prefiera café."}, "text": {"en": "It is important for her to prefer coffee."}},
+          "YouFormal": {"sentence": {"es": "Es importante que usted prefiera café."}, "text": {"en": "It is important for you to prefer coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Es importante que nosotros prefiramos café."}, "text": {"en": "It is important for us to prefer coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Es importante que vosotros prefiráis café."}, "text": {"en": "It is important for you all to prefer coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Es importante que ellos prefieran café."}, "text": {"en": "It is important for them to prefer coffee."}},
+          "YouPluralFormal": {"sentence": {"es": "Es importante que ustedes prefieran café."}, "text": {"en": "It is important for you all to prefer coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Es necesario que prefiera té?"}, "text": {"en": "Is it necessary for me to prefer tea?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Es necesario que prefieras té?"}, "text": {"en": "Is it necessary for you to prefer tea?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Es necesario que él prefiera té?"}, "text": {"en": "Is it necessary for him to prefer tea?"}},
+          "She": {"sentence": {"es": "¿Es necesario que ella prefiera té?"}, "text": {"en": "Is it necessary for her to prefer tea?"}},
+          "YouFormal": {"sentence": {"es": "¿Es necesario que usted prefiera té?"}, "text": {"en": "Is it necessary for you to prefer tea?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Es necesario que prefiramos té?"}, "text": {"en": "Is it necessary for us to prefer tea?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Es necesario que prefiráis té?"}, "text": {"en": "Is it necessary for you all to prefer tea?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Es necesario que prefieran té?"}, "text": {"en": "Is it necessary for them to prefer tea?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Es necesario que ustedes prefieran té?"}, "text": {"en": "Is it necessary for you all to prefer tea?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No es necesario que prefiera agua sin gas."}, "text": {"en": "It is not necessary for me to prefer still water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No es necesario que prefieras agua sin gas."}, "text": {"en": "It is not necessary for you to prefer still water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No es necesario que él prefiera agua sin gas."}, "text": {"en": "It is not necessary for him to prefer still water."}},
+          "She": {"sentence": {"es": "No es necesario que ella prefiera agua sin gas."}, "text": {"en": "It is not necessary for her to prefer still water."}},
+          "YouFormal": {"sentence": {"es": "No es necesario que usted prefiera agua sin gas."}, "text": {"en": "It is not necessary for you to prefer still water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No es necesario que prefiramos agua sin gas."}, "text": {"en": "It is not necessary for us to prefer still water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No es necesario que prefiráis agua sin gas."}, "text": {"en": "It is not necessary for you all to prefer still water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No es necesario que prefieran agua sin gas."}, "text": {"en": "It is not necessary for them to prefer still water."}},
+          "YouPluralFormal": {"sentence": {"es": "No es necesario que ustedes prefieran agua sin gas."}, "text": {"en": "It is not necessary for you all to prefer still water."}}
+        }
+      }
+    ],
+    "imperfectSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Era importante que yo prefiriera café."}, "text": {"en": "It was important for me to prefer coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Era importante que tú prefirieras café."}, "text": {"en": "It was important for you to prefer coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Era importante que él prefiriera café."}, "text": {"en": "It was important for him to prefer coffee."}},
+          "She": {"sentence": {"es": "Era importante que ella prefiriera café."}, "text": {"en": "It was important for her to prefer coffee."}},
+          "YouFormal": {"sentence": {"es": "Era importante que usted prefiriera café."}, "text": {"en": "It was important for you to prefer coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Era importante que nosotros prefiriéramos café."}, "text": {"en": "It was important for us to prefer coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Era importante que vosotros prefirierais café."}, "text": {"en": "It was important for you all to prefer coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Era importante que ellos prefirieran café."}, "text": {"en": "It was important for them to prefer coffee."}},
+          "YouPluralFormal": {"sentence": {"es": "Era importante que ustedes prefirieran café."}, "text": {"en": "It was important for you all to prefer coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Era necesario que prefiriera té?"}, "text": {"en": "Was it necessary for me to prefer tea?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Era necesario que prefirieras té?"}, "text": {"en": "Was it necessary for you to prefer tea?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Era necesario que él prefiriera té?"}, "text": {"en": "Was it necessary for him to prefer tea?"}},
+          "She": {"sentence": {"es": "¿Era necesario que ella prefiriera té?"}, "text": {"en": "Was it necessary for her to prefer tea?"}},
+          "YouFormal": {"sentence": {"es": "¿Era necesario que usted prefiriera té?"}, "text": {"en": "Was it necessary for you to prefer tea?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Era necesario que prefiriéramos té?"}, "text": {"en": "Was it necessary for us to prefer tea?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Era necesario que prefirierais té?"}, "text": {"en": "Was it necessary for you all to prefer tea?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Era necesario que prefirieran té?"}, "text": {"en": "Was it necessary for them to prefer tea?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Era necesario que ustedes prefirieran té?"}, "text": {"en": "Was it necessary for you all to prefer tea?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No era necesario que prefiriera agua sin gas."}, "text": {"en": "It was not necessary for me to prefer still water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No era necesario que prefirieras agua sin gas."}, "text": {"en": "It was not necessary for you to prefer still water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No era necesario que él prefiriera agua sin gas."}, "text": {"en": "It was not necessary for him to prefer still water."}},
+          "She": {"sentence": {"es": "No era necesario que ella prefiriera agua sin gas."}, "text": {"en": "It was not necessary for her to prefer still water."}},
+          "YouFormal": {"sentence": {"es": "No era necesario que usted prefiriera agua sin gas."}, "text": {"en": "It was not necessary for you to prefer still water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No era necesario que prefiriéramos agua sin gas."}, "text": {"en": "It was not necessary for us to prefer still water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No era necesario que prefirierais agua sin gas."}, "text": {"en": "It was not necessary for you all to prefer still water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No era necesario que prefirieran agua sin gas."}, "text": {"en": "It was not necessary for them to prefer still water."}},
+          "YouPluralFormal": {"sentence": {"es": "No era necesario que ustedes prefirieran agua sin gas."}, "text": {"en": "It was not necessary for you all to prefer still water."}}
         }
       }
     ]

@@ -8,478 +8,1460 @@
     "id": "work_today",
     "meaning": {
       "en": {
-        "short": "to work today",
-        "description": "Practice to work today in present, past, and future sentences."
+        "short": "to work",
+        "description": "Practice this meaning in varied everyday contexts and verb forms."
       },
       "es": {
-        "short": "trabajar hoy",
-        "description": "Practicar trabajar hoy en frases de presente, pasado y futuro."
+        "short": "trabajar",
+        "description": "Practica este significado en situaciones cotidianas y distintas formas verbales."
       }
     }
-  },
+  }
+,
   "examples": {
     "presentIndicative": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo trabajo hoy."
-            },
-            "text": {
-              "en": "I work today."
-            }
-          }
+          "I": {"sentence": {"es": "A menudo, yo trabajo."}, "text": {"en": "Often, I work."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú trabajas hoy."
-            },
-            "text": {
-              "en": "You work today."
-            }
-          }
+          "You": {"sentence": {"es": "A veces, tú trabajas."}, "text": {"en": "Sometimes, you work."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él trabaja hoy."
-            },
-            "text": {
-              "en": "He works today."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella trabaja hoy."
-            },
-            "text": {
-              "en": "She works today."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted trabaja hoy."
-            },
-            "text": {
-              "en": "You work today."
-            }
-          }
+          "He": {"sentence": {"es": "Por lo general, él trabaja."}, "text": {"en": "Usually, he works."}},
+          "She": {"sentence": {"es": "Normalmente, ella trabaja."}, "text": {"en": "Normally, she works."}},
+          "YouFormal": {"sentence": {"es": "A menudo, usted trabaja."}, "text": {"en": "Often, you work."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros trabajamos hoy."
-            },
-            "text": {
-              "en": "We work today."
-            }
-          }
+          "We": {"sentence": {"es": "A veces, nosotros trabajamos."}, "text": {"en": "Sometimes, we work."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros trabajáis hoy."
-            },
-            "text": {
-              "en": "You work today."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Por lo general, vosotros trabajáis."}, "text": {"en": "Usually, you all work."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos trabajan hoy."
-            },
-            "text": {
-              "en": "They work today."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes trabajan hoy."
-            },
-            "text": {
-              "en": "You work today."
-            }
-          }
+          "They": {"sentence": {"es": "Normalmente, ellos trabajan."}, "text": {"en": "Normally, they work."}},
+          "YouPluralFormal": {"sentence": {"es": "A menudo, ustedes trabajan."}, "text": {"en": "Often, you all work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "A veces, trabajo en la oficina."}, "text": {"en": "Sometimes, I work at the office."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Trabajas en la oficina?"}, "text": {"en": "Do you work at the office?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él trabaja en la oficina?"}, "text": {"en": "Does he work at the office?"}},
+          "She": {"sentence": {"es": "¿Ella trabaja en la oficina?"}, "text": {"en": "Does she work at the office?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted trabaja en la oficina?"}, "text": {"en": "Do you work at the office?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Trabajamos en la oficina?"}, "text": {"en": "Do we work at the office?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Trabajáis en la oficina?"}, "text": {"en": "Do you all work at the office?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Trabajan en la oficina?"}, "text": {"en": "Do they work at the office?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes trabajan en la oficina?"}, "text": {"en": "Do you all work at the office?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Por lo general, no trabajo desde casa."}, "text": {"en": "Usually, I do not work from home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Normalmente, no trabajas desde casa."}, "text": {"en": "Normally, you do not work from home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "A menudo, él no trabaja desde casa."}, "text": {"en": "Often, he does not work from home."}},
+          "She": {"sentence": {"es": "A veces, ella no trabaja desde casa."}, "text": {"en": "Sometimes, she does not work from home."}},
+          "YouFormal": {"sentence": {"es": "Por lo general, usted no trabaja desde casa."}, "text": {"en": "Usually, you do not work from home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Normalmente, no trabajamos desde casa."}, "text": {"en": "Normally, we do not work from home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "A menudo, no trabajáis desde casa."}, "text": {"en": "Often, you all do not work from home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "A veces, no trabajan desde casa."}, "text": {"en": "Sometimes, they do not work from home."}},
+          "YouPluralFormal": {"sentence": {"es": "Por lo general, ustedes no trabajan desde casa."}, "text": {"en": "Usually, you all do not work from home."}}
+        }
+      }
+    ],
+    "presentPerfect": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta semana, yo he trabajado."}, "text": {"en": "This week, I have worked."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Esta mañana, tú has trabajado."}, "text": {"en": "This morning, you have worked."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Últimamente, él ha trabajado."}, "text": {"en": "Lately, he has worked."}},
+          "She": {"sentence": {"es": "Hoy, ella ha trabajado."}, "text": {"en": "Today, she has worked."}},
+          "YouFormal": {"sentence": {"es": "Esta semana, usted ha trabajado."}, "text": {"en": "This week, you have worked."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Esta mañana, nosotros hemos trabajado."}, "text": {"en": "This morning, we have worked."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Últimamente, vosotros habéis trabajado."}, "text": {"en": "Lately, you all have worked."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Hoy, ellos han trabajado."}, "text": {"en": "Today, they have worked."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta semana, ustedes han trabajado."}, "text": {"en": "This week, you all have worked."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta mañana he trabajado en la oficina."}, "text": {"en": "I have worked at the office this morning."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Has trabajado en la oficina últimamente?"}, "text": {"en": "Have you worked at the office lately?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él ha trabajado en la oficina hoy?"}, "text": {"en": "Has he worked at the office today?"}},
+          "She": {"sentence": {"es": "¿Ella ha trabajado en la oficina esta semana?"}, "text": {"en": "Has she worked at the office this week?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted ha trabajado en la oficina esta mañana?"}, "text": {"en": "Have you worked at the office this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Hemos trabajado en la oficina últimamente?"}, "text": {"en": "Have we worked at the office lately?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Habéis trabajado en la oficina hoy?"}, "text": {"en": "Have you all worked at the office today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Han trabajado en la oficina esta semana?"}, "text": {"en": "Have they worked at the office this week?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes han trabajado en la oficina esta mañana?"}, "text": {"en": "Have you all worked at the office this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todavía no he trabajado desde casa."}, "text": {"en": "I have not worked from home yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todavía no has trabajado desde casa."}, "text": {"en": "You have not worked from home yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él todavía no ha trabajado desde casa."}, "text": {"en": "He has not worked from home yet."}},
+          "She": {"sentence": {"es": "Ella todavía no ha trabajado desde casa."}, "text": {"en": "She has not worked from home yet."}},
+          "YouFormal": {"sentence": {"es": "Usted todavía no ha trabajado desde casa."}, "text": {"en": "You have not worked from home yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todavía no hemos trabajado desde casa."}, "text": {"en": "We have not worked from home yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todavía no habéis trabajado desde casa."}, "text": {"en": "You all have not worked from home yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todavía no han trabajado desde casa."}, "text": {"en": "They have not worked from home yet."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes todavía no han trabajado desde casa."}, "text": {"en": "You all have not worked from home yet."}}
         }
       }
     ],
     "preterite": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo trabajé hoy ayer."
-            },
-            "text": {
-              "en": "I worked today yesterday."
-            }
-          }
+          "I": {"sentence": {"es": "Anoche, yo trabajé."}, "text": {"en": "Last night, I worked."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú trabajaste hoy ayer."
-            },
-            "text": {
-              "en": "You worked today yesterday."
-            }
-          }
+          "You": {"sentence": {"es": "Ayer, tú trabajaste."}, "text": {"en": "Yesterday, you worked."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él trabajó hoy ayer."
-            },
-            "text": {
-              "en": "He worked today yesterday."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella trabajó hoy ayer."
-            },
-            "text": {
-              "en": "She worked today yesterday."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted trabajó hoy ayer."
-            },
-            "text": {
-              "en": "You worked today yesterday."
-            }
-          }
+          "He": {"sentence": {"es": "El lunes pasado, él trabajó."}, "text": {"en": "Last Monday, he worked."}},
+          "She": {"sentence": {"es": "La semana pasada, ella trabajó."}, "text": {"en": "Last week, she worked."}},
+          "YouFormal": {"sentence": {"es": "Hace dos días, usted trabajó."}, "text": {"en": "Two days ago, you worked."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros trabajamos hoy ayer."
-            },
-            "text": {
-              "en": "We worked today yesterday."
-            }
-          }
+          "We": {"sentence": {"es": "El otro día, nosotros trabajamos."}, "text": {"en": "The other day, we worked."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros trabajasteis hoy ayer."
-            },
-            "text": {
-              "en": "You worked today yesterday."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Anoche, vosotros trabajasteis."}, "text": {"en": "Last night, you all worked."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos trabajaron hoy ayer."
-            },
-            "text": {
-              "en": "They worked today yesterday."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes trabajaron hoy ayer."
-            },
-            "text": {
-              "en": "You worked today yesterday."
-            }
-          }
+          "They": {"sentence": {"es": "Ayer, ellos trabajaron."}, "text": {"en": "Yesterday, they worked."}},
+          "YouPluralFormal": {"sentence": {"es": "El lunes pasado, ustedes trabajaron."}, "text": {"en": "Last Monday, you all worked."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Ayer trabajé en la oficina hasta las seis."}, "text": {"en": "Yesterday I worked at the office until six."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Trabajaste en la oficina el lunes pasado?"}, "text": {"en": "Did you work at the office last Monday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él trabajó en la oficina la semana pasada?"}, "text": {"en": "Did he work at the office last week?"}},
+          "She": {"sentence": {"es": "¿Ella trabajó en la oficina hace dos días?"}, "text": {"en": "Did she work at the office two days ago?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted trabajó en la oficina el otro día?"}, "text": {"en": "Did you work at the office the other day?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Trabajamos en la oficina anoche?"}, "text": {"en": "Did we work at the office last night?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Trabajasteis en la oficina ayer?"}, "text": {"en": "Did you all work at the office yesterday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Trabajaron en la oficina el lunes pasado?"}, "text": {"en": "Did they work at the office last Monday?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes trabajaron en la oficina la semana pasada?"}, "text": {"en": "Did you all work at the office last week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "El lunes pasado, no trabajé desde casa."}, "text": {"en": "Last Monday, I did not work from home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "La semana pasada, no trabajaste desde casa."}, "text": {"en": "Last week, you did not work from home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Hace dos días, él no trabajó desde casa."}, "text": {"en": "Two days ago, he did not work from home."}},
+          "She": {"sentence": {"es": "El otro día, ella no trabajó desde casa."}, "text": {"en": "The other day, she did not work from home."}},
+          "YouFormal": {"sentence": {"es": "Anoche, usted no trabajó desde casa."}, "text": {"en": "Last night, you did not work from home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Ayer, no trabajamos desde casa."}, "text": {"en": "Yesterday, we did not work from home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "El lunes pasado, no trabajasteis desde casa."}, "text": {"en": "Last Monday, you all did not work from home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "La semana pasada, no trabajaron desde casa."}, "text": {"en": "Last week, they did not work from home."}},
+          "YouPluralFormal": {"sentence": {"es": "Hace dos días, ustedes no trabajaron desde casa."}, "text": {"en": "Two days ago, you all did not work from home."}}
+        }
+      }
+    ],
+    "imperfectIndicative": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En aquella época, yo trabajaba."}, "text": {"en": "Back then, I used to work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Por aquel entonces, tú trabajabas."}, "text": {"en": "At that time, you used to work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Todos los días en aquella época, él trabajaba."}, "text": {"en": "Every day back then, he used to work."}},
+          "She": {"sentence": {"es": "Antes, ella trabajaba."}, "text": {"en": "In the past, she used to work."}},
+          "YouFormal": {"sentence": {"es": "En aquella época, usted trabajaba."}, "text": {"en": "Back then, you used to work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Por aquel entonces, nosotros trabajábamos."}, "text": {"en": "At that time, we used to work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todos los días en aquella época, vosotros trabajabais."}, "text": {"en": "Every day back then, you all used to work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Antes, ellos trabajaban."}, "text": {"en": "In the past, they used to work."}},
+          "YouPluralFormal": {"sentence": {"es": "En aquella época, ustedes trabajaban."}, "text": {"en": "Back then, you all used to work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Antes trabajaba los sábados."}, "text": {"en": "I used to work on Saturdays."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Trabajabas en la oficina todos los días en aquella época?"}, "text": {"en": "Did you use to work at the office every day back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él trabajaba en la oficina antes?"}, "text": {"en": "Did he use to work at the office in the past?"}},
+          "She": {"sentence": {"es": "¿Ella trabajaba en la oficina en aquella época?"}, "text": {"en": "Did she use to work at the office back then?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted trabajaba en la oficina por aquel entonces?"}, "text": {"en": "Did you use to work at the office at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Trabajábamos en la oficina todos los días en aquella época?"}, "text": {"en": "Did we use to work at the office every day back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Trabajabais en la oficina antes?"}, "text": {"en": "Did you all use to work at the office in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Trabajaban en la oficina en aquella época?"}, "text": {"en": "Did they use to work at the office back then?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes trabajaban en la oficina por aquel entonces?"}, "text": {"en": "Did you all use to work at the office at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todos los días en aquella época, no trabajaba desde casa."}, "text": {"en": "Every day back then, I did not use to work from home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Antes, no trabajabas desde casa."}, "text": {"en": "In the past, you did not use to work from home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En aquella época, él no trabajaba desde casa."}, "text": {"en": "Back then, he did not use to work from home."}},
+          "She": {"sentence": {"es": "Por aquel entonces, ella no trabajaba desde casa."}, "text": {"en": "At that time, she did not use to work from home."}},
+          "YouFormal": {"sentence": {"es": "Todos los días en aquella época, usted no trabajaba desde casa."}, "text": {"en": "Every day back then, you did not use to work from home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Antes, no trabajábamos desde casa."}, "text": {"en": "In the past, we did not use to work from home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En aquella época, no trabajabais desde casa."}, "text": {"en": "Back then, you all did not use to work from home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Por aquel entonces, no trabajaban desde casa."}, "text": {"en": "At that time, they did not use to work from home."}},
+          "YouPluralFormal": {"sentence": {"es": "Todos los días en aquella época, ustedes no trabajaban desde casa."}, "text": {"en": "Every day back then, you all did not use to work from home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Cuando sonó el teléfono, yo trabajaba."}, "text": {"en": "When the phone rang, I was working."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Cuando sonó el teléfono, tú trabajabas."}, "text": {"en": "When the phone rang, you were working."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Cuando sonó el teléfono, él trabajaba."}, "text": {"en": "When the phone rang, he was working."}},
+          "She": {"sentence": {"es": "Cuando sonó el teléfono, ella trabajaba."}, "text": {"en": "When the phone rang, she was working."}},
+          "YouFormal": {"sentence": {"es": "Cuando sonó el teléfono, usted trabajaba."}, "text": {"en": "When the phone rang, you were working."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Cuando sonó el teléfono, nosotros trabajábamos."}, "text": {"en": "When the phone rang, we were working."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Cuando sonó el teléfono, vosotros trabajabais."}, "text": {"en": "When the phone rang, you all were working."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Cuando sonó el teléfono, ellos trabajaban."}, "text": {"en": "When the phone rang, they were working."}},
+          "YouPluralFormal": {"sentence": {"es": "Cuando sonó el teléfono, ustedes trabajaban."}, "text": {"en": "When the phone rang, you all were working."}}
+        }
+      }
+    ],
+    "nearFuture": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta tarde, yo voy a trabajar."}, "text": {"en": "This afternoon, I am going to work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Dentro de un rato, tú vas a trabajar."}, "text": {"en": "In a little while, you are going to work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Este fin de semana, él va a trabajar."}, "text": {"en": "This weekend, he is going to work."}},
+          "She": {"sentence": {"es": "En unos minutos, ella va a trabajar."}, "text": {"en": "In a few minutes, she is going to work."}},
+          "YouFormal": {"sentence": {"es": "Mañana, usted va a trabajar."}, "text": {"en": "Tomorrow, you are going to work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Esta tarde, nosotros vamos a trabajar."}, "text": {"en": "This afternoon, we are going to work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Dentro de un rato, vosotros vais a trabajar."}, "text": {"en": "In a little while, you all are going to work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Este fin de semana, ellos van a trabajar."}, "text": {"en": "This weekend, they are going to work."}},
+          "YouPluralFormal": {"sentence": {"es": "En unos minutos, ustedes van a trabajar."}, "text": {"en": "In a few minutes, you all are going to work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Mañana voy a trabajar desde casa."}, "text": {"en": "Tomorrow I am going to work from home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Vas a trabajar en la oficina este fin de semana?"}, "text": {"en": "Are you going to work at the office this weekend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él va a trabajar en la oficina en unos minutos?"}, "text": {"en": "Is he going to work at the office in a few minutes?"}},
+          "She": {"sentence": {"es": "¿Ella va a trabajar en la oficina mañana?"}, "text": {"en": "Is she going to work at the office tomorrow?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted va a trabajar en la oficina esta tarde?"}, "text": {"en": "Are you going to work at the office this afternoon?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Vamos a trabajar en la oficina dentro de un rato?"}, "text": {"en": "Are we going to work at the office in a little while?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Vais a trabajar en la oficina este fin de semana?"}, "text": {"en": "Are you all going to work at the office this weekend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Van a trabajar en la oficina en unos minutos?"}, "text": {"en": "Are they going to work at the office in a few minutes?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes van a trabajar en la oficina mañana?"}, "text": {"en": "Are you all going to work at the office tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Este fin de semana, no voy a trabajar desde casa."}, "text": {"en": "This weekend, I am not going to work from home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En unos minutos, no vas a trabajar desde casa."}, "text": {"en": "In a few minutes, you are not going to work from home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Mañana, él no va a trabajar desde casa."}, "text": {"en": "Tomorrow, he is not going to work from home."}},
+          "She": {"sentence": {"es": "Esta tarde, ella no va a trabajar desde casa."}, "text": {"en": "This afternoon, she is not going to work from home."}},
+          "YouFormal": {"sentence": {"es": "Dentro de un rato, usted no va a trabajar desde casa."}, "text": {"en": "In a little while, you are not going to work from home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Este fin de semana, no vamos a trabajar desde casa."}, "text": {"en": "This weekend, we are not going to work from home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En unos minutos, no vais a trabajar desde casa."}, "text": {"en": "In a few minutes, you all are not going to work from home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Mañana, no van a trabajar desde casa."}, "text": {"en": "Tomorrow, they are not going to work from home."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta tarde, ustedes no van a trabajar desde casa."}, "text": {"en": "This afternoon, you all are not going to work from home."}}
         }
       }
     ],
     "futureSimple": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo trabajaré hoy mañana."
-            },
-            "text": {
-              "en": "I will work today tomorrow."
-            }
-          }
+          "I": {"sentence": {"es": "Mañana, yo trabajaré."}, "text": {"en": "Tomorrow, I will work."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú trabajarás hoy mañana."
-            },
-            "text": {
-              "en": "You will work today tomorrow."
-            }
-          }
+          "You": {"sentence": {"es": "La semana que viene, tú trabajarás."}, "text": {"en": "Next week, you will work."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él trabajará hoy mañana."
-            },
-            "text": {
-              "en": "He will work today tomorrow."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella trabajará hoy mañana."
-            },
-            "text": {
-              "en": "She will work today tomorrow."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted trabajará hoy mañana."
-            },
-            "text": {
-              "en": "You will work today tomorrow."
-            }
-          }
+          "He": {"sentence": {"es": "Más tarde, él trabajará."}, "text": {"en": "Later, he will work."}},
+          "She": {"sentence": {"es": "Dentro de dos días, ella trabajará."}, "text": {"en": "In two days, she will work."}},
+          "YouFormal": {"sentence": {"es": "Esta noche, usted trabajará."}, "text": {"en": "Tonight, you will work."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros trabajaremos hoy mañana."
-            },
-            "text": {
-              "en": "We will work today tomorrow."
-            }
-          }
+          "We": {"sentence": {"es": "Mañana, nosotros trabajaremos."}, "text": {"en": "Tomorrow, we will work."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros trabajaréis hoy mañana."
-            },
-            "text": {
-              "en": "You will work today tomorrow."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "La semana que viene, vosotros trabajaréis."}, "text": {"en": "Next week, you all will work."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos trabajarán hoy mañana."
-            },
-            "text": {
-              "en": "They will work today tomorrow."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes trabajarán hoy mañana."
-            },
-            "text": {
-              "en": "You will work today tomorrow."
-            }
-          }
+          "They": {"sentence": {"es": "Más tarde, ellos trabajarán."}, "text": {"en": "Later, they will work."}},
+          "YouPluralFormal": {"sentence": {"es": "Dentro de dos días, ustedes trabajarán."}, "text": {"en": "In two days, you all will work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "La semana que viene, trabajaré en la oficina."}, "text": {"en": "Next week, I will work at the office."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Trabajarás en la oficina más tarde?"}, "text": {"en": "Will you work at the office later?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él trabajará en la oficina dentro de dos días?"}, "text": {"en": "Will he work at the office in two days?"}},
+          "She": {"sentence": {"es": "¿Ella trabajará en la oficina esta noche?"}, "text": {"en": "Will she work at the office tonight?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted trabajará en la oficina mañana?"}, "text": {"en": "Will you work at the office tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Trabajaremos en la oficina la semana que viene?"}, "text": {"en": "Will we work at the office next week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Trabajaréis en la oficina más tarde?"}, "text": {"en": "Will you all work at the office later?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Trabajarán en la oficina dentro de dos días?"}, "text": {"en": "Will they work at the office in two days?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes trabajarán en la oficina esta noche?"}, "text": {"en": "Will you all work at the office tonight?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Más tarde, no trabajaré desde casa."}, "text": {"en": "Later, I will not work from home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Dentro de dos días, no trabajarás desde casa."}, "text": {"en": "In two days, you will not work from home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Esta noche, él no trabajará desde casa."}, "text": {"en": "Tonight, he will not work from home."}},
+          "She": {"sentence": {"es": "Mañana, ella no trabajará desde casa."}, "text": {"en": "Tomorrow, she will not work from home."}},
+          "YouFormal": {"sentence": {"es": "La semana que viene, usted no trabajará desde casa."}, "text": {"en": "Next week, you will not work from home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Más tarde, no trabajaremos desde casa."}, "text": {"en": "Later, we will not work from home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Dentro de dos días, no trabajaréis desde casa."}, "text": {"en": "In two days, you all will not work from home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Esta noche, no trabajarán desde casa."}, "text": {"en": "Tonight, they will not work from home."}},
+          "YouPluralFormal": {"sentence": {"es": "Mañana, ustedes no trabajarán desde casa."}, "text": {"en": "Tomorrow, you all will not work from home."}}
+        }
+      }
+    ],
+    "conditionalSimple": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Con más tiempo, yo trabajaría."}, "text": {"en": "With more time, I would work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En ese caso, tú trabajarías."}, "text": {"en": "In that case, you would work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Si fuera posible, él trabajaría."}, "text": {"en": "If possible, he would work."}},
+          "She": {"sentence": {"es": "Con más tiempo, ella trabajaría."}, "text": {"en": "With more time, she would work."}},
+          "YouFormal": {"sentence": {"es": "En ese caso, usted trabajaría."}, "text": {"en": "In that case, you would work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Si fuera posible, nosotros trabajaríamos."}, "text": {"en": "If possible, we would work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Con más tiempo, vosotros trabajaríais."}, "text": {"en": "With more time, you all would work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En ese caso, ellos trabajarían."}, "text": {"en": "In that case, they would work."}},
+          "YouPluralFormal": {"sentence": {"es": "Si fuera posible, ustedes trabajarían."}, "text": {"en": "If possible, you all would work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En ese caso, trabajaría en la oficina."}, "text": {"en": "In that case, I would work at the office."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Trabajarías en la oficina si fuera posible?"}, "text": {"en": "Would you work at the office if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él trabajaría en la oficina con más tiempo?"}, "text": {"en": "Would he work at the office with more time?"}},
+          "She": {"sentence": {"es": "¿Ella trabajaría en la oficina en ese caso?"}, "text": {"en": "Would she work at the office in that case?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted trabajaría en la oficina si fuera posible?"}, "text": {"en": "Would you work at the office if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Trabajaríamos en la oficina con más tiempo?"}, "text": {"en": "Would we work at the office with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Trabajaríais en la oficina en ese caso?"}, "text": {"en": "Would you all work at the office in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Trabajarían en la oficina si fuera posible?"}, "text": {"en": "Would they work at the office if possible?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes trabajarían en la oficina con más tiempo?"}, "text": {"en": "Would you all work at the office with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Si fuera posible, no trabajaría desde casa."}, "text": {"en": "If possible, I would not work from home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Con más tiempo, no trabajarías desde casa."}, "text": {"en": "With more time, you would not work from home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En ese caso, él no trabajaría desde casa."}, "text": {"en": "In that case, he would not work from home."}},
+          "She": {"sentence": {"es": "Si fuera posible, ella no trabajaría desde casa."}, "text": {"en": "If possible, she would not work from home."}},
+          "YouFormal": {"sentence": {"es": "Con más tiempo, usted no trabajaría desde casa."}, "text": {"en": "With more time, you would not work from home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En ese caso, no trabajaríamos desde casa."}, "text": {"en": "In that case, we would not work from home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Si fuera posible, no trabajaríais desde casa."}, "text": {"en": "If possible, you all would not work from home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Con más tiempo, no trabajarían desde casa."}, "text": {"en": "With more time, they would not work from home."}},
+          "YouPluralFormal": {"sentence": {"es": "En ese caso, ustedes no trabajarían desde casa."}, "text": {"en": "In that case, you all would not work from home."}}
+        }
+      }
+    ],
+    "presentSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Es importante que yo trabaje."}, "text": {"en": "It is important for me to work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Es importante que tú trabajes."}, "text": {"en": "It is important for you to work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Es importante que él trabaje."}, "text": {"en": "It is important for him to work."}},
+          "She": {"sentence": {"es": "Es importante que ella trabaje."}, "text": {"en": "It is important for her to work."}},
+          "YouFormal": {"sentence": {"es": "Es importante que usted trabaje."}, "text": {"en": "It is important for you to work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Es importante que nosotros trabajemos."}, "text": {"en": "It is important for us to work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Es importante que vosotros trabajéis."}, "text": {"en": "It is important for you all to work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Es importante que ellos trabajen."}, "text": {"en": "It is important for them to work."}},
+          "YouPluralFormal": {"sentence": {"es": "Es importante que ustedes trabajen."}, "text": {"en": "It is important for you all to work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Es necesario que trabaje en la oficina?"}, "text": {"en": "Is it necessary for me to work at the office?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Prefiero que trabajes desde casa mañana."}, "text": {"en": "I would rather you work from home tomorrow."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Es necesario que él trabaje en la oficina?"}, "text": {"en": "Is it necessary for him to work at the office?"}},
+          "She": {"sentence": {"es": "¿Es necesario que ella trabaje en la oficina?"}, "text": {"en": "Is it necessary for her to work at the office?"}},
+          "YouFormal": {"sentence": {"es": "¿Es necesario que usted trabaje en la oficina?"}, "text": {"en": "Is it necessary for you to work at the office?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Es necesario que trabajemos en la oficina?"}, "text": {"en": "Is it necessary for us to work at the office?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Es necesario que trabajéis en la oficina?"}, "text": {"en": "Is it necessary for you all to work at the office?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Es necesario que trabajen en la oficina?"}, "text": {"en": "Is it necessary for them to work at the office?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Es necesario que ustedes trabajen en la oficina?"}, "text": {"en": "Is it necessary for you all to work at the office?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No es necesario que trabaje desde casa."}, "text": {"en": "It is not necessary for me to work from home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No es necesario que trabajes desde casa."}, "text": {"en": "It is not necessary for you to work from home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No es necesario que él trabaje desde casa."}, "text": {"en": "It is not necessary for him to work from home."}},
+          "She": {"sentence": {"es": "No es necesario que ella trabaje desde casa."}, "text": {"en": "It is not necessary for her to work from home."}},
+          "YouFormal": {"sentence": {"es": "No es necesario que usted trabaje desde casa."}, "text": {"en": "It is not necessary for you to work from home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No es necesario que trabajemos desde casa."}, "text": {"en": "It is not necessary for us to work from home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No es necesario que trabajéis desde casa."}, "text": {"en": "It is not necessary for you all to work from home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No es necesario que trabajen desde casa."}, "text": {"en": "It is not necessary for them to work from home."}},
+          "YouPluralFormal": {"sentence": {"es": "No es necesario que ustedes trabajen desde casa."}, "text": {"en": "It is not necessary for you all to work from home."}}
+        }
+      }
+    ],
+    "imperfectSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Era importante que yo trabajara."}, "text": {"en": "It was important for me to work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Era importante que tú trabajaras."}, "text": {"en": "It was important for you to work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Era importante que él trabajara."}, "text": {"en": "It was important for him to work."}},
+          "She": {"sentence": {"es": "Era importante que ella trabajara."}, "text": {"en": "It was important for her to work."}},
+          "YouFormal": {"sentence": {"es": "Era importante que usted trabajara."}, "text": {"en": "It was important for you to work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Era importante que nosotros trabajáramos."}, "text": {"en": "It was important for us to work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Era importante que vosotros trabajarais."}, "text": {"en": "It was important for you all to work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Era importante que ellos trabajaran."}, "text": {"en": "It was important for them to work."}},
+          "YouPluralFormal": {"sentence": {"es": "Era importante que ustedes trabajaran."}, "text": {"en": "It was important for you all to work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Era necesario que trabajara en la oficina?"}, "text": {"en": "Was it necessary for me to work at the office?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Me sorprendió que trabajaras el domingo."}, "text": {"en": "I was surprised that you worked on Sunday."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Era necesario que él trabajara en la oficina?"}, "text": {"en": "Was it necessary for him to work at the office?"}},
+          "She": {"sentence": {"es": "¿Era necesario que ella trabajara en la oficina?"}, "text": {"en": "Was it necessary for her to work at the office?"}},
+          "YouFormal": {"sentence": {"es": "¿Era necesario que usted trabajara en la oficina?"}, "text": {"en": "Was it necessary for you to work at the office?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Era necesario que trabajáramos en la oficina?"}, "text": {"en": "Was it necessary for us to work at the office?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Era necesario que trabajarais en la oficina?"}, "text": {"en": "Was it necessary for you all to work at the office?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Era necesario que trabajaran en la oficina?"}, "text": {"en": "Was it necessary for them to work at the office?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Era necesario que ustedes trabajaran en la oficina?"}, "text": {"en": "Was it necessary for you all to work at the office?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No era necesario que trabajara desde casa."}, "text": {"en": "It was not necessary for me to work from home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No era necesario que trabajaras desde casa."}, "text": {"en": "It was not necessary for you to work from home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No era necesario que él trabajara desde casa."}, "text": {"en": "It was not necessary for him to work from home."}},
+          "She": {"sentence": {"es": "No era necesario que ella trabajara desde casa."}, "text": {"en": "It was not necessary for her to work from home."}},
+          "YouFormal": {"sentence": {"es": "No era necesario que usted trabajara desde casa."}, "text": {"en": "It was not necessary for you to work from home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No era necesario que trabajáramos desde casa."}, "text": {"en": "It was not necessary for us to work from home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No era necesario que trabajarais desde casa."}, "text": {"en": "It was not necessary for you all to work from home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No era necesario que trabajaran desde casa."}, "text": {"en": "It was not necessary for them to work from home."}},
+          "YouPluralFormal": {"sentence": {"es": "No era necesario que ustedes trabajaran desde casa."}, "text": {"en": "It was not necessary for you all to work from home."}}
         }
       }
     ]

@@ -9,477 +9,1408 @@
     "meaning": {
       "en": {
         "short": "to sit down",
-        "description": "Practice to sit down in present, past, and future sentences."
+        "description": "Practice this meaning in varied everyday contexts and verb forms."
       },
       "es": {
         "short": "sentarse",
-        "description": "Practicar sentarse en frases de presente, pasado y futuro."
+        "description": "Practica este significado en situaciones cotidianas y distintas formas verbales."
       }
     }
-  },
+  }
+,
   "examples": {
     "presentIndicative": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo me siento."
-            },
-            "text": {
-              "en": "I sit down."
-            }
-          }
+          "I": {"sentence": {"es": "A menudo, yo me siento."}, "text": {"en": "Often, I sit down."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú te sientas."
-            },
-            "text": {
-              "en": "You sit down."
-            }
-          }
+          "You": {"sentence": {"es": "A veces, tú te sientas."}, "text": {"en": "Sometimes, you sit down."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él se sienta."
-            },
-            "text": {
-              "en": "He sits down."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella se sienta."
-            },
-            "text": {
-              "en": "She sits down."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted se sienta."
-            },
-            "text": {
-              "en": "You sit down."
-            }
-          }
+          "He": {"sentence": {"es": "Por lo general, él se sienta."}, "text": {"en": "Usually, he sits down."}},
+          "She": {"sentence": {"es": "Normalmente, ella se sienta."}, "text": {"en": "Normally, she sits down."}},
+          "YouFormal": {"sentence": {"es": "A menudo, usted se sienta."}, "text": {"en": "Often, you sit down."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros nos sentamos."
-            },
-            "text": {
-              "en": "We sit down."
-            }
-          }
+          "We": {"sentence": {"es": "A veces, nosotros nos sentamos."}, "text": {"en": "Sometimes, we sit down."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros os sentáis."
-            },
-            "text": {
-              "en": "You sit down."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Por lo general, vosotros os sentáis."}, "text": {"en": "Usually, you all sit down."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos se sientan."
-            },
-            "text": {
-              "en": "They sit down."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes se sientan."
-            },
-            "text": {
-              "en": "You sit down."
-            }
-          }
+          "They": {"sentence": {"es": "Normalmente, ellos se sientan."}, "text": {"en": "Normally, they sit down."}},
+          "YouPluralFormal": {"sentence": {"es": "A menudo, ustedes se sientan."}, "text": {"en": "Often, you all sit down."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "A veces, me siento en el sofá."}, "text": {"en": "Sometimes, I sit down on the sofa."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Te sientas en el sofá?"}, "text": {"en": "Do you sit down on the sofa?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él se sienta en el sofá?"}, "text": {"en": "Does he sit down on the sofa?"}},
+          "She": {"sentence": {"es": "¿Ella se sienta en el sofá?"}, "text": {"en": "Does she sit down on the sofa?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted se sienta en el sofá?"}, "text": {"en": "Do you sit down on the sofa?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Nos sentamos en el sofá?"}, "text": {"en": "Do we sit down on the sofa?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Os sentáis en el sofá?"}, "text": {"en": "Do you all sit down on the sofa?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Se sientan en el sofá?"}, "text": {"en": "Do they sit down on the sofa?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes se sientan en el sofá?"}, "text": {"en": "Do you all sit down on the sofa?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Por lo general, no me siento junto a la ventana."}, "text": {"en": "Usually, I do not sit down by the window."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Normalmente, no te sientas junto a la ventana."}, "text": {"en": "Normally, you do not sit down by the window."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "A menudo, él no se sienta junto a la ventana."}, "text": {"en": "Often, he does not sit down by the window."}},
+          "She": {"sentence": {"es": "A veces, ella no se sienta junto a la ventana."}, "text": {"en": "Sometimes, she does not sit down by the window."}},
+          "YouFormal": {"sentence": {"es": "Por lo general, usted no se sienta junto a la ventana."}, "text": {"en": "Usually, you do not sit down by the window."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Normalmente, no nos sentamos junto a la ventana."}, "text": {"en": "Normally, we do not sit down by the window."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "A menudo, no os sentáis junto a la ventana."}, "text": {"en": "Often, you all do not sit down by the window."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "A veces, no se sientan junto a la ventana."}, "text": {"en": "Sometimes, they do not sit down by the window."}},
+          "YouPluralFormal": {"sentence": {"es": "Por lo general, ustedes no se sientan junto a la ventana."}, "text": {"en": "Usually, you all do not sit down by the window."}}
+        }
+      }
+    ],
+    "presentPerfect": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta semana, yo me he sentado."}, "text": {"en": "This week, I have sat down."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Esta mañana, tú te has sentado."}, "text": {"en": "This morning, you have sat down."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Últimamente, él se ha sentado."}, "text": {"en": "Lately, he has sat down."}},
+          "She": {"sentence": {"es": "Hoy, ella se ha sentado."}, "text": {"en": "Today, she has sat down."}},
+          "YouFormal": {"sentence": {"es": "Esta semana, usted se ha sentado."}, "text": {"en": "This week, you have sat down."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Esta mañana, nosotros nos hemos sentado."}, "text": {"en": "This morning, we have sat down."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Últimamente, vosotros os habéis sentado."}, "text": {"en": "Lately, you all have sat down."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Hoy, ellos se han sentado."}, "text": {"en": "Today, they have sat down."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta semana, ustedes se han sentado."}, "text": {"en": "This week, you all have sat down."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta mañana, me he sentado en el sofá."}, "text": {"en": "This morning, I have sat down on the sofa."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Te has sentado en el sofá últimamente?"}, "text": {"en": "Have you sat down on the sofa lately?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él se ha sentado en el sofá hoy?"}, "text": {"en": "Has he sat down on the sofa today?"}},
+          "She": {"sentence": {"es": "¿Ella se ha sentado en el sofá esta semana?"}, "text": {"en": "Has she sat down on the sofa this week?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted se ha sentado en el sofá esta mañana?"}, "text": {"en": "Have you sat down on the sofa this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Nos hemos sentado en el sofá últimamente?"}, "text": {"en": "Have we sat down on the sofa lately?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Os habéis sentado en el sofá hoy?"}, "text": {"en": "Have you all sat down on the sofa today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Se han sentado en el sofá esta semana?"}, "text": {"en": "Have they sat down on the sofa this week?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes se han sentado en el sofá esta mañana?"}, "text": {"en": "Have you all sat down on the sofa this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todavía no me he sentado junto a la ventana."}, "text": {"en": "I have not sat down by the window yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todavía no te has sentado junto a la ventana."}, "text": {"en": "You have not sat down by the window yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él todavía no se ha sentado junto a la ventana."}, "text": {"en": "He has not sat down by the window yet."}},
+          "She": {"sentence": {"es": "Ella todavía no se ha sentado junto a la ventana."}, "text": {"en": "She has not sat down by the window yet."}},
+          "YouFormal": {"sentence": {"es": "Usted todavía no se ha sentado junto a la ventana."}, "text": {"en": "You have not sat down by the window yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todavía no nos hemos sentado junto a la ventana."}, "text": {"en": "We have not sat down by the window yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todavía no os habéis sentado junto a la ventana."}, "text": {"en": "You all have not sat down by the window yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todavía no se han sentado junto a la ventana."}, "text": {"en": "They have not sat down by the window yet."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes todavía no se han sentado junto a la ventana."}, "text": {"en": "You all have not sat down by the window yet."}}
         }
       }
     ],
     "preterite": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo me senté ayer."
-            },
-            "text": {
-              "en": "I sat down yesterday."
-            }
-          }
+          "I": {"sentence": {"es": "Anoche, yo me senté."}, "text": {"en": "Last night, I sat down."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú te sentaste ayer."
-            },
-            "text": {
-              "en": "You sat down yesterday."
-            }
-          }
+          "You": {"sentence": {"es": "Ayer, tú te sentaste."}, "text": {"en": "Yesterday, you sat down."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él se sentó ayer."
-            },
-            "text": {
-              "en": "He sat down yesterday."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella se sentó ayer."
-            },
-            "text": {
-              "en": "She sat down yesterday."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted se sentó ayer."
-            },
-            "text": {
-              "en": "You sat down yesterday."
-            }
-          }
+          "He": {"sentence": {"es": "El lunes pasado, él se sentó."}, "text": {"en": "Last Monday, he sat down."}},
+          "She": {"sentence": {"es": "La semana pasada, ella se sentó."}, "text": {"en": "Last week, she sat down."}},
+          "YouFormal": {"sentence": {"es": "Hace dos días, usted se sentó."}, "text": {"en": "Two days ago, you sat down."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros nos sentamos ayer."
-            },
-            "text": {
-              "en": "We sat down yesterday."
-            }
-          }
+          "We": {"sentence": {"es": "El otro día, nosotros nos sentamos."}, "text": {"en": "The other day, we sat down."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros os sentasteis ayer."
-            },
-            "text": {
-              "en": "You sat down yesterday."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Anoche, vosotros os sentasteis."}, "text": {"en": "Last night, you all sat down."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos se sentaron ayer."
-            },
-            "text": {
-              "en": "They sat down yesterday."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes se sentaron ayer."
-            },
-            "text": {
-              "en": "You sat down yesterday."
-            }
-          }
+          "They": {"sentence": {"es": "Ayer, ellos se sentaron."}, "text": {"en": "Yesterday, they sat down."}},
+          "YouPluralFormal": {"sentence": {"es": "El lunes pasado, ustedes se sentaron."}, "text": {"en": "Last Monday, you all sat down."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Ayer, me senté en el sofá."}, "text": {"en": "Yesterday, I sat down on the sofa."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Te sentaste en el sofá el lunes pasado?"}, "text": {"en": "Did you sit down on the sofa last Monday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él se sentó en el sofá la semana pasada?"}, "text": {"en": "Did he sit down on the sofa last week?"}},
+          "She": {"sentence": {"es": "¿Ella se sentó en el sofá hace dos días?"}, "text": {"en": "Did she sit down on the sofa two days ago?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted se sentó en el sofá el otro día?"}, "text": {"en": "Did you sit down on the sofa the other day?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Nos sentamos en el sofá anoche?"}, "text": {"en": "Did we sit down on the sofa last night?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Os sentasteis en el sofá ayer?"}, "text": {"en": "Did you all sit down on the sofa yesterday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Se sentaron en el sofá el lunes pasado?"}, "text": {"en": "Did they sit down on the sofa last Monday?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes se sentaron en el sofá la semana pasada?"}, "text": {"en": "Did you all sit down on the sofa last week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "El lunes pasado, no me senté junto a la ventana."}, "text": {"en": "Last Monday, I did not sit down by the window."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "La semana pasada, no te sentaste junto a la ventana."}, "text": {"en": "Last week, you did not sit down by the window."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Hace dos días, él no se sentó junto a la ventana."}, "text": {"en": "Two days ago, he did not sit down by the window."}},
+          "She": {"sentence": {"es": "El otro día, ella no se sentó junto a la ventana."}, "text": {"en": "The other day, she did not sit down by the window."}},
+          "YouFormal": {"sentence": {"es": "Anoche, usted no se sentó junto a la ventana."}, "text": {"en": "Last night, you did not sit down by the window."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Ayer, no nos sentamos junto a la ventana."}, "text": {"en": "Yesterday, we did not sit down by the window."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "El lunes pasado, no os sentasteis junto a la ventana."}, "text": {"en": "Last Monday, you all did not sit down by the window."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "La semana pasada, no se sentaron junto a la ventana."}, "text": {"en": "Last week, they did not sit down by the window."}},
+          "YouPluralFormal": {"sentence": {"es": "Hace dos días, ustedes no se sentaron junto a la ventana."}, "text": {"en": "Two days ago, you all did not sit down by the window."}}
+        }
+      }
+    ],
+    "imperfectIndicative": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En aquella época, yo me sentaba."}, "text": {"en": "Back then, I used to sit down."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Por aquel entonces, tú te sentabas."}, "text": {"en": "At that time, you used to sit down."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Todos los días en aquella época, él se sentaba."}, "text": {"en": "Every day back then, he used to sit down."}},
+          "She": {"sentence": {"es": "Antes, ella se sentaba."}, "text": {"en": "In the past, she used to sit down."}},
+          "YouFormal": {"sentence": {"es": "En aquella época, usted se sentaba."}, "text": {"en": "Back then, you used to sit down."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Por aquel entonces, nosotros nos sentábamos."}, "text": {"en": "At that time, we used to sit down."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todos los días en aquella época, vosotros os sentabais."}, "text": {"en": "Every day back then, you all used to sit down."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Antes, ellos se sentaban."}, "text": {"en": "In the past, they used to sit down."}},
+          "YouPluralFormal": {"sentence": {"es": "En aquella época, ustedes se sentaban."}, "text": {"en": "Back then, you all used to sit down."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Por aquel entonces, me sentaba en el sofá."}, "text": {"en": "At that time, I used to sit down on the sofa."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Te sentabas en el sofá todos los días en aquella época?"}, "text": {"en": "Did you use to sit down on the sofa every day back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él se sentaba en el sofá antes?"}, "text": {"en": "Did he use to sit down on the sofa in the past?"}},
+          "She": {"sentence": {"es": "¿Ella se sentaba en el sofá en aquella época?"}, "text": {"en": "Did she use to sit down on the sofa back then?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted se sentaba en el sofá por aquel entonces?"}, "text": {"en": "Did you use to sit down on the sofa at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Nos sentábamos en el sofá todos los días en aquella época?"}, "text": {"en": "Did we use to sit down on the sofa every day back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Os sentabais en el sofá antes?"}, "text": {"en": "Did you all use to sit down on the sofa in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Se sentaban en el sofá en aquella época?"}, "text": {"en": "Did they use to sit down on the sofa back then?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes se sentaban en el sofá por aquel entonces?"}, "text": {"en": "Did you all use to sit down on the sofa at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todos los días en aquella época, no me sentaba junto a la ventana."}, "text": {"en": "Every day back then, I did not use to sit down by the window."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Antes, no te sentabas junto a la ventana."}, "text": {"en": "In the past, you did not use to sit down by the window."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En aquella época, él no se sentaba junto a la ventana."}, "text": {"en": "Back then, he did not use to sit down by the window."}},
+          "She": {"sentence": {"es": "Por aquel entonces, ella no se sentaba junto a la ventana."}, "text": {"en": "At that time, she did not use to sit down by the window."}},
+          "YouFormal": {"sentence": {"es": "Todos los días en aquella época, usted no se sentaba junto a la ventana."}, "text": {"en": "Every day back then, you did not use to sit down by the window."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Antes, no nos sentábamos junto a la ventana."}, "text": {"en": "In the past, we did not use to sit down by the window."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En aquella época, no os sentabais junto a la ventana."}, "text": {"en": "Back then, you all did not use to sit down by the window."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Por aquel entonces, no se sentaban junto a la ventana."}, "text": {"en": "At that time, they did not use to sit down by the window."}},
+          "YouPluralFormal": {"sentence": {"es": "Todos los días en aquella época, ustedes no se sentaban junto a la ventana."}, "text": {"en": "Every day back then, you all did not use to sit down by the window."}}
+        }
+      }
+    ],
+    "nearFuture": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta tarde, yo me voy a sentar."}, "text": {"en": "This afternoon, I am going to sit down."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Dentro de un rato, tú te vas a sentar."}, "text": {"en": "In a little while, you are going to sit down."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Este fin de semana, él se va a sentar."}, "text": {"en": "This weekend, he is going to sit down."}},
+          "She": {"sentence": {"es": "En unos minutos, ella se va a sentar."}, "text": {"en": "In a few minutes, she is going to sit down."}},
+          "YouFormal": {"sentence": {"es": "Mañana, usted se va a sentar."}, "text": {"en": "Tomorrow, you are going to sit down."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Esta tarde, nosotros nos vamos a sentar."}, "text": {"en": "This afternoon, we are going to sit down."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Dentro de un rato, vosotros os vais a sentar."}, "text": {"en": "In a little while, you all are going to sit down."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Este fin de semana, ellos se van a sentar."}, "text": {"en": "This weekend, they are going to sit down."}},
+          "YouPluralFormal": {"sentence": {"es": "En unos minutos, ustedes se van a sentar."}, "text": {"en": "In a few minutes, you all are going to sit down."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Dentro de un rato, me voy a sentar en el sofá."}, "text": {"en": "In a little while, I am going to sit down on the sofa."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Te vas a sentar en el sofá este fin de semana?"}, "text": {"en": "Are you going to sit down on the sofa this weekend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él se va a sentar en el sofá en unos minutos?"}, "text": {"en": "Is he going to sit down on the sofa in a few minutes?"}},
+          "She": {"sentence": {"es": "¿Ella se va a sentar en el sofá mañana?"}, "text": {"en": "Is she going to sit down on the sofa tomorrow?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted se va a sentar en el sofá esta tarde?"}, "text": {"en": "Are you going to sit down on the sofa this afternoon?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Nos vamos a sentar en el sofá dentro de un rato?"}, "text": {"en": "Are we going to sit down on the sofa in a little while?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Os vais a sentar en el sofá este fin de semana?"}, "text": {"en": "Are you all going to sit down on the sofa this weekend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Se van a sentar en el sofá en unos minutos?"}, "text": {"en": "Are they going to sit down on the sofa in a few minutes?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes se van a sentar en el sofá mañana?"}, "text": {"en": "Are you all going to sit down on the sofa tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Este fin de semana, no me voy a sentar junto a la ventana."}, "text": {"en": "This weekend, I am not going to sit down by the window."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En unos minutos, no te vas a sentar junto a la ventana."}, "text": {"en": "In a few minutes, you are not going to sit down by the window."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Mañana, él no se va a sentar junto a la ventana."}, "text": {"en": "Tomorrow, he is not going to sit down by the window."}},
+          "She": {"sentence": {"es": "Esta tarde, ella no se va a sentar junto a la ventana."}, "text": {"en": "This afternoon, she is not going to sit down by the window."}},
+          "YouFormal": {"sentence": {"es": "Dentro de un rato, usted no se va a sentar junto a la ventana."}, "text": {"en": "In a little while, you are not going to sit down by the window."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Este fin de semana, no nos vamos a sentar junto a la ventana."}, "text": {"en": "This weekend, we are not going to sit down by the window."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En unos minutos, no os vais a sentar junto a la ventana."}, "text": {"en": "In a few minutes, you all are not going to sit down by the window."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Mañana, no se van a sentar junto a la ventana."}, "text": {"en": "Tomorrow, they are not going to sit down by the window."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta tarde, ustedes no se van a sentar junto a la ventana."}, "text": {"en": "This afternoon, you all are not going to sit down by the window."}}
         }
       }
     ],
     "futureSimple": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo me sentaré mañana."
-            },
-            "text": {
-              "en": "I will sit down tomorrow."
-            }
-          }
+          "I": {"sentence": {"es": "Mañana, yo me sentaré."}, "text": {"en": "Tomorrow, I will sit down."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú te sentarás mañana."
-            },
-            "text": {
-              "en": "You will sit down tomorrow."
-            }
-          }
+          "You": {"sentence": {"es": "La semana que viene, tú te sentarás."}, "text": {"en": "Next week, you will sit down."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él se sentará mañana."
-            },
-            "text": {
-              "en": "He will sit down tomorrow."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella se sentará mañana."
-            },
-            "text": {
-              "en": "She will sit down tomorrow."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted se sentará mañana."
-            },
-            "text": {
-              "en": "You will sit down tomorrow."
-            }
-          }
+          "He": {"sentence": {"es": "Más tarde, él se sentará."}, "text": {"en": "Later, he will sit down."}},
+          "She": {"sentence": {"es": "Dentro de dos días, ella se sentará."}, "text": {"en": "In two days, she will sit down."}},
+          "YouFormal": {"sentence": {"es": "Esta noche, usted se sentará."}, "text": {"en": "Tonight, you will sit down."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros nos sentaremos mañana."
-            },
-            "text": {
-              "en": "We will sit down tomorrow."
-            }
-          }
+          "We": {"sentence": {"es": "Mañana, nosotros nos sentaremos."}, "text": {"en": "Tomorrow, we will sit down."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros os sentaréis mañana."
-            },
-            "text": {
-              "en": "You will sit down tomorrow."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "La semana que viene, vosotros os sentaréis."}, "text": {"en": "Next week, you all will sit down."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos se sentarán mañana."
-            },
-            "text": {
-              "en": "They will sit down tomorrow."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes se sentarán mañana."
-            },
-            "text": {
-              "en": "You will sit down tomorrow."
-            }
-          }
+          "They": {"sentence": {"es": "Más tarde, ellos se sentarán."}, "text": {"en": "Later, they will sit down."}},
+          "YouPluralFormal": {"sentence": {"es": "Dentro de dos días, ustedes se sentarán."}, "text": {"en": "In two days, you all will sit down."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "La semana que viene, me sentaré en el sofá."}, "text": {"en": "Next week, I will sit down on the sofa."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Te sentarás en el sofá más tarde?"}, "text": {"en": "Will you sit down on the sofa later?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él se sentará en el sofá dentro de dos días?"}, "text": {"en": "Will he sit down on the sofa in two days?"}},
+          "She": {"sentence": {"es": "¿Ella se sentará en el sofá esta noche?"}, "text": {"en": "Will she sit down on the sofa tonight?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted se sentará en el sofá mañana?"}, "text": {"en": "Will you sit down on the sofa tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Nos sentaremos en el sofá la semana que viene?"}, "text": {"en": "Will we sit down on the sofa next week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Os sentaréis en el sofá más tarde?"}, "text": {"en": "Will you all sit down on the sofa later?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Se sentarán en el sofá dentro de dos días?"}, "text": {"en": "Will they sit down on the sofa in two days?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes se sentarán en el sofá esta noche?"}, "text": {"en": "Will you all sit down on the sofa tonight?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Más tarde, no me sentaré junto a la ventana."}, "text": {"en": "Later, I will not sit down by the window."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Dentro de dos días, no te sentarás junto a la ventana."}, "text": {"en": "In two days, you will not sit down by the window."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Esta noche, él no se sentará junto a la ventana."}, "text": {"en": "Tonight, he will not sit down by the window."}},
+          "She": {"sentence": {"es": "Mañana, ella no se sentará junto a la ventana."}, "text": {"en": "Tomorrow, she will not sit down by the window."}},
+          "YouFormal": {"sentence": {"es": "La semana que viene, usted no se sentará junto a la ventana."}, "text": {"en": "Next week, you will not sit down by the window."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Más tarde, no nos sentaremos junto a la ventana."}, "text": {"en": "Later, we will not sit down by the window."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Dentro de dos días, no os sentaréis junto a la ventana."}, "text": {"en": "In two days, you all will not sit down by the window."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Esta noche, no se sentarán junto a la ventana."}, "text": {"en": "Tonight, they will not sit down by the window."}},
+          "YouPluralFormal": {"sentence": {"es": "Mañana, ustedes no se sentarán junto a la ventana."}, "text": {"en": "Tomorrow, you all will not sit down by the window."}}
+        }
+      }
+    ],
+    "conditionalSimple": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Con más tiempo, yo me sentaría."}, "text": {"en": "With more time, I would sit down."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En ese caso, tú te sentarías."}, "text": {"en": "In that case, you would sit down."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Si fuera posible, él se sentaría."}, "text": {"en": "If possible, he would sit down."}},
+          "She": {"sentence": {"es": "Con más tiempo, ella se sentaría."}, "text": {"en": "With more time, she would sit down."}},
+          "YouFormal": {"sentence": {"es": "En ese caso, usted se sentaría."}, "text": {"en": "In that case, you would sit down."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Si fuera posible, nosotros nos sentaríamos."}, "text": {"en": "If possible, we would sit down."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Con más tiempo, vosotros os sentaríais."}, "text": {"en": "With more time, you all would sit down."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En ese caso, ellos se sentarían."}, "text": {"en": "In that case, they would sit down."}},
+          "YouPluralFormal": {"sentence": {"es": "Si fuera posible, ustedes se sentarían."}, "text": {"en": "If possible, you all would sit down."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En ese caso, me sentaría en el sofá."}, "text": {"en": "In that case, I would sit down on the sofa."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Te sentarías en el sofá si fuera posible?"}, "text": {"en": "Would you sit down on the sofa if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él se sentaría en el sofá con más tiempo?"}, "text": {"en": "Would he sit down on the sofa with more time?"}},
+          "She": {"sentence": {"es": "¿Ella se sentaría en el sofá en ese caso?"}, "text": {"en": "Would she sit down on the sofa in that case?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted se sentaría en el sofá si fuera posible?"}, "text": {"en": "Would you sit down on the sofa if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Nos sentaríamos en el sofá con más tiempo?"}, "text": {"en": "Would we sit down on the sofa with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Os sentaríais en el sofá en ese caso?"}, "text": {"en": "Would you all sit down on the sofa in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Se sentarían en el sofá si fuera posible?"}, "text": {"en": "Would they sit down on the sofa if possible?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes se sentarían en el sofá con más tiempo?"}, "text": {"en": "Would you all sit down on the sofa with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Si fuera posible, no me sentaría junto a la ventana."}, "text": {"en": "If possible, I would not sit down by the window."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Con más tiempo, no te sentarías junto a la ventana."}, "text": {"en": "With more time, you would not sit down by the window."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En ese caso, él no se sentaría junto a la ventana."}, "text": {"en": "In that case, he would not sit down by the window."}},
+          "She": {"sentence": {"es": "Si fuera posible, ella no se sentaría junto a la ventana."}, "text": {"en": "If possible, she would not sit down by the window."}},
+          "YouFormal": {"sentence": {"es": "Con más tiempo, usted no se sentaría junto a la ventana."}, "text": {"en": "With more time, you would not sit down by the window."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En ese caso, no nos sentaríamos junto a la ventana."}, "text": {"en": "In that case, we would not sit down by the window."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Si fuera posible, no os sentaríais junto a la ventana."}, "text": {"en": "If possible, you all would not sit down by the window."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Con más tiempo, no se sentarían junto a la ventana."}, "text": {"en": "With more time, they would not sit down by the window."}},
+          "YouPluralFormal": {"sentence": {"es": "En ese caso, ustedes no se sentarían junto a la ventana."}, "text": {"en": "In that case, you all would not sit down by the window."}}
+        }
+      }
+    ],
+    "presentSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Es importante que yo me siente."}, "text": {"en": "It is important for me to sit down."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Es importante que tú te sientes."}, "text": {"en": "It is important for you to sit down."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Es importante que él se siente."}, "text": {"en": "It is important for him to sit down."}},
+          "She": {"sentence": {"es": "Es importante que ella se siente."}, "text": {"en": "It is important for her to sit down."}},
+          "YouFormal": {"sentence": {"es": "Es importante que usted se siente."}, "text": {"en": "It is important for you to sit down."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Es importante que nosotros nos sentemos."}, "text": {"en": "It is important for us to sit down."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Es importante que vosotros os sentéis."}, "text": {"en": "It is important for you all to sit down."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Es importante que ellos se sienten."}, "text": {"en": "It is important for them to sit down."}},
+          "YouPluralFormal": {"sentence": {"es": "Es importante que ustedes se sienten."}, "text": {"en": "It is important for you all to sit down."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Es necesario que me siente en el sofá?"}, "text": {"en": "Is it necessary for me to sit down on the sofa?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Es necesario que te sientes en el sofá?"}, "text": {"en": "Is it necessary for you to sit down on the sofa?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Es necesario que él se siente en el sofá?"}, "text": {"en": "Is it necessary for him to sit down on the sofa?"}},
+          "She": {"sentence": {"es": "¿Es necesario que ella se siente en el sofá?"}, "text": {"en": "Is it necessary for her to sit down on the sofa?"}},
+          "YouFormal": {"sentence": {"es": "¿Es necesario que usted se siente en el sofá?"}, "text": {"en": "Is it necessary for you to sit down on the sofa?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Es necesario que nos sentemos en el sofá?"}, "text": {"en": "Is it necessary for us to sit down on the sofa?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Es necesario que os sentéis en el sofá?"}, "text": {"en": "Is it necessary for you all to sit down on the sofa?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Es necesario que se sienten en el sofá?"}, "text": {"en": "Is it necessary for them to sit down on the sofa?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Es necesario que ustedes se sienten en el sofá?"}, "text": {"en": "Is it necessary for you all to sit down on the sofa?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No es necesario que me siente junto a la ventana."}, "text": {"en": "It is not necessary for me to sit down by the window."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No es necesario que te sientes junto a la ventana."}, "text": {"en": "It is not necessary for you to sit down by the window."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No es necesario que él se siente junto a la ventana."}, "text": {"en": "It is not necessary for him to sit down by the window."}},
+          "She": {"sentence": {"es": "No es necesario que ella se siente junto a la ventana."}, "text": {"en": "It is not necessary for her to sit down by the window."}},
+          "YouFormal": {"sentence": {"es": "No es necesario que usted se siente junto a la ventana."}, "text": {"en": "It is not necessary for you to sit down by the window."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No es necesario que nos sentemos junto a la ventana."}, "text": {"en": "It is not necessary for us to sit down by the window."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No es necesario que os sentéis junto a la ventana."}, "text": {"en": "It is not necessary for you all to sit down by the window."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No es necesario que se sienten junto a la ventana."}, "text": {"en": "It is not necessary for them to sit down by the window."}},
+          "YouPluralFormal": {"sentence": {"es": "No es necesario que ustedes se sienten junto a la ventana."}, "text": {"en": "It is not necessary for you all to sit down by the window."}}
+        }
+      }
+    ],
+    "imperfectSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Era importante que yo me sentara."}, "text": {"en": "It was important for me to sit down."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Era importante que tú te sentaras."}, "text": {"en": "It was important for you to sit down."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Era importante que él se sentara."}, "text": {"en": "It was important for him to sit down."}},
+          "She": {"sentence": {"es": "Era importante que ella se sentara."}, "text": {"en": "It was important for her to sit down."}},
+          "YouFormal": {"sentence": {"es": "Era importante que usted se sentara."}, "text": {"en": "It was important for you to sit down."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Era importante que nosotros nos sentáramos."}, "text": {"en": "It was important for us to sit down."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Era importante que vosotros os sentarais."}, "text": {"en": "It was important for you all to sit down."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Era importante que ellos se sentaran."}, "text": {"en": "It was important for them to sit down."}},
+          "YouPluralFormal": {"sentence": {"es": "Era importante que ustedes se sentaran."}, "text": {"en": "It was important for you all to sit down."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Era necesario que me sentara en el sofá?"}, "text": {"en": "Was it necessary for me to sit down on the sofa?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Era necesario que te sentaras en el sofá?"}, "text": {"en": "Was it necessary for you to sit down on the sofa?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Era necesario que él se sentara en el sofá?"}, "text": {"en": "Was it necessary for him to sit down on the sofa?"}},
+          "She": {"sentence": {"es": "¿Era necesario que ella se sentara en el sofá?"}, "text": {"en": "Was it necessary for her to sit down on the sofa?"}},
+          "YouFormal": {"sentence": {"es": "¿Era necesario que usted se sentara en el sofá?"}, "text": {"en": "Was it necessary for you to sit down on the sofa?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Era necesario que nos sentáramos en el sofá?"}, "text": {"en": "Was it necessary for us to sit down on the sofa?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Era necesario que os sentarais en el sofá?"}, "text": {"en": "Was it necessary for you all to sit down on the sofa?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Era necesario que se sentaran en el sofá?"}, "text": {"en": "Was it necessary for them to sit down on the sofa?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Era necesario que ustedes se sentaran en el sofá?"}, "text": {"en": "Was it necessary for you all to sit down on the sofa?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No era necesario que me sentara junto a la ventana."}, "text": {"en": "It was not necessary for me to sit down by the window."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No era necesario que te sentaras junto a la ventana."}, "text": {"en": "It was not necessary for you to sit down by the window."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No era necesario que él se sentara junto a la ventana."}, "text": {"en": "It was not necessary for him to sit down by the window."}},
+          "She": {"sentence": {"es": "No era necesario que ella se sentara junto a la ventana."}, "text": {"en": "It was not necessary for her to sit down by the window."}},
+          "YouFormal": {"sentence": {"es": "No era necesario que usted se sentara junto a la ventana."}, "text": {"en": "It was not necessary for you to sit down by the window."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No era necesario que nos sentáramos junto a la ventana."}, "text": {"en": "It was not necessary for us to sit down by the window."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No era necesario que os sentarais junto a la ventana."}, "text": {"en": "It was not necessary for you all to sit down by the window."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No era necesario que se sentaran junto a la ventana."}, "text": {"en": "It was not necessary for them to sit down by the window."}},
+          "YouPluralFormal": {"sentence": {"es": "No era necesario que ustedes se sentaran junto a la ventana."}, "text": {"en": "It was not necessary for you all to sit down by the window."}}
         }
       }
     ]

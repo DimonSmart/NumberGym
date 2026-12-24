@@ -9,477 +9,1408 @@
     "meaning": {
       "en": {
         "short": "to return home",
-        "description": "Practice to return home in present, past, and future sentences."
+        "description": "Practice this meaning in varied everyday contexts and verb forms."
       },
       "es": {
         "short": "volver a casa",
-        "description": "Practicar volver a casa en frases de presente, pasado y futuro."
+        "description": "Practica este significado en situaciones cotidianas y distintas formas verbales."
       }
     }
-  },
+  }
+,
   "examples": {
     "presentIndicative": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo volvo a casa."
-            },
-            "text": {
-              "en": "I return home."
-            }
-          }
+          "I": {"sentence": {"es": "Normalmente, yo vuelvo a casa."}, "text": {"en": "Normally, I return home."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú volves a casa."
-            },
-            "text": {
-              "en": "You return home."
-            }
-          }
+          "You": {"sentence": {"es": "A menudo, tú vuelves a casa."}, "text": {"en": "Often, you return home."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él volve a casa."
-            },
-            "text": {
-              "en": "He returns home."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella volve a casa."
-            },
-            "text": {
-              "en": "She returns home."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted volve a casa."
-            },
-            "text": {
-              "en": "You return home."
-            }
-          }
+          "He": {"sentence": {"es": "A veces, él vuelve a casa."}, "text": {"en": "Sometimes, he returns home."}},
+          "She": {"sentence": {"es": "Por lo general, ella vuelve a casa."}, "text": {"en": "Usually, she returns home."}},
+          "YouFormal": {"sentence": {"es": "Normalmente, usted vuelve a casa."}, "text": {"en": "Normally, you return home."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros volvemos a casa."
-            },
-            "text": {
-              "en": "We return home."
-            }
-          }
+          "We": {"sentence": {"es": "A menudo, nosotros volvemos a casa."}, "text": {"en": "Often, we return home."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros volvéis a casa."
-            },
-            "text": {
-              "en": "You return home."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "A veces, vosotros volvéis a casa."}, "text": {"en": "Sometimes, you all return home."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos volven a casa."
-            },
-            "text": {
-              "en": "They return home."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes volven a casa."
-            },
-            "text": {
-              "en": "You return home."
-            }
-          }
+          "They": {"sentence": {"es": "Por lo general, ellos vuelven a casa."}, "text": {"en": "Usually, they return home."}},
+          "YouPluralFormal": {"sentence": {"es": "Normalmente, ustedes vuelven a casa."}, "text": {"en": "Normally, you all return home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "A menudo, vuelvo en autobús."}, "text": {"en": "Often, I return by bus."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Vuelves en autobús?"}, "text": {"en": "Do you return by bus?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él vuelve en autobús?"}, "text": {"en": "Does he return by bus?"}},
+          "She": {"sentence": {"es": "¿Ella vuelve en autobús?"}, "text": {"en": "Does she return by bus?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted vuelve en autobús?"}, "text": {"en": "Do you return by bus?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Volvemos en autobús?"}, "text": {"en": "Do we return by bus?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Volvéis en autobús?"}, "text": {"en": "Do you all return by bus?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Vuelven en autobús?"}, "text": {"en": "Do they return by bus?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes vuelven en autobús?"}, "text": {"en": "Do you all return by bus?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "A veces, no vuelvo a las seis."}, "text": {"en": "Sometimes, I do not return at six."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Por lo general, no vuelves a las seis."}, "text": {"en": "Usually, you do not return at six."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Normalmente, él no vuelve a las seis."}, "text": {"en": "Normally, he does not return at six."}},
+          "She": {"sentence": {"es": "A menudo, ella no vuelve a las seis."}, "text": {"en": "Often, she does not return at six."}},
+          "YouFormal": {"sentence": {"es": "A veces, usted no vuelve a las seis."}, "text": {"en": "Sometimes, you do not return at six."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Por lo general, no volvemos a las seis."}, "text": {"en": "Usually, we do not return at six."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Normalmente, no volvéis a las seis."}, "text": {"en": "Normally, you all do not return at six."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "A menudo, no vuelven a las seis."}, "text": {"en": "Often, they do not return at six."}},
+          "YouPluralFormal": {"sentence": {"es": "A veces, ustedes no vuelven a las seis."}, "text": {"en": "Sometimes, you all do not return at six."}}
+        }
+      }
+    ],
+    "presentPerfect": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Hoy, yo he vuelto a casa."}, "text": {"en": "Today, I have returned home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Esta semana, tú has vuelto a casa."}, "text": {"en": "This week, you have returned home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Esta mañana, él ha vuelto a casa."}, "text": {"en": "This morning, he has returned home."}},
+          "She": {"sentence": {"es": "Últimamente, ella ha vuelto a casa."}, "text": {"en": "Lately, she has returned home."}},
+          "YouFormal": {"sentence": {"es": "Hoy, usted ha vuelto a casa."}, "text": {"en": "Today, you have returned home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Esta semana, nosotros hemos vuelto a casa."}, "text": {"en": "This week, we have returned home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta mañana, vosotros habéis vuelto a casa."}, "text": {"en": "This morning, you all have returned home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Últimamente, ellos han vuelto a casa."}, "text": {"en": "Lately, they have returned home."}},
+          "YouPluralFormal": {"sentence": {"es": "Hoy, ustedes han vuelto a casa."}, "text": {"en": "Today, you all have returned home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta semana, he vuelto en autobús."}, "text": {"en": "This week, I have returned by bus."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Ya has vuelto a casa?"}, "text": {"en": "Have you got back home yet?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él ha vuelto en autobús últimamente?"}, "text": {"en": "Has he returned by bus lately?"}},
+          "She": {"sentence": {"es": "¿Ella ha vuelto en autobús hoy?"}, "text": {"en": "Has she returned by bus today?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted ha vuelto en autobús esta semana?"}, "text": {"en": "Have you returned by bus this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Hemos vuelto en autobús esta mañana?"}, "text": {"en": "Have we returned by bus this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Habéis vuelto en autobús últimamente?"}, "text": {"en": "Have you all returned by bus lately?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Han vuelto en autobús hoy?"}, "text": {"en": "Have they returned by bus today?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes han vuelto en autobús esta semana?"}, "text": {"en": "Have you all returned by bus this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todavía no he vuelto a las seis."}, "text": {"en": "I have not returned at six yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todavía no has vuelto a las seis."}, "text": {"en": "You have not returned at six yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él todavía no ha vuelto a las seis."}, "text": {"en": "He has not returned at six yet."}},
+          "She": {"sentence": {"es": "Ella todavía no ha vuelto a las seis."}, "text": {"en": "She has not returned at six yet."}},
+          "YouFormal": {"sentence": {"es": "Usted todavía no ha vuelto a las seis."}, "text": {"en": "You have not returned at six yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todavía no hemos vuelto a las seis."}, "text": {"en": "We have not returned at six yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todavía no habéis vuelto a las seis."}, "text": {"en": "You all have not returned at six yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todavía no han vuelto a las seis."}, "text": {"en": "They have not returned at six yet."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes todavía no han vuelto a las seis."}, "text": {"en": "You all have not returned at six yet."}}
         }
       }
     ],
     "preterite": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo volví a casa ayer."
-            },
-            "text": {
-              "en": "I returned home yesterday."
-            }
-          }
+          "I": {"sentence": {"es": "La semana pasada, yo volví a casa."}, "text": {"en": "Last week, I returned home."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú volviste a casa ayer."
-            },
-            "text": {
-              "en": "You returned home yesterday."
-            }
-          }
+          "You": {"sentence": {"es": "Hace dos días, tú volviste a casa."}, "text": {"en": "Two days ago, you returned home."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él volvió a casa ayer."
-            },
-            "text": {
-              "en": "He returned home yesterday."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella volvió a casa ayer."
-            },
-            "text": {
-              "en": "She returned home yesterday."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted volvió a casa ayer."
-            },
-            "text": {
-              "en": "You returned home yesterday."
-            }
-          }
+          "He": {"sentence": {"es": "El otro día, él volvió a casa."}, "text": {"en": "The other day, he returned home."}},
+          "She": {"sentence": {"es": "Anoche, ella volvió a casa."}, "text": {"en": "Last night, she returned home."}},
+          "YouFormal": {"sentence": {"es": "Ayer, usted volvió a casa."}, "text": {"en": "Yesterday, you returned home."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros volvimos a casa ayer."
-            },
-            "text": {
-              "en": "We returned home yesterday."
-            }
-          }
+          "We": {"sentence": {"es": "El lunes pasado, nosotros volvimos a casa."}, "text": {"en": "Last Monday, we returned home."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros volvisteis a casa ayer."
-            },
-            "text": {
-              "en": "You returned home yesterday."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "La semana pasada, vosotros volvisteis a casa."}, "text": {"en": "Last week, you all returned home."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos volvieron a casa ayer."
-            },
-            "text": {
-              "en": "They returned home yesterday."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes volvieron a casa ayer."
-            },
-            "text": {
-              "en": "You returned home yesterday."
-            }
-          }
+          "They": {"sentence": {"es": "Hace dos días, ellos volvieron a casa."}, "text": {"en": "Two days ago, they returned home."}},
+          "YouPluralFormal": {"sentence": {"es": "El otro día, ustedes volvieron a casa."}, "text": {"en": "The other day, you all returned home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Volví a casa a medianoche."}, "text": {"en": "I got home at midnight."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Volviste en autobús el otro día?"}, "text": {"en": "Did you return by bus the other day?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él volvió en autobús anoche?"}, "text": {"en": "Did he return by bus last night?"}},
+          "She": {"sentence": {"es": "¿Ella volvió en autobús ayer?"}, "text": {"en": "Did she return by bus yesterday?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted volvió en autobús el lunes pasado?"}, "text": {"en": "Did you return by bus last Monday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Volvimos en autobús la semana pasada?"}, "text": {"en": "Did we return by bus last week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Volvisteis en autobús hace dos días?"}, "text": {"en": "Did you all return by bus two days ago?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Volvieron en autobús el otro día?"}, "text": {"en": "Did they return by bus the other day?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes volvieron en autobús anoche?"}, "text": {"en": "Did you all return by bus last night?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "El otro día, no volví a las seis."}, "text": {"en": "The other day, I did not return at six."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Anoche, no volviste a las seis."}, "text": {"en": "Last night, you did not return at six."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Ayer, él no volvió a las seis."}, "text": {"en": "Yesterday, he did not return at six."}},
+          "She": {"sentence": {"es": "El lunes pasado, ella no volvió a las seis."}, "text": {"en": "Last Monday, she did not return at six."}},
+          "YouFormal": {"sentence": {"es": "La semana pasada, usted no volvió a las seis."}, "text": {"en": "Last week, you did not return at six."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Hace dos días, no volvimos a las seis."}, "text": {"en": "Two days ago, we did not return at six."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "El otro día, no volvisteis a las seis."}, "text": {"en": "The other day, you all did not return at six."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Anoche, no volvieron a las seis."}, "text": {"en": "Last night, they did not return at six."}},
+          "YouPluralFormal": {"sentence": {"es": "Ayer, ustedes no volvieron a las seis."}, "text": {"en": "Yesterday, you all did not return at six."}}
+        }
+      }
+    ],
+    "imperfectIndicative": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Antes, yo volvía a casa."}, "text": {"en": "In the past, I used to return home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En aquella época, tú volvías a casa."}, "text": {"en": "Back then, you used to return home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Por aquel entonces, él volvía a casa."}, "text": {"en": "At that time, he used to return home."}},
+          "She": {"sentence": {"es": "Todos los días en aquella época, ella volvía a casa."}, "text": {"en": "Every day back then, she used to return home."}},
+          "YouFormal": {"sentence": {"es": "Antes, usted volvía a casa."}, "text": {"en": "In the past, you used to return home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En aquella época, nosotros volvíamos a casa."}, "text": {"en": "Back then, we used to return home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Por aquel entonces, vosotros volvíais a casa."}, "text": {"en": "At that time, you all used to return home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todos los días en aquella época, ellos volvían a casa."}, "text": {"en": "Every day back then, they used to return home."}},
+          "YouPluralFormal": {"sentence": {"es": "Antes, ustedes volvían a casa."}, "text": {"en": "In the past, you all used to return home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Antes volvía a casa en autobús."}, "text": {"en": "I used to go home by bus."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Volvías en autobús por aquel entonces?"}, "text": {"en": "Did you use to return by bus at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él volvía en autobús todos los días en aquella época?"}, "text": {"en": "Did he use to return by bus every day back then?"}},
+          "She": {"sentence": {"es": "¿Ella volvía en autobús antes?"}, "text": {"en": "Did she use to return by bus in the past?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted volvía en autobús en aquella época?"}, "text": {"en": "Did you use to return by bus back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Volvíamos en autobús por aquel entonces?"}, "text": {"en": "Did we use to return by bus at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Volvíais en autobús todos los días en aquella época?"}, "text": {"en": "Did you all use to return by bus every day back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Volvían en autobús antes?"}, "text": {"en": "Did they use to return by bus in the past?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes volvían en autobús en aquella época?"}, "text": {"en": "Did you all use to return by bus back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Por aquel entonces, no volvía a las seis."}, "text": {"en": "At that time, I did not use to return at six."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todos los días en aquella época, no volvías a las seis."}, "text": {"en": "Every day back then, you did not use to return at six."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Antes, él no volvía a las seis."}, "text": {"en": "In the past, he did not use to return at six."}},
+          "She": {"sentence": {"es": "En aquella época, ella no volvía a las seis."}, "text": {"en": "Back then, she did not use to return at six."}},
+          "YouFormal": {"sentence": {"es": "Por aquel entonces, usted no volvía a las seis."}, "text": {"en": "At that time, you did not use to return at six."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todos los días en aquella época, no volvíamos a las seis."}, "text": {"en": "Every day back then, we did not use to return at six."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Antes, no volvíais a las seis."}, "text": {"en": "In the past, you all did not use to return at six."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En aquella época, no volvían a las seis."}, "text": {"en": "Back then, they did not use to return at six."}},
+          "YouPluralFormal": {"sentence": {"es": "Por aquel entonces, ustedes no volvían a las seis."}, "text": {"en": "At that time, you all did not use to return at six."}}
+        }
+      }
+    ],
+    "nearFuture": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta tarde, yo voy a volver a casa."}, "text": {"en": "This afternoon, I am going to return home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Dentro de un rato, tú vas a volver a casa."}, "text": {"en": "In a little while, you are going to return home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Este fin de semana, él va a volver a casa."}, "text": {"en": "This weekend, he is going to return home."}},
+          "She": {"sentence": {"es": "En unos minutos, ella va a volver a casa."}, "text": {"en": "In a few minutes, she is going to return home."}},
+          "YouFormal": {"sentence": {"es": "Mañana, usted va a volver a casa."}, "text": {"en": "Tomorrow, you are going to return home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Esta tarde, nosotros vamos a volver a casa."}, "text": {"en": "This afternoon, we are going to return home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Dentro de un rato, vosotros vais a volver a casa."}, "text": {"en": "In a little while, you all are going to return home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Este fin de semana, ellos van a volver a casa."}, "text": {"en": "This weekend, they are going to return home."}},
+          "YouPluralFormal": {"sentence": {"es": "En unos minutos, ustedes van a volver a casa."}, "text": {"en": "In a few minutes, you all are going to return home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Dentro de un rato, voy a volver en autobús."}, "text": {"en": "In a little while, I am going to return by bus."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Vas a volver en autobús este fin de semana?"}, "text": {"en": "Are you going to return by bus this weekend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él va a volver en autobús en unos minutos?"}, "text": {"en": "Is he going to return by bus in a few minutes?"}},
+          "She": {"sentence": {"es": "¿Ella va a volver en autobús mañana?"}, "text": {"en": "Is she going to return by bus tomorrow?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted va a volver en autobús esta tarde?"}, "text": {"en": "Are you going to return by bus this afternoon?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Vamos a volver en autobús dentro de un rato?"}, "text": {"en": "Are we going to return by bus in a little while?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Vais a volver en autobús este fin de semana?"}, "text": {"en": "Are you all going to return by bus this weekend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Van a volver en autobús en unos minutos?"}, "text": {"en": "Are they going to return by bus in a few minutes?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes van a volver en autobús mañana?"}, "text": {"en": "Are you all going to return by bus tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Este fin de semana, no voy a volver a las seis."}, "text": {"en": "This weekend, I am not going to return at six."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En unos minutos, no vas a volver a las seis."}, "text": {"en": "In a few minutes, you are not going to return at six."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Mañana, él no va a volver a las seis."}, "text": {"en": "Tomorrow, he is not going to return at six."}},
+          "She": {"sentence": {"es": "Esta tarde, ella no va a volver a las seis."}, "text": {"en": "This afternoon, she is not going to return at six."}},
+          "YouFormal": {"sentence": {"es": "Dentro de un rato, usted no va a volver a las seis."}, "text": {"en": "In a little while, you are not going to return at six."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Este fin de semana, no vamos a volver a las seis."}, "text": {"en": "This weekend, we are not going to return at six."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En unos minutos, no vais a volver a las seis."}, "text": {"en": "In a few minutes, you all are not going to return at six."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Mañana, no van a volver a las seis."}, "text": {"en": "Tomorrow, they are not going to return at six."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta tarde, ustedes no van a volver a las seis."}, "text": {"en": "This afternoon, you all are not going to return at six."}}
         }
       }
     ],
     "futureSimple": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo volveré a casa mañana."
-            },
-            "text": {
-              "en": "I will return home tomorrow."
-            }
-          }
+          "I": {"sentence": {"es": "Mañana, yo volveré a casa."}, "text": {"en": "Tomorrow, I will return home."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú volverás a casa mañana."
-            },
-            "text": {
-              "en": "You will return home tomorrow."
-            }
-          }
+          "You": {"sentence": {"es": "La semana que viene, tú volverás a casa."}, "text": {"en": "Next week, you will return home."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él volverá a casa mañana."
-            },
-            "text": {
-              "en": "He will return home tomorrow."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella volverá a casa mañana."
-            },
-            "text": {
-              "en": "She will return home tomorrow."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted volverá a casa mañana."
-            },
-            "text": {
-              "en": "You will return home tomorrow."
-            }
-          }
+          "He": {"sentence": {"es": "Más tarde, él volverá a casa."}, "text": {"en": "Later, he will return home."}},
+          "She": {"sentence": {"es": "Dentro de dos días, ella volverá a casa."}, "text": {"en": "In two days, she will return home."}},
+          "YouFormal": {"sentence": {"es": "Esta noche, usted volverá a casa."}, "text": {"en": "Tonight, you will return home."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros volveremos a casa mañana."
-            },
-            "text": {
-              "en": "We will return home tomorrow."
-            }
-          }
+          "We": {"sentence": {"es": "Mañana, nosotros volveremos a casa."}, "text": {"en": "Tomorrow, we will return home."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros volveréis a casa mañana."
-            },
-            "text": {
-              "en": "You will return home tomorrow."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "La semana que viene, vosotros volveréis a casa."}, "text": {"en": "Next week, you all will return home."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos volverán a casa mañana."
-            },
-            "text": {
-              "en": "They will return home tomorrow."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes volverán a casa mañana."
-            },
-            "text": {
-              "en": "You will return home tomorrow."
-            }
-          }
+          "They": {"sentence": {"es": "Más tarde, ellos volverán a casa."}, "text": {"en": "Later, they will return home."}},
+          "YouPluralFormal": {"sentence": {"es": "Dentro de dos días, ustedes volverán a casa."}, "text": {"en": "In two days, you all will return home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "La semana que viene, volveré en autobús."}, "text": {"en": "Next week, I will return by bus."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Volverás en autobús más tarde?"}, "text": {"en": "Will you return by bus later?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él volverá en autobús dentro de dos días?"}, "text": {"en": "Will he return by bus in two days?"}},
+          "She": {"sentence": {"es": "¿Ella volverá en autobús esta noche?"}, "text": {"en": "Will she return by bus tonight?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted volverá en autobús mañana?"}, "text": {"en": "Will you return by bus tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Volveremos en autobús la semana que viene?"}, "text": {"en": "Will we return by bus next week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Volveréis en autobús más tarde?"}, "text": {"en": "Will you all return by bus later?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Volverán en autobús dentro de dos días?"}, "text": {"en": "Will they return by bus in two days?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes volverán en autobús esta noche?"}, "text": {"en": "Will you all return by bus tonight?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Más tarde, no volveré a las seis."}, "text": {"en": "Later, I will not return at six."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Dentro de dos días, no volverás a las seis."}, "text": {"en": "In two days, you will not return at six."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Esta noche, él no volverá a las seis."}, "text": {"en": "Tonight, he will not return at six."}},
+          "She": {"sentence": {"es": "Mañana, ella no volverá a las seis."}, "text": {"en": "Tomorrow, she will not return at six."}},
+          "YouFormal": {"sentence": {"es": "La semana que viene, usted no volverá a las seis."}, "text": {"en": "Next week, you will not return at six."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Más tarde, no volveremos a las seis."}, "text": {"en": "Later, we will not return at six."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Dentro de dos días, no volveréis a las seis."}, "text": {"en": "In two days, you all will not return at six."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Esta noche, no volverán a las seis."}, "text": {"en": "Tonight, they will not return at six."}},
+          "YouPluralFormal": {"sentence": {"es": "Mañana, ustedes no volverán a las seis."}, "text": {"en": "Tomorrow, you all will not return at six."}}
+        }
+      }
+    ],
+    "conditionalSimple": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Con más tiempo, yo volvería a casa."}, "text": {"en": "With more time, I would return home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En ese caso, tú volverías a casa."}, "text": {"en": "In that case, you would return home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Si fuera posible, él volvería a casa."}, "text": {"en": "If possible, he would return home."}},
+          "She": {"sentence": {"es": "Con más tiempo, ella volvería a casa."}, "text": {"en": "With more time, she would return home."}},
+          "YouFormal": {"sentence": {"es": "En ese caso, usted volvería a casa."}, "text": {"en": "In that case, you would return home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Si fuera posible, nosotros volveríamos a casa."}, "text": {"en": "If possible, we would return home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Con más tiempo, vosotros volveríais a casa."}, "text": {"en": "With more time, you all would return home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En ese caso, ellos volverían a casa."}, "text": {"en": "In that case, they would return home."}},
+          "YouPluralFormal": {"sentence": {"es": "Si fuera posible, ustedes volverían a casa."}, "text": {"en": "If possible, you all would return home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En ese caso, volvería en autobús."}, "text": {"en": "In that case, I would return by bus."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Volverías en autobús si fuera posible?"}, "text": {"en": "Would you return by bus if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él volvería en autobús con más tiempo?"}, "text": {"en": "Would he return by bus with more time?"}},
+          "She": {"sentence": {"es": "¿Ella volvería en autobús en ese caso?"}, "text": {"en": "Would she return by bus in that case?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted volvería en autobús si fuera posible?"}, "text": {"en": "Would you return by bus if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Volveríamos en autobús con más tiempo?"}, "text": {"en": "Would we return by bus with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Volveríais en autobús en ese caso?"}, "text": {"en": "Would you all return by bus in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Volverían en autobús si fuera posible?"}, "text": {"en": "Would they return by bus if possible?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes volverían en autobús con más tiempo?"}, "text": {"en": "Would you all return by bus with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Si fuera posible, no volvería a las seis."}, "text": {"en": "If possible, I would not return at six."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Con más tiempo, no volverías a las seis."}, "text": {"en": "With more time, you would not return at six."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En ese caso, él no volvería a las seis."}, "text": {"en": "In that case, he would not return at six."}},
+          "She": {"sentence": {"es": "Si fuera posible, ella no volvería a las seis."}, "text": {"en": "If possible, she would not return at six."}},
+          "YouFormal": {"sentence": {"es": "Con más tiempo, usted no volvería a las seis."}, "text": {"en": "With more time, you would not return at six."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En ese caso, no volveríamos a las seis."}, "text": {"en": "In that case, we would not return at six."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Si fuera posible, no volveríais a las seis."}, "text": {"en": "If possible, you all would not return at six."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Con más tiempo, no volverían a las seis."}, "text": {"en": "With more time, they would not return at six."}},
+          "YouPluralFormal": {"sentence": {"es": "En ese caso, ustedes no volverían a las seis."}, "text": {"en": "In that case, you all would not return at six."}}
+        }
+      }
+    ],
+    "presentSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Es importante que yo vuelva a casa."}, "text": {"en": "It is important for me to return home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Es importante que tú vuelvas a casa."}, "text": {"en": "It is important for you to return home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Es importante que él vuelva a casa."}, "text": {"en": "It is important for him to return home."}},
+          "She": {"sentence": {"es": "Es importante que ella vuelva a casa."}, "text": {"en": "It is important for her to return home."}},
+          "YouFormal": {"sentence": {"es": "Es importante que usted vuelva a casa."}, "text": {"en": "It is important for you to return home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Es importante que nosotros volvamos a casa."}, "text": {"en": "It is important for us to return home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Es importante que vosotros volváis a casa."}, "text": {"en": "It is important for you all to return home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Es importante que ellos vuelvan a casa."}, "text": {"en": "It is important for them to return home."}},
+          "YouPluralFormal": {"sentence": {"es": "Es importante que ustedes vuelvan a casa."}, "text": {"en": "It is important for you all to return home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Es necesario que vuelva en autobús?"}, "text": {"en": "Is it necessary for me to return by bus?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Es necesario que vuelvas en autobús?"}, "text": {"en": "Is it necessary for you to return by bus?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Es necesario que él vuelva en autobús?"}, "text": {"en": "Is it necessary for him to return by bus?"}},
+          "She": {"sentence": {"es": "¿Es necesario que ella vuelva en autobús?"}, "text": {"en": "Is it necessary for her to return by bus?"}},
+          "YouFormal": {"sentence": {"es": "¿Es necesario que usted vuelva en autobús?"}, "text": {"en": "Is it necessary for you to return by bus?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Es necesario que volvamos en autobús?"}, "text": {"en": "Is it necessary for us to return by bus?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Es necesario que volváis en autobús?"}, "text": {"en": "Is it necessary for you all to return by bus?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Es necesario que vuelvan en autobús?"}, "text": {"en": "Is it necessary for them to return by bus?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Es necesario que ustedes vuelvan en autobús?"}, "text": {"en": "Is it necessary for you all to return by bus?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No es necesario que vuelva a las seis."}, "text": {"en": "It is not necessary for me to return at six."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No es necesario que vuelvas a las seis."}, "text": {"en": "It is not necessary for you to return at six."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No es necesario que él vuelva a las seis."}, "text": {"en": "It is not necessary for him to return at six."}},
+          "She": {"sentence": {"es": "No es necesario que ella vuelva a las seis."}, "text": {"en": "It is not necessary for her to return at six."}},
+          "YouFormal": {"sentence": {"es": "No es necesario que usted vuelva a las seis."}, "text": {"en": "It is not necessary for you to return at six."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No es necesario que volvamos a las seis."}, "text": {"en": "It is not necessary for us to return at six."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No es necesario que volváis a las seis."}, "text": {"en": "It is not necessary for you all to return at six."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No es necesario que vuelvan a las seis."}, "text": {"en": "It is not necessary for them to return at six."}},
+          "YouPluralFormal": {"sentence": {"es": "No es necesario que ustedes vuelvan a las seis."}, "text": {"en": "It is not necessary for you all to return at six."}}
+        }
+      }
+    ],
+    "imperfectSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Era importante que yo volviera a casa."}, "text": {"en": "It was important for me to return home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Era importante que tú volvieras a casa."}, "text": {"en": "It was important for you to return home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Era importante que él volviera a casa."}, "text": {"en": "It was important for him to return home."}},
+          "She": {"sentence": {"es": "Era importante que ella volviera a casa."}, "text": {"en": "It was important for her to return home."}},
+          "YouFormal": {"sentence": {"es": "Era importante que usted volviera a casa."}, "text": {"en": "It was important for you to return home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Era importante que nosotros volviéramos a casa."}, "text": {"en": "It was important for us to return home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Era importante que vosotros volvierais a casa."}, "text": {"en": "It was important for you all to return home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Era importante que ellos volvieran a casa."}, "text": {"en": "It was important for them to return home."}},
+          "YouPluralFormal": {"sentence": {"es": "Era importante que ustedes volvieran a casa."}, "text": {"en": "It was important for you all to return home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Era necesario que volviera en autobús?"}, "text": {"en": "Was it necessary for me to return by bus?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Era necesario que volvieras en autobús?"}, "text": {"en": "Was it necessary for you to return by bus?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Era necesario que él volviera en autobús?"}, "text": {"en": "Was it necessary for him to return by bus?"}},
+          "She": {"sentence": {"es": "¿Era necesario que ella volviera en autobús?"}, "text": {"en": "Was it necessary for her to return by bus?"}},
+          "YouFormal": {"sentence": {"es": "¿Era necesario que usted volviera en autobús?"}, "text": {"en": "Was it necessary for you to return by bus?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Era necesario que volviéramos en autobús?"}, "text": {"en": "Was it necessary for us to return by bus?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Era necesario que volvierais en autobús?"}, "text": {"en": "Was it necessary for you all to return by bus?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Era necesario que volvieran en autobús?"}, "text": {"en": "Was it necessary for them to return by bus?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Era necesario que ustedes volvieran en autobús?"}, "text": {"en": "Was it necessary for you all to return by bus?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No era necesario que volviera a las seis."}, "text": {"en": "It was not necessary for me to return at six."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No era necesario que volvieras a las seis."}, "text": {"en": "It was not necessary for you to return at six."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No era necesario que él volviera a las seis."}, "text": {"en": "It was not necessary for him to return at six."}},
+          "She": {"sentence": {"es": "No era necesario que ella volviera a las seis."}, "text": {"en": "It was not necessary for her to return at six."}},
+          "YouFormal": {"sentence": {"es": "No era necesario que usted volviera a las seis."}, "text": {"en": "It was not necessary for you to return at six."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No era necesario que volviéramos a las seis."}, "text": {"en": "It was not necessary for us to return at six."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No era necesario que volvierais a las seis."}, "text": {"en": "It was not necessary for you all to return at six."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No era necesario que volvieran a las seis."}, "text": {"en": "It was not necessary for them to return at six."}},
+          "YouPluralFormal": {"sentence": {"es": "No era necesario que ustedes volvieran a las seis."}, "text": {"en": "It was not necessary for you all to return at six."}}
         }
       }
     ]

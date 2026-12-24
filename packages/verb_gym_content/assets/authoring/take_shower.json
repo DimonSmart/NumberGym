@@ -9,477 +9,1459 @@
     "meaning": {
       "en": {
         "short": "to take a shower",
-        "description": "Practice to take a shower in present, past, and future sentences."
+        "description": "Practice this meaning in varied everyday contexts and verb forms."
       },
       "es": {
         "short": "ducharse",
-        "description": "Practicar ducharse en frases de presente, pasado y futuro."
+        "description": "Practica este significado en situaciones cotidianas y distintas formas verbales."
       }
     }
-  },
+  }
+,
   "examples": {
     "presentIndicative": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo me ducho."
-            },
-            "text": {
-              "en": "I take a shower."
-            }
-          }
+          "I": {"sentence": {"es": "Por lo general, yo me ducho."}, "text": {"en": "Usually, I take a shower."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú te duchas."
-            },
-            "text": {
-              "en": "You take a shower."
-            }
-          }
+          "You": {"sentence": {"es": "Normalmente, tú te duchas."}, "text": {"en": "Normally, you take a shower."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él se ducha."
-            },
-            "text": {
-              "en": "He takes a shower."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella se ducha."
-            },
-            "text": {
-              "en": "She takes a shower."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted se ducha."
-            },
-            "text": {
-              "en": "You take a shower."
-            }
-          }
+          "He": {"sentence": {"es": "A menudo, él se ducha."}, "text": {"en": "Often, he takes a shower."}},
+          "She": {"sentence": {"es": "A veces, ella se ducha."}, "text": {"en": "Sometimes, she takes a shower."}},
+          "YouFormal": {"sentence": {"es": "Por lo general, usted se ducha."}, "text": {"en": "Usually, you take a shower."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros nos duchamos."
-            },
-            "text": {
-              "en": "We take a shower."
-            }
-          }
+          "We": {"sentence": {"es": "Normalmente, nosotros nos duchamos."}, "text": {"en": "Normally, we take a shower."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros os ducháis."
-            },
-            "text": {
-              "en": "You take a shower."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "A menudo, vosotros os ducháis."}, "text": {"en": "Often, you all take a shower."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos se duchan."
-            },
-            "text": {
-              "en": "They take a shower."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes se duchan."
-            },
-            "text": {
-              "en": "You take a shower."
-            }
-          }
+          "They": {"sentence": {"es": "A veces, ellos se duchan."}, "text": {"en": "Sometimes, they take a shower."}},
+          "YouPluralFormal": {"sentence": {"es": "Por lo general, ustedes se duchan."}, "text": {"en": "Usually, you all take a shower."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Normalmente, me ducho por la mañana."}, "text": {"en": "Normally, I take a shower in the morning."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Te duchas por la mañana?"}, "text": {"en": "Do you take a shower in the morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él se ducha por la mañana?"}, "text": {"en": "Does he take a shower in the morning?"}},
+          "She": {"sentence": {"es": "¿Ella se ducha por la mañana?"}, "text": {"en": "Does she take a shower in the morning?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted se ducha por la mañana?"}, "text": {"en": "Do you take a shower in the morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Nos duchamos por la mañana?"}, "text": {"en": "Do we take a shower in the morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Os ducháis por la mañana?"}, "text": {"en": "Do you all take a shower in the morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Se duchan por la mañana?"}, "text": {"en": "Do they take a shower in the morning?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes se duchan por la mañana?"}, "text": {"en": "Do you all take a shower in the morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "A menudo, no me ducho después de correr."}, "text": {"en": "Often, I do not take a shower after running."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "A veces, no te duchas después de correr."}, "text": {"en": "Sometimes, you do not take a shower after running."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Por lo general, él no se ducha después de correr."}, "text": {"en": "Usually, he does not take a shower after running."}},
+          "She": {"sentence": {"es": "Normalmente, ella no se ducha después de correr."}, "text": {"en": "Normally, she does not take a shower after running."}},
+          "YouFormal": {"sentence": {"es": "A menudo, usted no se ducha después de correr."}, "text": {"en": "Often, you do not take a shower after running."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "A veces, no nos duchamos después de correr."}, "text": {"en": "Sometimes, we do not take a shower after running."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Por lo general, no os ducháis después de correr."}, "text": {"en": "Usually, you all do not take a shower after running."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Normalmente, no se duchan después de correr."}, "text": {"en": "Normally, they do not take a shower after running."}},
+          "YouPluralFormal": {"sentence": {"es": "A menudo, ustedes no se duchan después de correr."}, "text": {"en": "Often, you all do not take a shower after running."}}
+        }
+      }
+    ],
+    "presentPerfect": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Últimamente, yo me he duchado."}, "text": {"en": "Lately, I have taken a shower."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Hoy, tú te has duchado."}, "text": {"en": "Today, you have taken a shower."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Esta semana, él se ha duchado."}, "text": {"en": "This week, he has taken a shower."}},
+          "She": {"sentence": {"es": "Esta mañana, ella se ha duchado."}, "text": {"en": "This morning, she has taken a shower."}},
+          "YouFormal": {"sentence": {"es": "Últimamente, usted se ha duchado."}, "text": {"en": "Lately, you have taken a shower."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Hoy, nosotros nos hemos duchado."}, "text": {"en": "Today, we have taken a shower."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta semana, vosotros os habéis duchado."}, "text": {"en": "This week, you all have taken a shower."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Esta mañana, ellos se han duchado."}, "text": {"en": "This morning, they have taken a shower."}},
+          "YouPluralFormal": {"sentence": {"es": "Últimamente, ustedes se han duchado."}, "text": {"en": "Lately, you all have taken a shower."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta semana, me he duchado por la mañana."}, "text": {"en": "This week, I have taken a shower in the morning."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Te has duchado por la mañana esta semana?"}, "text": {"en": "Have you taken a shower in the morning this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él se ha duchado por la mañana esta semana?"}, "text": {"en": "Has he taken a shower in the morning this week?"}},
+          "She": {"sentence": {"es": "¿Ella se ha duchado por la mañana esta semana?"}, "text": {"en": "Has she taken a shower in the morning this week?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted se ha duchado por la mañana esta semana?"}, "text": {"en": "Have you taken a shower in the morning this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Nos hemos duchado por la mañana esta semana?"}, "text": {"en": "Have we taken a shower in the morning this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Os habéis duchado por la mañana esta semana?"}, "text": {"en": "Have you all taken a shower in the morning this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Se han duchado por la mañana esta semana?"}, "text": {"en": "Have they taken a shower in the morning this week?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes se han duchado por la mañana esta semana?"}, "text": {"en": "Have you all taken a shower in the morning this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todavía no me he duchado después de correr."}, "text": {"en": "I have not taken a shower after running yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todavía no te has duchado después de correr."}, "text": {"en": "You have not taken a shower after running yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él todavía no se ha duchado después de correr."}, "text": {"en": "He has not taken a shower after running yet."}},
+          "She": {"sentence": {"es": "Ella todavía no se ha duchado después de correr."}, "text": {"en": "She has not taken a shower after running yet."}},
+          "YouFormal": {"sentence": {"es": "Usted todavía no se ha duchado después de correr."}, "text": {"en": "You have not taken a shower after running yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todavía no nos hemos duchado después de correr."}, "text": {"en": "We have not taken a shower after running yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todavía no os habéis duchado después de correr."}, "text": {"en": "You all have not taken a shower after running yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todavía no se han duchado después de correr."}, "text": {"en": "They have not taken a shower after running yet."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes todavía no se han duchado después de correr."}, "text": {"en": "You all have not taken a shower after running yet."}}
         }
       }
     ],
     "preterite": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo me duché ayer."
-            },
-            "text": {
-              "en": "I took a shower yesterday."
-            }
-          }
+          "I": {"sentence": {"es": "El lunes pasado, yo me duché."}, "text": {"en": "Last Monday, I took a shower."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú te duchaste ayer."
-            },
-            "text": {
-              "en": "You took a shower yesterday."
-            }
-          }
+          "You": {"sentence": {"es": "La semana pasada, tú te duchaste."}, "text": {"en": "Last week, you took a shower."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él se duchó ayer."
-            },
-            "text": {
-              "en": "He took a shower yesterday."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella se duchó ayer."
-            },
-            "text": {
-              "en": "She took a shower yesterday."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted se duchó ayer."
-            },
-            "text": {
-              "en": "You took a shower yesterday."
-            }
-          }
+          "He": {"sentence": {"es": "Hace dos días, él se duchó."}, "text": {"en": "Two days ago, he took a shower."}},
+          "She": {"sentence": {"es": "El otro día, ella se duchó."}, "text": {"en": "The other day, she took a shower."}},
+          "YouFormal": {"sentence": {"es": "Anoche, usted se duchó."}, "text": {"en": "Last night, you took a shower."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros nos duchamos ayer."
-            },
-            "text": {
-              "en": "We took a shower yesterday."
-            }
-          }
+          "We": {"sentence": {"es": "Ayer, nosotros nos duchamos."}, "text": {"en": "Yesterday, we took a shower."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros os duchasteis ayer."
-            },
-            "text": {
-              "en": "You took a shower yesterday."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "El lunes pasado, vosotros os duchasteis."}, "text": {"en": "Last Monday, you all took a shower."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos se ducharon ayer."
-            },
-            "text": {
-              "en": "They took a shower yesterday."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes se ducharon ayer."
-            },
-            "text": {
-              "en": "You took a shower yesterday."
-            }
-          }
+          "They": {"sentence": {"es": "La semana pasada, ellos se ducharon."}, "text": {"en": "Last week, they took a shower."}},
+          "YouPluralFormal": {"sentence": {"es": "Hace dos días, ustedes se ducharon."}, "text": {"en": "Two days ago, you all took a shower."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "La semana pasada, me duché por la mañana."}, "text": {"en": "Last week, I took a shower in the morning."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Te duchaste por la mañana hace dos días?"}, "text": {"en": "Did you take a shower in the morning two days ago?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él se duchó por la mañana el otro día?"}, "text": {"en": "Did he take a shower in the morning the other day?"}},
+          "She": {"sentence": {"es": "¿Ella se duchó por la mañana anoche?"}, "text": {"en": "Did she take a shower in the morning last night?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted se duchó por la mañana ayer?"}, "text": {"en": "Did you take a shower in the morning yesterday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Nos duchamos por la mañana el lunes pasado?"}, "text": {"en": "Did we take a shower in the morning last Monday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Os duchasteis por la mañana la semana pasada?"}, "text": {"en": "Did you all take a shower in the morning last week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Se ducharon por la mañana hace dos días?"}, "text": {"en": "Did they take a shower in the morning two days ago?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes se ducharon por la mañana el otro día?"}, "text": {"en": "Did you all take a shower in the morning the other day?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Hace dos días, no me duché después de correr."}, "text": {"en": "Two days ago, I did not take a shower after running."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "El otro día, no te duchaste después de correr."}, "text": {"en": "The other day, you did not take a shower after running."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Anoche, él no se duchó después de correr."}, "text": {"en": "Last night, he did not take a shower after running."}},
+          "She": {"sentence": {"es": "Ayer, ella no se duchó después de correr."}, "text": {"en": "Yesterday, she did not take a shower after running."}},
+          "YouFormal": {"sentence": {"es": "El lunes pasado, usted no se duchó después de correr."}, "text": {"en": "Last Monday, you did not take a shower after running."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "La semana pasada, no nos duchamos después de correr."}, "text": {"en": "Last week, we did not take a shower after running."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Hace dos días, no os duchasteis después de correr."}, "text": {"en": "Two days ago, you all did not take a shower after running."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "El otro día, no se ducharon después de correr."}, "text": {"en": "The other day, they did not take a shower after running."}},
+          "YouPluralFormal": {"sentence": {"es": "Anoche, ustedes no se ducharon después de correr."}, "text": {"en": "Last night, you all did not take a shower after running."}}
+        }
+      }
+    ],
+    "imperfectIndicative": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todos los días en aquella época, yo me duchaba."}, "text": {"en": "Every day back then, I used to take a shower."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Antes, tú te duchabas."}, "text": {"en": "In the past, you used to take a shower."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En aquella época, él se duchaba."}, "text": {"en": "Back then, he used to take a shower."}},
+          "She": {"sentence": {"es": "Por aquel entonces, ella se duchaba."}, "text": {"en": "At that time, she used to take a shower."}},
+          "YouFormal": {"sentence": {"es": "Todos los días en aquella época, usted se duchaba."}, "text": {"en": "Every day back then, you used to take a shower."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Antes, nosotros nos duchábamos."}, "text": {"en": "In the past, we used to take a shower."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En aquella época, vosotros os duchabais."}, "text": {"en": "Back then, you all used to take a shower."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Por aquel entonces, ellos se duchaban."}, "text": {"en": "At that time, they used to take a shower."}},
+          "YouPluralFormal": {"sentence": {"es": "Todos los días en aquella época, ustedes se duchaban."}, "text": {"en": "Every day back then, you all used to take a shower."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Antes, me duchaba por la mañana."}, "text": {"en": "In the past, I used to take a shower in the morning."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Te duchabas por la mañana en aquella época?"}, "text": {"en": "Did you use to take a shower in the morning back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él se duchaba por la mañana por aquel entonces?"}, "text": {"en": "Did he use to take a shower in the morning at that time?"}},
+          "She": {"sentence": {"es": "¿Ella se duchaba por la mañana todos los días en aquella época?"}, "text": {"en": "Did she use to take a shower in the morning every day back then?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted se duchaba por la mañana antes?"}, "text": {"en": "Did you use to take a shower in the morning in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Nos duchábamos por la mañana en aquella época?"}, "text": {"en": "Did we use to take a shower in the morning back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Os duchabais por la mañana por aquel entonces?"}, "text": {"en": "Did you all use to take a shower in the morning at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Se duchaban por la mañana todos los días en aquella época?"}, "text": {"en": "Did they use to take a shower in the morning every day back then?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes se duchaban por la mañana antes?"}, "text": {"en": "Did you all use to take a shower in the morning in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En aquella época, no me duchaba después de correr."}, "text": {"en": "Back then, I did not use to take a shower after running."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Por aquel entonces, no te duchabas después de correr."}, "text": {"en": "At that time, you did not use to take a shower after running."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Todos los días en aquella época, él no se duchaba después de correr."}, "text": {"en": "Every day back then, he did not use to take a shower after running."}},
+          "She": {"sentence": {"es": "Antes, ella no se duchaba después de correr."}, "text": {"en": "In the past, she did not use to take a shower after running."}},
+          "YouFormal": {"sentence": {"es": "En aquella época, usted no se duchaba después de correr."}, "text": {"en": "Back then, you did not use to take a shower after running."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Por aquel entonces, no nos duchábamos después de correr."}, "text": {"en": "At that time, we did not use to take a shower after running."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todos los días en aquella época, no os duchabais después de correr."}, "text": {"en": "Every day back then, you all did not use to take a shower after running."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Antes, no se duchaban después de correr."}, "text": {"en": "In the past, they did not use to take a shower after running."}},
+          "YouPluralFormal": {"sentence": {"es": "En aquella época, ustedes no se duchaban después de correr."}, "text": {"en": "Back then, you all did not use to take a shower after running."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Cuando sonó el teléfono, yo me duchaba."}, "text": {"en": "When the phone rang, I was taking a shower."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Cuando sonó el teléfono, tú te duchabas."}, "text": {"en": "When the phone rang, you were taking a shower."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Cuando sonó el teléfono, él se duchaba."}, "text": {"en": "When the phone rang, he was taking a shower."}},
+          "She": {"sentence": {"es": "Cuando sonó el teléfono, ella se duchaba."}, "text": {"en": "When the phone rang, she was taking a shower."}},
+          "YouFormal": {"sentence": {"es": "Cuando sonó el teléfono, usted se duchaba."}, "text": {"en": "When the phone rang, you were taking a shower."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Cuando sonó el teléfono, nosotros nos duchábamos."}, "text": {"en": "When the phone rang, we were taking a shower."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Cuando sonó el teléfono, vosotros os duchabais."}, "text": {"en": "When the phone rang, you all were taking a shower."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Cuando sonó el teléfono, ellos se duchaban."}, "text": {"en": "When the phone rang, they were taking a shower."}},
+          "YouPluralFormal": {"sentence": {"es": "Cuando sonó el teléfono, ustedes se duchaban."}, "text": {"en": "When the phone rang, you all were taking a shower."}}
+        }
+      }
+    ],
+    "nearFuture": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Este fin de semana, yo me voy a duchar."}, "text": {"en": "This weekend, I am going to take a shower."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En unos minutos, tú te vas a duchar."}, "text": {"en": "In a few minutes, you are going to take a shower."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Mañana, él se va a duchar."}, "text": {"en": "Tomorrow, he is going to take a shower."}},
+          "She": {"sentence": {"es": "Esta tarde, ella se va a duchar."}, "text": {"en": "This afternoon, she is going to take a shower."}},
+          "YouFormal": {"sentence": {"es": "Dentro de un rato, usted se va a duchar."}, "text": {"en": "In a little while, you are going to take a shower."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Este fin de semana, nosotros nos vamos a duchar."}, "text": {"en": "This weekend, we are going to take a shower."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En unos minutos, vosotros os vais a duchar."}, "text": {"en": "In a few minutes, you all are going to take a shower."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Mañana, ellos se van a duchar."}, "text": {"en": "Tomorrow, they are going to take a shower."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta tarde, ustedes se van a duchar."}, "text": {"en": "This afternoon, you all are going to take a shower."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Mañana, me voy a duchar por la mañana."}, "text": {"en": "Tomorrow, I am going to take a shower in the morning."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Te vas a duchar por la mañana mañana?"}, "text": {"en": "Are you going to take a shower in the morning tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él se va a duchar por la mañana mañana?"}, "text": {"en": "Is he going to take a shower in the morning tomorrow?"}},
+          "She": {"sentence": {"es": "¿Ella se va a duchar por la mañana mañana?"}, "text": {"en": "Is she going to take a shower in the morning tomorrow?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted se va a duchar por la mañana mañana?"}, "text": {"en": "Are you going to take a shower in the morning tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Nos vamos a duchar por la mañana mañana?"}, "text": {"en": "Are we going to take a shower in the morning tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Os vais a duchar por la mañana mañana?"}, "text": {"en": "Are you all going to take a shower in the morning tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Se van a duchar por la mañana mañana?"}, "text": {"en": "Are they going to take a shower in the morning tomorrow?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes se van a duchar por la mañana mañana?"}, "text": {"en": "Are you all going to take a shower in the morning tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Mañana, no me voy a duchar después de correr."}, "text": {"en": "Tomorrow, I am not going to take a shower after running."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Esta tarde, no te vas a duchar después de correr."}, "text": {"en": "This afternoon, you are not going to take a shower after running."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Dentro de un rato, él no se va a duchar después de correr."}, "text": {"en": "In a little while, he is not going to take a shower after running."}},
+          "She": {"sentence": {"es": "Este fin de semana, ella no se va a duchar después de correr."}, "text": {"en": "This weekend, she is not going to take a shower after running."}},
+          "YouFormal": {"sentence": {"es": "En unos minutos, usted no se va a duchar después de correr."}, "text": {"en": "In a few minutes, you are not going to take a shower after running."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Mañana, no nos vamos a duchar después de correr."}, "text": {"en": "Tomorrow, we are not going to take a shower after running."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta tarde, no os vais a duchar después de correr."}, "text": {"en": "This afternoon, you all are not going to take a shower after running."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Dentro de un rato, no se van a duchar después de correr."}, "text": {"en": "In a little while, they are not going to take a shower after running."}},
+          "YouPluralFormal": {"sentence": {"es": "Este fin de semana, ustedes no se van a duchar después de correr."}, "text": {"en": "This weekend, you all are not going to take a shower after running."}}
         }
       }
     ],
     "futureSimple": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo me ducharé mañana."
-            },
-            "text": {
-              "en": "I will take a shower tomorrow."
-            }
-          }
+          "I": {"sentence": {"es": "Más tarde, yo me ducharé."}, "text": {"en": "Later, I will take a shower."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú te ducharás mañana."
-            },
-            "text": {
-              "en": "You will take a shower tomorrow."
-            }
-          }
+          "You": {"sentence": {"es": "Dentro de dos días, tú te ducharás."}, "text": {"en": "In two days, you will take a shower."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él se duchará mañana."
-            },
-            "text": {
-              "en": "He will take a shower tomorrow."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella se duchará mañana."
-            },
-            "text": {
-              "en": "She will take a shower tomorrow."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted se duchará mañana."
-            },
-            "text": {
-              "en": "You will take a shower tomorrow."
-            }
-          }
+          "He": {"sentence": {"es": "Esta noche, él se duchará."}, "text": {"en": "Tonight, he will take a shower."}},
+          "She": {"sentence": {"es": "Mañana, ella se duchará."}, "text": {"en": "Tomorrow, she will take a shower."}},
+          "YouFormal": {"sentence": {"es": "La semana que viene, usted se duchará."}, "text": {"en": "Next week, you will take a shower."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros nos ducharemos mañana."
-            },
-            "text": {
-              "en": "We will take a shower tomorrow."
-            }
-          }
+          "We": {"sentence": {"es": "Más tarde, nosotros nos ducharemos."}, "text": {"en": "Later, we will take a shower."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros os ducharéis mañana."
-            },
-            "text": {
-              "en": "You will take a shower tomorrow."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Dentro de dos días, vosotros os ducharéis."}, "text": {"en": "In two days, you all will take a shower."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos se ducharán mañana."
-            },
-            "text": {
-              "en": "They will take a shower tomorrow."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes se ducharán mañana."
-            },
-            "text": {
-              "en": "You will take a shower tomorrow."
-            }
-          }
+          "They": {"sentence": {"es": "Esta noche, ellos se ducharán."}, "text": {"en": "Tonight, they will take a shower."}},
+          "YouPluralFormal": {"sentence": {"es": "Mañana, ustedes se ducharán."}, "text": {"en": "Tomorrow, you all will take a shower."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Mañana, me ducharé por la mañana."}, "text": {"en": "Tomorrow, I will take a shower in the morning."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Te ducharás por la mañana mañana?"}, "text": {"en": "Will you take a shower in the morning tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él se duchará por la mañana mañana?"}, "text": {"en": "Will he take a shower in the morning tomorrow?"}},
+          "She": {"sentence": {"es": "¿Ella se duchará por la mañana mañana?"}, "text": {"en": "Will she take a shower in the morning tomorrow?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted se duchará por la mañana mañana?"}, "text": {"en": "Will you take a shower in the morning tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Nos ducharemos por la mañana mañana?"}, "text": {"en": "Will we take a shower in the morning tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Os ducharéis por la mañana mañana?"}, "text": {"en": "Will you all take a shower in the morning tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Se ducharán por la mañana mañana?"}, "text": {"en": "Will they take a shower in the morning tomorrow?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes se ducharán por la mañana mañana?"}, "text": {"en": "Will you all take a shower in the morning tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta noche, no me ducharé después de correr."}, "text": {"en": "Tonight, I will not take a shower after running."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Mañana, no te ducharás después de correr."}, "text": {"en": "Tomorrow, you will not take a shower after running."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "La semana que viene, él no se duchará después de correr."}, "text": {"en": "Next week, he will not take a shower after running."}},
+          "She": {"sentence": {"es": "Más tarde, ella no se duchará después de correr."}, "text": {"en": "Later, she will not take a shower after running."}},
+          "YouFormal": {"sentence": {"es": "Dentro de dos días, usted no se duchará después de correr."}, "text": {"en": "In two days, you will not take a shower after running."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Esta noche, no nos ducharemos después de correr."}, "text": {"en": "Tonight, we will not take a shower after running."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Mañana, no os ducharéis después de correr."}, "text": {"en": "Tomorrow, you all will not take a shower after running."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "La semana que viene, no se ducharán después de correr."}, "text": {"en": "Next week, they will not take a shower after running."}},
+          "YouPluralFormal": {"sentence": {"es": "Más tarde, ustedes no se ducharán después de correr."}, "text": {"en": "Later, you all will not take a shower after running."}}
+        }
+      }
+    ],
+    "conditionalSimple": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Si fuera posible, yo me ducharía."}, "text": {"en": "If possible, I would take a shower."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Con más tiempo, tú te ducharías."}, "text": {"en": "With more time, you would take a shower."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En ese caso, él se ducharía."}, "text": {"en": "In that case, he would take a shower."}},
+          "She": {"sentence": {"es": "Si fuera posible, ella se ducharía."}, "text": {"en": "If possible, she would take a shower."}},
+          "YouFormal": {"sentence": {"es": "Con más tiempo, usted se ducharía."}, "text": {"en": "With more time, you would take a shower."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En ese caso, nosotros nos ducharíamos."}, "text": {"en": "In that case, we would take a shower."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Si fuera posible, vosotros os ducharíais."}, "text": {"en": "If possible, you all would take a shower."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Con más tiempo, ellos se ducharían."}, "text": {"en": "With more time, they would take a shower."}},
+          "YouPluralFormal": {"sentence": {"es": "En ese caso, ustedes se ducharían."}, "text": {"en": "In that case, you all would take a shower."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Con más tiempo, me ducharía por la mañana."}, "text": {"en": "With more time, I would take a shower in the morning."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Te ducharías por la mañana en ese caso?"}, "text": {"en": "Would you take a shower in the morning in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él se ducharía por la mañana si fuera posible?"}, "text": {"en": "Would he take a shower in the morning if possible?"}},
+          "She": {"sentence": {"es": "¿Ella se ducharía por la mañana con más tiempo?"}, "text": {"en": "Would she take a shower in the morning with more time?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted se ducharía por la mañana en ese caso?"}, "text": {"en": "Would you take a shower in the morning in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Nos ducharíamos por la mañana si fuera posible?"}, "text": {"en": "Would we take a shower in the morning if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Os ducharíais por la mañana con más tiempo?"}, "text": {"en": "Would you all take a shower in the morning with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Se ducharían por la mañana en ese caso?"}, "text": {"en": "Would they take a shower in the morning in that case?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes se ducharían por la mañana si fuera posible?"}, "text": {"en": "Would you all take a shower in the morning if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En ese caso, no me ducharía después de correr."}, "text": {"en": "In that case, I would not take a shower after running."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Si fuera posible, no te ducharías después de correr."}, "text": {"en": "If possible, you would not take a shower after running."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Con más tiempo, él no se ducharía después de correr."}, "text": {"en": "With more time, he would not take a shower after running."}},
+          "She": {"sentence": {"es": "En ese caso, ella no se ducharía después de correr."}, "text": {"en": "In that case, she would not take a shower after running."}},
+          "YouFormal": {"sentence": {"es": "Si fuera posible, usted no se ducharía después de correr."}, "text": {"en": "If possible, you would not take a shower after running."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Con más tiempo, no nos ducharíamos después de correr."}, "text": {"en": "With more time, we would not take a shower after running."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En ese caso, no os ducharíais después de correr."}, "text": {"en": "In that case, you all would not take a shower after running."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Si fuera posible, no se ducharían después de correr."}, "text": {"en": "If possible, they would not take a shower after running."}},
+          "YouPluralFormal": {"sentence": {"es": "Con más tiempo, ustedes no se ducharían después de correr."}, "text": {"en": "With more time, you all would not take a shower after running."}}
+        }
+      }
+    ],
+    "presentSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Es importante que yo me duche."}, "text": {"en": "It is important for me to take a shower."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Es importante que tú te duches."}, "text": {"en": "It is important for you to take a shower."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Es importante que él se duche."}, "text": {"en": "It is important for him to take a shower."}},
+          "She": {"sentence": {"es": "Es importante que ella se duche."}, "text": {"en": "It is important for her to take a shower."}},
+          "YouFormal": {"sentence": {"es": "Es importante que usted se duche."}, "text": {"en": "It is important for you to take a shower."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Es importante que nosotros nos duchemos."}, "text": {"en": "It is important for us to take a shower."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Es importante que vosotros os duchéis."}, "text": {"en": "It is important for you all to take a shower."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Es importante que ellos se duchen."}, "text": {"en": "It is important for them to take a shower."}},
+          "YouPluralFormal": {"sentence": {"es": "Es importante que ustedes se duchen."}, "text": {"en": "It is important for you all to take a shower."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Es necesario que me duche por la mañana?"}, "text": {"en": "Is it necessary for me to take a shower in the morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Es necesario que te duches por la mañana?"}, "text": {"en": "Is it necessary for you to take a shower in the morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Es necesario que él se duche por la mañana?"}, "text": {"en": "Is it necessary for him to take a shower in the morning?"}},
+          "She": {"sentence": {"es": "¿Es necesario que ella se duche por la mañana?"}, "text": {"en": "Is it necessary for her to take a shower in the morning?"}},
+          "YouFormal": {"sentence": {"es": "¿Es necesario que usted se duche por la mañana?"}, "text": {"en": "Is it necessary for you to take a shower in the morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Es necesario que nos duchemos por la mañana?"}, "text": {"en": "Is it necessary for us to take a shower in the morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Es necesario que os duchéis por la mañana?"}, "text": {"en": "Is it necessary for you all to take a shower in the morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Es necesario que se duchen por la mañana?"}, "text": {"en": "Is it necessary for them to take a shower in the morning?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Es necesario que ustedes se duchen por la mañana?"}, "text": {"en": "Is it necessary for you all to take a shower in the morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No es necesario que me duche después de correr."}, "text": {"en": "It is not necessary for me to take a shower after running."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No es necesario que te duches después de correr."}, "text": {"en": "It is not necessary for you to take a shower after running."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No es necesario que él se duche después de correr."}, "text": {"en": "It is not necessary for him to take a shower after running."}},
+          "She": {"sentence": {"es": "No es necesario que ella se duche después de correr."}, "text": {"en": "It is not necessary for her to take a shower after running."}},
+          "YouFormal": {"sentence": {"es": "No es necesario que usted se duche después de correr."}, "text": {"en": "It is not necessary for you to take a shower after running."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No es necesario que nos duchemos después de correr."}, "text": {"en": "It is not necessary for us to take a shower after running."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No es necesario que os duchéis después de correr."}, "text": {"en": "It is not necessary for you all to take a shower after running."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No es necesario que se duchen después de correr."}, "text": {"en": "It is not necessary for them to take a shower after running."}},
+          "YouPluralFormal": {"sentence": {"es": "No es necesario que ustedes se duchen después de correr."}, "text": {"en": "It is not necessary for you all to take a shower after running."}}
+        }
+      }
+    ],
+    "imperfectSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Era importante que yo me duchara."}, "text": {"en": "It was important for me to take a shower."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Era importante que tú te ducharas."}, "text": {"en": "It was important for you to take a shower."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Era importante que él se duchara."}, "text": {"en": "It was important for him to take a shower."}},
+          "She": {"sentence": {"es": "Era importante que ella se duchara."}, "text": {"en": "It was important for her to take a shower."}},
+          "YouFormal": {"sentence": {"es": "Era importante que usted se duchara."}, "text": {"en": "It was important for you to take a shower."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Era importante que nosotros nos ducháramos."}, "text": {"en": "It was important for us to take a shower."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Era importante que vosotros os ducharais."}, "text": {"en": "It was important for you all to take a shower."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Era importante que ellos se ducharan."}, "text": {"en": "It was important for them to take a shower."}},
+          "YouPluralFormal": {"sentence": {"es": "Era importante que ustedes se ducharan."}, "text": {"en": "It was important for you all to take a shower."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Era necesario que me duchara por la mañana?"}, "text": {"en": "Was it necessary for me to take a shower in the morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Era necesario que te ducharas por la mañana?"}, "text": {"en": "Was it necessary for you to take a shower in the morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Era necesario que él se duchara por la mañana?"}, "text": {"en": "Was it necessary for him to take a shower in the morning?"}},
+          "She": {"sentence": {"es": "¿Era necesario que ella se duchara por la mañana?"}, "text": {"en": "Was it necessary for her to take a shower in the morning?"}},
+          "YouFormal": {"sentence": {"es": "¿Era necesario que usted se duchara por la mañana?"}, "text": {"en": "Was it necessary for you to take a shower in the morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Era necesario que nos ducháramos por la mañana?"}, "text": {"en": "Was it necessary for us to take a shower in the morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Era necesario que os ducharais por la mañana?"}, "text": {"en": "Was it necessary for you all to take a shower in the morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Era necesario que se ducharan por la mañana?"}, "text": {"en": "Was it necessary for them to take a shower in the morning?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Era necesario que ustedes se ducharan por la mañana?"}, "text": {"en": "Was it necessary for you all to take a shower in the morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No era necesario que me duchara después de correr."}, "text": {"en": "It was not necessary for me to take a shower after running."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No era necesario que te ducharas después de correr."}, "text": {"en": "It was not necessary for you to take a shower after running."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No era necesario que él se duchara después de correr."}, "text": {"en": "It was not necessary for him to take a shower after running."}},
+          "She": {"sentence": {"es": "No era necesario que ella se duchara después de correr."}, "text": {"en": "It was not necessary for her to take a shower after running."}},
+          "YouFormal": {"sentence": {"es": "No era necesario que usted se duchara después de correr."}, "text": {"en": "It was not necessary for you to take a shower after running."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No era necesario que nos ducháramos después de correr."}, "text": {"en": "It was not necessary for us to take a shower after running."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No era necesario que os ducharais después de correr."}, "text": {"en": "It was not necessary for you all to take a shower after running."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No era necesario que se ducharan después de correr."}, "text": {"en": "It was not necessary for them to take a shower after running."}},
+          "YouPluralFormal": {"sentence": {"es": "No era necesario que ustedes se ducharan después de correr."}, "text": {"en": "It was not necessary for you all to take a shower after running."}}
         }
       }
     ]

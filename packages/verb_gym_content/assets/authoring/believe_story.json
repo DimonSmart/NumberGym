@@ -9,477 +9,1408 @@
     "meaning": {
       "en": {
         "short": "to believe a story",
-        "description": "Practice to believe a story in present, past, and future sentences."
+        "description": "Practice this meaning in varied everyday contexts and verb forms."
       },
       "es": {
         "short": "creer una historia",
-        "description": "Practicar creer una historia en frases de presente, pasado y futuro."
+        "description": "Practica este significado en situaciones cotidianas y distintas formas verbales."
       }
     }
-  },
+  }
+,
   "examples": {
     "presentIndicative": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo creo una historia."
-            },
-            "text": {
-              "en": "I believe a story."
-            }
-          }
+          "I": {"sentence": {"es": "Yo creo una historia."}, "text": {"en": "I believe a story."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú crees una historia."
-            },
-            "text": {
-              "en": "You believe a story."
-            }
-          }
+          "You": {"sentence": {"es": "Tú crees una historia."}, "text": {"en": "You believe a story."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él cree una historia."
-            },
-            "text": {
-              "en": "He believes a story."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella cree una historia."
-            },
-            "text": {
-              "en": "She believes a story."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted cree una historia."
-            },
-            "text": {
-              "en": "You believe a story."
-            }
-          }
+          "He": {"sentence": {"es": "Él cree una historia."}, "text": {"en": "He believes a story."}},
+          "She": {"sentence": {"es": "Ella cree una historia."}, "text": {"en": "She believes a story."}},
+          "YouFormal": {"sentence": {"es": "Usted cree una historia."}, "text": {"en": "You believe a story."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros creemos una historia."
-            },
-            "text": {
-              "en": "We believe a story."
-            }
-          }
+          "We": {"sentence": {"es": "Nosotros creemos una historia."}, "text": {"en": "We believe a story."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros creéis una historia."
-            },
-            "text": {
-              "en": "You believe a story."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Vosotros creéis una historia."}, "text": {"en": "You all believe a story."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos creen una historia."
-            },
-            "text": {
-              "en": "They believe a story."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes creen una historia."
-            },
-            "text": {
-              "en": "You believe a story."
-            }
-          }
+          "They": {"sentence": {"es": "Ellos creen una historia."}, "text": {"en": "They believe a story."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes creen una historia."}, "text": {"en": "You all believe a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Creo al testigo."}, "text": {"en": "I believe the witness."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Crees al testigo?"}, "text": {"en": "Do you believe the witness?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él cree al testigo?"}, "text": {"en": "Does he believe the witness?"}},
+          "She": {"sentence": {"es": "¿Ella cree al testigo?"}, "text": {"en": "Does she believe the witness?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted cree al testigo?"}, "text": {"en": "Do you believe the witness?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Creemos al testigo?"}, "text": {"en": "Do we believe the witness?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Creéis al testigo?"}, "text": {"en": "Do you all believe the witness?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Creen al testigo?"}, "text": {"en": "Do they believe the witness?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes creen al testigo?"}, "text": {"en": "Do you all believe the witness?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No creo lo que dice Ana."}, "text": {"en": "I do not believe what Ana says."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No crees lo que dice Ana."}, "text": {"en": "You do not believe what Ana says."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él no cree lo que dice Ana."}, "text": {"en": "He does not believe what Ana says."}},
+          "She": {"sentence": {"es": "Ella no cree lo que dice Ana."}, "text": {"en": "She does not believe what Ana says."}},
+          "YouFormal": {"sentence": {"es": "Usted no cree lo que dice Ana."}, "text": {"en": "You do not believe what Ana says."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No creemos lo que dice Ana."}, "text": {"en": "We do not believe what Ana says."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No creéis lo que dice Ana."}, "text": {"en": "You all do not believe what Ana says."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No creen lo que dice Ana."}, "text": {"en": "They do not believe what Ana says."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes no creen lo que dice Ana."}, "text": {"en": "You all do not believe what Ana says."}}
+        }
+      }
+    ],
+    "presentPerfect": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta semana, yo he creído una historia."}, "text": {"en": "This week, I have believed a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Esta mañana, tú has creído una historia."}, "text": {"en": "This morning, you have believed a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Últimamente, él ha creído una historia."}, "text": {"en": "Lately, he has believed a story."}},
+          "She": {"sentence": {"es": "Hoy, ella ha creído una historia."}, "text": {"en": "Today, she has believed a story."}},
+          "YouFormal": {"sentence": {"es": "Esta semana, usted ha creído una historia."}, "text": {"en": "This week, you have believed a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Esta mañana, nosotros hemos creído una historia."}, "text": {"en": "This morning, we have believed a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Últimamente, vosotros habéis creído una historia."}, "text": {"en": "Lately, you all have believed a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Hoy, ellos han creído una historia."}, "text": {"en": "Today, they have believed a story."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta semana, ustedes han creído una historia."}, "text": {"en": "This week, you all have believed a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta mañana, he creído al testigo."}, "text": {"en": "This morning, I have believed the witness."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Has creído al testigo últimamente?"}, "text": {"en": "Have you believed the witness lately?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él ha creído al testigo hoy?"}, "text": {"en": "Has he believed the witness today?"}},
+          "She": {"sentence": {"es": "¿Ella ha creído al testigo esta semana?"}, "text": {"en": "Has she believed the witness this week?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted ha creído al testigo esta mañana?"}, "text": {"en": "Have you believed the witness this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Hemos creído al testigo últimamente?"}, "text": {"en": "Have we believed the witness lately?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Habéis creído al testigo hoy?"}, "text": {"en": "Have you all believed the witness today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Han creído al testigo esta semana?"}, "text": {"en": "Have they believed the witness this week?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes han creído al testigo esta mañana?"}, "text": {"en": "Have you all believed the witness this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todavía no he creído lo que dice Ana."}, "text": {"en": "I have not believed what Ana says yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todavía no has creído lo que dice Ana."}, "text": {"en": "You have not believed what Ana says yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él todavía no ha creído lo que dice Ana."}, "text": {"en": "He has not believed what Ana says yet."}},
+          "She": {"sentence": {"es": "Ella todavía no ha creído lo que dice Ana."}, "text": {"en": "She has not believed what Ana says yet."}},
+          "YouFormal": {"sentence": {"es": "Usted todavía no ha creído lo que dice Ana."}, "text": {"en": "You have not believed what Ana says yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todavía no hemos creído lo que dice Ana."}, "text": {"en": "We have not believed what Ana says yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todavía no habéis creído lo que dice Ana."}, "text": {"en": "You all have not believed what Ana says yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todavía no han creído lo que dice Ana."}, "text": {"en": "They have not believed what Ana says yet."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes todavía no han creído lo que dice Ana."}, "text": {"en": "You all have not believed what Ana says yet."}}
         }
       }
     ],
     "preterite": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo creí una historia ayer."
-            },
-            "text": {
-              "en": "I believed a story yesterday."
-            }
-          }
+          "I": {"sentence": {"es": "Anoche, yo creí una historia."}, "text": {"en": "Last night, I believed a story."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú creiste una historia ayer."
-            },
-            "text": {
-              "en": "You believed a story yesterday."
-            }
-          }
+          "You": {"sentence": {"es": "Ayer, tú creíste una historia."}, "text": {"en": "Yesterday, you believed a story."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él creió una historia ayer."
-            },
-            "text": {
-              "en": "He believed a story yesterday."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella creió una historia ayer."
-            },
-            "text": {
-              "en": "She believed a story yesterday."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted creió una historia ayer."
-            },
-            "text": {
-              "en": "You believed a story yesterday."
-            }
-          }
+          "He": {"sentence": {"es": "El lunes pasado, él creyó una historia."}, "text": {"en": "Last Monday, he believed a story."}},
+          "She": {"sentence": {"es": "La semana pasada, ella creyó una historia."}, "text": {"en": "Last week, she believed a story."}},
+          "YouFormal": {"sentence": {"es": "Hace dos días, usted creyó una historia."}, "text": {"en": "Two days ago, you believed a story."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros creimos una historia ayer."
-            },
-            "text": {
-              "en": "We believed a story yesterday."
-            }
-          }
+          "We": {"sentence": {"es": "El otro día, nosotros creímos una historia."}, "text": {"en": "The other day, we believed a story."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros creisteis una historia ayer."
-            },
-            "text": {
-              "en": "You believed a story yesterday."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Anoche, vosotros creísteis una historia."}, "text": {"en": "Last night, you all believed a story."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos creieron una historia ayer."
-            },
-            "text": {
-              "en": "They believed a story yesterday."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes creieron una historia ayer."
-            },
-            "text": {
-              "en": "You believed a story yesterday."
-            }
-          }
+          "They": {"sentence": {"es": "Ayer, ellos creyeron una historia."}, "text": {"en": "Yesterday, they believed a story."}},
+          "YouPluralFormal": {"sentence": {"es": "El lunes pasado, ustedes creyeron una historia."}, "text": {"en": "Last Monday, you all believed a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Ayer, creí al testigo."}, "text": {"en": "Yesterday, I believed the witness."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Creíste al testigo el lunes pasado?"}, "text": {"en": "Did you believe the witness last Monday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él creyó al testigo la semana pasada?"}, "text": {"en": "Did he believe the witness last week?"}},
+          "She": {"sentence": {"es": "¿Ella creyó al testigo hace dos días?"}, "text": {"en": "Did she believe the witness two days ago?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted creyó al testigo el otro día?"}, "text": {"en": "Did you believe the witness the other day?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Creímos al testigo anoche?"}, "text": {"en": "Did we believe the witness last night?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Creísteis al testigo ayer?"}, "text": {"en": "Did you all believe the witness yesterday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Creyeron al testigo el lunes pasado?"}, "text": {"en": "Did they believe the witness last Monday?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes creyeron al testigo la semana pasada?"}, "text": {"en": "Did you all believe the witness last week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "El lunes pasado, no creí lo que dice Ana."}, "text": {"en": "Last Monday, I did not believe what Ana says."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "La semana pasada, no creíste lo que dice Ana."}, "text": {"en": "Last week, you did not believe what Ana says."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Hace dos días, él no creyó lo que dice Ana."}, "text": {"en": "Two days ago, he did not believe what Ana says."}},
+          "She": {"sentence": {"es": "El otro día, ella no creyó lo que dice Ana."}, "text": {"en": "The other day, she did not believe what Ana says."}},
+          "YouFormal": {"sentence": {"es": "Anoche, usted no creyó lo que dice Ana."}, "text": {"en": "Last night, you did not believe what Ana says."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Ayer, no creímos lo que dice Ana."}, "text": {"en": "Yesterday, we did not believe what Ana says."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "El lunes pasado, no creísteis lo que dice Ana."}, "text": {"en": "Last Monday, you all did not believe what Ana says."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "La semana pasada, no creyeron lo que dice Ana."}, "text": {"en": "Last week, they did not believe what Ana says."}},
+          "YouPluralFormal": {"sentence": {"es": "Hace dos días, ustedes no creyeron lo que dice Ana."}, "text": {"en": "Two days ago, you all did not believe what Ana says."}}
+        }
+      }
+    ],
+    "imperfectIndicative": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En aquella época, yo creía una historia."}, "text": {"en": "Back then, I believed a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Por aquel entonces, tú creías una historia."}, "text": {"en": "At that time, you believed a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Todos los días en aquella época, él creía una historia."}, "text": {"en": "Every day back then, he believed a story."}},
+          "She": {"sentence": {"es": "Antes, ella creía una historia."}, "text": {"en": "In the past, she believed a story."}},
+          "YouFormal": {"sentence": {"es": "En aquella época, usted creía una historia."}, "text": {"en": "Back then, you believed a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Por aquel entonces, nosotros creíamos una historia."}, "text": {"en": "At that time, we believed a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todos los días en aquella época, vosotros creíais una historia."}, "text": {"en": "Every day back then, you all believed a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Antes, ellos creían una historia."}, "text": {"en": "In the past, they believed a story."}},
+          "YouPluralFormal": {"sentence": {"es": "En aquella época, ustedes creían una historia."}, "text": {"en": "Back then, you all believed a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Por aquel entonces, creía al testigo."}, "text": {"en": "At that time, I believed the witness."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Creías al testigo todos los días en aquella época?"}, "text": {"en": "Did you believe the witness every day back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él creía al testigo antes?"}, "text": {"en": "Did he believe the witness in the past?"}},
+          "She": {"sentence": {"es": "¿Ella creía al testigo en aquella época?"}, "text": {"en": "Did she believe the witness back then?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted creía al testigo por aquel entonces?"}, "text": {"en": "Did you believe the witness at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Creíamos al testigo todos los días en aquella época?"}, "text": {"en": "Did we believe the witness every day back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Creíais al testigo antes?"}, "text": {"en": "Did you all believe the witness in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Creían al testigo en aquella época?"}, "text": {"en": "Did they believe the witness back then?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes creían al testigo por aquel entonces?"}, "text": {"en": "Did you all believe the witness at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todos los días en aquella época, no creía lo que dice Ana."}, "text": {"en": "Every day back then, I did not believe what Ana says."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Antes, no creías lo que dice Ana."}, "text": {"en": "In the past, you did not believe what Ana says."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En aquella época, él no creía lo que dice Ana."}, "text": {"en": "Back then, he did not believe what Ana says."}},
+          "She": {"sentence": {"es": "Por aquel entonces, ella no creía lo que dice Ana."}, "text": {"en": "At that time, she did not believe what Ana says."}},
+          "YouFormal": {"sentence": {"es": "Todos los días en aquella época, usted no creía lo que dice Ana."}, "text": {"en": "Every day back then, you did not believe what Ana says."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Antes, no creíamos lo que dice Ana."}, "text": {"en": "In the past, we did not believe what Ana says."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En aquella época, no creíais lo que dice Ana."}, "text": {"en": "Back then, you all did not believe what Ana says."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Por aquel entonces, no creían lo que dice Ana."}, "text": {"en": "At that time, they did not believe what Ana says."}},
+          "YouPluralFormal": {"sentence": {"es": "Todos los días en aquella época, ustedes no creían lo que dice Ana."}, "text": {"en": "Every day back then, you all did not believe what Ana says."}}
+        }
+      }
+    ],
+    "nearFuture": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Mañana, yo voy a creer una historia."}, "text": {"en": "Tomorrow, I am going to believe a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Esta tarde, tú vas a creer una historia."}, "text": {"en": "This afternoon, you are going to believe a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Dentro de un rato, él va a creer una historia."}, "text": {"en": "In a little while, he is going to believe a story."}},
+          "She": {"sentence": {"es": "Este fin de semana, ella va a creer una historia."}, "text": {"en": "This weekend, she is going to believe a story."}},
+          "YouFormal": {"sentence": {"es": "En unos minutos, usted va a creer una historia."}, "text": {"en": "In a few minutes, you are going to believe a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Mañana, nosotros vamos a creer una historia."}, "text": {"en": "Tomorrow, we are going to believe a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta tarde, vosotros vais a creer una historia."}, "text": {"en": "This afternoon, you all are going to believe a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Dentro de un rato, ellos van a creer una historia."}, "text": {"en": "In a little while, they are going to believe a story."}},
+          "YouPluralFormal": {"sentence": {"es": "Este fin de semana, ustedes van a creer una historia."}, "text": {"en": "This weekend, you all are going to believe a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta tarde, voy a creer al testigo."}, "text": {"en": "This afternoon, I am going to believe the witness."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Vas a creer al testigo dentro de un rato?"}, "text": {"en": "Are you going to believe the witness in a little while?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él va a creer al testigo este fin de semana?"}, "text": {"en": "Is he going to believe the witness this weekend?"}},
+          "She": {"sentence": {"es": "¿Ella va a creer al testigo en unos minutos?"}, "text": {"en": "Is she going to believe the witness in a few minutes?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted va a creer al testigo mañana?"}, "text": {"en": "Are you going to believe the witness tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Vamos a creer al testigo esta tarde?"}, "text": {"en": "Are we going to believe the witness this afternoon?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Vais a creer al testigo dentro de un rato?"}, "text": {"en": "Are you all going to believe the witness in a little while?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Van a creer al testigo este fin de semana?"}, "text": {"en": "Are they going to believe the witness this weekend?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes van a creer al testigo en unos minutos?"}, "text": {"en": "Are you all going to believe the witness in a few minutes?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Dentro de un rato, no voy a creer lo que dice Ana."}, "text": {"en": "In a little while, I am not going to believe what Ana says."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Este fin de semana, no vas a creer lo que dice Ana."}, "text": {"en": "This weekend, you are not going to believe what Ana says."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En unos minutos, él no va a creer lo que dice Ana."}, "text": {"en": "In a few minutes, he is not going to believe what Ana says."}},
+          "She": {"sentence": {"es": "Mañana, ella no va a creer lo que dice Ana."}, "text": {"en": "Tomorrow, she is not going to believe what Ana says."}},
+          "YouFormal": {"sentence": {"es": "Esta tarde, usted no va a creer lo que dice Ana."}, "text": {"en": "This afternoon, you are not going to believe what Ana says."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Dentro de un rato, no vamos a creer lo que dice Ana."}, "text": {"en": "In a little while, we are not going to believe what Ana says."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Este fin de semana, no vais a creer lo que dice Ana."}, "text": {"en": "This weekend, you all are not going to believe what Ana says."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En unos minutos, no van a creer lo que dice Ana."}, "text": {"en": "In a few minutes, they are not going to believe what Ana says."}},
+          "YouPluralFormal": {"sentence": {"es": "Mañana, ustedes no van a creer lo que dice Ana."}, "text": {"en": "Tomorrow, you all are not going to believe what Ana says."}}
         }
       }
     ],
     "futureSimple": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo creeré una historia mañana."
-            },
-            "text": {
-              "en": "I will believe a story tomorrow."
-            }
-          }
+          "I": {"sentence": {"es": "Esta noche, yo creeré una historia."}, "text": {"en": "Tonight, I will believe a story."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú creerás una historia mañana."
-            },
-            "text": {
-              "en": "You will believe a story tomorrow."
-            }
-          }
+          "You": {"sentence": {"es": "Mañana, tú creerás una historia."}, "text": {"en": "Tomorrow, you will believe a story."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él creerá una historia mañana."
-            },
-            "text": {
-              "en": "He will believe a story tomorrow."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella creerá una historia mañana."
-            },
-            "text": {
-              "en": "She will believe a story tomorrow."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted creerá una historia mañana."
-            },
-            "text": {
-              "en": "You will believe a story tomorrow."
-            }
-          }
+          "He": {"sentence": {"es": "La semana que viene, él creerá una historia."}, "text": {"en": "Next week, he will believe a story."}},
+          "She": {"sentence": {"es": "Más tarde, ella creerá una historia."}, "text": {"en": "Later, she will believe a story."}},
+          "YouFormal": {"sentence": {"es": "Dentro de dos días, usted creerá una historia."}, "text": {"en": "In two days, you will believe a story."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros creeremos una historia mañana."
-            },
-            "text": {
-              "en": "We will believe a story tomorrow."
-            }
-          }
+          "We": {"sentence": {"es": "Esta noche, nosotros creeremos una historia."}, "text": {"en": "Tonight, we will believe a story."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros creeréis una historia mañana."
-            },
-            "text": {
-              "en": "You will believe a story tomorrow."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Mañana, vosotros creeréis una historia."}, "text": {"en": "Tomorrow, you all will believe a story."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos creerán una historia mañana."
-            },
-            "text": {
-              "en": "They will believe a story tomorrow."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes creerán una historia mañana."
-            },
-            "text": {
-              "en": "You will believe a story tomorrow."
-            }
-          }
+          "They": {"sentence": {"es": "La semana que viene, ellos creerán una historia."}, "text": {"en": "Next week, they will believe a story."}},
+          "YouPluralFormal": {"sentence": {"es": "Más tarde, ustedes creerán una historia."}, "text": {"en": "Later, you all will believe a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Mañana, creeré al testigo."}, "text": {"en": "Tomorrow, I will believe the witness."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Creerás al testigo la semana que viene?"}, "text": {"en": "Will you believe the witness next week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él creerá al testigo más tarde?"}, "text": {"en": "Will he believe the witness later?"}},
+          "She": {"sentence": {"es": "¿Ella creerá al testigo dentro de dos días?"}, "text": {"en": "Will she believe the witness in two days?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted creerá al testigo esta noche?"}, "text": {"en": "Will you believe the witness tonight?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Creeremos al testigo mañana?"}, "text": {"en": "Will we believe the witness tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Creeréis al testigo la semana que viene?"}, "text": {"en": "Will you all believe the witness next week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Creerán al testigo más tarde?"}, "text": {"en": "Will they believe the witness later?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes creerán al testigo dentro de dos días?"}, "text": {"en": "Will you all believe the witness in two days?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "La semana que viene, no creeré lo que dice Ana."}, "text": {"en": "Next week, I will not believe what Ana says."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Más tarde, no creerás lo que dice Ana."}, "text": {"en": "Later, you will not believe what Ana says."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Dentro de dos días, él no creerá lo que dice Ana."}, "text": {"en": "In two days, he will not believe what Ana says."}},
+          "She": {"sentence": {"es": "Esta noche, ella no creerá lo que dice Ana."}, "text": {"en": "Tonight, she will not believe what Ana says."}},
+          "YouFormal": {"sentence": {"es": "Mañana, usted no creerá lo que dice Ana."}, "text": {"en": "Tomorrow, you will not believe what Ana says."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "La semana que viene, no creeremos lo que dice Ana."}, "text": {"en": "Next week, we will not believe what Ana says."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Más tarde, no creeréis lo que dice Ana."}, "text": {"en": "Later, you all will not believe what Ana says."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Dentro de dos días, no creerán lo que dice Ana."}, "text": {"en": "In two days, they will not believe what Ana says."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta noche, ustedes no creerán lo que dice Ana."}, "text": {"en": "Tonight, you all will not believe what Ana says."}}
+        }
+      }
+    ],
+    "conditionalSimple": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Con más tiempo, yo creería una historia."}, "text": {"en": "With more time, I would believe a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En ese caso, tú creerías una historia."}, "text": {"en": "In that case, you would believe a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Si fuera posible, él creería una historia."}, "text": {"en": "If possible, he would believe a story."}},
+          "She": {"sentence": {"es": "Con más tiempo, ella creería una historia."}, "text": {"en": "With more time, she would believe a story."}},
+          "YouFormal": {"sentence": {"es": "En ese caso, usted creería una historia."}, "text": {"en": "In that case, you would believe a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Si fuera posible, nosotros creeríamos una historia."}, "text": {"en": "If possible, we would believe a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Con más tiempo, vosotros creeríais una historia."}, "text": {"en": "With more time, you all would believe a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En ese caso, ellos creerían una historia."}, "text": {"en": "In that case, they would believe a story."}},
+          "YouPluralFormal": {"sentence": {"es": "Si fuera posible, ustedes creerían una historia."}, "text": {"en": "If possible, you all would believe a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En ese caso, creería al testigo."}, "text": {"en": "In that case, I would believe the witness."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Creerías al testigo si fuera posible?"}, "text": {"en": "Would you believe the witness if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él creería al testigo con más tiempo?"}, "text": {"en": "Would he believe the witness with more time?"}},
+          "She": {"sentence": {"es": "¿Ella creería al testigo en ese caso?"}, "text": {"en": "Would she believe the witness in that case?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted creería al testigo si fuera posible?"}, "text": {"en": "Would you believe the witness if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Creeríamos al testigo con más tiempo?"}, "text": {"en": "Would we believe the witness with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Creeríais al testigo en ese caso?"}, "text": {"en": "Would you all believe the witness in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Creerían al testigo si fuera posible?"}, "text": {"en": "Would they believe the witness if possible?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes creerían al testigo con más tiempo?"}, "text": {"en": "Would you all believe the witness with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Si fuera posible, no creería lo que dice Ana."}, "text": {"en": "If possible, I would not believe what Ana says."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Con más tiempo, no creerías lo que dice Ana."}, "text": {"en": "With more time, you would not believe what Ana says."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En ese caso, él no creería lo que dice Ana."}, "text": {"en": "In that case, he would not believe what Ana says."}},
+          "She": {"sentence": {"es": "Si fuera posible, ella no creería lo que dice Ana."}, "text": {"en": "If possible, she would not believe what Ana says."}},
+          "YouFormal": {"sentence": {"es": "Con más tiempo, usted no creería lo que dice Ana."}, "text": {"en": "With more time, you would not believe what Ana says."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En ese caso, no creeríamos lo que dice Ana."}, "text": {"en": "In that case, we would not believe what Ana says."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Si fuera posible, no creeríais lo que dice Ana."}, "text": {"en": "If possible, you all would not believe what Ana says."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Con más tiempo, no creerían lo que dice Ana."}, "text": {"en": "With more time, they would not believe what Ana says."}},
+          "YouPluralFormal": {"sentence": {"es": "En ese caso, ustedes no creerían lo que dice Ana."}, "text": {"en": "In that case, you all would not believe what Ana says."}}
+        }
+      }
+    ],
+    "presentSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Es importante que yo crea una historia."}, "text": {"en": "It is important for me to believe a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Es importante que tú creas una historia."}, "text": {"en": "It is important for you to believe a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Es importante que él crea una historia."}, "text": {"en": "It is important for him to believe a story."}},
+          "She": {"sentence": {"es": "Es importante que ella crea una historia."}, "text": {"en": "It is important for her to believe a story."}},
+          "YouFormal": {"sentence": {"es": "Es importante que usted crea una historia."}, "text": {"en": "It is important for you to believe a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Es importante que nosotros creamos una historia."}, "text": {"en": "It is important for us to believe a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Es importante que vosotros creáis una historia."}, "text": {"en": "It is important for you all to believe a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Es importante que ellos crean una historia."}, "text": {"en": "It is important for them to believe a story."}},
+          "YouPluralFormal": {"sentence": {"es": "Es importante que ustedes crean una historia."}, "text": {"en": "It is important for you all to believe a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Es necesario que crea al testigo?"}, "text": {"en": "Is it necessary for me to believe the witness?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Es necesario que creas al testigo?"}, "text": {"en": "Is it necessary for you to believe the witness?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Es necesario que él crea al testigo?"}, "text": {"en": "Is it necessary for him to believe the witness?"}},
+          "She": {"sentence": {"es": "¿Es necesario que ella crea al testigo?"}, "text": {"en": "Is it necessary for her to believe the witness?"}},
+          "YouFormal": {"sentence": {"es": "¿Es necesario que usted crea al testigo?"}, "text": {"en": "Is it necessary for you to believe the witness?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Es necesario que creamos al testigo?"}, "text": {"en": "Is it necessary for us to believe the witness?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Es necesario que creáis al testigo?"}, "text": {"en": "Is it necessary for you all to believe the witness?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Es necesario que crean al testigo?"}, "text": {"en": "Is it necessary for them to believe the witness?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Es necesario que ustedes crean al testigo?"}, "text": {"en": "Is it necessary for you all to believe the witness?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No es necesario que crea lo que dice Ana."}, "text": {"en": "It is not necessary for me to believe what Ana says."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No es necesario que creas lo que dice Ana."}, "text": {"en": "It is not necessary for you to believe what Ana says."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No es necesario que él crea lo que dice Ana."}, "text": {"en": "It is not necessary for him to believe what Ana says."}},
+          "She": {"sentence": {"es": "No es necesario que ella crea lo que dice Ana."}, "text": {"en": "It is not necessary for her to believe what Ana says."}},
+          "YouFormal": {"sentence": {"es": "No es necesario que usted crea lo que dice Ana."}, "text": {"en": "It is not necessary for you to believe what Ana says."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No es necesario que creamos lo que dice Ana."}, "text": {"en": "It is not necessary for us to believe what Ana says."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No es necesario que creáis lo que dice Ana."}, "text": {"en": "It is not necessary for you all to believe what Ana says."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No es necesario que crean lo que dice Ana."}, "text": {"en": "It is not necessary for them to believe what Ana says."}},
+          "YouPluralFormal": {"sentence": {"es": "No es necesario que ustedes crean lo que dice Ana."}, "text": {"en": "It is not necessary for you all to believe what Ana says."}}
+        }
+      }
+    ],
+    "imperfectSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Era importante que yo creyera una historia."}, "text": {"en": "It was important for me to believe a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Era importante que tú creyeras una historia."}, "text": {"en": "It was important for you to believe a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Era importante que él creyera una historia."}, "text": {"en": "It was important for him to believe a story."}},
+          "She": {"sentence": {"es": "Era importante que ella creyera una historia."}, "text": {"en": "It was important for her to believe a story."}},
+          "YouFormal": {"sentence": {"es": "Era importante que usted creyera una historia."}, "text": {"en": "It was important for you to believe a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Era importante que nosotros creyéramos una historia."}, "text": {"en": "It was important for us to believe a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Era importante que vosotros creyerais una historia."}, "text": {"en": "It was important for you all to believe a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Era importante que ellos creyeran una historia."}, "text": {"en": "It was important for them to believe a story."}},
+          "YouPluralFormal": {"sentence": {"es": "Era importante que ustedes creyeran una historia."}, "text": {"en": "It was important for you all to believe a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Era necesario que creyera al testigo?"}, "text": {"en": "Was it necessary for me to believe the witness?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Era necesario que creyeras al testigo?"}, "text": {"en": "Was it necessary for you to believe the witness?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Era necesario que él creyera al testigo?"}, "text": {"en": "Was it necessary for him to believe the witness?"}},
+          "She": {"sentence": {"es": "¿Era necesario que ella creyera al testigo?"}, "text": {"en": "Was it necessary for her to believe the witness?"}},
+          "YouFormal": {"sentence": {"es": "¿Era necesario que usted creyera al testigo?"}, "text": {"en": "Was it necessary for you to believe the witness?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Era necesario que creyéramos al testigo?"}, "text": {"en": "Was it necessary for us to believe the witness?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Era necesario que creyerais al testigo?"}, "text": {"en": "Was it necessary for you all to believe the witness?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Era necesario que creyeran al testigo?"}, "text": {"en": "Was it necessary for them to believe the witness?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Era necesario que ustedes creyeran al testigo?"}, "text": {"en": "Was it necessary for you all to believe the witness?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No era necesario que creyera lo que dice Ana."}, "text": {"en": "It was not necessary for me to believe what Ana says."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No era necesario que creyeras lo que dice Ana."}, "text": {"en": "It was not necessary for you to believe what Ana says."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No era necesario que él creyera lo que dice Ana."}, "text": {"en": "It was not necessary for him to believe what Ana says."}},
+          "She": {"sentence": {"es": "No era necesario que ella creyera lo que dice Ana."}, "text": {"en": "It was not necessary for her to believe what Ana says."}},
+          "YouFormal": {"sentence": {"es": "No era necesario que usted creyera lo que dice Ana."}, "text": {"en": "It was not necessary for you to believe what Ana says."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No era necesario que creyéramos lo que dice Ana."}, "text": {"en": "It was not necessary for us to believe what Ana says."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No era necesario que creyerais lo que dice Ana."}, "text": {"en": "It was not necessary for you all to believe what Ana says."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No era necesario que creyeran lo que dice Ana."}, "text": {"en": "It was not necessary for them to believe what Ana says."}},
+          "YouPluralFormal": {"sentence": {"es": "No era necesario que ustedes creyeran lo que dice Ana."}, "text": {"en": "It was not necessary for you all to believe what Ana says."}}
         }
       }
     ]

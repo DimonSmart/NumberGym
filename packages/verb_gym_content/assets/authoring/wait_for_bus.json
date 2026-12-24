@@ -9,477 +9,1459 @@
     "meaning": {
       "en": {
         "short": "to wait for the bus",
-        "description": "Practice to wait for the bus in present, past, and future sentences."
+        "description": "Practice this meaning in varied everyday contexts and verb forms."
       },
       "es": {
         "short": "esperar el autobús",
-        "description": "Practicar esperar el autobús en frases de presente, pasado y futuro."
+        "description": "Practica este significado en situaciones cotidianas y distintas formas verbales."
       }
     }
-  },
+  }
+,
   "examples": {
     "presentIndicative": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo espero el autobús."
-            },
-            "text": {
-              "en": "I wait for the bus."
-            }
-          }
+          "I": {"sentence": {"es": "A veces, yo espero el autobús."}, "text": {"en": "Sometimes, I wait for the bus."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú esperas el autobús."
-            },
-            "text": {
-              "en": "You wait for the bus."
-            }
-          }
+          "You": {"sentence": {"es": "Por lo general, tú esperas el autobús."}, "text": {"en": "Usually, you wait for the bus."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él espera el autobús."
-            },
-            "text": {
-              "en": "He waits for the bus."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella espera el autobús."
-            },
-            "text": {
-              "en": "She waits for the bus."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted espera el autobús."
-            },
-            "text": {
-              "en": "You wait for the bus."
-            }
-          }
+          "He": {"sentence": {"es": "Normalmente, él espera el autobús."}, "text": {"en": "Normally, he waits for the bus."}},
+          "She": {"sentence": {"es": "A menudo, ella espera el autobús."}, "text": {"en": "Often, she waits for the bus."}},
+          "YouFormal": {"sentence": {"es": "A veces, usted espera el autobús."}, "text": {"en": "Sometimes, you wait for the bus."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros esperamos el autobús."
-            },
-            "text": {
-              "en": "We wait for the bus."
-            }
-          }
+          "We": {"sentence": {"es": "Por lo general, nosotros esperamos el autobús."}, "text": {"en": "Usually, we wait for the bus."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros esperáis el autobús."
-            },
-            "text": {
-              "en": "You wait for the bus."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Normalmente, vosotros esperáis el autobús."}, "text": {"en": "Normally, you all wait for the bus."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos esperan el autobús."
-            },
-            "text": {
-              "en": "They wait for the bus."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes esperan el autobús."
-            },
-            "text": {
-              "en": "You wait for the bus."
-            }
-          }
+          "They": {"sentence": {"es": "A menudo, ellos esperan el autobús."}, "text": {"en": "Often, they wait for the bus."}},
+          "YouPluralFormal": {"sentence": {"es": "A veces, ustedes esperan el autobús."}, "text": {"en": "Sometimes, you all wait for the bus."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Por lo general, espero a un amigo."}, "text": {"en": "Usually, I wait for a friend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Esperas a un amigo?"}, "text": {"en": "Do you wait for a friend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él espera a un amigo?"}, "text": {"en": "Does he wait for a friend?"}},
+          "She": {"sentence": {"es": "¿Ella espera a un amigo?"}, "text": {"en": "Does she wait for a friend?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted espera a un amigo?"}, "text": {"en": "Do you wait for a friend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Esperamos a un amigo?"}, "text": {"en": "Do we wait for a friend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Esperáis a un amigo?"}, "text": {"en": "Do you all wait for a friend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Esperan a un amigo?"}, "text": {"en": "Do they wait for a friend?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes esperan a un amigo?"}, "text": {"en": "Do you all wait for a friend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Normalmente, no espero en la estación."}, "text": {"en": "Normally, I do not wait at the station."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "A menudo, no esperas en la estación."}, "text": {"en": "Often, you do not wait at the station."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "A veces, él no espera en la estación."}, "text": {"en": "Sometimes, he does not wait at the station."}},
+          "She": {"sentence": {"es": "Por lo general, ella no espera en la estación."}, "text": {"en": "Usually, she does not wait at the station."}},
+          "YouFormal": {"sentence": {"es": "Normalmente, usted no espera en la estación."}, "text": {"en": "Normally, you do not wait at the station."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "A menudo, no esperamos en la estación."}, "text": {"en": "Often, we do not wait at the station."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "A veces, no esperáis en la estación."}, "text": {"en": "Sometimes, you all do not wait at the station."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Por lo general, no esperan en la estación."}, "text": {"en": "Usually, they do not wait at the station."}},
+          "YouPluralFormal": {"sentence": {"es": "Normalmente, ustedes no esperan en la estación."}, "text": {"en": "Normally, you all do not wait at the station."}}
+        }
+      }
+    ],
+    "presentPerfect": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta mañana, yo he esperado el autobús."}, "text": {"en": "This morning, I have waited for the bus."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Últimamente, tú has esperado el autobús."}, "text": {"en": "Lately, you have waited for the bus."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Hoy, él ha esperado el autobús."}, "text": {"en": "Today, he has waited for the bus."}},
+          "She": {"sentence": {"es": "Esta semana, ella ha esperado el autobús."}, "text": {"en": "This week, she has waited for the bus."}},
+          "YouFormal": {"sentence": {"es": "Esta mañana, usted ha esperado el autobús."}, "text": {"en": "This morning, you have waited for the bus."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Últimamente, nosotros hemos esperado el autobús."}, "text": {"en": "Lately, we have waited for the bus."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Hoy, vosotros habéis esperado el autobús."}, "text": {"en": "Today, you all have waited for the bus."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Esta semana, ellos han esperado el autobús."}, "text": {"en": "This week, they have waited for the bus."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta mañana, ustedes han esperado el autobús."}, "text": {"en": "This morning, you all have waited for the bus."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Últimamente, he esperado a un amigo."}, "text": {"en": "Lately, I have waited for a friend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Has esperado a un amigo hoy?"}, "text": {"en": "Have you waited for a friend today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él ha esperado a un amigo esta semana?"}, "text": {"en": "Has he waited for a friend this week?"}},
+          "She": {"sentence": {"es": "¿Ella ha esperado a un amigo esta mañana?"}, "text": {"en": "Has she waited for a friend this morning?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted ha esperado a un amigo últimamente?"}, "text": {"en": "Have you waited for a friend lately?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Hemos esperado a un amigo hoy?"}, "text": {"en": "Have we waited for a friend today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Habéis esperado a un amigo esta semana?"}, "text": {"en": "Have you all waited for a friend this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Han esperado a un amigo esta mañana?"}, "text": {"en": "Have they waited for a friend this morning?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes han esperado a un amigo últimamente?"}, "text": {"en": "Have you all waited for a friend lately?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todavía no he esperado en la estación."}, "text": {"en": "I have not waited at the station yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todavía no has esperado en la estación."}, "text": {"en": "You have not waited at the station yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él todavía no ha esperado en la estación."}, "text": {"en": "He has not waited at the station yet."}},
+          "She": {"sentence": {"es": "Ella todavía no ha esperado en la estación."}, "text": {"en": "She has not waited at the station yet."}},
+          "YouFormal": {"sentence": {"es": "Usted todavía no ha esperado en la estación."}, "text": {"en": "You have not waited at the station yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todavía no hemos esperado en la estación."}, "text": {"en": "We have not waited at the station yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todavía no habéis esperado en la estación."}, "text": {"en": "You all have not waited at the station yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todavía no han esperado en la estación."}, "text": {"en": "They have not waited at the station yet."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes todavía no han esperado en la estación."}, "text": {"en": "You all have not waited at the station yet."}}
         }
       }
     ],
     "preterite": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo esperé el autobús ayer."
-            },
-            "text": {
-              "en": "I waited for the bus yesterday."
-            }
-          }
+          "I": {"sentence": {"es": "El otro día, yo esperé el autobús."}, "text": {"en": "The other day, I waited for the bus."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú esperaste el autobús ayer."
-            },
-            "text": {
-              "en": "You waited for the bus yesterday."
-            }
-          }
+          "You": {"sentence": {"es": "Anoche, tú esperaste el autobús."}, "text": {"en": "Last night, you waited for the bus."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él esperó el autobús ayer."
-            },
-            "text": {
-              "en": "He waited for the bus yesterday."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella esperó el autobús ayer."
-            },
-            "text": {
-              "en": "She waited for the bus yesterday."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted esperó el autobús ayer."
-            },
-            "text": {
-              "en": "You waited for the bus yesterday."
-            }
-          }
+          "He": {"sentence": {"es": "Ayer, él esperó el autobús."}, "text": {"en": "Yesterday, he waited for the bus."}},
+          "She": {"sentence": {"es": "El lunes pasado, ella esperó el autobús."}, "text": {"en": "Last Monday, she waited for the bus."}},
+          "YouFormal": {"sentence": {"es": "La semana pasada, usted esperó el autobús."}, "text": {"en": "Last week, you waited for the bus."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros esperamos el autobús ayer."
-            },
-            "text": {
-              "en": "We waited for the bus yesterday."
-            }
-          }
+          "We": {"sentence": {"es": "Hace dos días, nosotros esperamos el autobús."}, "text": {"en": "Two days ago, we waited for the bus."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros esperasteis el autobús ayer."
-            },
-            "text": {
-              "en": "You waited for the bus yesterday."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "El otro día, vosotros esperasteis el autobús."}, "text": {"en": "The other day, you all waited for the bus."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos esperaron el autobús ayer."
-            },
-            "text": {
-              "en": "They waited for the bus yesterday."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes esperaron el autobús ayer."
-            },
-            "text": {
-              "en": "You waited for the bus yesterday."
-            }
-          }
+          "They": {"sentence": {"es": "Anoche, ellos esperaron el autobús."}, "text": {"en": "Last night, they waited for the bus."}},
+          "YouPluralFormal": {"sentence": {"es": "Ayer, ustedes esperaron el autobús."}, "text": {"en": "Yesterday, you all waited for the bus."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Anoche, esperé a un amigo."}, "text": {"en": "Last night, I waited for a friend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Esperaste a un amigo ayer?"}, "text": {"en": "Did you wait for a friend yesterday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él esperó a un amigo el lunes pasado?"}, "text": {"en": "Did he wait for a friend last Monday?"}},
+          "She": {"sentence": {"es": "¿Ella esperó a un amigo la semana pasada?"}, "text": {"en": "Did she wait for a friend last week?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted esperó a un amigo hace dos días?"}, "text": {"en": "Did you wait for a friend two days ago?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Esperamos a un amigo el otro día?"}, "text": {"en": "Did we wait for a friend the other day?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Esperasteis a un amigo anoche?"}, "text": {"en": "Did you all wait for a friend last night?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Esperaron a un amigo ayer?"}, "text": {"en": "Did they wait for a friend yesterday?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes esperaron a un amigo el lunes pasado?"}, "text": {"en": "Did you all wait for a friend last Monday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Ayer, no esperé en la estación."}, "text": {"en": "Yesterday, I did not wait at the station."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "El lunes pasado, no esperaste en la estación."}, "text": {"en": "Last Monday, you did not wait at the station."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "La semana pasada, él no esperó en la estación."}, "text": {"en": "Last week, he did not wait at the station."}},
+          "She": {"sentence": {"es": "Hace dos días, ella no esperó en la estación."}, "text": {"en": "Two days ago, she did not wait at the station."}},
+          "YouFormal": {"sentence": {"es": "El otro día, usted no esperó en la estación."}, "text": {"en": "The other day, you did not wait at the station."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Anoche, no esperamos en la estación."}, "text": {"en": "Last night, we did not wait at the station."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Ayer, no esperasteis en la estación."}, "text": {"en": "Yesterday, you all did not wait at the station."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "El lunes pasado, no esperaron en la estación."}, "text": {"en": "Last Monday, they did not wait at the station."}},
+          "YouPluralFormal": {"sentence": {"es": "La semana pasada, ustedes no esperaron en la estación."}, "text": {"en": "Last week, you all did not wait at the station."}}
+        }
+      }
+    ],
+    "imperfectIndicative": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Por aquel entonces, yo esperaba el autobús."}, "text": {"en": "At that time, I used to wait for the bus."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todos los días en aquella época, tú esperabas el autobús."}, "text": {"en": "Every day back then, you used to wait for the bus."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Antes, él esperaba el autobús."}, "text": {"en": "In the past, he used to wait for the bus."}},
+          "She": {"sentence": {"es": "En aquella época, ella esperaba el autobús."}, "text": {"en": "Back then, she used to wait for the bus."}},
+          "YouFormal": {"sentence": {"es": "Por aquel entonces, usted esperaba el autobús."}, "text": {"en": "At that time, you used to wait for the bus."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todos los días en aquella época, nosotros esperábamos el autobús."}, "text": {"en": "Every day back then, we used to wait for the bus."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Antes, vosotros esperabais el autobús."}, "text": {"en": "In the past, you all used to wait for the bus."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En aquella época, ellos esperaban el autobús."}, "text": {"en": "Back then, they used to wait for the bus."}},
+          "YouPluralFormal": {"sentence": {"es": "Por aquel entonces, ustedes esperaban el autobús."}, "text": {"en": "At that time, you all used to wait for the bus."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todos los días en aquella época, esperaba a un amigo."}, "text": {"en": "Every day back then, I used to wait for a friend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Esperabas a un amigo antes?"}, "text": {"en": "Did you use to wait for a friend in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él esperaba a un amigo en aquella época?"}, "text": {"en": "Did he use to wait for a friend back then?"}},
+          "She": {"sentence": {"es": "¿Ella esperaba a un amigo por aquel entonces?"}, "text": {"en": "Did she use to wait for a friend at that time?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted esperaba a un amigo todos los días en aquella época?"}, "text": {"en": "Did you use to wait for a friend every day back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Esperábamos a un amigo antes?"}, "text": {"en": "Did we use to wait for a friend in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Esperabais a un amigo en aquella época?"}, "text": {"en": "Did you all use to wait for a friend back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Esperaban a un amigo por aquel entonces?"}, "text": {"en": "Did they use to wait for a friend at that time?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes esperaban a un amigo todos los días en aquella época?"}, "text": {"en": "Did you all use to wait for a friend every day back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Antes, no esperaba en la estación."}, "text": {"en": "In the past, I did not use to wait at the station."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En aquella época, no esperabas en la estación."}, "text": {"en": "Back then, you did not use to wait at the station."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Por aquel entonces, él no esperaba en la estación."}, "text": {"en": "At that time, he did not use to wait at the station."}},
+          "She": {"sentence": {"es": "Todos los días en aquella época, ella no esperaba en la estación."}, "text": {"en": "Every day back then, she did not use to wait at the station."}},
+          "YouFormal": {"sentence": {"es": "Antes, usted no esperaba en la estación."}, "text": {"en": "In the past, you did not use to wait at the station."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En aquella época, no esperábamos en la estación."}, "text": {"en": "Back then, we did not use to wait at the station."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Por aquel entonces, no esperabais en la estación."}, "text": {"en": "At that time, you all did not use to wait at the station."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todos los días en aquella época, no esperaban en la estación."}, "text": {"en": "Every day back then, they did not use to wait at the station."}},
+          "YouPluralFormal": {"sentence": {"es": "Antes, ustedes no esperaban en la estación."}, "text": {"en": "In the past, you all did not use to wait at the station."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Cuando sonó el teléfono, yo esperaba el autobús."}, "text": {"en": "When the phone rang, I was waiting for the bus."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Cuando sonó el teléfono, tú esperabas el autobús."}, "text": {"en": "When the phone rang, you were waiting for the bus."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Cuando sonó el teléfono, él esperaba el autobús."}, "text": {"en": "When the phone rang, he was waiting for the bus."}},
+          "She": {"sentence": {"es": "Cuando sonó el teléfono, ella esperaba el autobús."}, "text": {"en": "When the phone rang, she was waiting for the bus."}},
+          "YouFormal": {"sentence": {"es": "Cuando sonó el teléfono, usted esperaba el autobús."}, "text": {"en": "When the phone rang, you were waiting for the bus."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Cuando sonó el teléfono, nosotros esperábamos el autobús."}, "text": {"en": "When the phone rang, we were waiting for the bus."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Cuando sonó el teléfono, vosotros esperabais el autobús."}, "text": {"en": "When the phone rang, you all were waiting for the bus."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Cuando sonó el teléfono, ellos esperaban el autobús."}, "text": {"en": "When the phone rang, they were waiting for the bus."}},
+          "YouPluralFormal": {"sentence": {"es": "Cuando sonó el teléfono, ustedes esperaban el autobús."}, "text": {"en": "When the phone rang, you all were waiting for the bus."}}
+        }
+      }
+    ],
+    "nearFuture": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta tarde, yo voy a esperar el autobús."}, "text": {"en": "This afternoon, I am going to wait for the bus."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Dentro de un rato, tú vas a esperar el autobús."}, "text": {"en": "In a little while, you are going to wait for the bus."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Este fin de semana, él va a esperar el autobús."}, "text": {"en": "This weekend, he is going to wait for the bus."}},
+          "She": {"sentence": {"es": "En unos minutos, ella va a esperar el autobús."}, "text": {"en": "In a few minutes, she is going to wait for the bus."}},
+          "YouFormal": {"sentence": {"es": "Mañana, usted va a esperar el autobús."}, "text": {"en": "Tomorrow, you are going to wait for the bus."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Esta tarde, nosotros vamos a esperar el autobús."}, "text": {"en": "This afternoon, we are going to wait for the bus."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Dentro de un rato, vosotros vais a esperar el autobús."}, "text": {"en": "In a little while, you all are going to wait for the bus."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Este fin de semana, ellos van a esperar el autobús."}, "text": {"en": "This weekend, they are going to wait for the bus."}},
+          "YouPluralFormal": {"sentence": {"es": "En unos minutos, ustedes van a esperar el autobús."}, "text": {"en": "In a few minutes, you all are going to wait for the bus."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Dentro de un rato, voy a esperar a un amigo."}, "text": {"en": "In a little while, I am going to wait for a friend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Vas a esperar a un amigo este fin de semana?"}, "text": {"en": "Are you going to wait for a friend this weekend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él va a esperar a un amigo en unos minutos?"}, "text": {"en": "Is he going to wait for a friend in a few minutes?"}},
+          "She": {"sentence": {"es": "¿Ella va a esperar a un amigo mañana?"}, "text": {"en": "Is she going to wait for a friend tomorrow?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted va a esperar a un amigo esta tarde?"}, "text": {"en": "Are you going to wait for a friend this afternoon?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Vamos a esperar a un amigo dentro de un rato?"}, "text": {"en": "Are we going to wait for a friend in a little while?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Vais a esperar a un amigo este fin de semana?"}, "text": {"en": "Are you all going to wait for a friend this weekend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Van a esperar a un amigo en unos minutos?"}, "text": {"en": "Are they going to wait for a friend in a few minutes?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes van a esperar a un amigo mañana?"}, "text": {"en": "Are you all going to wait for a friend tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Este fin de semana, no voy a esperar en la estación."}, "text": {"en": "This weekend, I am not going to wait at the station."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En unos minutos, no vas a esperar en la estación."}, "text": {"en": "In a few minutes, you are not going to wait at the station."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Mañana, él no va a esperar en la estación."}, "text": {"en": "Tomorrow, he is not going to wait at the station."}},
+          "She": {"sentence": {"es": "Esta tarde, ella no va a esperar en la estación."}, "text": {"en": "This afternoon, she is not going to wait at the station."}},
+          "YouFormal": {"sentence": {"es": "Dentro de un rato, usted no va a esperar en la estación."}, "text": {"en": "In a little while, you are not going to wait at the station."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Este fin de semana, no vamos a esperar en la estación."}, "text": {"en": "This weekend, we are not going to wait at the station."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En unos minutos, no vais a esperar en la estación."}, "text": {"en": "In a few minutes, you all are not going to wait at the station."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Mañana, no van a esperar en la estación."}, "text": {"en": "Tomorrow, they are not going to wait at the station."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta tarde, ustedes no van a esperar en la estación."}, "text": {"en": "This afternoon, you all are not going to wait at the station."}}
         }
       }
     ],
     "futureSimple": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo esperaré el autobús mañana."
-            },
-            "text": {
-              "en": "I will wait for the bus tomorrow."
-            }
-          }
+          "I": {"sentence": {"es": "Mañana, yo esperaré el autobús."}, "text": {"en": "Tomorrow, I will wait for the bus."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú esperarás el autobús mañana."
-            },
-            "text": {
-              "en": "You will wait for the bus tomorrow."
-            }
-          }
+          "You": {"sentence": {"es": "La semana que viene, tú esperarás el autobús."}, "text": {"en": "Next week, you will wait for the bus."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él esperará el autobús mañana."
-            },
-            "text": {
-              "en": "He will wait for the bus tomorrow."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella esperará el autobús mañana."
-            },
-            "text": {
-              "en": "She will wait for the bus tomorrow."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted esperará el autobús mañana."
-            },
-            "text": {
-              "en": "You will wait for the bus tomorrow."
-            }
-          }
+          "He": {"sentence": {"es": "Más tarde, él esperará el autobús."}, "text": {"en": "Later, he will wait for the bus."}},
+          "She": {"sentence": {"es": "Dentro de dos días, ella esperará el autobús."}, "text": {"en": "In two days, she will wait for the bus."}},
+          "YouFormal": {"sentence": {"es": "Esta noche, usted esperará el autobús."}, "text": {"en": "Tonight, you will wait for the bus."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros esperaremos el autobús mañana."
-            },
-            "text": {
-              "en": "We will wait for the bus tomorrow."
-            }
-          }
+          "We": {"sentence": {"es": "Mañana, nosotros esperaremos el autobús."}, "text": {"en": "Tomorrow, we will wait for the bus."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros esperaréis el autobús mañana."
-            },
-            "text": {
-              "en": "You will wait for the bus tomorrow."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "La semana que viene, vosotros esperaréis el autobús."}, "text": {"en": "Next week, you all will wait for the bus."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos esperarán el autobús mañana."
-            },
-            "text": {
-              "en": "They will wait for the bus tomorrow."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes esperarán el autobús mañana."
-            },
-            "text": {
-              "en": "You will wait for the bus tomorrow."
-            }
-          }
+          "They": {"sentence": {"es": "Más tarde, ellos esperarán el autobús."}, "text": {"en": "Later, they will wait for the bus."}},
+          "YouPluralFormal": {"sentence": {"es": "Dentro de dos días, ustedes esperarán el autobús."}, "text": {"en": "In two days, you all will wait for the bus."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "La semana que viene, esperaré a un amigo."}, "text": {"en": "Next week, I will wait for a friend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Esperarás a un amigo más tarde?"}, "text": {"en": "Will you wait for a friend later?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él esperará a un amigo dentro de dos días?"}, "text": {"en": "Will he wait for a friend in two days?"}},
+          "She": {"sentence": {"es": "¿Ella esperará a un amigo esta noche?"}, "text": {"en": "Will she wait for a friend tonight?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted esperará a un amigo mañana?"}, "text": {"en": "Will you wait for a friend tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Esperaremos a un amigo la semana que viene?"}, "text": {"en": "Will we wait for a friend next week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Esperaréis a un amigo más tarde?"}, "text": {"en": "Will you all wait for a friend later?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Esperarán a un amigo dentro de dos días?"}, "text": {"en": "Will they wait for a friend in two days?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes esperarán a un amigo esta noche?"}, "text": {"en": "Will you all wait for a friend tonight?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Más tarde, no esperaré en la estación."}, "text": {"en": "Later, I will not wait at the station."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Dentro de dos días, no esperarás en la estación."}, "text": {"en": "In two days, you will not wait at the station."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Esta noche, él no esperará en la estación."}, "text": {"en": "Tonight, he will not wait at the station."}},
+          "She": {"sentence": {"es": "Mañana, ella no esperará en la estación."}, "text": {"en": "Tomorrow, she will not wait at the station."}},
+          "YouFormal": {"sentence": {"es": "La semana que viene, usted no esperará en la estación."}, "text": {"en": "Next week, you will not wait at the station."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Más tarde, no esperaremos en la estación."}, "text": {"en": "Later, we will not wait at the station."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Dentro de dos días, no esperaréis en la estación."}, "text": {"en": "In two days, you all will not wait at the station."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Esta noche, no esperarán en la estación."}, "text": {"en": "Tonight, they will not wait at the station."}},
+          "YouPluralFormal": {"sentence": {"es": "Mañana, ustedes no esperarán en la estación."}, "text": {"en": "Tomorrow, you all will not wait at the station."}}
+        }
+      }
+    ],
+    "conditionalSimple": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Si fuera posible, yo esperaría el autobús."}, "text": {"en": "If possible, I would wait for the bus."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Con más tiempo, tú esperarías el autobús."}, "text": {"en": "With more time, you would wait for the bus."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En ese caso, él esperaría el autobús."}, "text": {"en": "In that case, he would wait for the bus."}},
+          "She": {"sentence": {"es": "Si fuera posible, ella esperaría el autobús."}, "text": {"en": "If possible, she would wait for the bus."}},
+          "YouFormal": {"sentence": {"es": "Con más tiempo, usted esperaría el autobús."}, "text": {"en": "With more time, you would wait for the bus."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En ese caso, nosotros esperaríamos el autobús."}, "text": {"en": "In that case, we would wait for the bus."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Si fuera posible, vosotros esperaríais el autobús."}, "text": {"en": "If possible, you all would wait for the bus."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Con más tiempo, ellos esperarían el autobús."}, "text": {"en": "With more time, they would wait for the bus."}},
+          "YouPluralFormal": {"sentence": {"es": "En ese caso, ustedes esperarían el autobús."}, "text": {"en": "In that case, you all would wait for the bus."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Con más tiempo, esperaría a un amigo."}, "text": {"en": "With more time, I would wait for a friend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Esperarías a un amigo en ese caso?"}, "text": {"en": "Would you wait for a friend in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él esperaría a un amigo si fuera posible?"}, "text": {"en": "Would he wait for a friend if possible?"}},
+          "She": {"sentence": {"es": "¿Ella esperaría a un amigo con más tiempo?"}, "text": {"en": "Would she wait for a friend with more time?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted esperaría a un amigo en ese caso?"}, "text": {"en": "Would you wait for a friend in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Esperaríamos a un amigo si fuera posible?"}, "text": {"en": "Would we wait for a friend if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Esperaríais a un amigo con más tiempo?"}, "text": {"en": "Would you all wait for a friend with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Esperarían a un amigo en ese caso?"}, "text": {"en": "Would they wait for a friend in that case?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes esperarían a un amigo si fuera posible?"}, "text": {"en": "Would you all wait for a friend if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En ese caso, no esperaría en la estación."}, "text": {"en": "In that case, I would not wait at the station."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Si fuera posible, no esperarías en la estación."}, "text": {"en": "If possible, you would not wait at the station."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Con más tiempo, él no esperaría en la estación."}, "text": {"en": "With more time, he would not wait at the station."}},
+          "She": {"sentence": {"es": "En ese caso, ella no esperaría en la estación."}, "text": {"en": "In that case, she would not wait at the station."}},
+          "YouFormal": {"sentence": {"es": "Si fuera posible, usted no esperaría en la estación."}, "text": {"en": "If possible, you would not wait at the station."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Con más tiempo, no esperaríamos en la estación."}, "text": {"en": "With more time, we would not wait at the station."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En ese caso, no esperaríais en la estación."}, "text": {"en": "In that case, you all would not wait at the station."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Si fuera posible, no esperarían en la estación."}, "text": {"en": "If possible, they would not wait at the station."}},
+          "YouPluralFormal": {"sentence": {"es": "Con más tiempo, ustedes no esperarían en la estación."}, "text": {"en": "With more time, you all would not wait at the station."}}
+        }
+      }
+    ],
+    "presentSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Es importante que yo espere el autobús."}, "text": {"en": "It is important for me to wait for the bus."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Es importante que tú esperes el autobús."}, "text": {"en": "It is important for you to wait for the bus."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Es importante que él espere el autobús."}, "text": {"en": "It is important for him to wait for the bus."}},
+          "She": {"sentence": {"es": "Es importante que ella espere el autobús."}, "text": {"en": "It is important for her to wait for the bus."}},
+          "YouFormal": {"sentence": {"es": "Es importante que usted espere el autobús."}, "text": {"en": "It is important for you to wait for the bus."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Es importante que nosotros esperemos el autobús."}, "text": {"en": "It is important for us to wait for the bus."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Es importante que vosotros esperéis el autobús."}, "text": {"en": "It is important for you all to wait for the bus."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Es importante que ellos esperen el autobús."}, "text": {"en": "It is important for them to wait for the bus."}},
+          "YouPluralFormal": {"sentence": {"es": "Es importante que ustedes esperen el autobús."}, "text": {"en": "It is important for you all to wait for the bus."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Es necesario que espere a un amigo?"}, "text": {"en": "Is it necessary for me to wait for a friend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Es necesario que esperes a un amigo?"}, "text": {"en": "Is it necessary for you to wait for a friend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Es necesario que él espere a un amigo?"}, "text": {"en": "Is it necessary for him to wait for a friend?"}},
+          "She": {"sentence": {"es": "¿Es necesario que ella espere a un amigo?"}, "text": {"en": "Is it necessary for her to wait for a friend?"}},
+          "YouFormal": {"sentence": {"es": "¿Es necesario que usted espere a un amigo?"}, "text": {"en": "Is it necessary for you to wait for a friend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Es necesario que esperemos a un amigo?"}, "text": {"en": "Is it necessary for us to wait for a friend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Es necesario que esperéis a un amigo?"}, "text": {"en": "Is it necessary for you all to wait for a friend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Es necesario que esperen a un amigo?"}, "text": {"en": "Is it necessary for them to wait for a friend?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Es necesario que ustedes esperen a un amigo?"}, "text": {"en": "Is it necessary for you all to wait for a friend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No es necesario que espere en la estación."}, "text": {"en": "It is not necessary for me to wait at the station."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No es necesario que esperes en la estación."}, "text": {"en": "It is not necessary for you to wait at the station."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No es necesario que él espere en la estación."}, "text": {"en": "It is not necessary for him to wait at the station."}},
+          "She": {"sentence": {"es": "No es necesario que ella espere en la estación."}, "text": {"en": "It is not necessary for her to wait at the station."}},
+          "YouFormal": {"sentence": {"es": "No es necesario que usted espere en la estación."}, "text": {"en": "It is not necessary for you to wait at the station."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No es necesario que esperemos en la estación."}, "text": {"en": "It is not necessary for us to wait at the station."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No es necesario que esperéis en la estación."}, "text": {"en": "It is not necessary for you all to wait at the station."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No es necesario que esperen en la estación."}, "text": {"en": "It is not necessary for them to wait at the station."}},
+          "YouPluralFormal": {"sentence": {"es": "No es necesario que ustedes esperen en la estación."}, "text": {"en": "It is not necessary for you all to wait at the station."}}
+        }
+      }
+    ],
+    "imperfectSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Era importante que yo esperara el autobús."}, "text": {"en": "It was important for me to wait for the bus."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Era importante que tú esperaras el autobús."}, "text": {"en": "It was important for you to wait for the bus."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Era importante que él esperara el autobús."}, "text": {"en": "It was important for him to wait for the bus."}},
+          "She": {"sentence": {"es": "Era importante que ella esperara el autobús."}, "text": {"en": "It was important for her to wait for the bus."}},
+          "YouFormal": {"sentence": {"es": "Era importante que usted esperara el autobús."}, "text": {"en": "It was important for you to wait for the bus."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Era importante que nosotros esperáramos el autobús."}, "text": {"en": "It was important for us to wait for the bus."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Era importante que vosotros esperarais el autobús."}, "text": {"en": "It was important for you all to wait for the bus."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Era importante que ellos esperaran el autobús."}, "text": {"en": "It was important for them to wait for the bus."}},
+          "YouPluralFormal": {"sentence": {"es": "Era importante que ustedes esperaran el autobús."}, "text": {"en": "It was important for you all to wait for the bus."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Era necesario que esperara a un amigo?"}, "text": {"en": "Was it necessary for me to wait for a friend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Era necesario que esperaras a un amigo?"}, "text": {"en": "Was it necessary for you to wait for a friend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Era necesario que él esperara a un amigo?"}, "text": {"en": "Was it necessary for him to wait for a friend?"}},
+          "She": {"sentence": {"es": "¿Era necesario que ella esperara a un amigo?"}, "text": {"en": "Was it necessary for her to wait for a friend?"}},
+          "YouFormal": {"sentence": {"es": "¿Era necesario que usted esperara a un amigo?"}, "text": {"en": "Was it necessary for you to wait for a friend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Era necesario que esperáramos a un amigo?"}, "text": {"en": "Was it necessary for us to wait for a friend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Era necesario que esperarais a un amigo?"}, "text": {"en": "Was it necessary for you all to wait for a friend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Era necesario que esperaran a un amigo?"}, "text": {"en": "Was it necessary for them to wait for a friend?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Era necesario que ustedes esperaran a un amigo?"}, "text": {"en": "Was it necessary for you all to wait for a friend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No era necesario que esperara en la estación."}, "text": {"en": "It was not necessary for me to wait at the station."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No era necesario que esperaras en la estación."}, "text": {"en": "It was not necessary for you to wait at the station."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No era necesario que él esperara en la estación."}, "text": {"en": "It was not necessary for him to wait at the station."}},
+          "She": {"sentence": {"es": "No era necesario que ella esperara en la estación."}, "text": {"en": "It was not necessary for her to wait at the station."}},
+          "YouFormal": {"sentence": {"es": "No era necesario que usted esperara en la estación."}, "text": {"en": "It was not necessary for you to wait at the station."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No era necesario que esperáramos en la estación."}, "text": {"en": "It was not necessary for us to wait at the station."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No era necesario que esperarais en la estación."}, "text": {"en": "It was not necessary for you all to wait at the station."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No era necesario que esperaran en la estación."}, "text": {"en": "It was not necessary for them to wait at the station."}},
+          "YouPluralFormal": {"sentence": {"es": "No era necesario que ustedes esperaran en la estación."}, "text": {"en": "It was not necessary for you all to wait at the station."}}
         }
       }
     ]

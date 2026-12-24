@@ -8,478 +8,1409 @@
     "id": "know_person",
     "meaning": {
       "en": {
-        "short": "to know a person",
-        "description": "Practice to know a person in present, past, and future sentences."
+        "short": "to know someone",
+        "description": "Practice this meaning in varied everyday contexts and verb forms."
       },
       "es": {
         "short": "conocer a una persona",
-        "description": "Practicar conocer a una persona en frases de presente, pasado y futuro."
+        "description": "Practica este significado en situaciones cotidianas y distintas formas verbales."
       }
     }
-  },
+  }
+,
   "examples": {
     "presentIndicative": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo conozco a una persona."
-            },
-            "text": {
-              "en": "I know a person."
-            }
-          }
+          "I": {"sentence": {"es": "Yo conozco a una persona."}, "text": {"en": "I know someone."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú conoces a una persona."
-            },
-            "text": {
-              "en": "You know a person."
-            }
-          }
+          "You": {"sentence": {"es": "Tú conoces a una persona."}, "text": {"en": "You know someone."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él conoce a una persona."
-            },
-            "text": {
-              "en": "He knows a person."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella conoce a una persona."
-            },
-            "text": {
-              "en": "She knows a person."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted conoce a una persona."
-            },
-            "text": {
-              "en": "You know a person."
-            }
-          }
+          "He": {"sentence": {"es": "Él conoce a una persona."}, "text": {"en": "He knows someone."}},
+          "She": {"sentence": {"es": "Ella conoce a una persona."}, "text": {"en": "She knows someone."}},
+          "YouFormal": {"sentence": {"es": "Usted conoce a una persona."}, "text": {"en": "You know someone."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros conocemos a una persona."
-            },
-            "text": {
-              "en": "We know a person."
-            }
-          }
+          "We": {"sentence": {"es": "Nosotros conocemos a una persona."}, "text": {"en": "We know someone."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros conocéis a una persona."
-            },
-            "text": {
-              "en": "You know a person."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Vosotros conocéis a una persona."}, "text": {"en": "You all know someone."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos conocen a una persona."
-            },
-            "text": {
-              "en": "They know a person."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes conocen a una persona."
-            },
-            "text": {
-              "en": "You know a person."
-            }
-          }
+          "They": {"sentence": {"es": "Ellos conocen a una persona."}, "text": {"en": "They know someone."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes conocen a una persona."}, "text": {"en": "You all know someone."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Conozco a un vecino."}, "text": {"en": "I know a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Conoces a un vecino?"}, "text": {"en": "Do you know a neighbor?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él conoce a un vecino?"}, "text": {"en": "Does he know a neighbor?"}},
+          "She": {"sentence": {"es": "¿Ella conoce a un vecino?"}, "text": {"en": "Does she know a neighbor?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted conoce a un vecino?"}, "text": {"en": "Do you know a neighbor?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Conocemos a un vecino?"}, "text": {"en": "Do we know a neighbor?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Conocéis a un vecino?"}, "text": {"en": "Do you all know a neighbor?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Conocen a un vecino?"}, "text": {"en": "Do they know a neighbor?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes conocen a un vecino?"}, "text": {"en": "Do you all know a neighbor?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No conozco a Ana."}, "text": {"en": "I do not know Ana."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No conoces a Ana."}, "text": {"en": "You do not know Ana."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él no conoce a Ana."}, "text": {"en": "He does not know Ana."}},
+          "She": {"sentence": {"es": "Ella no conoce a Ana."}, "text": {"en": "She does not know Ana."}},
+          "YouFormal": {"sentence": {"es": "Usted no conoce a Ana."}, "text": {"en": "You do not know Ana."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No conocemos a Ana."}, "text": {"en": "We do not know Ana."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No conocéis a Ana."}, "text": {"en": "You all do not know Ana."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No conocen a Ana."}, "text": {"en": "They do not know Ana."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes no conocen a Ana."}, "text": {"en": "You all do not know Ana."}}
+        }
+      }
+    ],
+    "presentPerfect": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta mañana, yo he conocido a una persona."}, "text": {"en": "This morning, I have met someone."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Últimamente, tú has conocido a una persona."}, "text": {"en": "Lately, you have met someone."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Hoy, él ha conocido a una persona."}, "text": {"en": "Today, he has met someone."}},
+          "She": {"sentence": {"es": "Esta semana, ella ha conocido a una persona."}, "text": {"en": "This week, she has met someone."}},
+          "YouFormal": {"sentence": {"es": "Esta mañana, usted ha conocido a una persona."}, "text": {"en": "This morning, you have met someone."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Últimamente, nosotros hemos conocido a una persona."}, "text": {"en": "Lately, we have met someone."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Hoy, vosotros habéis conocido a una persona."}, "text": {"en": "Today, you all have met someone."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Esta semana, ellos han conocido a una persona."}, "text": {"en": "This week, they have met someone."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta mañana, ustedes han conocido a una persona."}, "text": {"en": "This morning, you all have met someone."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Últimamente, he conocido a un vecino."}, "text": {"en": "Lately, I have met a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Has conocido a un vecino hoy?"}, "text": {"en": "Have you met a neighbor today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él ha conocido a un vecino esta semana?"}, "text": {"en": "Has he met a neighbor this week?"}},
+          "She": {"sentence": {"es": "¿Ella ha conocido a un vecino esta mañana?"}, "text": {"en": "Has she met a neighbor this morning?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted ha conocido a un vecino últimamente?"}, "text": {"en": "Have you met a neighbor lately?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Hemos conocido a un vecino hoy?"}, "text": {"en": "Have we met a neighbor today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Habéis conocido a un vecino esta semana?"}, "text": {"en": "Have you all met a neighbor this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Han conocido a un vecino esta mañana?"}, "text": {"en": "Have they met a neighbor this morning?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes han conocido a un vecino últimamente?"}, "text": {"en": "Have you all met a neighbor lately?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todavía no he conocido a Ana."}, "text": {"en": "I have not met Ana yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todavía no has conocido a Ana."}, "text": {"en": "You have not met Ana yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él todavía no ha conocido a Ana."}, "text": {"en": "He has not met Ana yet."}},
+          "She": {"sentence": {"es": "Ella todavía no ha conocido a Ana."}, "text": {"en": "She has not met Ana yet."}},
+          "YouFormal": {"sentence": {"es": "Usted todavía no ha conocido a Ana."}, "text": {"en": "You have not met Ana yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todavía no hemos conocido a Ana."}, "text": {"en": "We have not met Ana yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todavía no habéis conocido a Ana."}, "text": {"en": "You all have not met Ana yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todavía no han conocido a Ana."}, "text": {"en": "They have not met Ana yet."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes todavía no han conocido a Ana."}, "text": {"en": "You all have not met Ana yet."}}
         }
       }
     ],
     "preterite": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo conocí a una persona ayer."
-            },
-            "text": {
-              "en": "I knew a person yesterday."
-            }
-          }
+          "I": {"sentence": {"es": "La semana pasada, yo conocí a una persona."}, "text": {"en": "Last week, I met someone."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú conociste a una persona ayer."
-            },
-            "text": {
-              "en": "You knew a person yesterday."
-            }
-          }
+          "You": {"sentence": {"es": "Hace dos días, tú conociste a una persona."}, "text": {"en": "Two days ago, you met someone."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él conoció a una persona ayer."
-            },
-            "text": {
-              "en": "He knew a person yesterday."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella conoció a una persona ayer."
-            },
-            "text": {
-              "en": "She knew a person yesterday."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted conoció a una persona ayer."
-            },
-            "text": {
-              "en": "You knew a person yesterday."
-            }
-          }
+          "He": {"sentence": {"es": "El otro día, él conoció a una persona."}, "text": {"en": "The other day, he met someone."}},
+          "She": {"sentence": {"es": "Anoche, ella conoció a una persona."}, "text": {"en": "Last night, she met someone."}},
+          "YouFormal": {"sentence": {"es": "Ayer, usted conoció a una persona."}, "text": {"en": "Yesterday, you met someone."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros conocimos a una persona ayer."
-            },
-            "text": {
-              "en": "We knew a person yesterday."
-            }
-          }
+          "We": {"sentence": {"es": "El lunes pasado, nosotros conocimos a una persona."}, "text": {"en": "Last Monday, we met someone."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros conocisteis a una persona ayer."
-            },
-            "text": {
-              "en": "You knew a person yesterday."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "La semana pasada, vosotros conocisteis a una persona."}, "text": {"en": "Last week, you all met someone."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos conocieron a una persona ayer."
-            },
-            "text": {
-              "en": "They knew a person yesterday."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes conocieron a una persona ayer."
-            },
-            "text": {
-              "en": "You knew a person yesterday."
-            }
-          }
+          "They": {"sentence": {"es": "Hace dos días, ellos conocieron a una persona."}, "text": {"en": "Two days ago, they met someone."}},
+          "YouPluralFormal": {"sentence": {"es": "El otro día, ustedes conocieron a una persona."}, "text": {"en": "The other day, you all met someone."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Hace dos días, conocí a un vecino."}, "text": {"en": "Two days ago, I met a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Conociste a un vecino el otro día?"}, "text": {"en": "Did you meet a neighbor the other day?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él conoció a un vecino anoche?"}, "text": {"en": "Did he meet a neighbor last night?"}},
+          "She": {"sentence": {"es": "¿Ella conoció a un vecino ayer?"}, "text": {"en": "Did she meet a neighbor yesterday?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted conoció a un vecino el lunes pasado?"}, "text": {"en": "Did you meet a neighbor last Monday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Conocimos a un vecino la semana pasada?"}, "text": {"en": "Did we meet a neighbor last week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Conocisteis a un vecino hace dos días?"}, "text": {"en": "Did you all meet a neighbor two days ago?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Conocieron a un vecino el otro día?"}, "text": {"en": "Did they meet a neighbor the other day?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes conocieron a un vecino anoche?"}, "text": {"en": "Did you all meet a neighbor last night?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "El otro día, no conocí a Ana."}, "text": {"en": "The other day, I did not meet Ana."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Anoche, no conociste a Ana."}, "text": {"en": "Last night, you did not meet Ana."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Ayer, él no conoció a Ana."}, "text": {"en": "Yesterday, he did not meet Ana."}},
+          "She": {"sentence": {"es": "El lunes pasado, ella no conoció a Ana."}, "text": {"en": "Last Monday, she did not meet Ana."}},
+          "YouFormal": {"sentence": {"es": "La semana pasada, usted no conoció a Ana."}, "text": {"en": "Last week, you did not meet Ana."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Hace dos días, no conocimos a Ana."}, "text": {"en": "Two days ago, we did not meet Ana."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "El otro día, no conocisteis a Ana."}, "text": {"en": "The other day, you all did not meet Ana."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Anoche, no conocieron a Ana."}, "text": {"en": "Last night, they did not meet Ana."}},
+          "YouPluralFormal": {"sentence": {"es": "Ayer, ustedes no conocieron a Ana."}, "text": {"en": "Yesterday, you all did not meet Ana."}}
+        }
+      }
+    ],
+    "imperfectIndicative": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Por aquel entonces, yo conocía a una persona."}, "text": {"en": "At that time, I knew someone."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todos los días en aquella época, tú conocías a una persona."}, "text": {"en": "Every day back then, you knew someone."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Antes, él conocía a una persona."}, "text": {"en": "In the past, he knew someone."}},
+          "She": {"sentence": {"es": "En aquella época, ella conocía a una persona."}, "text": {"en": "Back then, she knew someone."}},
+          "YouFormal": {"sentence": {"es": "Por aquel entonces, usted conocía a una persona."}, "text": {"en": "At that time, you knew someone."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todos los días en aquella época, nosotros conocíamos a una persona."}, "text": {"en": "Every day back then, we knew someone."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Antes, vosotros conocíais a una persona."}, "text": {"en": "In the past, you all knew someone."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En aquella época, ellos conocían a una persona."}, "text": {"en": "Back then, they knew someone."}},
+          "YouPluralFormal": {"sentence": {"es": "Por aquel entonces, ustedes conocían a una persona."}, "text": {"en": "At that time, you all knew someone."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todos los días en aquella época, conocía a un vecino."}, "text": {"en": "Every day back then, I knew a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Conocías a un vecino antes?"}, "text": {"en": "Did you know a neighbor in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él conocía a un vecino en aquella época?"}, "text": {"en": "Did he know a neighbor back then?"}},
+          "She": {"sentence": {"es": "¿Ella conocía a un vecino por aquel entonces?"}, "text": {"en": "Did she know a neighbor at that time?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted conocía a un vecino todos los días en aquella época?"}, "text": {"en": "Did you know a neighbor every day back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Conocíamos a un vecino antes?"}, "text": {"en": "Did we know a neighbor in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Conocíais a un vecino en aquella época?"}, "text": {"en": "Did you all know a neighbor back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Conocían a un vecino por aquel entonces?"}, "text": {"en": "Did they know a neighbor at that time?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes conocían a un vecino todos los días en aquella época?"}, "text": {"en": "Did you all know a neighbor every day back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Antes, no conocía a Ana."}, "text": {"en": "In the past, I did not know Ana."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En aquella época, no conocías a Ana."}, "text": {"en": "Back then, you did not know Ana."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Por aquel entonces, él no conocía a Ana."}, "text": {"en": "At that time, he did not know Ana."}},
+          "She": {"sentence": {"es": "Todos los días en aquella época, ella no conocía a Ana."}, "text": {"en": "Every day back then, she did not know Ana."}},
+          "YouFormal": {"sentence": {"es": "Antes, usted no conocía a Ana."}, "text": {"en": "In the past, you did not know Ana."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En aquella época, no conocíamos a Ana."}, "text": {"en": "Back then, we did not know Ana."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Por aquel entonces, no conocíais a Ana."}, "text": {"en": "At that time, you all did not know Ana."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todos los días en aquella época, no conocían a Ana."}, "text": {"en": "Every day back then, they did not know Ana."}},
+          "YouPluralFormal": {"sentence": {"es": "Antes, ustedes no conocían a Ana."}, "text": {"en": "In the past, you all did not know Ana."}}
+        }
+      }
+    ],
+    "nearFuture": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Dentro de un rato, yo voy a conocer a una persona."}, "text": {"en": "In a little while, I am going to meet someone."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Este fin de semana, tú vas a conocer a una persona."}, "text": {"en": "This weekend, you are going to meet someone."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En unos minutos, él va a conocer a una persona."}, "text": {"en": "In a few minutes, he is going to meet someone."}},
+          "She": {"sentence": {"es": "Mañana, ella va a conocer a una persona."}, "text": {"en": "Tomorrow, she is going to meet someone."}},
+          "YouFormal": {"sentence": {"es": "Esta tarde, usted va a conocer a una persona."}, "text": {"en": "This afternoon, you are going to meet someone."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Dentro de un rato, nosotros vamos a conocer a una persona."}, "text": {"en": "In a little while, we are going to meet someone."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Este fin de semana, vosotros vais a conocer a una persona."}, "text": {"en": "This weekend, you all are going to meet someone."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En unos minutos, ellos van a conocer a una persona."}, "text": {"en": "In a few minutes, they are going to meet someone."}},
+          "YouPluralFormal": {"sentence": {"es": "Mañana, ustedes van a conocer a una persona."}, "text": {"en": "Tomorrow, you all are going to meet someone."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Este fin de semana, voy a conocer a un vecino."}, "text": {"en": "This weekend, I am going to meet a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Vas a conocer a un vecino en unos minutos?"}, "text": {"en": "Are you going to meet a neighbor in a few minutes?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él va a conocer a un vecino mañana?"}, "text": {"en": "Is he going to meet a neighbor tomorrow?"}},
+          "She": {"sentence": {"es": "¿Ella va a conocer a un vecino esta tarde?"}, "text": {"en": "Is she going to meet a neighbor this afternoon?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted va a conocer a un vecino dentro de un rato?"}, "text": {"en": "Are you going to meet a neighbor in a little while?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Vamos a conocer a un vecino este fin de semana?"}, "text": {"en": "Are we going to meet a neighbor this weekend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Vais a conocer a un vecino en unos minutos?"}, "text": {"en": "Are you all going to meet a neighbor in a few minutes?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Van a conocer a un vecino mañana?"}, "text": {"en": "Are they going to meet a neighbor tomorrow?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes van a conocer a un vecino esta tarde?"}, "text": {"en": "Are you all going to meet a neighbor this afternoon?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En unos minutos, no voy a conocer a Ana."}, "text": {"en": "In a few minutes, I am not going to meet Ana."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Mañana, no vas a conocer a Ana."}, "text": {"en": "Tomorrow, you are not going to meet Ana."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Esta tarde, él no va a conocer a Ana."}, "text": {"en": "This afternoon, he is not going to meet Ana."}},
+          "She": {"sentence": {"es": "Dentro de un rato, ella no va a conocer a Ana."}, "text": {"en": "In a little while, she is not going to meet Ana."}},
+          "YouFormal": {"sentence": {"es": "Este fin de semana, usted no va a conocer a Ana."}, "text": {"en": "This weekend, you are not going to meet Ana."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En unos minutos, no vamos a conocer a Ana."}, "text": {"en": "In a few minutes, we are not going to meet Ana."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Mañana, no vais a conocer a Ana."}, "text": {"en": "Tomorrow, you all are not going to meet Ana."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Esta tarde, no van a conocer a Ana."}, "text": {"en": "This afternoon, they are not going to meet Ana."}},
+          "YouPluralFormal": {"sentence": {"es": "Dentro de un rato, ustedes no van a conocer a Ana."}, "text": {"en": "In a little while, you all are not going to meet Ana."}}
         }
       }
     ],
     "futureSimple": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo conoceré a una persona mañana."
-            },
-            "text": {
-              "en": "I will know a person tomorrow."
-            }
-          }
+          "I": {"sentence": {"es": "La semana que viene, yo conoceré a una persona."}, "text": {"en": "Next week, I will meet someone."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú conocerás a una persona mañana."
-            },
-            "text": {
-              "en": "You will know a person tomorrow."
-            }
-          }
+          "You": {"sentence": {"es": "Más tarde, tú conocerás a una persona."}, "text": {"en": "Later, you will meet someone."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él conocerá a una persona mañana."
-            },
-            "text": {
-              "en": "He will know a person tomorrow."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella conocerá a una persona mañana."
-            },
-            "text": {
-              "en": "She will know a person tomorrow."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted conocerá a una persona mañana."
-            },
-            "text": {
-              "en": "You will know a person tomorrow."
-            }
-          }
+          "He": {"sentence": {"es": "Dentro de dos días, él conocerá a una persona."}, "text": {"en": "In two days, he will meet someone."}},
+          "She": {"sentence": {"es": "Esta noche, ella conocerá a una persona."}, "text": {"en": "Tonight, she will meet someone."}},
+          "YouFormal": {"sentence": {"es": "Mañana, usted conocerá a una persona."}, "text": {"en": "Tomorrow, you will meet someone."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros conoceremos a una persona mañana."
-            },
-            "text": {
-              "en": "We will know a person tomorrow."
-            }
-          }
+          "We": {"sentence": {"es": "La semana que viene, nosotros conoceremos a una persona."}, "text": {"en": "Next week, we will meet someone."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros conoceréis a una persona mañana."
-            },
-            "text": {
-              "en": "You will know a person tomorrow."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Más tarde, vosotros conoceréis a una persona."}, "text": {"en": "Later, you all will meet someone."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos conocerán a una persona mañana."
-            },
-            "text": {
-              "en": "They will know a person tomorrow."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes conocerán a una persona mañana."
-            },
-            "text": {
-              "en": "You will know a person tomorrow."
-            }
-          }
+          "They": {"sentence": {"es": "Dentro de dos días, ellos conocerán a una persona."}, "text": {"en": "In two days, they will meet someone."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta noche, ustedes conocerán a una persona."}, "text": {"en": "Tonight, you all will meet someone."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Más tarde, conoceré a un vecino."}, "text": {"en": "Later, I will meet a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Conocerás a un vecino dentro de dos días?"}, "text": {"en": "Will you meet a neighbor in two days?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él conocerá a un vecino esta noche?"}, "text": {"en": "Will he meet a neighbor tonight?"}},
+          "She": {"sentence": {"es": "¿Ella conocerá a un vecino mañana?"}, "text": {"en": "Will she meet a neighbor tomorrow?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted conocerá a un vecino la semana que viene?"}, "text": {"en": "Will you meet a neighbor next week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Conoceremos a un vecino más tarde?"}, "text": {"en": "Will we meet a neighbor later?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Conoceréis a un vecino dentro de dos días?"}, "text": {"en": "Will you all meet a neighbor in two days?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Conocerán a un vecino esta noche?"}, "text": {"en": "Will they meet a neighbor tonight?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes conocerán a un vecino mañana?"}, "text": {"en": "Will you all meet a neighbor tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Dentro de dos días, no conoceré a Ana."}, "text": {"en": "In two days, I will not meet Ana."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Esta noche, no conocerás a Ana."}, "text": {"en": "Tonight, you will not meet Ana."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Mañana, él no conocerá a Ana."}, "text": {"en": "Tomorrow, he will not meet Ana."}},
+          "She": {"sentence": {"es": "La semana que viene, ella no conocerá a Ana."}, "text": {"en": "Next week, she will not meet Ana."}},
+          "YouFormal": {"sentence": {"es": "Más tarde, usted no conocerá a Ana."}, "text": {"en": "Later, you will not meet Ana."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Dentro de dos días, no conoceremos a Ana."}, "text": {"en": "In two days, we will not meet Ana."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta noche, no conoceréis a Ana."}, "text": {"en": "Tonight, you all will not meet Ana."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Mañana, no conocerán a Ana."}, "text": {"en": "Tomorrow, they will not meet Ana."}},
+          "YouPluralFormal": {"sentence": {"es": "La semana que viene, ustedes no conocerán a Ana."}, "text": {"en": "Next week, you all will not meet Ana."}}
+        }
+      }
+    ],
+    "conditionalSimple": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Con más tiempo, yo conocería a una persona."}, "text": {"en": "With more time, I would know someone."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En ese caso, tú conocerías a una persona."}, "text": {"en": "In that case, you would know someone."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Si fuera posible, él conocería a una persona."}, "text": {"en": "If possible, he would know someone."}},
+          "She": {"sentence": {"es": "Con más tiempo, ella conocería a una persona."}, "text": {"en": "With more time, she would know someone."}},
+          "YouFormal": {"sentence": {"es": "En ese caso, usted conocería a una persona."}, "text": {"en": "In that case, you would know someone."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Si fuera posible, nosotros conoceríamos a una persona."}, "text": {"en": "If possible, we would know someone."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Con más tiempo, vosotros conoceríais a una persona."}, "text": {"en": "With more time, you all would know someone."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En ese caso, ellos conocerían a una persona."}, "text": {"en": "In that case, they would know someone."}},
+          "YouPluralFormal": {"sentence": {"es": "Si fuera posible, ustedes conocerían a una persona."}, "text": {"en": "If possible, you all would know someone."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En ese caso, conocería a un vecino."}, "text": {"en": "In that case, I would know a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Conocerías a un vecino si fuera posible?"}, "text": {"en": "Would you know a neighbor if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él conocería a un vecino con más tiempo?"}, "text": {"en": "Would he know a neighbor with more time?"}},
+          "She": {"sentence": {"es": "¿Ella conocería a un vecino en ese caso?"}, "text": {"en": "Would she know a neighbor in that case?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted conocería a un vecino si fuera posible?"}, "text": {"en": "Would you know a neighbor if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Conoceríamos a un vecino con más tiempo?"}, "text": {"en": "Would we know a neighbor with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Conoceríais a un vecino en ese caso?"}, "text": {"en": "Would you all know a neighbor in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Conocerían a un vecino si fuera posible?"}, "text": {"en": "Would they know a neighbor if possible?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes conocerían a un vecino con más tiempo?"}, "text": {"en": "Would you all know a neighbor with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Si fuera posible, no conocería a Ana."}, "text": {"en": "If possible, I would not know Ana."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Con más tiempo, no conocerías a Ana."}, "text": {"en": "With more time, you would not know Ana."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En ese caso, él no conocería a Ana."}, "text": {"en": "In that case, he would not know Ana."}},
+          "She": {"sentence": {"es": "Si fuera posible, ella no conocería a Ana."}, "text": {"en": "If possible, she would not know Ana."}},
+          "YouFormal": {"sentence": {"es": "Con más tiempo, usted no conocería a Ana."}, "text": {"en": "With more time, you would not know Ana."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En ese caso, no conoceríamos a Ana."}, "text": {"en": "In that case, we would not know Ana."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Si fuera posible, no conoceríais a Ana."}, "text": {"en": "If possible, you all would not know Ana."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Con más tiempo, no conocerían a Ana."}, "text": {"en": "With more time, they would not know Ana."}},
+          "YouPluralFormal": {"sentence": {"es": "En ese caso, ustedes no conocerían a Ana."}, "text": {"en": "In that case, you all would not know Ana."}}
+        }
+      }
+    ],
+    "presentSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Es importante que yo conozca a una persona."}, "text": {"en": "It is important for me to know someone."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Es importante que tú conozcas a una persona."}, "text": {"en": "It is important for you to know someone."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Es importante que él conozca a una persona."}, "text": {"en": "It is important for him to know someone."}},
+          "She": {"sentence": {"es": "Es importante que ella conozca a una persona."}, "text": {"en": "It is important for her to know someone."}},
+          "YouFormal": {"sentence": {"es": "Es importante que usted conozca a una persona."}, "text": {"en": "It is important for you to know someone."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Es importante que nosotros conozcamos a una persona."}, "text": {"en": "It is important for us to know someone."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Es importante que vosotros conozcáis a una persona."}, "text": {"en": "It is important for you all to know someone."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Es importante que ellos conozcan a una persona."}, "text": {"en": "It is important for them to know someone."}},
+          "YouPluralFormal": {"sentence": {"es": "Es importante que ustedes conozcan a una persona."}, "text": {"en": "It is important for you all to know someone."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Es necesario que conozca a un vecino?"}, "text": {"en": "Is it necessary for me to know a neighbor?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Es necesario que conozcas a un vecino?"}, "text": {"en": "Is it necessary for you to know a neighbor?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Es necesario que él conozca a un vecino?"}, "text": {"en": "Is it necessary for him to know a neighbor?"}},
+          "She": {"sentence": {"es": "¿Es necesario que ella conozca a un vecino?"}, "text": {"en": "Is it necessary for her to know a neighbor?"}},
+          "YouFormal": {"sentence": {"es": "¿Es necesario que usted conozca a un vecino?"}, "text": {"en": "Is it necessary for you to know a neighbor?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Es necesario que conozcamos a un vecino?"}, "text": {"en": "Is it necessary for us to know a neighbor?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Es necesario que conozcáis a un vecino?"}, "text": {"en": "Is it necessary for you all to know a neighbor?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Es necesario que conozcan a un vecino?"}, "text": {"en": "Is it necessary for them to know a neighbor?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Es necesario que ustedes conozcan a un vecino?"}, "text": {"en": "Is it necessary for you all to know a neighbor?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No es necesario que conozca a Ana."}, "text": {"en": "It is not necessary for me to know Ana."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No es necesario que conozcas a Ana."}, "text": {"en": "It is not necessary for you to know Ana."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No es necesario que él conozca a Ana."}, "text": {"en": "It is not necessary for him to know Ana."}},
+          "She": {"sentence": {"es": "No es necesario que ella conozca a Ana."}, "text": {"en": "It is not necessary for her to know Ana."}},
+          "YouFormal": {"sentence": {"es": "No es necesario que usted conozca a Ana."}, "text": {"en": "It is not necessary for you to know Ana."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No es necesario que conozcamos a Ana."}, "text": {"en": "It is not necessary for us to know Ana."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No es necesario que conozcáis a Ana."}, "text": {"en": "It is not necessary for you all to know Ana."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No es necesario que conozcan a Ana."}, "text": {"en": "It is not necessary for them to know Ana."}},
+          "YouPluralFormal": {"sentence": {"es": "No es necesario que ustedes conozcan a Ana."}, "text": {"en": "It is not necessary for you all to know Ana."}}
+        }
+      }
+    ],
+    "imperfectSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Era importante que yo conociera a una persona."}, "text": {"en": "It was important for me to know someone."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Era importante que tú conocieras a una persona."}, "text": {"en": "It was important for you to know someone."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Era importante que él conociera a una persona."}, "text": {"en": "It was important for him to know someone."}},
+          "She": {"sentence": {"es": "Era importante que ella conociera a una persona."}, "text": {"en": "It was important for her to know someone."}},
+          "YouFormal": {"sentence": {"es": "Era importante que usted conociera a una persona."}, "text": {"en": "It was important for you to know someone."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Era importante que nosotros conociéramos a una persona."}, "text": {"en": "It was important for us to know someone."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Era importante que vosotros conocierais a una persona."}, "text": {"en": "It was important for you all to know someone."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Era importante que ellos conocieran a una persona."}, "text": {"en": "It was important for them to know someone."}},
+          "YouPluralFormal": {"sentence": {"es": "Era importante que ustedes conocieran a una persona."}, "text": {"en": "It was important for you all to know someone."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Era necesario que conociera a un vecino?"}, "text": {"en": "Was it necessary for me to know a neighbor?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Era necesario que conocieras a un vecino?"}, "text": {"en": "Was it necessary for you to know a neighbor?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Era necesario que él conociera a un vecino?"}, "text": {"en": "Was it necessary for him to know a neighbor?"}},
+          "She": {"sentence": {"es": "¿Era necesario que ella conociera a un vecino?"}, "text": {"en": "Was it necessary for her to know a neighbor?"}},
+          "YouFormal": {"sentence": {"es": "¿Era necesario que usted conociera a un vecino?"}, "text": {"en": "Was it necessary for you to know a neighbor?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Era necesario que conociéramos a un vecino?"}, "text": {"en": "Was it necessary for us to know a neighbor?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Era necesario que conocierais a un vecino?"}, "text": {"en": "Was it necessary for you all to know a neighbor?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Era necesario que conocieran a un vecino?"}, "text": {"en": "Was it necessary for them to know a neighbor?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Era necesario que ustedes conocieran a un vecino?"}, "text": {"en": "Was it necessary for you all to know a neighbor?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No era necesario que conociera a Ana."}, "text": {"en": "It was not necessary for me to know Ana."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No era necesario que conocieras a Ana."}, "text": {"en": "It was not necessary for you to know Ana."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No era necesario que él conociera a Ana."}, "text": {"en": "It was not necessary for him to know Ana."}},
+          "She": {"sentence": {"es": "No era necesario que ella conociera a Ana."}, "text": {"en": "It was not necessary for her to know Ana."}},
+          "YouFormal": {"sentence": {"es": "No era necesario que usted conociera a Ana."}, "text": {"en": "It was not necessary for you to know Ana."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No era necesario que conociéramos a Ana."}, "text": {"en": "It was not necessary for us to know Ana."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No era necesario que conocierais a Ana."}, "text": {"en": "It was not necessary for you all to know Ana."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No era necesario que conocieran a Ana."}, "text": {"en": "It was not necessary for them to know Ana."}},
+          "YouPluralFormal": {"sentence": {"es": "No era necesario que ustedes conocieran a Ana."}, "text": {"en": "It was not necessary for you all to know Ana."}}
         }
       }
     ]

@@ -9,477 +9,1459 @@
     "meaning": {
       "en": {
         "short": "to show a photo",
-        "description": "Practice to show a photo in present, past, and future sentences."
+        "description": "Practice this meaning in varied everyday contexts and verb forms."
       },
       "es": {
         "short": "mostrar una foto",
-        "description": "Practicar mostrar una foto en frases de presente, pasado y futuro."
+        "description": "Practica este significado en situaciones cotidianas y distintas formas verbales."
       }
     }
-  },
+  }
+,
   "examples": {
     "presentIndicative": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo muestro una foto."
-            },
-            "text": {
-              "en": "I show a photo."
-            }
-          }
+          "I": {"sentence": {"es": "Por lo general, yo muestro una foto."}, "text": {"en": "Usually, I show a photo."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú muestras una foto."
-            },
-            "text": {
-              "en": "You show a photo."
-            }
-          }
+          "You": {"sentence": {"es": "Normalmente, tú muestras una foto."}, "text": {"en": "Normally, you show a photo."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él muestra una foto."
-            },
-            "text": {
-              "en": "He shows a photo."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella muestra una foto."
-            },
-            "text": {
-              "en": "She shows a photo."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted muestra una foto."
-            },
-            "text": {
-              "en": "You show a photo."
-            }
-          }
+          "He": {"sentence": {"es": "A menudo, él muestra una foto."}, "text": {"en": "Often, he shows a photo."}},
+          "She": {"sentence": {"es": "A veces, ella muestra una foto."}, "text": {"en": "Sometimes, she shows a photo."}},
+          "YouFormal": {"sentence": {"es": "Por lo general, usted muestra una foto."}, "text": {"en": "Usually, you show a photo."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros mostramos una foto."
-            },
-            "text": {
-              "en": "We show a photo."
-            }
-          }
+          "We": {"sentence": {"es": "Normalmente, nosotros mostramos una foto."}, "text": {"en": "Normally, we show a photo."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros mostráis una foto."
-            },
-            "text": {
-              "en": "You show a photo."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "A menudo, vosotros mostráis una foto."}, "text": {"en": "Often, you all show a photo."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos muestran una foto."
-            },
-            "text": {
-              "en": "They show a photo."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes muestran una foto."
-            },
-            "text": {
-              "en": "You show a photo."
-            }
-          }
+          "They": {"sentence": {"es": "A veces, ellos muestran una foto."}, "text": {"en": "Sometimes, they show a photo."}},
+          "YouPluralFormal": {"sentence": {"es": "Por lo general, ustedes muestran una foto."}, "text": {"en": "Usually, you all show a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Normalmente, muestro el mapa."}, "text": {"en": "Normally, I show the map."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Muestras el mapa?"}, "text": {"en": "Do you show the map?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él muestra el mapa?"}, "text": {"en": "Does he show the map?"}},
+          "She": {"sentence": {"es": "¿Ella muestra el mapa?"}, "text": {"en": "Does she show the map?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted muestra el mapa?"}, "text": {"en": "Do you show the map?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Mostramos el mapa?"}, "text": {"en": "Do we show the map?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Mostráis el mapa?"}, "text": {"en": "Do you all show the map?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Muestran el mapa?"}, "text": {"en": "Do they show the map?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes muestran el mapa?"}, "text": {"en": "Do you all show the map?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "A menudo, no muestro una foto del viaje."}, "text": {"en": "Often, I do not show a photo of the trip."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "A veces, no muestras una foto del viaje."}, "text": {"en": "Sometimes, you do not show a photo of the trip."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Por lo general, él no muestra una foto del viaje."}, "text": {"en": "Usually, he does not show a photo of the trip."}},
+          "She": {"sentence": {"es": "Normalmente, ella no muestra una foto del viaje."}, "text": {"en": "Normally, she does not show a photo of the trip."}},
+          "YouFormal": {"sentence": {"es": "A menudo, usted no muestra una foto del viaje."}, "text": {"en": "Often, you do not show a photo of the trip."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "A veces, no mostramos una foto del viaje."}, "text": {"en": "Sometimes, we do not show a photo of the trip."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Por lo general, no mostráis una foto del viaje."}, "text": {"en": "Usually, you all do not show a photo of the trip."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Normalmente, no muestran una foto del viaje."}, "text": {"en": "Normally, they do not show a photo of the trip."}},
+          "YouPluralFormal": {"sentence": {"es": "A menudo, ustedes no muestran una foto del viaje."}, "text": {"en": "Often, you all do not show a photo of the trip."}}
+        }
+      }
+    ],
+    "presentPerfect": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Últimamente, yo he mostrado una foto."}, "text": {"en": "Lately, I have shown a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Hoy, tú has mostrado una foto."}, "text": {"en": "Today, you have shown a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Esta semana, él ha mostrado una foto."}, "text": {"en": "This week, he has shown a photo."}},
+          "She": {"sentence": {"es": "Esta mañana, ella ha mostrado una foto."}, "text": {"en": "This morning, she has shown a photo."}},
+          "YouFormal": {"sentence": {"es": "Últimamente, usted ha mostrado una foto."}, "text": {"en": "Lately, you have shown a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Hoy, nosotros hemos mostrado una foto."}, "text": {"en": "Today, we have shown a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta semana, vosotros habéis mostrado una foto."}, "text": {"en": "This week, you all have shown a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Esta mañana, ellos han mostrado una foto."}, "text": {"en": "This morning, they have shown a photo."}},
+          "YouPluralFormal": {"sentence": {"es": "Últimamente, ustedes han mostrado una foto."}, "text": {"en": "Lately, you all have shown a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Hoy, he mostrado el mapa."}, "text": {"en": "Today, I have shown the map."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Has mostrado el mapa esta semana?"}, "text": {"en": "Have you shown the map this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él ha mostrado el mapa esta mañana?"}, "text": {"en": "Has he shown the map this morning?"}},
+          "She": {"sentence": {"es": "¿Ella ha mostrado el mapa últimamente?"}, "text": {"en": "Has she shown the map lately?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted ha mostrado el mapa hoy?"}, "text": {"en": "Have you shown the map today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Hemos mostrado el mapa esta semana?"}, "text": {"en": "Have we shown the map this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Habéis mostrado el mapa esta mañana?"}, "text": {"en": "Have you all shown the map this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Han mostrado el mapa últimamente?"}, "text": {"en": "Have they shown the map lately?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes han mostrado el mapa hoy?"}, "text": {"en": "Have you all shown the map today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todavía no he mostrado una foto del viaje."}, "text": {"en": "I have not shown a photo of the trip yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todavía no has mostrado una foto del viaje."}, "text": {"en": "You have not shown a photo of the trip yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él todavía no ha mostrado una foto del viaje."}, "text": {"en": "He has not shown a photo of the trip yet."}},
+          "She": {"sentence": {"es": "Ella todavía no ha mostrado una foto del viaje."}, "text": {"en": "She has not shown a photo of the trip yet."}},
+          "YouFormal": {"sentence": {"es": "Usted todavía no ha mostrado una foto del viaje."}, "text": {"en": "You have not shown a photo of the trip yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todavía no hemos mostrado una foto del viaje."}, "text": {"en": "We have not shown a photo of the trip yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todavía no habéis mostrado una foto del viaje."}, "text": {"en": "You all have not shown a photo of the trip yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todavía no han mostrado una foto del viaje."}, "text": {"en": "They have not shown a photo of the trip yet."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes todavía no han mostrado una foto del viaje."}, "text": {"en": "You all have not shown a photo of the trip yet."}}
         }
       }
     ],
     "preterite": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo mostré una foto ayer."
-            },
-            "text": {
-              "en": "I showed a photo yesterday."
-            }
-          }
+          "I": {"sentence": {"es": "El lunes pasado, yo mostré una foto."}, "text": {"en": "Last Monday, I showed a photo."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú mostraste una foto ayer."
-            },
-            "text": {
-              "en": "You showed a photo yesterday."
-            }
-          }
+          "You": {"sentence": {"es": "La semana pasada, tú mostraste una foto."}, "text": {"en": "Last week, you showed a photo."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él mostró una foto ayer."
-            },
-            "text": {
-              "en": "He showed a photo yesterday."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella mostró una foto ayer."
-            },
-            "text": {
-              "en": "She showed a photo yesterday."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted mostró una foto ayer."
-            },
-            "text": {
-              "en": "You showed a photo yesterday."
-            }
-          }
+          "He": {"sentence": {"es": "Hace dos días, él mostró una foto."}, "text": {"en": "Two days ago, he showed a photo."}},
+          "She": {"sentence": {"es": "El otro día, ella mostró una foto."}, "text": {"en": "The other day, she showed a photo."}},
+          "YouFormal": {"sentence": {"es": "Anoche, usted mostró una foto."}, "text": {"en": "Last night, you showed a photo."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros mostramos una foto ayer."
-            },
-            "text": {
-              "en": "We showed a photo yesterday."
-            }
-          }
+          "We": {"sentence": {"es": "Ayer, nosotros mostramos una foto."}, "text": {"en": "Yesterday, we showed a photo."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros mostrasteis una foto ayer."
-            },
-            "text": {
-              "en": "You showed a photo yesterday."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "El lunes pasado, vosotros mostrasteis una foto."}, "text": {"en": "Last Monday, you all showed a photo."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos mostraron una foto ayer."
-            },
-            "text": {
-              "en": "They showed a photo yesterday."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes mostraron una foto ayer."
-            },
-            "text": {
-              "en": "You showed a photo yesterday."
-            }
-          }
+          "They": {"sentence": {"es": "La semana pasada, ellos mostraron una foto."}, "text": {"en": "Last week, they showed a photo."}},
+          "YouPluralFormal": {"sentence": {"es": "Hace dos días, ustedes mostraron una foto."}, "text": {"en": "Two days ago, you all showed a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "La semana pasada, mostré el mapa."}, "text": {"en": "Last week, I showed the map."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Mostraste el mapa hace dos días?"}, "text": {"en": "Did you show the map two days ago?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él mostró el mapa el otro día?"}, "text": {"en": "Did he show the map the other day?"}},
+          "She": {"sentence": {"es": "¿Ella mostró el mapa anoche?"}, "text": {"en": "Did she show the map last night?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted mostró el mapa ayer?"}, "text": {"en": "Did you show the map yesterday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Mostramos el mapa el lunes pasado?"}, "text": {"en": "Did we show the map last Monday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Mostrasteis el mapa la semana pasada?"}, "text": {"en": "Did you all show the map last week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Mostraron el mapa hace dos días?"}, "text": {"en": "Did they show the map two days ago?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes mostraron el mapa el otro día?"}, "text": {"en": "Did you all show the map the other day?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Hace dos días, no mostré una foto del viaje."}, "text": {"en": "Two days ago, I did not show a photo of the trip."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "El otro día, no mostraste una foto del viaje."}, "text": {"en": "The other day, you did not show a photo of the trip."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Anoche, él no mostró una foto del viaje."}, "text": {"en": "Last night, he did not show a photo of the trip."}},
+          "She": {"sentence": {"es": "Ayer, ella no mostró una foto del viaje."}, "text": {"en": "Yesterday, she did not show a photo of the trip."}},
+          "YouFormal": {"sentence": {"es": "El lunes pasado, usted no mostró una foto del viaje."}, "text": {"en": "Last Monday, you did not show a photo of the trip."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "La semana pasada, no mostramos una foto del viaje."}, "text": {"en": "Last week, we did not show a photo of the trip."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Hace dos días, no mostrasteis una foto del viaje."}, "text": {"en": "Two days ago, you all did not show a photo of the trip."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "El otro día, no mostraron una foto del viaje."}, "text": {"en": "The other day, they did not show a photo of the trip."}},
+          "YouPluralFormal": {"sentence": {"es": "Anoche, ustedes no mostraron una foto del viaje."}, "text": {"en": "Last night, you all did not show a photo of the trip."}}
+        }
+      }
+    ],
+    "imperfectIndicative": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todos los días en aquella época, yo mostraba una foto."}, "text": {"en": "Every day back then, I used to show a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Antes, tú mostrabas una foto."}, "text": {"en": "In the past, you used to show a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En aquella época, él mostraba una foto."}, "text": {"en": "Back then, he used to show a photo."}},
+          "She": {"sentence": {"es": "Por aquel entonces, ella mostraba una foto."}, "text": {"en": "At that time, she used to show a photo."}},
+          "YouFormal": {"sentence": {"es": "Todos los días en aquella época, usted mostraba una foto."}, "text": {"en": "Every day back then, you used to show a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Antes, nosotros mostrábamos una foto."}, "text": {"en": "In the past, we used to show a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En aquella época, vosotros mostrabais una foto."}, "text": {"en": "Back then, you all used to show a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Por aquel entonces, ellos mostraban una foto."}, "text": {"en": "At that time, they used to show a photo."}},
+          "YouPluralFormal": {"sentence": {"es": "Todos los días en aquella época, ustedes mostraban una foto."}, "text": {"en": "Every day back then, you all used to show a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Antes, mostraba el mapa."}, "text": {"en": "In the past, I used to show the map."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Mostrabas el mapa en aquella época?"}, "text": {"en": "Did you use to show the map back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él mostraba el mapa por aquel entonces?"}, "text": {"en": "Did he use to show the map at that time?"}},
+          "She": {"sentence": {"es": "¿Ella mostraba el mapa todos los días en aquella época?"}, "text": {"en": "Did she use to show the map every day back then?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted mostraba el mapa antes?"}, "text": {"en": "Did you use to show the map in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Mostrábamos el mapa en aquella época?"}, "text": {"en": "Did we use to show the map back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Mostrabais el mapa por aquel entonces?"}, "text": {"en": "Did you all use to show the map at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Mostraban el mapa todos los días en aquella época?"}, "text": {"en": "Did they use to show the map every day back then?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes mostraban el mapa antes?"}, "text": {"en": "Did you all use to show the map in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En aquella época, no mostraba una foto del viaje."}, "text": {"en": "Back then, I did not use to show a photo of the trip."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Por aquel entonces, no mostrabas una foto del viaje."}, "text": {"en": "At that time, you did not use to show a photo of the trip."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Todos los días en aquella época, él no mostraba una foto del viaje."}, "text": {"en": "Every day back then, he did not use to show a photo of the trip."}},
+          "She": {"sentence": {"es": "Antes, ella no mostraba una foto del viaje."}, "text": {"en": "In the past, she did not use to show a photo of the trip."}},
+          "YouFormal": {"sentence": {"es": "En aquella época, usted no mostraba una foto del viaje."}, "text": {"en": "Back then, you did not use to show a photo of the trip."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Por aquel entonces, no mostrábamos una foto del viaje."}, "text": {"en": "At that time, we did not use to show a photo of the trip."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todos los días en aquella época, no mostrabais una foto del viaje."}, "text": {"en": "Every day back then, you all did not use to show a photo of the trip."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Antes, no mostraban una foto del viaje."}, "text": {"en": "In the past, they did not use to show a photo of the trip."}},
+          "YouPluralFormal": {"sentence": {"es": "En aquella época, ustedes no mostraban una foto del viaje."}, "text": {"en": "Back then, you all did not use to show a photo of the trip."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Cuando sonó el teléfono, yo mostraba una foto."}, "text": {"en": "When the phone rang, I was showing a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Cuando sonó el teléfono, tú mostrabas una foto."}, "text": {"en": "When the phone rang, you were showing a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Cuando sonó el teléfono, él mostraba una foto."}, "text": {"en": "When the phone rang, he was showing a photo."}},
+          "She": {"sentence": {"es": "Cuando sonó el teléfono, ella mostraba una foto."}, "text": {"en": "When the phone rang, she was showing a photo."}},
+          "YouFormal": {"sentence": {"es": "Cuando sonó el teléfono, usted mostraba una foto."}, "text": {"en": "When the phone rang, you were showing a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Cuando sonó el teléfono, nosotros mostrábamos una foto."}, "text": {"en": "When the phone rang, we were showing a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Cuando sonó el teléfono, vosotros mostrabais una foto."}, "text": {"en": "When the phone rang, you all were showing a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Cuando sonó el teléfono, ellos mostraban una foto."}, "text": {"en": "When the phone rang, they were showing a photo."}},
+          "YouPluralFormal": {"sentence": {"es": "Cuando sonó el teléfono, ustedes mostraban una foto."}, "text": {"en": "When the phone rang, you all were showing a photo."}}
+        }
+      }
+    ],
+    "nearFuture": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta tarde, yo voy a mostrar una foto."}, "text": {"en": "This afternoon, I am going to show a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Dentro de un rato, tú vas a mostrar una foto."}, "text": {"en": "In a little while, you are going to show a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Este fin de semana, él va a mostrar una foto."}, "text": {"en": "This weekend, he is going to show a photo."}},
+          "She": {"sentence": {"es": "En unos minutos, ella va a mostrar una foto."}, "text": {"en": "In a few minutes, she is going to show a photo."}},
+          "YouFormal": {"sentence": {"es": "Mañana, usted va a mostrar una foto."}, "text": {"en": "Tomorrow, you are going to show a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Esta tarde, nosotros vamos a mostrar una foto."}, "text": {"en": "This afternoon, we are going to show a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Dentro de un rato, vosotros vais a mostrar una foto."}, "text": {"en": "In a little while, you all are going to show a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Este fin de semana, ellos van a mostrar una foto."}, "text": {"en": "This weekend, they are going to show a photo."}},
+          "YouPluralFormal": {"sentence": {"es": "En unos minutos, ustedes van a mostrar una foto."}, "text": {"en": "In a few minutes, you all are going to show a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Dentro de un rato, voy a mostrar el mapa."}, "text": {"en": "In a little while, I am going to show the map."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Vas a mostrar el mapa este fin de semana?"}, "text": {"en": "Are you going to show the map this weekend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él va a mostrar el mapa en unos minutos?"}, "text": {"en": "Is he going to show the map in a few minutes?"}},
+          "She": {"sentence": {"es": "¿Ella va a mostrar el mapa mañana?"}, "text": {"en": "Is she going to show the map tomorrow?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted va a mostrar el mapa esta tarde?"}, "text": {"en": "Are you going to show the map this afternoon?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Vamos a mostrar el mapa dentro de un rato?"}, "text": {"en": "Are we going to show the map in a little while?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Vais a mostrar el mapa este fin de semana?"}, "text": {"en": "Are you all going to show the map this weekend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Van a mostrar el mapa en unos minutos?"}, "text": {"en": "Are they going to show the map in a few minutes?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes van a mostrar el mapa mañana?"}, "text": {"en": "Are you all going to show the map tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Este fin de semana, no voy a mostrar una foto del viaje."}, "text": {"en": "This weekend, I am not going to show a photo of the trip."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En unos minutos, no vas a mostrar una foto del viaje."}, "text": {"en": "In a few minutes, you are not going to show a photo of the trip."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Mañana, él no va a mostrar una foto del viaje."}, "text": {"en": "Tomorrow, he is not going to show a photo of the trip."}},
+          "She": {"sentence": {"es": "Esta tarde, ella no va a mostrar una foto del viaje."}, "text": {"en": "This afternoon, she is not going to show a photo of the trip."}},
+          "YouFormal": {"sentence": {"es": "Dentro de un rato, usted no va a mostrar una foto del viaje."}, "text": {"en": "In a little while, you are not going to show a photo of the trip."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Este fin de semana, no vamos a mostrar una foto del viaje."}, "text": {"en": "This weekend, we are not going to show a photo of the trip."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En unos minutos, no vais a mostrar una foto del viaje."}, "text": {"en": "In a few minutes, you all are not going to show a photo of the trip."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Mañana, no van a mostrar una foto del viaje."}, "text": {"en": "Tomorrow, they are not going to show a photo of the trip."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta tarde, ustedes no van a mostrar una foto del viaje."}, "text": {"en": "This afternoon, you all are not going to show a photo of the trip."}}
         }
       }
     ],
     "futureSimple": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo mostraré una foto mañana."
-            },
-            "text": {
-              "en": "I will show a photo tomorrow."
-            }
-          }
+          "I": {"sentence": {"es": "Mañana, yo mostraré una foto."}, "text": {"en": "Tomorrow, I will show a photo."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú mostrarás una foto mañana."
-            },
-            "text": {
-              "en": "You will show a photo tomorrow."
-            }
-          }
+          "You": {"sentence": {"es": "La semana que viene, tú mostrarás una foto."}, "text": {"en": "Next week, you will show a photo."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él mostrará una foto mañana."
-            },
-            "text": {
-              "en": "He will show a photo tomorrow."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella mostrará una foto mañana."
-            },
-            "text": {
-              "en": "She will show a photo tomorrow."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted mostrará una foto mañana."
-            },
-            "text": {
-              "en": "You will show a photo tomorrow."
-            }
-          }
+          "He": {"sentence": {"es": "Más tarde, él mostrará una foto."}, "text": {"en": "Later, he will show a photo."}},
+          "She": {"sentence": {"es": "Dentro de dos días, ella mostrará una foto."}, "text": {"en": "In two days, she will show a photo."}},
+          "YouFormal": {"sentence": {"es": "Esta noche, usted mostrará una foto."}, "text": {"en": "Tonight, you will show a photo."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros mostraremos una foto mañana."
-            },
-            "text": {
-              "en": "We will show a photo tomorrow."
-            }
-          }
+          "We": {"sentence": {"es": "Mañana, nosotros mostraremos una foto."}, "text": {"en": "Tomorrow, we will show a photo."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros mostraréis una foto mañana."
-            },
-            "text": {
-              "en": "You will show a photo tomorrow."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "La semana que viene, vosotros mostraréis una foto."}, "text": {"en": "Next week, you all will show a photo."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos mostrarán una foto mañana."
-            },
-            "text": {
-              "en": "They will show a photo tomorrow."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes mostrarán una foto mañana."
-            },
-            "text": {
-              "en": "You will show a photo tomorrow."
-            }
-          }
+          "They": {"sentence": {"es": "Más tarde, ellos mostrarán una foto."}, "text": {"en": "Later, they will show a photo."}},
+          "YouPluralFormal": {"sentence": {"es": "Dentro de dos días, ustedes mostrarán una foto."}, "text": {"en": "In two days, you all will show a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "La semana que viene, mostraré el mapa."}, "text": {"en": "Next week, I will show the map."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Mostrarás el mapa más tarde?"}, "text": {"en": "Will you show the map later?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él mostrará el mapa dentro de dos días?"}, "text": {"en": "Will he show the map in two days?"}},
+          "She": {"sentence": {"es": "¿Ella mostrará el mapa esta noche?"}, "text": {"en": "Will she show the map tonight?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted mostrará el mapa mañana?"}, "text": {"en": "Will you show the map tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Mostraremos el mapa la semana que viene?"}, "text": {"en": "Will we show the map next week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Mostraréis el mapa más tarde?"}, "text": {"en": "Will you all show the map later?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Mostrarán el mapa dentro de dos días?"}, "text": {"en": "Will they show the map in two days?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes mostrarán el mapa esta noche?"}, "text": {"en": "Will you all show the map tonight?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Más tarde, no mostraré una foto del viaje."}, "text": {"en": "Later, I will not show a photo of the trip."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Dentro de dos días, no mostrarás una foto del viaje."}, "text": {"en": "In two days, you will not show a photo of the trip."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Esta noche, él no mostrará una foto del viaje."}, "text": {"en": "Tonight, he will not show a photo of the trip."}},
+          "She": {"sentence": {"es": "Mañana, ella no mostrará una foto del viaje."}, "text": {"en": "Tomorrow, she will not show a photo of the trip."}},
+          "YouFormal": {"sentence": {"es": "La semana que viene, usted no mostrará una foto del viaje."}, "text": {"en": "Next week, you will not show a photo of the trip."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Más tarde, no mostraremos una foto del viaje."}, "text": {"en": "Later, we will not show a photo of the trip."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Dentro de dos días, no mostraréis una foto del viaje."}, "text": {"en": "In two days, you all will not show a photo of the trip."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Esta noche, no mostrarán una foto del viaje."}, "text": {"en": "Tonight, they will not show a photo of the trip."}},
+          "YouPluralFormal": {"sentence": {"es": "Mañana, ustedes no mostrarán una foto del viaje."}, "text": {"en": "Tomorrow, you all will not show a photo of the trip."}}
+        }
+      }
+    ],
+    "conditionalSimple": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Si fuera posible, yo mostraría una foto."}, "text": {"en": "If possible, I would show a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Con más tiempo, tú mostrarías una foto."}, "text": {"en": "With more time, you would show a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En ese caso, él mostraría una foto."}, "text": {"en": "In that case, he would show a photo."}},
+          "She": {"sentence": {"es": "Si fuera posible, ella mostraría una foto."}, "text": {"en": "If possible, she would show a photo."}},
+          "YouFormal": {"sentence": {"es": "Con más tiempo, usted mostraría una foto."}, "text": {"en": "With more time, you would show a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En ese caso, nosotros mostraríamos una foto."}, "text": {"en": "In that case, we would show a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Si fuera posible, vosotros mostraríais una foto."}, "text": {"en": "If possible, you all would show a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Con más tiempo, ellos mostrarían una foto."}, "text": {"en": "With more time, they would show a photo."}},
+          "YouPluralFormal": {"sentence": {"es": "En ese caso, ustedes mostrarían una foto."}, "text": {"en": "In that case, you all would show a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Con más tiempo, mostraría el mapa."}, "text": {"en": "With more time, I would show the map."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Mostrarías el mapa en ese caso?"}, "text": {"en": "Would you show the map in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él mostraría el mapa si fuera posible?"}, "text": {"en": "Would he show the map if possible?"}},
+          "She": {"sentence": {"es": "¿Ella mostraría el mapa con más tiempo?"}, "text": {"en": "Would she show the map with more time?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted mostraría el mapa en ese caso?"}, "text": {"en": "Would you show the map in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Mostraríamos el mapa si fuera posible?"}, "text": {"en": "Would we show the map if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Mostraríais el mapa con más tiempo?"}, "text": {"en": "Would you all show the map with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Mostrarían el mapa en ese caso?"}, "text": {"en": "Would they show the map in that case?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes mostrarían el mapa si fuera posible?"}, "text": {"en": "Would you all show the map if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En ese caso, no mostraría una foto del viaje."}, "text": {"en": "In that case, I would not show a photo of the trip."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Si fuera posible, no mostrarías una foto del viaje."}, "text": {"en": "If possible, you would not show a photo of the trip."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Con más tiempo, él no mostraría una foto del viaje."}, "text": {"en": "With more time, he would not show a photo of the trip."}},
+          "She": {"sentence": {"es": "En ese caso, ella no mostraría una foto del viaje."}, "text": {"en": "In that case, she would not show a photo of the trip."}},
+          "YouFormal": {"sentence": {"es": "Si fuera posible, usted no mostraría una foto del viaje."}, "text": {"en": "If possible, you would not show a photo of the trip."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Con más tiempo, no mostraríamos una foto del viaje."}, "text": {"en": "With more time, we would not show a photo of the trip."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En ese caso, no mostraríais una foto del viaje."}, "text": {"en": "In that case, you all would not show a photo of the trip."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Si fuera posible, no mostrarían una foto del viaje."}, "text": {"en": "If possible, they would not show a photo of the trip."}},
+          "YouPluralFormal": {"sentence": {"es": "Con más tiempo, ustedes no mostrarían una foto del viaje."}, "text": {"en": "With more time, you all would not show a photo of the trip."}}
+        }
+      }
+    ],
+    "presentSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Es importante que yo muestre una foto."}, "text": {"en": "It is important for me to show a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Es importante que tú muestres una foto."}, "text": {"en": "It is important for you to show a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Es importante que él muestre una foto."}, "text": {"en": "It is important for him to show a photo."}},
+          "She": {"sentence": {"es": "Es importante que ella muestre una foto."}, "text": {"en": "It is important for her to show a photo."}},
+          "YouFormal": {"sentence": {"es": "Es importante que usted muestre una foto."}, "text": {"en": "It is important for you to show a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Es importante que nosotros mostremos una foto."}, "text": {"en": "It is important for us to show a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Es importante que vosotros mostréis una foto."}, "text": {"en": "It is important for you all to show a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Es importante que ellos muestren una foto."}, "text": {"en": "It is important for them to show a photo."}},
+          "YouPluralFormal": {"sentence": {"es": "Es importante que ustedes muestren una foto."}, "text": {"en": "It is important for you all to show a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Es necesario que muestre el mapa?"}, "text": {"en": "Is it necessary for me to show the map?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Es necesario que muestres el mapa?"}, "text": {"en": "Is it necessary for you to show the map?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Es necesario que él muestre el mapa?"}, "text": {"en": "Is it necessary for him to show the map?"}},
+          "She": {"sentence": {"es": "¿Es necesario que ella muestre el mapa?"}, "text": {"en": "Is it necessary for her to show the map?"}},
+          "YouFormal": {"sentence": {"es": "¿Es necesario que usted muestre el mapa?"}, "text": {"en": "Is it necessary for you to show the map?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Es necesario que mostremos el mapa?"}, "text": {"en": "Is it necessary for us to show the map?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Es necesario que mostréis el mapa?"}, "text": {"en": "Is it necessary for you all to show the map?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Es necesario que muestren el mapa?"}, "text": {"en": "Is it necessary for them to show the map?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Es necesario que ustedes muestren el mapa?"}, "text": {"en": "Is it necessary for you all to show the map?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No es necesario que muestre una foto del viaje."}, "text": {"en": "It is not necessary for me to show a photo of the trip."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No es necesario que muestres una foto del viaje."}, "text": {"en": "It is not necessary for you to show a photo of the trip."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No es necesario que él muestre una foto del viaje."}, "text": {"en": "It is not necessary for him to show a photo of the trip."}},
+          "She": {"sentence": {"es": "No es necesario que ella muestre una foto del viaje."}, "text": {"en": "It is not necessary for her to show a photo of the trip."}},
+          "YouFormal": {"sentence": {"es": "No es necesario que usted muestre una foto del viaje."}, "text": {"en": "It is not necessary for you to show a photo of the trip."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No es necesario que mostremos una foto del viaje."}, "text": {"en": "It is not necessary for us to show a photo of the trip."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No es necesario que mostréis una foto del viaje."}, "text": {"en": "It is not necessary for you all to show a photo of the trip."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No es necesario que muestren una foto del viaje."}, "text": {"en": "It is not necessary for them to show a photo of the trip."}},
+          "YouPluralFormal": {"sentence": {"es": "No es necesario que ustedes muestren una foto del viaje."}, "text": {"en": "It is not necessary for you all to show a photo of the trip."}}
+        }
+      }
+    ],
+    "imperfectSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Era importante que yo mostrara una foto."}, "text": {"en": "It was important for me to show a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Era importante que tú mostraras una foto."}, "text": {"en": "It was important for you to show a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Era importante que él mostrara una foto."}, "text": {"en": "It was important for him to show a photo."}},
+          "She": {"sentence": {"es": "Era importante que ella mostrara una foto."}, "text": {"en": "It was important for her to show a photo."}},
+          "YouFormal": {"sentence": {"es": "Era importante que usted mostrara una foto."}, "text": {"en": "It was important for you to show a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Era importante que nosotros mostráramos una foto."}, "text": {"en": "It was important for us to show a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Era importante que vosotros mostrarais una foto."}, "text": {"en": "It was important for you all to show a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Era importante que ellos mostraran una foto."}, "text": {"en": "It was important for them to show a photo."}},
+          "YouPluralFormal": {"sentence": {"es": "Era importante que ustedes mostraran una foto."}, "text": {"en": "It was important for you all to show a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Era necesario que mostrara el mapa?"}, "text": {"en": "Was it necessary for me to show the map?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Era necesario que mostraras el mapa?"}, "text": {"en": "Was it necessary for you to show the map?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Era necesario que él mostrara el mapa?"}, "text": {"en": "Was it necessary for him to show the map?"}},
+          "She": {"sentence": {"es": "¿Era necesario que ella mostrara el mapa?"}, "text": {"en": "Was it necessary for her to show the map?"}},
+          "YouFormal": {"sentence": {"es": "¿Era necesario que usted mostrara el mapa?"}, "text": {"en": "Was it necessary for you to show the map?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Era necesario que mostráramos el mapa?"}, "text": {"en": "Was it necessary for us to show the map?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Era necesario que mostrarais el mapa?"}, "text": {"en": "Was it necessary for you all to show the map?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Era necesario que mostraran el mapa?"}, "text": {"en": "Was it necessary for them to show the map?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Era necesario que ustedes mostraran el mapa?"}, "text": {"en": "Was it necessary for you all to show the map?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No era necesario que mostrara una foto del viaje."}, "text": {"en": "It was not necessary for me to show a photo of the trip."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No era necesario que mostraras una foto del viaje."}, "text": {"en": "It was not necessary for you to show a photo of the trip."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No era necesario que él mostrara una foto del viaje."}, "text": {"en": "It was not necessary for him to show a photo of the trip."}},
+          "She": {"sentence": {"es": "No era necesario que ella mostrara una foto del viaje."}, "text": {"en": "It was not necessary for her to show a photo of the trip."}},
+          "YouFormal": {"sentence": {"es": "No era necesario que usted mostrara una foto del viaje."}, "text": {"en": "It was not necessary for you to show a photo of the trip."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No era necesario que mostráramos una foto del viaje."}, "text": {"en": "It was not necessary for us to show a photo of the trip."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No era necesario que mostrarais una foto del viaje."}, "text": {"en": "It was not necessary for you all to show a photo of the trip."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No era necesario que mostraran una foto del viaje."}, "text": {"en": "It was not necessary for them to show a photo of the trip."}},
+          "YouPluralFormal": {"sentence": {"es": "No era necesario que ustedes mostraran una foto del viaje."}, "text": {"en": "It was not necessary for you all to show a photo of the trip."}}
         }
       }
     ]

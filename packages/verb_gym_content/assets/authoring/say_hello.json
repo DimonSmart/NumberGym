@@ -9,477 +9,1408 @@
     "meaning": {
       "en": {
         "short": "to say hello",
-        "description": "Practice to say hello in present, past, and future sentences."
+        "description": "Practice this meaning in varied everyday contexts and verb forms."
       },
       "es": {
         "short": "decir hola",
-        "description": "Practicar decir hola en frases de presente, pasado y futuro."
+        "description": "Practica este significado en situaciones cotidianas y distintas formas verbales."
       }
     }
-  },
+  }
+,
   "examples": {
     "presentIndicative": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo digo hola."
-            },
-            "text": {
-              "en": "I say hello."
-            }
-          }
+          "I": {"sentence": {"es": "A menudo, yo digo hola."}, "text": {"en": "Often, I say hello."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú dices hola."
-            },
-            "text": {
-              "en": "You say hello."
-            }
-          }
+          "You": {"sentence": {"es": "A veces, tú dices hola."}, "text": {"en": "Sometimes, you say hello."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él dice hola."
-            },
-            "text": {
-              "en": "He says hello."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella dice hola."
-            },
-            "text": {
-              "en": "She says hello."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted dice hola."
-            },
-            "text": {
-              "en": "You say hello."
-            }
-          }
+          "He": {"sentence": {"es": "Por lo general, él dice hola."}, "text": {"en": "Usually, he says hello."}},
+          "She": {"sentence": {"es": "Normalmente, ella dice hola."}, "text": {"en": "Normally, she says hello."}},
+          "YouFormal": {"sentence": {"es": "A menudo, usted dice hola."}, "text": {"en": "Often, you say hello."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros decimos hola."
-            },
-            "text": {
-              "en": "We say hello."
-            }
-          }
+          "We": {"sentence": {"es": "A veces, nosotros decimos hola."}, "text": {"en": "Sometimes, we say hello."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros decís hola."
-            },
-            "text": {
-              "en": "You say hello."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Por lo general, vosotros decís hola."}, "text": {"en": "Usually, you all say hello."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos dicen hola."
-            },
-            "text": {
-              "en": "They say hello."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes dicen hola."
-            },
-            "text": {
-              "en": "You say hello."
-            }
-          }
+          "They": {"sentence": {"es": "Normalmente, ellos dicen hola."}, "text": {"en": "Normally, they say hello."}},
+          "YouPluralFormal": {"sentence": {"es": "A menudo, ustedes dicen hola."}, "text": {"en": "Often, you all say hello."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "A veces, digo buenos días."}, "text": {"en": "Sometimes, I say good morning."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Dices buenos días?"}, "text": {"en": "Do you say good morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él dice buenos días?"}, "text": {"en": "Does he say good morning?"}},
+          "She": {"sentence": {"es": "¿Ella dice buenos días?"}, "text": {"en": "Does she say good morning?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted dice buenos días?"}, "text": {"en": "Do you say good morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Decimos buenos días?"}, "text": {"en": "Do we say good morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Decís buenos días?"}, "text": {"en": "Do you all say good morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Dicen buenos días?"}, "text": {"en": "Do they say good morning?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes dicen buenos días?"}, "text": {"en": "Do you all say good morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Por lo general, no digo adiós."}, "text": {"en": "Usually, I do not say goodbye."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Normalmente, no dices adiós."}, "text": {"en": "Normally, you do not say goodbye."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "A menudo, él no dice adiós."}, "text": {"en": "Often, he does not say goodbye."}},
+          "She": {"sentence": {"es": "A veces, ella no dice adiós."}, "text": {"en": "Sometimes, she does not say goodbye."}},
+          "YouFormal": {"sentence": {"es": "Por lo general, usted no dice adiós."}, "text": {"en": "Usually, you do not say goodbye."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Normalmente, no decimos adiós."}, "text": {"en": "Normally, we do not say goodbye."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "A menudo, no decís adiós."}, "text": {"en": "Often, you all do not say goodbye."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "A veces, no dicen adiós."}, "text": {"en": "Sometimes, they do not say goodbye."}},
+          "YouPluralFormal": {"sentence": {"es": "Por lo general, ustedes no dicen adiós."}, "text": {"en": "Usually, you all do not say goodbye."}}
+        }
+      }
+    ],
+    "presentPerfect": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta semana, yo he dicho hola."}, "text": {"en": "This week, I have said hello."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Esta mañana, tú has dicho hola."}, "text": {"en": "This morning, you have said hello."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Últimamente, él ha dicho hola."}, "text": {"en": "Lately, he has said hello."}},
+          "She": {"sentence": {"es": "Hoy, ella ha dicho hola."}, "text": {"en": "Today, she has said hello."}},
+          "YouFormal": {"sentence": {"es": "Esta semana, usted ha dicho hola."}, "text": {"en": "This week, you have said hello."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Esta mañana, nosotros hemos dicho hola."}, "text": {"en": "This morning, we have said hello."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Últimamente, vosotros habéis dicho hola."}, "text": {"en": "Lately, you all have said hello."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Hoy, ellos han dicho hola."}, "text": {"en": "Today, they have said hello."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta semana, ustedes han dicho hola."}, "text": {"en": "This week, you all have said hello."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta mañana, he dicho buenos días."}, "text": {"en": "This morning, I have said good morning."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Has dicho buenos días últimamente?"}, "text": {"en": "Have you said good morning lately?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él ha dicho buenos días hoy?"}, "text": {"en": "Has he said good morning today?"}},
+          "She": {"sentence": {"es": "¿Ella ha dicho buenos días esta semana?"}, "text": {"en": "Has she said good morning this week?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted ha dicho buenos días esta mañana?"}, "text": {"en": "Have you said good morning this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Hemos dicho buenos días últimamente?"}, "text": {"en": "Have we said good morning lately?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Habéis dicho buenos días hoy?"}, "text": {"en": "Have you all said good morning today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Han dicho buenos días esta semana?"}, "text": {"en": "Have they said good morning this week?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes han dicho buenos días esta mañana?"}, "text": {"en": "Have you all said good morning this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todavía no he dicho adiós."}, "text": {"en": "I have not said goodbye yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todavía no has dicho adiós."}, "text": {"en": "You have not said goodbye yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él todavía no ha dicho adiós."}, "text": {"en": "He has not said goodbye yet."}},
+          "She": {"sentence": {"es": "Ella todavía no ha dicho adiós."}, "text": {"en": "She has not said goodbye yet."}},
+          "YouFormal": {"sentence": {"es": "Usted todavía no ha dicho adiós."}, "text": {"en": "You have not said goodbye yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todavía no hemos dicho adiós."}, "text": {"en": "We have not said goodbye yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todavía no habéis dicho adiós."}, "text": {"en": "You all have not said goodbye yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todavía no han dicho adiós."}, "text": {"en": "They have not said goodbye yet."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes todavía no han dicho adiós."}, "text": {"en": "You all have not said goodbye yet."}}
         }
       }
     ],
     "preterite": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo dije hola ayer."
-            },
-            "text": {
-              "en": "I said hello yesterday."
-            }
-          }
+          "I": {"sentence": {"es": "Hace dos días, yo dije hola."}, "text": {"en": "Two days ago, I said hello."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú dijiste hola ayer."
-            },
-            "text": {
-              "en": "You said hello yesterday."
-            }
-          }
+          "You": {"sentence": {"es": "El otro día, tú dijiste hola."}, "text": {"en": "The other day, you said hello."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él dijo hola ayer."
-            },
-            "text": {
-              "en": "He said hello yesterday."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella dijo hola ayer."
-            },
-            "text": {
-              "en": "She said hello yesterday."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted dijo hola ayer."
-            },
-            "text": {
-              "en": "You said hello yesterday."
-            }
-          }
+          "He": {"sentence": {"es": "Anoche, él dijo hola."}, "text": {"en": "Last night, he said hello."}},
+          "She": {"sentence": {"es": "Ayer, ella dijo hola."}, "text": {"en": "Yesterday, she said hello."}},
+          "YouFormal": {"sentence": {"es": "El lunes pasado, usted dijo hola."}, "text": {"en": "Last Monday, you said hello."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros dijimos hola ayer."
-            },
-            "text": {
-              "en": "We said hello yesterday."
-            }
-          }
+          "We": {"sentence": {"es": "La semana pasada, nosotros dijimos hola."}, "text": {"en": "Last week, we said hello."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros dijisteis hola ayer."
-            },
-            "text": {
-              "en": "You said hello yesterday."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Hace dos días, vosotros dijisteis hola."}, "text": {"en": "Two days ago, you all said hello."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos dijeron hola ayer."
-            },
-            "text": {
-              "en": "They said hello yesterday."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes dijeron hola ayer."
-            },
-            "text": {
-              "en": "You said hello yesterday."
-            }
-          }
+          "They": {"sentence": {"es": "El otro día, ellos dijeron hola."}, "text": {"en": "The other day, they said hello."}},
+          "YouPluralFormal": {"sentence": {"es": "Anoche, ustedes dijeron hola."}, "text": {"en": "Last night, you all said hello."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "El otro día, dije buenos días."}, "text": {"en": "The other day, I said good morning."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Dijiste buenos días anoche?"}, "text": {"en": "Did you say good morning last night?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él dijo buenos días ayer?"}, "text": {"en": "Did he say good morning yesterday?"}},
+          "She": {"sentence": {"es": "¿Ella dijo buenos días el lunes pasado?"}, "text": {"en": "Did she say good morning last Monday?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted dijo buenos días la semana pasada?"}, "text": {"en": "Did you say good morning last week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Dijimos buenos días hace dos días?"}, "text": {"en": "Did we say good morning two days ago?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Dijisteis buenos días el otro día?"}, "text": {"en": "Did you all say good morning the other day?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Dijeron buenos días anoche?"}, "text": {"en": "Did they say good morning last night?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes dijeron buenos días ayer?"}, "text": {"en": "Did you all say good morning yesterday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Anoche, no dije adiós."}, "text": {"en": "Last night, I did not say goodbye."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Ayer, no dijiste adiós."}, "text": {"en": "Yesterday, you did not say goodbye."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "El lunes pasado, él no dijo adiós."}, "text": {"en": "Last Monday, he did not say goodbye."}},
+          "She": {"sentence": {"es": "La semana pasada, ella no dijo adiós."}, "text": {"en": "Last week, she did not say goodbye."}},
+          "YouFormal": {"sentence": {"es": "Hace dos días, usted no dijo adiós."}, "text": {"en": "Two days ago, you did not say goodbye."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "El otro día, no dijimos adiós."}, "text": {"en": "The other day, we did not say goodbye."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Anoche, no dijisteis adiós."}, "text": {"en": "Last night, you all did not say goodbye."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Ayer, no dijeron adiós."}, "text": {"en": "Yesterday, they did not say goodbye."}},
+          "YouPluralFormal": {"sentence": {"es": "El lunes pasado, ustedes no dijeron adiós."}, "text": {"en": "Last Monday, you all did not say goodbye."}}
+        }
+      }
+    ],
+    "imperfectIndicative": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En aquella época, yo decía hola."}, "text": {"en": "Back then, I used to say hello."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Por aquel entonces, tú decías hola."}, "text": {"en": "At that time, you used to say hello."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Todos los días en aquella época, él decía hola."}, "text": {"en": "Every day back then, he used to say hello."}},
+          "She": {"sentence": {"es": "Antes, ella decía hola."}, "text": {"en": "In the past, she used to say hello."}},
+          "YouFormal": {"sentence": {"es": "En aquella época, usted decía hola."}, "text": {"en": "Back then, you used to say hello."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Por aquel entonces, nosotros decíamos hola."}, "text": {"en": "At that time, we used to say hello."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todos los días en aquella época, vosotros decíais hola."}, "text": {"en": "Every day back then, you all used to say hello."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Antes, ellos decían hola."}, "text": {"en": "In the past, they used to say hello."}},
+          "YouPluralFormal": {"sentence": {"es": "En aquella época, ustedes decían hola."}, "text": {"en": "Back then, you all used to say hello."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Por aquel entonces, decía buenos días."}, "text": {"en": "At that time, I used to say good morning."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Decías buenos días todos los días en aquella época?"}, "text": {"en": "Did you use to say good morning every day back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él decía buenos días antes?"}, "text": {"en": "Did he use to say good morning in the past?"}},
+          "She": {"sentence": {"es": "¿Ella decía buenos días en aquella época?"}, "text": {"en": "Did she use to say good morning back then?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted decía buenos días por aquel entonces?"}, "text": {"en": "Did you use to say good morning at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Decíamos buenos días todos los días en aquella época?"}, "text": {"en": "Did we use to say good morning every day back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Decíais buenos días antes?"}, "text": {"en": "Did you all use to say good morning in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Decían buenos días en aquella época?"}, "text": {"en": "Did they use to say good morning back then?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes decían buenos días por aquel entonces?"}, "text": {"en": "Did you all use to say good morning at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todos los días en aquella época, no decía adiós."}, "text": {"en": "Every day back then, I did not use to say goodbye."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Antes, no decías adiós."}, "text": {"en": "In the past, you did not use to say goodbye."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En aquella época, él no decía adiós."}, "text": {"en": "Back then, he did not use to say goodbye."}},
+          "She": {"sentence": {"es": "Por aquel entonces, ella no decía adiós."}, "text": {"en": "At that time, she did not use to say goodbye."}},
+          "YouFormal": {"sentence": {"es": "Todos los días en aquella época, usted no decía adiós."}, "text": {"en": "Every day back then, you did not use to say goodbye."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Antes, no decíamos adiós."}, "text": {"en": "In the past, we did not use to say goodbye."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En aquella época, no decíais adiós."}, "text": {"en": "Back then, you all did not use to say goodbye."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Por aquel entonces, no decían adiós."}, "text": {"en": "At that time, they did not use to say goodbye."}},
+          "YouPluralFormal": {"sentence": {"es": "Todos los días en aquella época, ustedes no decían adiós."}, "text": {"en": "Every day back then, you all did not use to say goodbye."}}
+        }
+      }
+    ],
+    "nearFuture": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta tarde, yo voy a decir hola."}, "text": {"en": "This afternoon, I am going to say hello."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Dentro de un rato, tú vas a decir hola."}, "text": {"en": "In a little while, you are going to say hello."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Este fin de semana, él va a decir hola."}, "text": {"en": "This weekend, he is going to say hello."}},
+          "She": {"sentence": {"es": "En unos minutos, ella va a decir hola."}, "text": {"en": "In a few minutes, she is going to say hello."}},
+          "YouFormal": {"sentence": {"es": "Mañana, usted va a decir hola."}, "text": {"en": "Tomorrow, you are going to say hello."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Esta tarde, nosotros vamos a decir hola."}, "text": {"en": "This afternoon, we are going to say hello."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Dentro de un rato, vosotros vais a decir hola."}, "text": {"en": "In a little while, you all are going to say hello."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Este fin de semana, ellos van a decir hola."}, "text": {"en": "This weekend, they are going to say hello."}},
+          "YouPluralFormal": {"sentence": {"es": "En unos minutos, ustedes van a decir hola."}, "text": {"en": "In a few minutes, you all are going to say hello."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Dentro de un rato, voy a decir buenos días."}, "text": {"en": "In a little while, I am going to say good morning."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Vas a decir buenos días este fin de semana?"}, "text": {"en": "Are you going to say good morning this weekend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él va a decir buenos días en unos minutos?"}, "text": {"en": "Is he going to say good morning in a few minutes?"}},
+          "She": {"sentence": {"es": "¿Ella va a decir buenos días mañana?"}, "text": {"en": "Is she going to say good morning tomorrow?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted va a decir buenos días esta tarde?"}, "text": {"en": "Are you going to say good morning this afternoon?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Vamos a decir buenos días dentro de un rato?"}, "text": {"en": "Are we going to say good morning in a little while?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Vais a decir buenos días este fin de semana?"}, "text": {"en": "Are you all going to say good morning this weekend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Van a decir buenos días en unos minutos?"}, "text": {"en": "Are they going to say good morning in a few minutes?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes van a decir buenos días mañana?"}, "text": {"en": "Are you all going to say good morning tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Este fin de semana, no voy a decir adiós."}, "text": {"en": "This weekend, I am not going to say goodbye."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En unos minutos, no vas a decir adiós."}, "text": {"en": "In a few minutes, you are not going to say goodbye."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Mañana, él no va a decir adiós."}, "text": {"en": "Tomorrow, he is not going to say goodbye."}},
+          "She": {"sentence": {"es": "Esta tarde, ella no va a decir adiós."}, "text": {"en": "This afternoon, she is not going to say goodbye."}},
+          "YouFormal": {"sentence": {"es": "Dentro de un rato, usted no va a decir adiós."}, "text": {"en": "In a little while, you are not going to say goodbye."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Este fin de semana, no vamos a decir adiós."}, "text": {"en": "This weekend, we are not going to say goodbye."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En unos minutos, no vais a decir adiós."}, "text": {"en": "In a few minutes, you all are not going to say goodbye."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Mañana, no van a decir adiós."}, "text": {"en": "Tomorrow, they are not going to say goodbye."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta tarde, ustedes no van a decir adiós."}, "text": {"en": "This afternoon, you all are not going to say goodbye."}}
         }
       }
     ],
     "futureSimple": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo diré hola mañana."
-            },
-            "text": {
-              "en": "I will say hello tomorrow."
-            }
-          }
+          "I": {"sentence": {"es": "Mañana, yo diré hola."}, "text": {"en": "Tomorrow, I will say hello."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú dirás hola mañana."
-            },
-            "text": {
-              "en": "You will say hello tomorrow."
-            }
-          }
+          "You": {"sentence": {"es": "La semana que viene, tú dirás hola."}, "text": {"en": "Next week, you will say hello."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él dirá hola mañana."
-            },
-            "text": {
-              "en": "He will say hello tomorrow."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella dirá hola mañana."
-            },
-            "text": {
-              "en": "She will say hello tomorrow."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted dirá hola mañana."
-            },
-            "text": {
-              "en": "You will say hello tomorrow."
-            }
-          }
+          "He": {"sentence": {"es": "Más tarde, él dirá hola."}, "text": {"en": "Later, he will say hello."}},
+          "She": {"sentence": {"es": "Dentro de dos días, ella dirá hola."}, "text": {"en": "In two days, she will say hello."}},
+          "YouFormal": {"sentence": {"es": "Esta noche, usted dirá hola."}, "text": {"en": "Tonight, you will say hello."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros diremos hola mañana."
-            },
-            "text": {
-              "en": "We will say hello tomorrow."
-            }
-          }
+          "We": {"sentence": {"es": "Mañana, nosotros diremos hola."}, "text": {"en": "Tomorrow, we will say hello."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros diréis hola mañana."
-            },
-            "text": {
-              "en": "You will say hello tomorrow."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "La semana que viene, vosotros diréis hola."}, "text": {"en": "Next week, you all will say hello."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos dirán hola mañana."
-            },
-            "text": {
-              "en": "They will say hello tomorrow."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes dirán hola mañana."
-            },
-            "text": {
-              "en": "You will say hello tomorrow."
-            }
-          }
+          "They": {"sentence": {"es": "Más tarde, ellos dirán hola."}, "text": {"en": "Later, they will say hello."}},
+          "YouPluralFormal": {"sentence": {"es": "Dentro de dos días, ustedes dirán hola."}, "text": {"en": "In two days, you all will say hello."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "La semana que viene, diré buenos días."}, "text": {"en": "Next week, I will say good morning."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Dirás buenos días más tarde?"}, "text": {"en": "Will you say good morning later?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él dirá buenos días dentro de dos días?"}, "text": {"en": "Will he say good morning in two days?"}},
+          "She": {"sentence": {"es": "¿Ella dirá buenos días esta noche?"}, "text": {"en": "Will she say good morning tonight?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted dirá buenos días mañana?"}, "text": {"en": "Will you say good morning tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Diremos buenos días la semana que viene?"}, "text": {"en": "Will we say good morning next week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Diréis buenos días más tarde?"}, "text": {"en": "Will you all say good morning later?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Dirán buenos días dentro de dos días?"}, "text": {"en": "Will they say good morning in two days?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes dirán buenos días esta noche?"}, "text": {"en": "Will you all say good morning tonight?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Más tarde, no diré adiós."}, "text": {"en": "Later, I will not say goodbye."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Dentro de dos días, no dirás adiós."}, "text": {"en": "In two days, you will not say goodbye."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Esta noche, él no dirá adiós."}, "text": {"en": "Tonight, he will not say goodbye."}},
+          "She": {"sentence": {"es": "Mañana, ella no dirá adiós."}, "text": {"en": "Tomorrow, she will not say goodbye."}},
+          "YouFormal": {"sentence": {"es": "La semana que viene, usted no dirá adiós."}, "text": {"en": "Next week, you will not say goodbye."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Más tarde, no diremos adiós."}, "text": {"en": "Later, we will not say goodbye."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Dentro de dos días, no diréis adiós."}, "text": {"en": "In two days, you all will not say goodbye."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Esta noche, no dirán adiós."}, "text": {"en": "Tonight, they will not say goodbye."}},
+          "YouPluralFormal": {"sentence": {"es": "Mañana, ustedes no dirán adiós."}, "text": {"en": "Tomorrow, you all will not say goodbye."}}
+        }
+      }
+    ],
+    "conditionalSimple": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En ese caso, yo diría hola."}, "text": {"en": "In that case, I would say hello."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Si fuera posible, tú dirías hola."}, "text": {"en": "If possible, you would say hello."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Con más tiempo, él diría hola."}, "text": {"en": "With more time, he would say hello."}},
+          "She": {"sentence": {"es": "En ese caso, ella diría hola."}, "text": {"en": "In that case, she would say hello."}},
+          "YouFormal": {"sentence": {"es": "Si fuera posible, usted diría hola."}, "text": {"en": "If possible, you would say hello."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Con más tiempo, nosotros diríamos hola."}, "text": {"en": "With more time, we would say hello."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En ese caso, vosotros diríais hola."}, "text": {"en": "In that case, you all would say hello."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Si fuera posible, ellos dirían hola."}, "text": {"en": "If possible, they would say hello."}},
+          "YouPluralFormal": {"sentence": {"es": "Con más tiempo, ustedes dirían hola."}, "text": {"en": "With more time, you all would say hello."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Si fuera posible, diría buenos días."}, "text": {"en": "If possible, I would say good morning."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Dirías buenos días con más tiempo?"}, "text": {"en": "Would you say good morning with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él diría buenos días en ese caso?"}, "text": {"en": "Would he say good morning in that case?"}},
+          "She": {"sentence": {"es": "¿Ella diría buenos días si fuera posible?"}, "text": {"en": "Would she say good morning if possible?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted diría buenos días con más tiempo?"}, "text": {"en": "Would you say good morning with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Diríamos buenos días en ese caso?"}, "text": {"en": "Would we say good morning in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Diríais buenos días si fuera posible?"}, "text": {"en": "Would you all say good morning if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Dirían buenos días con más tiempo?"}, "text": {"en": "Would they say good morning with more time?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes dirían buenos días en ese caso?"}, "text": {"en": "Would you all say good morning in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Con más tiempo, no diría adiós."}, "text": {"en": "With more time, I would not say goodbye."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En ese caso, no dirías adiós."}, "text": {"en": "In that case, you would not say goodbye."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Si fuera posible, él no diría adiós."}, "text": {"en": "If possible, he would not say goodbye."}},
+          "She": {"sentence": {"es": "Con más tiempo, ella no diría adiós."}, "text": {"en": "With more time, she would not say goodbye."}},
+          "YouFormal": {"sentence": {"es": "En ese caso, usted no diría adiós."}, "text": {"en": "In that case, you would not say goodbye."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Si fuera posible, no diríamos adiós."}, "text": {"en": "If possible, we would not say goodbye."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Con más tiempo, no diríais adiós."}, "text": {"en": "With more time, you all would not say goodbye."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En ese caso, no dirían adiós."}, "text": {"en": "In that case, they would not say goodbye."}},
+          "YouPluralFormal": {"sentence": {"es": "Si fuera posible, ustedes no dirían adiós."}, "text": {"en": "If possible, you all would not say goodbye."}}
+        }
+      }
+    ],
+    "presentSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Es importante que yo diga hola."}, "text": {"en": "It is important for me to say hello."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Es importante que tú digas hola."}, "text": {"en": "It is important for you to say hello."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Es importante que él diga hola."}, "text": {"en": "It is important for him to say hello."}},
+          "She": {"sentence": {"es": "Es importante que ella diga hola."}, "text": {"en": "It is important for her to say hello."}},
+          "YouFormal": {"sentence": {"es": "Es importante que usted diga hola."}, "text": {"en": "It is important for you to say hello."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Es importante que nosotros digamos hola."}, "text": {"en": "It is important for us to say hello."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Es importante que vosotros digáis hola."}, "text": {"en": "It is important for you all to say hello."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Es importante que ellos digan hola."}, "text": {"en": "It is important for them to say hello."}},
+          "YouPluralFormal": {"sentence": {"es": "Es importante que ustedes digan hola."}, "text": {"en": "It is important for you all to say hello."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Es necesario que diga buenos días?"}, "text": {"en": "Is it necessary for me to say good morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Es necesario que digas buenos días?"}, "text": {"en": "Is it necessary for you to say good morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Es necesario que él diga buenos días?"}, "text": {"en": "Is it necessary for him to say good morning?"}},
+          "She": {"sentence": {"es": "¿Es necesario que ella diga buenos días?"}, "text": {"en": "Is it necessary for her to say good morning?"}},
+          "YouFormal": {"sentence": {"es": "¿Es necesario que usted diga buenos días?"}, "text": {"en": "Is it necessary for you to say good morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Es necesario que digamos buenos días?"}, "text": {"en": "Is it necessary for us to say good morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Es necesario que digáis buenos días?"}, "text": {"en": "Is it necessary for you all to say good morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Es necesario que digan buenos días?"}, "text": {"en": "Is it necessary for them to say good morning?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Es necesario que ustedes digan buenos días?"}, "text": {"en": "Is it necessary for you all to say good morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No es necesario que diga adiós."}, "text": {"en": "It is not necessary for me to say goodbye."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No es necesario que digas adiós."}, "text": {"en": "It is not necessary for you to say goodbye."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No es necesario que él diga adiós."}, "text": {"en": "It is not necessary for him to say goodbye."}},
+          "She": {"sentence": {"es": "No es necesario que ella diga adiós."}, "text": {"en": "It is not necessary for her to say goodbye."}},
+          "YouFormal": {"sentence": {"es": "No es necesario que usted diga adiós."}, "text": {"en": "It is not necessary for you to say goodbye."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No es necesario que digamos adiós."}, "text": {"en": "It is not necessary for us to say goodbye."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No es necesario que digáis adiós."}, "text": {"en": "It is not necessary for you all to say goodbye."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No es necesario que digan adiós."}, "text": {"en": "It is not necessary for them to say goodbye."}},
+          "YouPluralFormal": {"sentence": {"es": "No es necesario que ustedes digan adiós."}, "text": {"en": "It is not necessary for you all to say goodbye."}}
+        }
+      }
+    ],
+    "imperfectSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Era importante que yo dijera hola."}, "text": {"en": "It was important for me to say hello."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Era importante que tú dijeras hola."}, "text": {"en": "It was important for you to say hello."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Era importante que él dijera hola."}, "text": {"en": "It was important for him to say hello."}},
+          "She": {"sentence": {"es": "Era importante que ella dijera hola."}, "text": {"en": "It was important for her to say hello."}},
+          "YouFormal": {"sentence": {"es": "Era importante que usted dijera hola."}, "text": {"en": "It was important for you to say hello."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Era importante que nosotros dijéramos hola."}, "text": {"en": "It was important for us to say hello."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Era importante que vosotros dijerais hola."}, "text": {"en": "It was important for you all to say hello."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Era importante que ellos dijeran hola."}, "text": {"en": "It was important for them to say hello."}},
+          "YouPluralFormal": {"sentence": {"es": "Era importante que ustedes dijeran hola."}, "text": {"en": "It was important for you all to say hello."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Era necesario que dijera buenos días?"}, "text": {"en": "Was it necessary for me to say good morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Era necesario que dijeras buenos días?"}, "text": {"en": "Was it necessary for you to say good morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Era necesario que él dijera buenos días?"}, "text": {"en": "Was it necessary for him to say good morning?"}},
+          "She": {"sentence": {"es": "¿Era necesario que ella dijera buenos días?"}, "text": {"en": "Was it necessary for her to say good morning?"}},
+          "YouFormal": {"sentence": {"es": "¿Era necesario que usted dijera buenos días?"}, "text": {"en": "Was it necessary for you to say good morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Era necesario que dijéramos buenos días?"}, "text": {"en": "Was it necessary for us to say good morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Era necesario que dijerais buenos días?"}, "text": {"en": "Was it necessary for you all to say good morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Era necesario que dijeran buenos días?"}, "text": {"en": "Was it necessary for them to say good morning?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Era necesario que ustedes dijeran buenos días?"}, "text": {"en": "Was it necessary for you all to say good morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No era necesario que dijera adiós."}, "text": {"en": "It was not necessary for me to say goodbye."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No era necesario que dijeras adiós."}, "text": {"en": "It was not necessary for you to say goodbye."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No era necesario que él dijera adiós."}, "text": {"en": "It was not necessary for him to say goodbye."}},
+          "She": {"sentence": {"es": "No era necesario que ella dijera adiós."}, "text": {"en": "It was not necessary for her to say goodbye."}},
+          "YouFormal": {"sentence": {"es": "No era necesario que usted dijera adiós."}, "text": {"en": "It was not necessary for you to say goodbye."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No era necesario que dijéramos adiós."}, "text": {"en": "It was not necessary for us to say goodbye."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No era necesario que dijerais adiós."}, "text": {"en": "It was not necessary for you all to say goodbye."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No era necesario que dijeran adiós."}, "text": {"en": "It was not necessary for them to say goodbye."}},
+          "YouPluralFormal": {"sentence": {"es": "No era necesario que ustedes dijeran adiós."}, "text": {"en": "It was not necessary for you all to say goodbye."}}
         }
       }
     ]

@@ -9,477 +9,1408 @@
     "meaning": {
       "en": {
         "short": "to want coffee",
-        "description": "Practice to want coffee in present, past, and future sentences."
+        "description": "Practice this meaning in varied everyday contexts and verb forms."
       },
       "es": {
         "short": "querer café",
-        "description": "Practicar querer café en frases de presente, pasado y futuro."
+        "description": "Practica este significado en situaciones cotidianas y distintas formas verbales."
       }
     }
-  },
+  }
+,
   "examples": {
     "presentIndicative": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo quiero café."
-            },
-            "text": {
-              "en": "I want coffee."
-            }
-          }
+          "I": {"sentence": {"es": "Yo quiero café."}, "text": {"en": "I want coffee."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú quieres café."
-            },
-            "text": {
-              "en": "You want coffee."
-            }
-          }
+          "You": {"sentence": {"es": "Tú quieres café."}, "text": {"en": "You want coffee."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él quiere café."
-            },
-            "text": {
-              "en": "He wants coffee."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella quiere café."
-            },
-            "text": {
-              "en": "She wants coffee."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted quiere café."
-            },
-            "text": {
-              "en": "You want coffee."
-            }
-          }
+          "He": {"sentence": {"es": "Él quiere café."}, "text": {"en": "He wants coffee."}},
+          "She": {"sentence": {"es": "Ella quiere café."}, "text": {"en": "She wants coffee."}},
+          "YouFormal": {"sentence": {"es": "Usted quiere café."}, "text": {"en": "You want coffee."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros queremos café."
-            },
-            "text": {
-              "en": "We want coffee."
-            }
-          }
+          "We": {"sentence": {"es": "Nosotros queremos café."}, "text": {"en": "We want coffee."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros queréis café."
-            },
-            "text": {
-              "en": "You want coffee."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Vosotros queréis café."}, "text": {"en": "You all want coffee."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos quieren café."
-            },
-            "text": {
-              "en": "They want coffee."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes quieren café."
-            },
-            "text": {
-              "en": "You want coffee."
-            }
-          }
+          "They": {"sentence": {"es": "Ellos quieren café."}, "text": {"en": "They want coffee."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes quieren café."}, "text": {"en": "You all want coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Quiero un vaso de agua."}, "text": {"en": "I want a glass of water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Quieres un vaso de agua?"}, "text": {"en": "Do you want a glass of water?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él quiere un vaso de agua?"}, "text": {"en": "Does he want a glass of water?"}},
+          "She": {"sentence": {"es": "¿Ella quiere un vaso de agua?"}, "text": {"en": "Does she want a glass of water?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted quiere un vaso de agua?"}, "text": {"en": "Do you want a glass of water?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Queremos un vaso de agua?"}, "text": {"en": "Do we want a glass of water?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Queréis un vaso de agua?"}, "text": {"en": "Do you all want a glass of water?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Quieren un vaso de agua?"}, "text": {"en": "Do they want a glass of water?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes quieren un vaso de agua?"}, "text": {"en": "Do you all want a glass of water?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No quiero comida."}, "text": {"en": "I do not want food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No quieres comida."}, "text": {"en": "You do not want food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él no quiere comida."}, "text": {"en": "He does not want food."}},
+          "She": {"sentence": {"es": "Ella no quiere comida."}, "text": {"en": "She does not want food."}},
+          "YouFormal": {"sentence": {"es": "Usted no quiere comida."}, "text": {"en": "You do not want food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No queremos comida."}, "text": {"en": "We do not want food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No queréis comida."}, "text": {"en": "You all do not want food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No quieren comida."}, "text": {"en": "They do not want food."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes no quieren comida."}, "text": {"en": "You all do not want food."}}
+        }
+      }
+    ],
+    "presentPerfect": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Últimamente, yo he querido café."}, "text": {"en": "Lately, I have wanted coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Hoy, tú has querido café."}, "text": {"en": "Today, you have wanted coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Esta semana, él ha querido café."}, "text": {"en": "This week, he has wanted coffee."}},
+          "She": {"sentence": {"es": "Esta mañana, ella ha querido café."}, "text": {"en": "This morning, she has wanted coffee."}},
+          "YouFormal": {"sentence": {"es": "Últimamente, usted ha querido café."}, "text": {"en": "Lately, you have wanted coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Hoy, nosotros hemos querido café."}, "text": {"en": "Today, we have wanted coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta semana, vosotros habéis querido café."}, "text": {"en": "This week, you all have wanted coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Esta mañana, ellos han querido café."}, "text": {"en": "This morning, they have wanted coffee."}},
+          "YouPluralFormal": {"sentence": {"es": "Últimamente, ustedes han querido café."}, "text": {"en": "Lately, you all have wanted coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Hoy, he querido un vaso de agua."}, "text": {"en": "Today, I have wanted a glass of water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Has querido un vaso de agua esta semana?"}, "text": {"en": "Have you wanted a glass of water this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él ha querido un vaso de agua esta mañana?"}, "text": {"en": "Has he wanted a glass of water this morning?"}},
+          "She": {"sentence": {"es": "¿Ella ha querido un vaso de agua últimamente?"}, "text": {"en": "Has she wanted a glass of water lately?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted ha querido un vaso de agua hoy?"}, "text": {"en": "Have you wanted a glass of water today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Hemos querido un vaso de agua esta semana?"}, "text": {"en": "Have we wanted a glass of water this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Habéis querido un vaso de agua esta mañana?"}, "text": {"en": "Have you all wanted a glass of water this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Han querido un vaso de agua últimamente?"}, "text": {"en": "Have they wanted a glass of water lately?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes han querido un vaso de agua hoy?"}, "text": {"en": "Have you all wanted a glass of water today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todavía no he querido comida."}, "text": {"en": "I have not wanted food yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todavía no has querido comida."}, "text": {"en": "You have not wanted food yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él todavía no ha querido comida."}, "text": {"en": "He has not wanted food yet."}},
+          "She": {"sentence": {"es": "Ella todavía no ha querido comida."}, "text": {"en": "She has not wanted food yet."}},
+          "YouFormal": {"sentence": {"es": "Usted todavía no ha querido comida."}, "text": {"en": "You have not wanted food yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todavía no hemos querido comida."}, "text": {"en": "We have not wanted food yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todavía no habéis querido comida."}, "text": {"en": "You all have not wanted food yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todavía no han querido comida."}, "text": {"en": "They have not wanted food yet."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes todavía no han querido comida."}, "text": {"en": "You all have not wanted food yet."}}
         }
       }
     ],
     "preterite": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo quise café ayer."
-            },
-            "text": {
-              "en": "I wanted coffee yesterday."
-            }
-          }
+          "I": {"sentence": {"es": "El lunes pasado, yo quise café."}, "text": {"en": "Last Monday, I wanted coffee."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú quisiste café ayer."
-            },
-            "text": {
-              "en": "You wanted coffee yesterday."
-            }
-          }
+          "You": {"sentence": {"es": "La semana pasada, tú quisiste café."}, "text": {"en": "Last week, you wanted coffee."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él quiso café ayer."
-            },
-            "text": {
-              "en": "He wanted coffee yesterday."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella quiso café ayer."
-            },
-            "text": {
-              "en": "She wanted coffee yesterday."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted quiso café ayer."
-            },
-            "text": {
-              "en": "You wanted coffee yesterday."
-            }
-          }
+          "He": {"sentence": {"es": "Hace dos días, él quiso café."}, "text": {"en": "Two days ago, he wanted coffee."}},
+          "She": {"sentence": {"es": "El otro día, ella quiso café."}, "text": {"en": "The other day, she wanted coffee."}},
+          "YouFormal": {"sentence": {"es": "Anoche, usted quiso café."}, "text": {"en": "Last night, you wanted coffee."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros quisimos café ayer."
-            },
-            "text": {
-              "en": "We wanted coffee yesterday."
-            }
-          }
+          "We": {"sentence": {"es": "Ayer, nosotros quisimos café."}, "text": {"en": "Yesterday, we wanted coffee."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros quisisteis café ayer."
-            },
-            "text": {
-              "en": "You wanted coffee yesterday."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "El lunes pasado, vosotros quisisteis café."}, "text": {"en": "Last Monday, you all wanted coffee."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos quisieron café ayer."
-            },
-            "text": {
-              "en": "They wanted coffee yesterday."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes quisieron café ayer."
-            },
-            "text": {
-              "en": "You wanted coffee yesterday."
-            }
-          }
+          "They": {"sentence": {"es": "La semana pasada, ellos quisieron café."}, "text": {"en": "Last week, they wanted coffee."}},
+          "YouPluralFormal": {"sentence": {"es": "Hace dos días, ustedes quisieron café."}, "text": {"en": "Two days ago, you all wanted coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "La semana pasada, quise un vaso de agua."}, "text": {"en": "Last week, I wanted a glass of water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Quisiste un vaso de agua hace dos días?"}, "text": {"en": "Did you want a glass of water two days ago?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él quiso un vaso de agua el otro día?"}, "text": {"en": "Did he want a glass of water the other day?"}},
+          "She": {"sentence": {"es": "¿Ella quiso un vaso de agua anoche?"}, "text": {"en": "Did she want a glass of water last night?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted quiso un vaso de agua ayer?"}, "text": {"en": "Did you want a glass of water yesterday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Quisimos un vaso de agua el lunes pasado?"}, "text": {"en": "Did we want a glass of water last Monday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Quisisteis un vaso de agua la semana pasada?"}, "text": {"en": "Did you all want a glass of water last week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Quisieron un vaso de agua hace dos días?"}, "text": {"en": "Did they want a glass of water two days ago?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes quisieron un vaso de agua el otro día?"}, "text": {"en": "Did you all want a glass of water the other day?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Hace dos días, no quise comida."}, "text": {"en": "Two days ago, I did not want food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "El otro día, no quisiste comida."}, "text": {"en": "The other day, you did not want food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Anoche, él no quiso comida."}, "text": {"en": "Last night, he did not want food."}},
+          "She": {"sentence": {"es": "Ayer, ella no quiso comida."}, "text": {"en": "Yesterday, she did not want food."}},
+          "YouFormal": {"sentence": {"es": "El lunes pasado, usted no quiso comida."}, "text": {"en": "Last Monday, you did not want food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "La semana pasada, no quisimos comida."}, "text": {"en": "Last week, we did not want food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Hace dos días, no quisisteis comida."}, "text": {"en": "Two days ago, you all did not want food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "El otro día, no quisieron comida."}, "text": {"en": "The other day, they did not want food."}},
+          "YouPluralFormal": {"sentence": {"es": "Anoche, ustedes no quisieron comida."}, "text": {"en": "Last night, you all did not want food."}}
+        }
+      }
+    ],
+    "imperfectIndicative": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todos los días en aquella época, yo quería café."}, "text": {"en": "Every day back then, I wanted coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Antes, tú querías café."}, "text": {"en": "In the past, you wanted coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En aquella época, él quería café."}, "text": {"en": "Back then, he wanted coffee."}},
+          "She": {"sentence": {"es": "Por aquel entonces, ella quería café."}, "text": {"en": "At that time, she wanted coffee."}},
+          "YouFormal": {"sentence": {"es": "Todos los días en aquella época, usted quería café."}, "text": {"en": "Every day back then, you wanted coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Antes, nosotros queríamos café."}, "text": {"en": "In the past, we wanted coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En aquella época, vosotros queríais café."}, "text": {"en": "Back then, you all wanted coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Por aquel entonces, ellos querían café."}, "text": {"en": "At that time, they wanted coffee."}},
+          "YouPluralFormal": {"sentence": {"es": "Todos los días en aquella época, ustedes querían café."}, "text": {"en": "Every day back then, you all wanted coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Antes, quería un vaso de agua."}, "text": {"en": "In the past, I wanted a glass of water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Querías un vaso de agua en aquella época?"}, "text": {"en": "Did you want a glass of water back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él quería un vaso de agua por aquel entonces?"}, "text": {"en": "Did he want a glass of water at that time?"}},
+          "She": {"sentence": {"es": "¿Ella quería un vaso de agua todos los días en aquella época?"}, "text": {"en": "Did she want a glass of water every day back then?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted quería un vaso de agua antes?"}, "text": {"en": "Did you want a glass of water in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Queríamos un vaso de agua en aquella época?"}, "text": {"en": "Did we want a glass of water back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Queríais un vaso de agua por aquel entonces?"}, "text": {"en": "Did you all want a glass of water at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Querían un vaso de agua todos los días en aquella época?"}, "text": {"en": "Did they want a glass of water every day back then?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes querían un vaso de agua antes?"}, "text": {"en": "Did you all want a glass of water in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En aquella época, no quería comida."}, "text": {"en": "Back then, I did not want food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Por aquel entonces, no querías comida."}, "text": {"en": "At that time, you did not want food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Todos los días en aquella época, él no quería comida."}, "text": {"en": "Every day back then, he did not want food."}},
+          "She": {"sentence": {"es": "Antes, ella no quería comida."}, "text": {"en": "In the past, she did not want food."}},
+          "YouFormal": {"sentence": {"es": "En aquella época, usted no quería comida."}, "text": {"en": "Back then, you did not want food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Por aquel entonces, no queríamos comida."}, "text": {"en": "At that time, we did not want food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todos los días en aquella época, no queríais comida."}, "text": {"en": "Every day back then, you all did not want food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Antes, no querían comida."}, "text": {"en": "In the past, they did not want food."}},
+          "YouPluralFormal": {"sentence": {"es": "En aquella época, ustedes no querían comida."}, "text": {"en": "Back then, you all did not want food."}}
+        }
+      }
+    ],
+    "nearFuture": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En unos minutos, yo voy a querer café."}, "text": {"en": "In a few minutes, I am going to want coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Mañana, tú vas a querer café."}, "text": {"en": "Tomorrow, you are going to want coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Esta tarde, él va a querer café."}, "text": {"en": "This afternoon, he is going to want coffee."}},
+          "She": {"sentence": {"es": "Dentro de un rato, ella va a querer café."}, "text": {"en": "In a little while, she is going to want coffee."}},
+          "YouFormal": {"sentence": {"es": "Este fin de semana, usted va a querer café."}, "text": {"en": "This weekend, you are going to want coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En unos minutos, nosotros vamos a querer café."}, "text": {"en": "In a few minutes, we are going to want coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Mañana, vosotros vais a querer café."}, "text": {"en": "Tomorrow, you all are going to want coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Esta tarde, ellos van a querer café."}, "text": {"en": "This afternoon, they are going to want coffee."}},
+          "YouPluralFormal": {"sentence": {"es": "Dentro de un rato, ustedes van a querer café."}, "text": {"en": "In a little while, you all are going to want coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Mañana, voy a querer un vaso de agua."}, "text": {"en": "Tomorrow, I am going to want a glass of water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Vas a querer un vaso de agua esta tarde?"}, "text": {"en": "Are you going to want a glass of water this afternoon?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él va a querer un vaso de agua dentro de un rato?"}, "text": {"en": "Is he going to want a glass of water in a little while?"}},
+          "She": {"sentence": {"es": "¿Ella va a querer un vaso de agua este fin de semana?"}, "text": {"en": "Is she going to want a glass of water this weekend?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted va a querer un vaso de agua en unos minutos?"}, "text": {"en": "Are you going to want a glass of water in a few minutes?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Vamos a querer un vaso de agua mañana?"}, "text": {"en": "Are we going to want a glass of water tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Vais a querer un vaso de agua esta tarde?"}, "text": {"en": "Are you all going to want a glass of water this afternoon?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Van a querer un vaso de agua dentro de un rato?"}, "text": {"en": "Are they going to want a glass of water in a little while?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes van a querer un vaso de agua este fin de semana?"}, "text": {"en": "Are you all going to want a glass of water this weekend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta tarde, no voy a querer comida."}, "text": {"en": "This afternoon, I am not going to want food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Dentro de un rato, no vas a querer comida."}, "text": {"en": "In a little while, you are not going to want food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Este fin de semana, él no va a querer comida."}, "text": {"en": "This weekend, he is not going to want food."}},
+          "She": {"sentence": {"es": "En unos minutos, ella no va a querer comida."}, "text": {"en": "In a few minutes, she is not going to want food."}},
+          "YouFormal": {"sentence": {"es": "Mañana, usted no va a querer comida."}, "text": {"en": "Tomorrow, you are not going to want food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Esta tarde, no vamos a querer comida."}, "text": {"en": "This afternoon, we are not going to want food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Dentro de un rato, no vais a querer comida."}, "text": {"en": "In a little while, you all are not going to want food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Este fin de semana, no van a querer comida."}, "text": {"en": "This weekend, they are not going to want food."}},
+          "YouPluralFormal": {"sentence": {"es": "En unos minutos, ustedes no van a querer comida."}, "text": {"en": "In a few minutes, you all are not going to want food."}}
         }
       }
     ],
     "futureSimple": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo querré café mañana."
-            },
-            "text": {
-              "en": "I will want coffee tomorrow."
-            }
-          }
+          "I": {"sentence": {"es": "Dentro de dos días, yo querré café."}, "text": {"en": "In two days, I will want coffee."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú querrás café mañana."
-            },
-            "text": {
-              "en": "You will want coffee tomorrow."
-            }
-          }
+          "You": {"sentence": {"es": "Esta noche, tú querrás café."}, "text": {"en": "Tonight, you will want coffee."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él querrá café mañana."
-            },
-            "text": {
-              "en": "He will want coffee tomorrow."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella querrá café mañana."
-            },
-            "text": {
-              "en": "She will want coffee tomorrow."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted querrá café mañana."
-            },
-            "text": {
-              "en": "You will want coffee tomorrow."
-            }
-          }
+          "He": {"sentence": {"es": "Mañana, él querrá café."}, "text": {"en": "Tomorrow, he will want coffee."}},
+          "She": {"sentence": {"es": "La semana que viene, ella querrá café."}, "text": {"en": "Next week, she will want coffee."}},
+          "YouFormal": {"sentence": {"es": "Más tarde, usted querrá café."}, "text": {"en": "Later, you will want coffee."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros querremos café mañana."
-            },
-            "text": {
-              "en": "We will want coffee tomorrow."
-            }
-          }
+          "We": {"sentence": {"es": "Dentro de dos días, nosotros querremos café."}, "text": {"en": "In two days, we will want coffee."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros querréis café mañana."
-            },
-            "text": {
-              "en": "You will want coffee tomorrow."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Esta noche, vosotros querréis café."}, "text": {"en": "Tonight, you all will want coffee."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos querrán café mañana."
-            },
-            "text": {
-              "en": "They will want coffee tomorrow."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes querrán café mañana."
-            },
-            "text": {
-              "en": "You will want coffee tomorrow."
-            }
-          }
+          "They": {"sentence": {"es": "Mañana, ellos querrán café."}, "text": {"en": "Tomorrow, they will want coffee."}},
+          "YouPluralFormal": {"sentence": {"es": "La semana que viene, ustedes querrán café."}, "text": {"en": "Next week, you all will want coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta noche, querré un vaso de agua."}, "text": {"en": "Tonight, I will want a glass of water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Querrás un vaso de agua mañana?"}, "text": {"en": "Will you want a glass of water tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él querrá un vaso de agua la semana que viene?"}, "text": {"en": "Will he want a glass of water next week?"}},
+          "She": {"sentence": {"es": "¿Ella querrá un vaso de agua más tarde?"}, "text": {"en": "Will she want a glass of water later?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted querrá un vaso de agua dentro de dos días?"}, "text": {"en": "Will you want a glass of water in two days?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Querremos un vaso de agua esta noche?"}, "text": {"en": "Will we want a glass of water tonight?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Querréis un vaso de agua mañana?"}, "text": {"en": "Will you all want a glass of water tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Querrán un vaso de agua la semana que viene?"}, "text": {"en": "Will they want a glass of water next week?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes querrán un vaso de agua más tarde?"}, "text": {"en": "Will you all want a glass of water later?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Mañana, no querré comida."}, "text": {"en": "Tomorrow, I will not want food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "La semana que viene, no querrás comida."}, "text": {"en": "Next week, you will not want food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Más tarde, él no querrá comida."}, "text": {"en": "Later, he will not want food."}},
+          "She": {"sentence": {"es": "Dentro de dos días, ella no querrá comida."}, "text": {"en": "In two days, she will not want food."}},
+          "YouFormal": {"sentence": {"es": "Esta noche, usted no querrá comida."}, "text": {"en": "Tonight, you will not want food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Mañana, no querremos comida."}, "text": {"en": "Tomorrow, we will not want food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "La semana que viene, no querréis comida."}, "text": {"en": "Next week, you all will not want food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Más tarde, no querrán comida."}, "text": {"en": "Later, they will not want food."}},
+          "YouPluralFormal": {"sentence": {"es": "Dentro de dos días, ustedes no querrán comida."}, "text": {"en": "In two days, you all will not want food."}}
+        }
+      }
+    ],
+    "conditionalSimple": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Si fuera posible, yo querría café."}, "text": {"en": "If possible, I would want coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Con más tiempo, tú querrías café."}, "text": {"en": "With more time, you would want coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En ese caso, él querría café."}, "text": {"en": "In that case, he would want coffee."}},
+          "She": {"sentence": {"es": "Si fuera posible, ella querría café."}, "text": {"en": "If possible, she would want coffee."}},
+          "YouFormal": {"sentence": {"es": "Con más tiempo, usted querría café."}, "text": {"en": "With more time, you would want coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En ese caso, nosotros querríamos café."}, "text": {"en": "In that case, we would want coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Si fuera posible, vosotros querríais café."}, "text": {"en": "If possible, you all would want coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Con más tiempo, ellos querrían café."}, "text": {"en": "With more time, they would want coffee."}},
+          "YouPluralFormal": {"sentence": {"es": "En ese caso, ustedes querrían café."}, "text": {"en": "In that case, you all would want coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Con más tiempo, querría un vaso de agua."}, "text": {"en": "With more time, I would want a glass of water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Querrías un vaso de agua en ese caso?"}, "text": {"en": "Would you want a glass of water in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él querría un vaso de agua si fuera posible?"}, "text": {"en": "Would he want a glass of water if possible?"}},
+          "She": {"sentence": {"es": "¿Ella querría un vaso de agua con más tiempo?"}, "text": {"en": "Would she want a glass of water with more time?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted querría un vaso de agua en ese caso?"}, "text": {"en": "Would you want a glass of water in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Querríamos un vaso de agua si fuera posible?"}, "text": {"en": "Would we want a glass of water if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Querríais un vaso de agua con más tiempo?"}, "text": {"en": "Would you all want a glass of water with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Querrían un vaso de agua en ese caso?"}, "text": {"en": "Would they want a glass of water in that case?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes querrían un vaso de agua si fuera posible?"}, "text": {"en": "Would you all want a glass of water if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En ese caso, no querría comida."}, "text": {"en": "In that case, I would not want food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Si fuera posible, no querrías comida."}, "text": {"en": "If possible, you would not want food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Con más tiempo, él no querría comida."}, "text": {"en": "With more time, he would not want food."}},
+          "She": {"sentence": {"es": "En ese caso, ella no querría comida."}, "text": {"en": "In that case, she would not want food."}},
+          "YouFormal": {"sentence": {"es": "Si fuera posible, usted no querría comida."}, "text": {"en": "If possible, you would not want food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Con más tiempo, no querríamos comida."}, "text": {"en": "With more time, we would not want food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En ese caso, no querríais comida."}, "text": {"en": "In that case, you all would not want food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Si fuera posible, no querrían comida."}, "text": {"en": "If possible, they would not want food."}},
+          "YouPluralFormal": {"sentence": {"es": "Con más tiempo, ustedes no querrían comida."}, "text": {"en": "With more time, you all would not want food."}}
+        }
+      }
+    ],
+    "presentSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Es importante que yo quiera café."}, "text": {"en": "It is important for me to want coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Es importante que tú quieras café."}, "text": {"en": "It is important for you to want coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Es importante que él quiera café."}, "text": {"en": "It is important for him to want coffee."}},
+          "She": {"sentence": {"es": "Es importante que ella quiera café."}, "text": {"en": "It is important for her to want coffee."}},
+          "YouFormal": {"sentence": {"es": "Es importante que usted quiera café."}, "text": {"en": "It is important for you to want coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Es importante que nosotros queramos café."}, "text": {"en": "It is important for us to want coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Es importante que vosotros queráis café."}, "text": {"en": "It is important for you all to want coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Es importante que ellos quieran café."}, "text": {"en": "It is important for them to want coffee."}},
+          "YouPluralFormal": {"sentence": {"es": "Es importante que ustedes quieran café."}, "text": {"en": "It is important for you all to want coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Es necesario que quiera un vaso de agua?"}, "text": {"en": "Is it necessary for me to want a glass of water?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Es necesario que quieras un vaso de agua?"}, "text": {"en": "Is it necessary for you to want a glass of water?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Es necesario que él quiera un vaso de agua?"}, "text": {"en": "Is it necessary for him to want a glass of water?"}},
+          "She": {"sentence": {"es": "¿Es necesario que ella quiera un vaso de agua?"}, "text": {"en": "Is it necessary for her to want a glass of water?"}},
+          "YouFormal": {"sentence": {"es": "¿Es necesario que usted quiera un vaso de agua?"}, "text": {"en": "Is it necessary for you to want a glass of water?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Es necesario que queramos un vaso de agua?"}, "text": {"en": "Is it necessary for us to want a glass of water?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Es necesario que queráis un vaso de agua?"}, "text": {"en": "Is it necessary for you all to want a glass of water?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Es necesario que quieran un vaso de agua?"}, "text": {"en": "Is it necessary for them to want a glass of water?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Es necesario que ustedes quieran un vaso de agua?"}, "text": {"en": "Is it necessary for you all to want a glass of water?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No es necesario que quiera comida."}, "text": {"en": "It is not necessary for me to want food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No es necesario que quieras comida."}, "text": {"en": "It is not necessary for you to want food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No es necesario que él quiera comida."}, "text": {"en": "It is not necessary for him to want food."}},
+          "She": {"sentence": {"es": "No es necesario que ella quiera comida."}, "text": {"en": "It is not necessary for her to want food."}},
+          "YouFormal": {"sentence": {"es": "No es necesario que usted quiera comida."}, "text": {"en": "It is not necessary for you to want food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No es necesario que queramos comida."}, "text": {"en": "It is not necessary for us to want food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No es necesario que queráis comida."}, "text": {"en": "It is not necessary for you all to want food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No es necesario que quieran comida."}, "text": {"en": "It is not necessary for them to want food."}},
+          "YouPluralFormal": {"sentence": {"es": "No es necesario que ustedes quieran comida."}, "text": {"en": "It is not necessary for you all to want food."}}
+        }
+      }
+    ],
+    "imperfectSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Era importante que yo quisiera café."}, "text": {"en": "It was important for me to want coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Era importante que tú quisieras café."}, "text": {"en": "It was important for you to want coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Era importante que él quisiera café."}, "text": {"en": "It was important for him to want coffee."}},
+          "She": {"sentence": {"es": "Era importante que ella quisiera café."}, "text": {"en": "It was important for her to want coffee."}},
+          "YouFormal": {"sentence": {"es": "Era importante que usted quisiera café."}, "text": {"en": "It was important for you to want coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Era importante que nosotros quisiéramos café."}, "text": {"en": "It was important for us to want coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Era importante que vosotros quisierais café."}, "text": {"en": "It was important for you all to want coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Era importante que ellos quisieran café."}, "text": {"en": "It was important for them to want coffee."}},
+          "YouPluralFormal": {"sentence": {"es": "Era importante que ustedes quisieran café."}, "text": {"en": "It was important for you all to want coffee."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Era necesario que quisiera un vaso de agua?"}, "text": {"en": "Was it necessary for me to want a glass of water?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Era necesario que quisieras un vaso de agua?"}, "text": {"en": "Was it necessary for you to want a glass of water?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Era necesario que él quisiera un vaso de agua?"}, "text": {"en": "Was it necessary for him to want a glass of water?"}},
+          "She": {"sentence": {"es": "¿Era necesario que ella quisiera un vaso de agua?"}, "text": {"en": "Was it necessary for her to want a glass of water?"}},
+          "YouFormal": {"sentence": {"es": "¿Era necesario que usted quisiera un vaso de agua?"}, "text": {"en": "Was it necessary for you to want a glass of water?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Era necesario que quisiéramos un vaso de agua?"}, "text": {"en": "Was it necessary for us to want a glass of water?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Era necesario que quisierais un vaso de agua?"}, "text": {"en": "Was it necessary for you all to want a glass of water?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Era necesario que quisieran un vaso de agua?"}, "text": {"en": "Was it necessary for them to want a glass of water?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Era necesario que ustedes quisieran un vaso de agua?"}, "text": {"en": "Was it necessary for you all to want a glass of water?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No era necesario que quisiera comida."}, "text": {"en": "It was not necessary for me to want food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No era necesario que quisieras comida."}, "text": {"en": "It was not necessary for you to want food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No era necesario que él quisiera comida."}, "text": {"en": "It was not necessary for him to want food."}},
+          "She": {"sentence": {"es": "No era necesario que ella quisiera comida."}, "text": {"en": "It was not necessary for her to want food."}},
+          "YouFormal": {"sentence": {"es": "No era necesario que usted quisiera comida."}, "text": {"en": "It was not necessary for you to want food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No era necesario que quisiéramos comida."}, "text": {"en": "It was not necessary for us to want food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No era necesario que quisierais comida."}, "text": {"en": "It was not necessary for you all to want food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No era necesario que quisieran comida."}, "text": {"en": "It was not necessary for them to want food."}},
+          "YouPluralFormal": {"sentence": {"es": "No era necesario que ustedes quisieran comida."}, "text": {"en": "It was not necessary for you all to want food."}}
         }
       }
     ]

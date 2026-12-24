@@ -9,477 +9,1408 @@
     "meaning": {
       "en": {
         "short": "to come here",
-        "description": "Practice to come here in present, past, and future sentences."
+        "description": "Practice this meaning in varied everyday contexts and verb forms."
       },
       "es": {
         "short": "venir aquí",
-        "description": "Practicar venir aquí en frases de presente, pasado y futuro."
+        "description": "Practica este significado en situaciones cotidianas y distintas formas verbales."
       }
     }
-  },
+  }
+,
   "examples": {
     "presentIndicative": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo vengo aquí."
-            },
-            "text": {
-              "en": "I come here."
-            }
-          }
+          "I": {"sentence": {"es": "Por lo general, yo vengo aquí."}, "text": {"en": "Usually, I come here."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú vienes aquí."
-            },
-            "text": {
-              "en": "You come here."
-            }
-          }
+          "You": {"sentence": {"es": "Normalmente, tú vienes aquí."}, "text": {"en": "Normally, you come here."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él viene aquí."
-            },
-            "text": {
-              "en": "He comes here."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella viene aquí."
-            },
-            "text": {
-              "en": "She comes here."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted viene aquí."
-            },
-            "text": {
-              "en": "You come here."
-            }
-          }
+          "He": {"sentence": {"es": "A menudo, él viene aquí."}, "text": {"en": "Often, he comes here."}},
+          "She": {"sentence": {"es": "A veces, ella viene aquí."}, "text": {"en": "Sometimes, she comes here."}},
+          "YouFormal": {"sentence": {"es": "Por lo general, usted viene aquí."}, "text": {"en": "Usually, you come here."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros venimos aquí."
-            },
-            "text": {
-              "en": "We come here."
-            }
-          }
+          "We": {"sentence": {"es": "Normalmente, nosotros venimos aquí."}, "text": {"en": "Normally, we come here."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros venís aquí."
-            },
-            "text": {
-              "en": "You come here."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "A menudo, vosotros venís aquí."}, "text": {"en": "Often, you all come here."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos vienen aquí."
-            },
-            "text": {
-              "en": "They come here."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes vienen aquí."
-            },
-            "text": {
-              "en": "You come here."
-            }
-          }
+          "They": {"sentence": {"es": "A veces, ellos vienen aquí."}, "text": {"en": "Sometimes, they come here."}},
+          "YouPluralFormal": {"sentence": {"es": "Por lo general, ustedes vienen aquí."}, "text": {"en": "Usually, you all come here."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Normalmente, vengo a la oficina."}, "text": {"en": "Normally, I come to the office."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Vienes a la oficina?"}, "text": {"en": "Do you come to the office?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él viene a la oficina?"}, "text": {"en": "Does he come to the office?"}},
+          "She": {"sentence": {"es": "¿Ella viene a la oficina?"}, "text": {"en": "Does she come to the office?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted viene a la oficina?"}, "text": {"en": "Do you come to the office?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Venimos a la oficina?"}, "text": {"en": "Do we come to the office?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Venís a la oficina?"}, "text": {"en": "Do you all come to the office?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Vienen a la oficina?"}, "text": {"en": "Do they come to the office?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes vienen a la oficina?"}, "text": {"en": "Do you all come to the office?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "A menudo, no vengo a la reunión."}, "text": {"en": "Often, I do not come to the meeting."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "A veces, no vienes a la reunión."}, "text": {"en": "Sometimes, you do not come to the meeting."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Por lo general, él no viene a la reunión."}, "text": {"en": "Usually, he does not come to the meeting."}},
+          "She": {"sentence": {"es": "Normalmente, ella no viene a la reunión."}, "text": {"en": "Normally, she does not come to the meeting."}},
+          "YouFormal": {"sentence": {"es": "A menudo, usted no viene a la reunión."}, "text": {"en": "Often, you do not come to the meeting."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "A veces, no venimos a la reunión."}, "text": {"en": "Sometimes, we do not come to the meeting."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Por lo general, no venís a la reunión."}, "text": {"en": "Usually, you all do not come to the meeting."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Normalmente, no vienen a la reunión."}, "text": {"en": "Normally, they do not come to the meeting."}},
+          "YouPluralFormal": {"sentence": {"es": "A menudo, ustedes no vienen a la reunión."}, "text": {"en": "Often, you all do not come to the meeting."}}
+        }
+      }
+    ],
+    "presentPerfect": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Últimamente, yo he venido aquí."}, "text": {"en": "Lately, I have come here."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Hoy, tú has venido aquí."}, "text": {"en": "Today, you have come here."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Esta semana, él ha venido aquí."}, "text": {"en": "This week, he has come here."}},
+          "She": {"sentence": {"es": "Esta mañana, ella ha venido aquí."}, "text": {"en": "This morning, she has come here."}},
+          "YouFormal": {"sentence": {"es": "Últimamente, usted ha venido aquí."}, "text": {"en": "Lately, you have come here."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Hoy, nosotros hemos venido aquí."}, "text": {"en": "Today, we have come here."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta semana, vosotros habéis venido aquí."}, "text": {"en": "This week, you all have come here."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Esta mañana, ellos han venido aquí."}, "text": {"en": "This morning, they have come here."}},
+          "YouPluralFormal": {"sentence": {"es": "Últimamente, ustedes han venido aquí."}, "text": {"en": "Lately, you all have come here."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Hoy, he venido a la oficina."}, "text": {"en": "Today, I have come to the office."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Has venido a la oficina esta semana?"}, "text": {"en": "Have you come to the office this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él ha venido a la oficina esta mañana?"}, "text": {"en": "Has he come to the office this morning?"}},
+          "She": {"sentence": {"es": "¿Ella ha venido a la oficina últimamente?"}, "text": {"en": "Has she come to the office lately?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted ha venido a la oficina hoy?"}, "text": {"en": "Have you come to the office today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Hemos venido a la oficina esta semana?"}, "text": {"en": "Have we come to the office this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Habéis venido a la oficina esta mañana?"}, "text": {"en": "Have you all come to the office this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Han venido a la oficina últimamente?"}, "text": {"en": "Have they come to the office lately?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes han venido a la oficina hoy?"}, "text": {"en": "Have you all come to the office today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todavía no he venido a la reunión."}, "text": {"en": "I have not come to the meeting yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todavía no has venido a la reunión."}, "text": {"en": "You have not come to the meeting yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él todavía no ha venido a la reunión."}, "text": {"en": "He has not come to the meeting yet."}},
+          "She": {"sentence": {"es": "Ella todavía no ha venido a la reunión."}, "text": {"en": "She has not come to the meeting yet."}},
+          "YouFormal": {"sentence": {"es": "Usted todavía no ha venido a la reunión."}, "text": {"en": "You have not come to the meeting yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todavía no hemos venido a la reunión."}, "text": {"en": "We have not come to the meeting yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todavía no habéis venido a la reunión."}, "text": {"en": "You all have not come to the meeting yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todavía no han venido a la reunión."}, "text": {"en": "They have not come to the meeting yet."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes todavía no han venido a la reunión."}, "text": {"en": "You all have not come to the meeting yet."}}
         }
       }
     ],
     "preterite": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo vine aquí ayer."
-            },
-            "text": {
-              "en": "I came here yesterday."
-            }
-          }
+          "I": {"sentence": {"es": "El lunes pasado, yo vine aquí."}, "text": {"en": "Last Monday, I came here."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú viniste aquí ayer."
-            },
-            "text": {
-              "en": "You came here yesterday."
-            }
-          }
+          "You": {"sentence": {"es": "La semana pasada, tú viniste aquí."}, "text": {"en": "Last week, you came here."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él vino aquí ayer."
-            },
-            "text": {
-              "en": "He came here yesterday."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella vino aquí ayer."
-            },
-            "text": {
-              "en": "She came here yesterday."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted vino aquí ayer."
-            },
-            "text": {
-              "en": "You came here yesterday."
-            }
-          }
+          "He": {"sentence": {"es": "Hace dos días, él vino aquí."}, "text": {"en": "Two days ago, he came here."}},
+          "She": {"sentence": {"es": "El otro día, ella vino aquí."}, "text": {"en": "The other day, she came here."}},
+          "YouFormal": {"sentence": {"es": "Anoche, usted vino aquí."}, "text": {"en": "Last night, you came here."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros vinimos aquí ayer."
-            },
-            "text": {
-              "en": "We came here yesterday."
-            }
-          }
+          "We": {"sentence": {"es": "Ayer, nosotros vinimos aquí."}, "text": {"en": "Yesterday, we came here."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros vinisteis aquí ayer."
-            },
-            "text": {
-              "en": "You came here yesterday."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "El lunes pasado, vosotros vinisteis aquí."}, "text": {"en": "Last Monday, you all came here."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos vinieron aquí ayer."
-            },
-            "text": {
-              "en": "They came here yesterday."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes vinieron aquí ayer."
-            },
-            "text": {
-              "en": "You came here yesterday."
-            }
-          }
+          "They": {"sentence": {"es": "La semana pasada, ellos vinieron aquí."}, "text": {"en": "Last week, they came here."}},
+          "YouPluralFormal": {"sentence": {"es": "Hace dos días, ustedes vinieron aquí."}, "text": {"en": "Two days ago, you all came here."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "La semana pasada, vine a la oficina."}, "text": {"en": "Last week, I came to the office."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Viniste a la oficina hace dos días?"}, "text": {"en": "Did you come to the office two days ago?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él vino a la oficina el otro día?"}, "text": {"en": "Did he come to the office the other day?"}},
+          "She": {"sentence": {"es": "¿Ella vino a la oficina anoche?"}, "text": {"en": "Did she come to the office last night?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted vino a la oficina ayer?"}, "text": {"en": "Did you come to the office yesterday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Vinimos a la oficina el lunes pasado?"}, "text": {"en": "Did we come to the office last Monday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Vinisteis a la oficina la semana pasada?"}, "text": {"en": "Did you all come to the office last week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Vinieron a la oficina hace dos días?"}, "text": {"en": "Did they come to the office two days ago?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes vinieron a la oficina el otro día?"}, "text": {"en": "Did you all come to the office the other day?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Hace dos días, no vine a la reunión."}, "text": {"en": "Two days ago, I did not come to the meeting."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "El otro día, no viniste a la reunión."}, "text": {"en": "The other day, you did not come to the meeting."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Anoche, él no vino a la reunión."}, "text": {"en": "Last night, he did not come to the meeting."}},
+          "She": {"sentence": {"es": "Ayer, ella no vino a la reunión."}, "text": {"en": "Yesterday, she did not come to the meeting."}},
+          "YouFormal": {"sentence": {"es": "El lunes pasado, usted no vino a la reunión."}, "text": {"en": "Last Monday, you did not come to the meeting."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "La semana pasada, no vinimos a la reunión."}, "text": {"en": "Last week, we did not come to the meeting."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Hace dos días, no vinisteis a la reunión."}, "text": {"en": "Two days ago, you all did not come to the meeting."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "El otro día, no vinieron a la reunión."}, "text": {"en": "The other day, they did not come to the meeting."}},
+          "YouPluralFormal": {"sentence": {"es": "Anoche, ustedes no vinieron a la reunión."}, "text": {"en": "Last night, you all did not come to the meeting."}}
+        }
+      }
+    ],
+    "imperfectIndicative": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todos los días en aquella época, yo venía aquí."}, "text": {"en": "Every day back then, I used to come here."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Antes, tú venías aquí."}, "text": {"en": "In the past, you used to come here."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En aquella época, él venía aquí."}, "text": {"en": "Back then, he used to come here."}},
+          "She": {"sentence": {"es": "Por aquel entonces, ella venía aquí."}, "text": {"en": "At that time, she used to come here."}},
+          "YouFormal": {"sentence": {"es": "Todos los días en aquella época, usted venía aquí."}, "text": {"en": "Every day back then, you used to come here."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Antes, nosotros veníamos aquí."}, "text": {"en": "In the past, we used to come here."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En aquella época, vosotros veníais aquí."}, "text": {"en": "Back then, you all used to come here."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Por aquel entonces, ellos venían aquí."}, "text": {"en": "At that time, they used to come here."}},
+          "YouPluralFormal": {"sentence": {"es": "Todos los días en aquella época, ustedes venían aquí."}, "text": {"en": "Every day back then, you all used to come here."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Antes, venía a la oficina."}, "text": {"en": "In the past, I used to come to the office."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Venías a la oficina en aquella época?"}, "text": {"en": "Did you use to come to the office back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él venía a la oficina por aquel entonces?"}, "text": {"en": "Did he use to come to the office at that time?"}},
+          "She": {"sentence": {"es": "¿Ella venía a la oficina todos los días en aquella época?"}, "text": {"en": "Did she use to come to the office every day back then?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted venía a la oficina antes?"}, "text": {"en": "Did you use to come to the office in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Veníamos a la oficina en aquella época?"}, "text": {"en": "Did we use to come to the office back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Veníais a la oficina por aquel entonces?"}, "text": {"en": "Did you all use to come to the office at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Venían a la oficina todos los días en aquella época?"}, "text": {"en": "Did they use to come to the office every day back then?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes venían a la oficina antes?"}, "text": {"en": "Did you all use to come to the office in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En aquella época, no venía a la reunión."}, "text": {"en": "Back then, I did not use to come to the meeting."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Por aquel entonces, no venías a la reunión."}, "text": {"en": "At that time, you did not use to come to the meeting."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Todos los días en aquella época, él no venía a la reunión."}, "text": {"en": "Every day back then, he did not use to come to the meeting."}},
+          "She": {"sentence": {"es": "Antes, ella no venía a la reunión."}, "text": {"en": "In the past, she did not use to come to the meeting."}},
+          "YouFormal": {"sentence": {"es": "En aquella época, usted no venía a la reunión."}, "text": {"en": "Back then, you did not use to come to the meeting."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Por aquel entonces, no veníamos a la reunión."}, "text": {"en": "At that time, we did not use to come to the meeting."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todos los días en aquella época, no veníais a la reunión."}, "text": {"en": "Every day back then, you all did not use to come to the meeting."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Antes, no venían a la reunión."}, "text": {"en": "In the past, they did not use to come to the meeting."}},
+          "YouPluralFormal": {"sentence": {"es": "En aquella época, ustedes no venían a la reunión."}, "text": {"en": "Back then, you all did not use to come to the meeting."}}
+        }
+      }
+    ],
+    "nearFuture": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Dentro de un rato, yo voy a venir aquí."}, "text": {"en": "In a little while, I am going to come here."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Este fin de semana, tú vas a venir aquí."}, "text": {"en": "This weekend, you are going to come here."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En unos minutos, él va a venir aquí."}, "text": {"en": "In a few minutes, he is going to come here."}},
+          "She": {"sentence": {"es": "Mañana, ella va a venir aquí."}, "text": {"en": "Tomorrow, she is going to come here."}},
+          "YouFormal": {"sentence": {"es": "Esta tarde, usted va a venir aquí."}, "text": {"en": "This afternoon, you are going to come here."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Dentro de un rato, nosotros vamos a venir aquí."}, "text": {"en": "In a little while, we are going to come here."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Este fin de semana, vosotros vais a venir aquí."}, "text": {"en": "This weekend, you all are going to come here."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En unos minutos, ellos van a venir aquí."}, "text": {"en": "In a few minutes, they are going to come here."}},
+          "YouPluralFormal": {"sentence": {"es": "Mañana, ustedes van a venir aquí."}, "text": {"en": "Tomorrow, you all are going to come here."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Este fin de semana, voy a venir a la oficina."}, "text": {"en": "This weekend, I am going to come to the office."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Vas a venir a la oficina en unos minutos?"}, "text": {"en": "Are you going to come to the office in a few minutes?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él va a venir a la oficina mañana?"}, "text": {"en": "Is he going to come to the office tomorrow?"}},
+          "She": {"sentence": {"es": "¿Ella va a venir a la oficina esta tarde?"}, "text": {"en": "Is she going to come to the office this afternoon?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted va a venir a la oficina dentro de un rato?"}, "text": {"en": "Are you going to come to the office in a little while?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Vamos a venir a la oficina este fin de semana?"}, "text": {"en": "Are we going to come to the office this weekend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Vais a venir a la oficina en unos minutos?"}, "text": {"en": "Are you all going to come to the office in a few minutes?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Van a venir a la oficina mañana?"}, "text": {"en": "Are they going to come to the office tomorrow?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes van a venir a la oficina esta tarde?"}, "text": {"en": "Are you all going to come to the office this afternoon?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En unos minutos, no voy a venir a la reunión."}, "text": {"en": "In a few minutes, I am not going to come to the meeting."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Mañana, no vas a venir a la reunión."}, "text": {"en": "Tomorrow, you are not going to come to the meeting."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Esta tarde, él no va a venir a la reunión."}, "text": {"en": "This afternoon, he is not going to come to the meeting."}},
+          "She": {"sentence": {"es": "Dentro de un rato, ella no va a venir a la reunión."}, "text": {"en": "In a little while, she is not going to come to the meeting."}},
+          "YouFormal": {"sentence": {"es": "Este fin de semana, usted no va a venir a la reunión."}, "text": {"en": "This weekend, you are not going to come to the meeting."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En unos minutos, no vamos a venir a la reunión."}, "text": {"en": "In a few minutes, we are not going to come to the meeting."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Mañana, no vais a venir a la reunión."}, "text": {"en": "Tomorrow, you all are not going to come to the meeting."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Esta tarde, no van a venir a la reunión."}, "text": {"en": "This afternoon, they are not going to come to the meeting."}},
+          "YouPluralFormal": {"sentence": {"es": "Dentro de un rato, ustedes no van a venir a la reunión."}, "text": {"en": "In a little while, you all are not going to come to the meeting."}}
         }
       }
     ],
     "futureSimple": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo vendré aquí mañana."
-            },
-            "text": {
-              "en": "I will come here tomorrow."
-            }
-          }
+          "I": {"sentence": {"es": "La semana que viene, yo vendré aquí."}, "text": {"en": "Next week, I will come here."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú vendrás aquí mañana."
-            },
-            "text": {
-              "en": "You will come here tomorrow."
-            }
-          }
+          "You": {"sentence": {"es": "Más tarde, tú vendrás aquí."}, "text": {"en": "Later, you will come here."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él vendrá aquí mañana."
-            },
-            "text": {
-              "en": "He will come here tomorrow."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella vendrá aquí mañana."
-            },
-            "text": {
-              "en": "She will come here tomorrow."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted vendrá aquí mañana."
-            },
-            "text": {
-              "en": "You will come here tomorrow."
-            }
-          }
+          "He": {"sentence": {"es": "Dentro de dos días, él vendrá aquí."}, "text": {"en": "In two days, he will come here."}},
+          "She": {"sentence": {"es": "Esta noche, ella vendrá aquí."}, "text": {"en": "Tonight, she will come here."}},
+          "YouFormal": {"sentence": {"es": "Mañana, usted vendrá aquí."}, "text": {"en": "Tomorrow, you will come here."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros vendremos aquí mañana."
-            },
-            "text": {
-              "en": "We will come here tomorrow."
-            }
-          }
+          "We": {"sentence": {"es": "La semana que viene, nosotros vendremos aquí."}, "text": {"en": "Next week, we will come here."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros vendréis aquí mañana."
-            },
-            "text": {
-              "en": "You will come here tomorrow."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Más tarde, vosotros vendréis aquí."}, "text": {"en": "Later, you all will come here."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos vendrán aquí mañana."
-            },
-            "text": {
-              "en": "They will come here tomorrow."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes vendrán aquí mañana."
-            },
-            "text": {
-              "en": "You will come here tomorrow."
-            }
-          }
+          "They": {"sentence": {"es": "Dentro de dos días, ellos vendrán aquí."}, "text": {"en": "In two days, they will come here."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta noche, ustedes vendrán aquí."}, "text": {"en": "Tonight, you all will come here."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Más tarde, vendré a la oficina."}, "text": {"en": "Later, I will come to the office."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Vendrás a la oficina dentro de dos días?"}, "text": {"en": "Will you come to the office in two days?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él vendrá a la oficina esta noche?"}, "text": {"en": "Will he come to the office tonight?"}},
+          "She": {"sentence": {"es": "¿Ella vendrá a la oficina mañana?"}, "text": {"en": "Will she come to the office tomorrow?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted vendrá a la oficina la semana que viene?"}, "text": {"en": "Will you come to the office next week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Vendremos a la oficina más tarde?"}, "text": {"en": "Will we come to the office later?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Vendréis a la oficina dentro de dos días?"}, "text": {"en": "Will you all come to the office in two days?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Vendrán a la oficina esta noche?"}, "text": {"en": "Will they come to the office tonight?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes vendrán a la oficina mañana?"}, "text": {"en": "Will you all come to the office tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Dentro de dos días, no vendré a la reunión."}, "text": {"en": "In two days, I will not come to the meeting."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Esta noche, no vendrás a la reunión."}, "text": {"en": "Tonight, you will not come to the meeting."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Mañana, él no vendrá a la reunión."}, "text": {"en": "Tomorrow, he will not come to the meeting."}},
+          "She": {"sentence": {"es": "La semana que viene, ella no vendrá a la reunión."}, "text": {"en": "Next week, she will not come to the meeting."}},
+          "YouFormal": {"sentence": {"es": "Más tarde, usted no vendrá a la reunión."}, "text": {"en": "Later, you will not come to the meeting."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Dentro de dos días, no vendremos a la reunión."}, "text": {"en": "In two days, we will not come to the meeting."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta noche, no vendréis a la reunión."}, "text": {"en": "Tonight, you all will not come to the meeting."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Mañana, no vendrán a la reunión."}, "text": {"en": "Tomorrow, they will not come to the meeting."}},
+          "YouPluralFormal": {"sentence": {"es": "La semana que viene, ustedes no vendrán a la reunión."}, "text": {"en": "Next week, you all will not come to the meeting."}}
+        }
+      }
+    ],
+    "conditionalSimple": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Si fuera posible, yo vendría aquí."}, "text": {"en": "If possible, I would come here."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Con más tiempo, tú vendrías aquí."}, "text": {"en": "With more time, you would come here."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En ese caso, él vendría aquí."}, "text": {"en": "In that case, he would come here."}},
+          "She": {"sentence": {"es": "Si fuera posible, ella vendría aquí."}, "text": {"en": "If possible, she would come here."}},
+          "YouFormal": {"sentence": {"es": "Con más tiempo, usted vendría aquí."}, "text": {"en": "With more time, you would come here."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En ese caso, nosotros vendríamos aquí."}, "text": {"en": "In that case, we would come here."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Si fuera posible, vosotros vendríais aquí."}, "text": {"en": "If possible, you all would come here."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Con más tiempo, ellos vendrían aquí."}, "text": {"en": "With more time, they would come here."}},
+          "YouPluralFormal": {"sentence": {"es": "En ese caso, ustedes vendrían aquí."}, "text": {"en": "In that case, you all would come here."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Con más tiempo, vendría a la oficina."}, "text": {"en": "With more time, I would come to the office."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Vendrías a la oficina en ese caso?"}, "text": {"en": "Would you come to the office in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él vendría a la oficina si fuera posible?"}, "text": {"en": "Would he come to the office if possible?"}},
+          "She": {"sentence": {"es": "¿Ella vendría a la oficina con más tiempo?"}, "text": {"en": "Would she come to the office with more time?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted vendría a la oficina en ese caso?"}, "text": {"en": "Would you come to the office in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Vendríamos a la oficina si fuera posible?"}, "text": {"en": "Would we come to the office if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Vendríais a la oficina con más tiempo?"}, "text": {"en": "Would you all come to the office with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Vendrían a la oficina en ese caso?"}, "text": {"en": "Would they come to the office in that case?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes vendrían a la oficina si fuera posible?"}, "text": {"en": "Would you all come to the office if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En ese caso, no vendría a la reunión."}, "text": {"en": "In that case, I would not come to the meeting."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Si fuera posible, no vendrías a la reunión."}, "text": {"en": "If possible, you would not come to the meeting."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Con más tiempo, él no vendría a la reunión."}, "text": {"en": "With more time, he would not come to the meeting."}},
+          "She": {"sentence": {"es": "En ese caso, ella no vendría a la reunión."}, "text": {"en": "In that case, she would not come to the meeting."}},
+          "YouFormal": {"sentence": {"es": "Si fuera posible, usted no vendría a la reunión."}, "text": {"en": "If possible, you would not come to the meeting."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Con más tiempo, no vendríamos a la reunión."}, "text": {"en": "With more time, we would not come to the meeting."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En ese caso, no vendríais a la reunión."}, "text": {"en": "In that case, you all would not come to the meeting."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Si fuera posible, no vendrían a la reunión."}, "text": {"en": "If possible, they would not come to the meeting."}},
+          "YouPluralFormal": {"sentence": {"es": "Con más tiempo, ustedes no vendrían a la reunión."}, "text": {"en": "With more time, you all would not come to the meeting."}}
+        }
+      }
+    ],
+    "presentSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Es importante que yo venga aquí."}, "text": {"en": "It is important for me to come here."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Es importante que tú vengas aquí."}, "text": {"en": "It is important for you to come here."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Es importante que él venga aquí."}, "text": {"en": "It is important for him to come here."}},
+          "She": {"sentence": {"es": "Es importante que ella venga aquí."}, "text": {"en": "It is important for her to come here."}},
+          "YouFormal": {"sentence": {"es": "Es importante que usted venga aquí."}, "text": {"en": "It is important for you to come here."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Es importante que nosotros vengamos aquí."}, "text": {"en": "It is important for us to come here."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Es importante que vosotros vengáis aquí."}, "text": {"en": "It is important for you all to come here."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Es importante que ellos vengan aquí."}, "text": {"en": "It is important for them to come here."}},
+          "YouPluralFormal": {"sentence": {"es": "Es importante que ustedes vengan aquí."}, "text": {"en": "It is important for you all to come here."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Es necesario que venga a la oficina?"}, "text": {"en": "Is it necessary for me to come to the office?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Es necesario que vengas a la oficina?"}, "text": {"en": "Is it necessary for you to come to the office?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Es necesario que él venga a la oficina?"}, "text": {"en": "Is it necessary for him to come to the office?"}},
+          "She": {"sentence": {"es": "¿Es necesario que ella venga a la oficina?"}, "text": {"en": "Is it necessary for her to come to the office?"}},
+          "YouFormal": {"sentence": {"es": "¿Es necesario que usted venga a la oficina?"}, "text": {"en": "Is it necessary for you to come to the office?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Es necesario que vengamos a la oficina?"}, "text": {"en": "Is it necessary for us to come to the office?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Es necesario que vengáis a la oficina?"}, "text": {"en": "Is it necessary for you all to come to the office?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Es necesario que vengan a la oficina?"}, "text": {"en": "Is it necessary for them to come to the office?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Es necesario que ustedes vengan a la oficina?"}, "text": {"en": "Is it necessary for you all to come to the office?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No es necesario que venga a la reunión."}, "text": {"en": "It is not necessary for me to come to the meeting."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No es necesario que vengas a la reunión."}, "text": {"en": "It is not necessary for you to come to the meeting."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No es necesario que él venga a la reunión."}, "text": {"en": "It is not necessary for him to come to the meeting."}},
+          "She": {"sentence": {"es": "No es necesario que ella venga a la reunión."}, "text": {"en": "It is not necessary for her to come to the meeting."}},
+          "YouFormal": {"sentence": {"es": "No es necesario que usted venga a la reunión."}, "text": {"en": "It is not necessary for you to come to the meeting."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No es necesario que vengamos a la reunión."}, "text": {"en": "It is not necessary for us to come to the meeting."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No es necesario que vengáis a la reunión."}, "text": {"en": "It is not necessary for you all to come to the meeting."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No es necesario que vengan a la reunión."}, "text": {"en": "It is not necessary for them to come to the meeting."}},
+          "YouPluralFormal": {"sentence": {"es": "No es necesario que ustedes vengan a la reunión."}, "text": {"en": "It is not necessary for you all to come to the meeting."}}
+        }
+      }
+    ],
+    "imperfectSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Era importante que yo viniera aquí."}, "text": {"en": "It was important for me to come here."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Era importante que tú vinieras aquí."}, "text": {"en": "It was important for you to come here."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Era importante que él viniera aquí."}, "text": {"en": "It was important for him to come here."}},
+          "She": {"sentence": {"es": "Era importante que ella viniera aquí."}, "text": {"en": "It was important for her to come here."}},
+          "YouFormal": {"sentence": {"es": "Era importante que usted viniera aquí."}, "text": {"en": "It was important for you to come here."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Era importante que nosotros viniéramos aquí."}, "text": {"en": "It was important for us to come here."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Era importante que vosotros vinierais aquí."}, "text": {"en": "It was important for you all to come here."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Era importante que ellos vinieran aquí."}, "text": {"en": "It was important for them to come here."}},
+          "YouPluralFormal": {"sentence": {"es": "Era importante que ustedes vinieran aquí."}, "text": {"en": "It was important for you all to come here."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Era necesario que viniera a la oficina?"}, "text": {"en": "Was it necessary for me to come to the office?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Era necesario que vinieras a la oficina?"}, "text": {"en": "Was it necessary for you to come to the office?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Era necesario que él viniera a la oficina?"}, "text": {"en": "Was it necessary for him to come to the office?"}},
+          "She": {"sentence": {"es": "¿Era necesario que ella viniera a la oficina?"}, "text": {"en": "Was it necessary for her to come to the office?"}},
+          "YouFormal": {"sentence": {"es": "¿Era necesario que usted viniera a la oficina?"}, "text": {"en": "Was it necessary for you to come to the office?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Era necesario que viniéramos a la oficina?"}, "text": {"en": "Was it necessary for us to come to the office?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Era necesario que vinierais a la oficina?"}, "text": {"en": "Was it necessary for you all to come to the office?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Era necesario que vinieran a la oficina?"}, "text": {"en": "Was it necessary for them to come to the office?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Era necesario que ustedes vinieran a la oficina?"}, "text": {"en": "Was it necessary for you all to come to the office?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No era necesario que viniera a la reunión."}, "text": {"en": "It was not necessary for me to come to the meeting."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No era necesario que vinieras a la reunión."}, "text": {"en": "It was not necessary for you to come to the meeting."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No era necesario que él viniera a la reunión."}, "text": {"en": "It was not necessary for him to come to the meeting."}},
+          "She": {"sentence": {"es": "No era necesario que ella viniera a la reunión."}, "text": {"en": "It was not necessary for her to come to the meeting."}},
+          "YouFormal": {"sentence": {"es": "No era necesario que usted viniera a la reunión."}, "text": {"en": "It was not necessary for you to come to the meeting."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No era necesario que viniéramos a la reunión."}, "text": {"en": "It was not necessary for us to come to the meeting."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No era necesario que vinierais a la reunión."}, "text": {"en": "It was not necessary for you all to come to the meeting."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No era necesario que vinieran a la reunión."}, "text": {"en": "It was not necessary for them to come to the meeting."}},
+          "YouPluralFormal": {"sentence": {"es": "No era necesario que ustedes vinieran a la reunión."}, "text": {"en": "It was not necessary for you all to come to the meeting."}}
         }
       }
     ]

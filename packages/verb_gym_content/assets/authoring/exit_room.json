@@ -8,478 +8,1409 @@
     "id": "exit_room",
     "meaning": {
       "en": {
-        "short": "to exit the room",
-        "description": "Practice to exit the room in present, past, and future sentences."
+        "short": "to leave the room",
+        "description": "Practice this meaning in varied everyday contexts and verb forms."
       },
       "es": {
         "short": "salir de la habitación",
-        "description": "Practicar salir de la habitación en frases de presente, pasado y futuro."
+        "description": "Practica este significado en situaciones cotidianas y distintas formas verbales."
       }
     }
-  },
+  }
+,
   "examples": {
     "presentIndicative": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo salgo de la habitación."
-            },
-            "text": {
-              "en": "I exit the room."
-            }
-          }
+          "I": {"sentence": {"es": "A veces, yo salgo de la habitación."}, "text": {"en": "Sometimes, I leave the room."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú sales de la habitación."
-            },
-            "text": {
-              "en": "You exit the room."
-            }
-          }
+          "You": {"sentence": {"es": "Por lo general, tú sales de la habitación."}, "text": {"en": "Usually, you leave the room."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él sale de la habitación."
-            },
-            "text": {
-              "en": "He exits the room."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella sale de la habitación."
-            },
-            "text": {
-              "en": "She exits the room."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted sale de la habitación."
-            },
-            "text": {
-              "en": "You exit the room."
-            }
-          }
+          "He": {"sentence": {"es": "Normalmente, él sale de la habitación."}, "text": {"en": "Normally, he leaves the room."}},
+          "She": {"sentence": {"es": "A menudo, ella sale de la habitación."}, "text": {"en": "Often, she leaves the room."}},
+          "YouFormal": {"sentence": {"es": "A veces, usted sale de la habitación."}, "text": {"en": "Sometimes, you leave the room."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros salimos de la habitación."
-            },
-            "text": {
-              "en": "We exit the room."
-            }
-          }
+          "We": {"sentence": {"es": "Por lo general, nosotros salimos de la habitación."}, "text": {"en": "Usually, we leave the room."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros salís de la habitación."
-            },
-            "text": {
-              "en": "You exit the room."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Normalmente, vosotros salís de la habitación."}, "text": {"en": "Normally, you all leave the room."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos salen de la habitación."
-            },
-            "text": {
-              "en": "They exit the room."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes salen de la habitación."
-            },
-            "text": {
-              "en": "You exit the room."
-            }
-          }
+          "They": {"sentence": {"es": "A menudo, ellos salen de la habitación."}, "text": {"en": "Often, they leave the room."}},
+          "YouPluralFormal": {"sentence": {"es": "A veces, ustedes salen de la habitación."}, "text": {"en": "Sometimes, you all leave the room."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Por lo general, salgo del edificio."}, "text": {"en": "Usually, I leave the building."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Sales del edificio?"}, "text": {"en": "Do you leave the building?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él sale del edificio?"}, "text": {"en": "Does he leave the building?"}},
+          "She": {"sentence": {"es": "¿Ella sale del edificio?"}, "text": {"en": "Does she leave the building?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted sale del edificio?"}, "text": {"en": "Do you leave the building?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Salimos del edificio?"}, "text": {"en": "Do we leave the building?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Salís del edificio?"}, "text": {"en": "Do you all leave the building?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Salen del edificio?"}, "text": {"en": "Do they leave the building?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes salen del edificio?"}, "text": {"en": "Do you all leave the building?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Normalmente, no salgo de la sala."}, "text": {"en": "Normally, I do not leave the room."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "A menudo, no sales de la sala."}, "text": {"en": "Often, you do not leave the room."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "A veces, él no sale de la sala."}, "text": {"en": "Sometimes, he does not leave the room."}},
+          "She": {"sentence": {"es": "Por lo general, ella no sale de la sala."}, "text": {"en": "Usually, she does not leave the room."}},
+          "YouFormal": {"sentence": {"es": "Normalmente, usted no sale de la sala."}, "text": {"en": "Normally, you do not leave the room."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "A menudo, no salimos de la sala."}, "text": {"en": "Often, we do not leave the room."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "A veces, no salís de la sala."}, "text": {"en": "Sometimes, you all do not leave the room."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Por lo general, no salen de la sala."}, "text": {"en": "Usually, they do not leave the room."}},
+          "YouPluralFormal": {"sentence": {"es": "Normalmente, ustedes no salen de la sala."}, "text": {"en": "Normally, you all do not leave the room."}}
+        }
+      }
+    ],
+    "presentPerfect": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta mañana, yo he salido de la habitación."}, "text": {"en": "This morning, I have left the room."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Últimamente, tú has salido de la habitación."}, "text": {"en": "Lately, you have left the room."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Hoy, él ha salido de la habitación."}, "text": {"en": "Today, he has left the room."}},
+          "She": {"sentence": {"es": "Esta semana, ella ha salido de la habitación."}, "text": {"en": "This week, she has left the room."}},
+          "YouFormal": {"sentence": {"es": "Esta mañana, usted ha salido de la habitación."}, "text": {"en": "This morning, you have left the room."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Últimamente, nosotros hemos salido de la habitación."}, "text": {"en": "Lately, we have left the room."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Hoy, vosotros habéis salido de la habitación."}, "text": {"en": "Today, you all have left the room."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Esta semana, ellos han salido de la habitación."}, "text": {"en": "This week, they have left the room."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta mañana, ustedes han salido de la habitación."}, "text": {"en": "This morning, you all have left the room."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Últimamente, he salido del edificio."}, "text": {"en": "Lately, I have left the building."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Has salido del edificio hoy?"}, "text": {"en": "Have you left the building today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él ha salido del edificio esta semana?"}, "text": {"en": "Has he left the building this week?"}},
+          "She": {"sentence": {"es": "¿Ella ha salido del edificio esta mañana?"}, "text": {"en": "Has she left the building this morning?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted ha salido del edificio últimamente?"}, "text": {"en": "Have you left the building lately?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Hemos salido del edificio hoy?"}, "text": {"en": "Have we left the building today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Habéis salido del edificio esta semana?"}, "text": {"en": "Have you all left the building this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Han salido del edificio esta mañana?"}, "text": {"en": "Have they left the building this morning?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes han salido del edificio últimamente?"}, "text": {"en": "Have you all left the building lately?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todavía no he salido de la sala."}, "text": {"en": "I have not left the room yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todavía no has salido de la sala."}, "text": {"en": "You have not left the room yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él todavía no ha salido de la sala."}, "text": {"en": "He has not left the room yet."}},
+          "She": {"sentence": {"es": "Ella todavía no ha salido de la sala."}, "text": {"en": "She has not left the room yet."}},
+          "YouFormal": {"sentence": {"es": "Usted todavía no ha salido de la sala."}, "text": {"en": "You have not left the room yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todavía no hemos salido de la sala."}, "text": {"en": "We have not left the room yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todavía no habéis salido de la sala."}, "text": {"en": "You all have not left the room yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todavía no han salido de la sala."}, "text": {"en": "They have not left the room yet."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes todavía no han salido de la sala."}, "text": {"en": "You all have not left the room yet."}}
         }
       }
     ],
     "preterite": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo salí de la habitación ayer."
-            },
-            "text": {
-              "en": "I exited the room yesterday."
-            }
-          }
+          "I": {"sentence": {"es": "El otro día, yo salí de la habitación."}, "text": {"en": "The other day, I left the room."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú saliste de la habitación ayer."
-            },
-            "text": {
-              "en": "You exited the room yesterday."
-            }
-          }
+          "You": {"sentence": {"es": "Anoche, tú saliste de la habitación."}, "text": {"en": "Last night, you left the room."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él salió de la habitación ayer."
-            },
-            "text": {
-              "en": "He exited the room yesterday."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella salió de la habitación ayer."
-            },
-            "text": {
-              "en": "She exited the room yesterday."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted salió de la habitación ayer."
-            },
-            "text": {
-              "en": "You exited the room yesterday."
-            }
-          }
+          "He": {"sentence": {"es": "Ayer, él salió de la habitación."}, "text": {"en": "Yesterday, he left the room."}},
+          "She": {"sentence": {"es": "El lunes pasado, ella salió de la habitación."}, "text": {"en": "Last Monday, she left the room."}},
+          "YouFormal": {"sentence": {"es": "La semana pasada, usted salió de la habitación."}, "text": {"en": "Last week, you left the room."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros salimos de la habitación ayer."
-            },
-            "text": {
-              "en": "We exited the room yesterday."
-            }
-          }
+          "We": {"sentence": {"es": "Hace dos días, nosotros salimos de la habitación."}, "text": {"en": "Two days ago, we left the room."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros salisteis de la habitación ayer."
-            },
-            "text": {
-              "en": "You exited the room yesterday."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "El otro día, vosotros salisteis de la habitación."}, "text": {"en": "The other day, you all left the room."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos salieron de la habitación ayer."
-            },
-            "text": {
-              "en": "They exited the room yesterday."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes salieron de la habitación ayer."
-            },
-            "text": {
-              "en": "You exited the room yesterday."
-            }
-          }
+          "They": {"sentence": {"es": "Anoche, ellos salieron de la habitación."}, "text": {"en": "Last night, they left the room."}},
+          "YouPluralFormal": {"sentence": {"es": "Ayer, ustedes salieron de la habitación."}, "text": {"en": "Yesterday, you all left the room."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Anoche, salí del edificio."}, "text": {"en": "Last night, I left the building."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Saliste del edificio ayer?"}, "text": {"en": "Did you leave the building yesterday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él salió del edificio el lunes pasado?"}, "text": {"en": "Did he leave the building last Monday?"}},
+          "She": {"sentence": {"es": "¿Ella salió del edificio la semana pasada?"}, "text": {"en": "Did she leave the building last week?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted salió del edificio hace dos días?"}, "text": {"en": "Did you leave the building two days ago?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Salimos del edificio el otro día?"}, "text": {"en": "Did we leave the building the other day?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Salisteis del edificio anoche?"}, "text": {"en": "Did you all leave the building last night?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Salieron del edificio ayer?"}, "text": {"en": "Did they leave the building yesterday?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes salieron del edificio el lunes pasado?"}, "text": {"en": "Did you all leave the building last Monday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Ayer, no salí de la sala."}, "text": {"en": "Yesterday, I did not leave the room."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "El lunes pasado, no saliste de la sala."}, "text": {"en": "Last Monday, you did not leave the room."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "La semana pasada, él no salió de la sala."}, "text": {"en": "Last week, he did not leave the room."}},
+          "She": {"sentence": {"es": "Hace dos días, ella no salió de la sala."}, "text": {"en": "Two days ago, she did not leave the room."}},
+          "YouFormal": {"sentence": {"es": "El otro día, usted no salió de la sala."}, "text": {"en": "The other day, you did not leave the room."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Anoche, no salimos de la sala."}, "text": {"en": "Last night, we did not leave the room."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Ayer, no salisteis de la sala."}, "text": {"en": "Yesterday, you all did not leave the room."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "El lunes pasado, no salieron de la sala."}, "text": {"en": "Last Monday, they did not leave the room."}},
+          "YouPluralFormal": {"sentence": {"es": "La semana pasada, ustedes no salieron de la sala."}, "text": {"en": "Last week, you all did not leave the room."}}
+        }
+      }
+    ],
+    "imperfectIndicative": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Por aquel entonces, yo salía de la habitación."}, "text": {"en": "At that time, I used to leave the room."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todos los días en aquella época, tú salías de la habitación."}, "text": {"en": "Every day back then, you used to leave the room."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Antes, él salía de la habitación."}, "text": {"en": "In the past, he used to leave the room."}},
+          "She": {"sentence": {"es": "En aquella época, ella salía de la habitación."}, "text": {"en": "Back then, she used to leave the room."}},
+          "YouFormal": {"sentence": {"es": "Por aquel entonces, usted salía de la habitación."}, "text": {"en": "At that time, you used to leave the room."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todos los días en aquella época, nosotros salíamos de la habitación."}, "text": {"en": "Every day back then, we used to leave the room."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Antes, vosotros salíais de la habitación."}, "text": {"en": "In the past, you all used to leave the room."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En aquella época, ellos salían de la habitación."}, "text": {"en": "Back then, they used to leave the room."}},
+          "YouPluralFormal": {"sentence": {"es": "Por aquel entonces, ustedes salían de la habitación."}, "text": {"en": "At that time, you all used to leave the room."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todos los días en aquella época, salía del edificio."}, "text": {"en": "Every day back then, I used to leave the building."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Salías del edificio antes?"}, "text": {"en": "Did you use to leave the building in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él salía del edificio en aquella época?"}, "text": {"en": "Did he use to leave the building back then?"}},
+          "She": {"sentence": {"es": "¿Ella salía del edificio por aquel entonces?"}, "text": {"en": "Did she use to leave the building at that time?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted salía del edificio todos los días en aquella época?"}, "text": {"en": "Did you use to leave the building every day back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Salíamos del edificio antes?"}, "text": {"en": "Did we use to leave the building in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Salíais del edificio en aquella época?"}, "text": {"en": "Did you all use to leave the building back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Salían del edificio por aquel entonces?"}, "text": {"en": "Did they use to leave the building at that time?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes salían del edificio todos los días en aquella época?"}, "text": {"en": "Did you all use to leave the building every day back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Antes, no salía de la sala."}, "text": {"en": "In the past, I did not use to leave the room."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En aquella época, no salías de la sala."}, "text": {"en": "Back then, you did not use to leave the room."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Por aquel entonces, él no salía de la sala."}, "text": {"en": "At that time, he did not use to leave the room."}},
+          "She": {"sentence": {"es": "Todos los días en aquella época, ella no salía de la sala."}, "text": {"en": "Every day back then, she did not use to leave the room."}},
+          "YouFormal": {"sentence": {"es": "Antes, usted no salía de la sala."}, "text": {"en": "In the past, you did not use to leave the room."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En aquella época, no salíamos de la sala."}, "text": {"en": "Back then, we did not use to leave the room."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Por aquel entonces, no salíais de la sala."}, "text": {"en": "At that time, you all did not use to leave the room."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todos los días en aquella época, no salían de la sala."}, "text": {"en": "Every day back then, they did not use to leave the room."}},
+          "YouPluralFormal": {"sentence": {"es": "Antes, ustedes no salían de la sala."}, "text": {"en": "In the past, you all did not use to leave the room."}}
+        }
+      }
+    ],
+    "nearFuture": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Este fin de semana, yo voy a salir de la habitación."}, "text": {"en": "This weekend, I am going to leave the room."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En unos minutos, tú vas a salir de la habitación."}, "text": {"en": "In a few minutes, you are going to leave the room."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Mañana, él va a salir de la habitación."}, "text": {"en": "Tomorrow, he is going to leave the room."}},
+          "She": {"sentence": {"es": "Esta tarde, ella va a salir de la habitación."}, "text": {"en": "This afternoon, she is going to leave the room."}},
+          "YouFormal": {"sentence": {"es": "Dentro de un rato, usted va a salir de la habitación."}, "text": {"en": "In a little while, you are going to leave the room."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Este fin de semana, nosotros vamos a salir de la habitación."}, "text": {"en": "This weekend, we are going to leave the room."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En unos minutos, vosotros vais a salir de la habitación."}, "text": {"en": "In a few minutes, you all are going to leave the room."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Mañana, ellos van a salir de la habitación."}, "text": {"en": "Tomorrow, they are going to leave the room."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta tarde, ustedes van a salir de la habitación."}, "text": {"en": "This afternoon, you all are going to leave the room."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En unos minutos, voy a salir del edificio."}, "text": {"en": "In a few minutes, I am going to leave the building."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Vas a salir del edificio mañana?"}, "text": {"en": "Are you going to leave the building tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él va a salir del edificio esta tarde?"}, "text": {"en": "Is he going to leave the building this afternoon?"}},
+          "She": {"sentence": {"es": "¿Ella va a salir del edificio dentro de un rato?"}, "text": {"en": "Is she going to leave the building in a little while?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted va a salir del edificio este fin de semana?"}, "text": {"en": "Are you going to leave the building this weekend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Vamos a salir del edificio en unos minutos?"}, "text": {"en": "Are we going to leave the building in a few minutes?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Vais a salir del edificio mañana?"}, "text": {"en": "Are you all going to leave the building tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Van a salir del edificio esta tarde?"}, "text": {"en": "Are they going to leave the building this afternoon?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes van a salir del edificio dentro de un rato?"}, "text": {"en": "Are you all going to leave the building in a little while?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Mañana, no voy a salir de la sala."}, "text": {"en": "Tomorrow, I am not going to leave the room."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Esta tarde, no vas a salir de la sala."}, "text": {"en": "This afternoon, you are not going to leave the room."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Dentro de un rato, él no va a salir de la sala."}, "text": {"en": "In a little while, he is not going to leave the room."}},
+          "She": {"sentence": {"es": "Este fin de semana, ella no va a salir de la sala."}, "text": {"en": "This weekend, she is not going to leave the room."}},
+          "YouFormal": {"sentence": {"es": "En unos minutos, usted no va a salir de la sala."}, "text": {"en": "In a few minutes, you are not going to leave the room."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Mañana, no vamos a salir de la sala."}, "text": {"en": "Tomorrow, we are not going to leave the room."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta tarde, no vais a salir de la sala."}, "text": {"en": "This afternoon, you all are not going to leave the room."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Dentro de un rato, no van a salir de la sala."}, "text": {"en": "In a little while, they are not going to leave the room."}},
+          "YouPluralFormal": {"sentence": {"es": "Este fin de semana, ustedes no van a salir de la sala."}, "text": {"en": "This weekend, you all are not going to leave the room."}}
         }
       }
     ],
     "futureSimple": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo saldré de la habitación mañana."
-            },
-            "text": {
-              "en": "I will exit the room tomorrow."
-            }
-          }
+          "I": {"sentence": {"es": "Más tarde, yo saldré de la habitación."}, "text": {"en": "Later, I will leave the room."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú saldrás de la habitación mañana."
-            },
-            "text": {
-              "en": "You will exit the room tomorrow."
-            }
-          }
+          "You": {"sentence": {"es": "Dentro de dos días, tú saldrás de la habitación."}, "text": {"en": "In two days, you will leave the room."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él saldrá de la habitación mañana."
-            },
-            "text": {
-              "en": "He will exit the room tomorrow."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella saldrá de la habitación mañana."
-            },
-            "text": {
-              "en": "She will exit the room tomorrow."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted saldrá de la habitación mañana."
-            },
-            "text": {
-              "en": "You will exit the room tomorrow."
-            }
-          }
+          "He": {"sentence": {"es": "Esta noche, él saldrá de la habitación."}, "text": {"en": "Tonight, he will leave the room."}},
+          "She": {"sentence": {"es": "Mañana, ella saldrá de la habitación."}, "text": {"en": "Tomorrow, she will leave the room."}},
+          "YouFormal": {"sentence": {"es": "La semana que viene, usted saldrá de la habitación."}, "text": {"en": "Next week, you will leave the room."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros saldremos de la habitación mañana."
-            },
-            "text": {
-              "en": "We will exit the room tomorrow."
-            }
-          }
+          "We": {"sentence": {"es": "Más tarde, nosotros saldremos de la habitación."}, "text": {"en": "Later, we will leave the room."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros saldréis de la habitación mañana."
-            },
-            "text": {
-              "en": "You will exit the room tomorrow."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Dentro de dos días, vosotros saldréis de la habitación."}, "text": {"en": "In two days, you all will leave the room."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos saldrán de la habitación mañana."
-            },
-            "text": {
-              "en": "They will exit the room tomorrow."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes saldrán de la habitación mañana."
-            },
-            "text": {
-              "en": "You will exit the room tomorrow."
-            }
-          }
+          "They": {"sentence": {"es": "Esta noche, ellos saldrán de la habitación."}, "text": {"en": "Tonight, they will leave the room."}},
+          "YouPluralFormal": {"sentence": {"es": "Mañana, ustedes saldrán de la habitación."}, "text": {"en": "Tomorrow, you all will leave the room."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Dentro de dos días, saldré del edificio."}, "text": {"en": "In two days, I will leave the building."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Saldrás del edificio esta noche?"}, "text": {"en": "Will you leave the building tonight?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él saldrá del edificio mañana?"}, "text": {"en": "Will he leave the building tomorrow?"}},
+          "She": {"sentence": {"es": "¿Ella saldrá del edificio la semana que viene?"}, "text": {"en": "Will she leave the building next week?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted saldrá del edificio más tarde?"}, "text": {"en": "Will you leave the building later?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Saldremos del edificio dentro de dos días?"}, "text": {"en": "Will we leave the building in two days?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Saldréis del edificio esta noche?"}, "text": {"en": "Will you all leave the building tonight?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Saldrán del edificio mañana?"}, "text": {"en": "Will they leave the building tomorrow?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes saldrán del edificio la semana que viene?"}, "text": {"en": "Will you all leave the building next week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta noche, no saldré de la sala."}, "text": {"en": "Tonight, I will not leave the room."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Mañana, no saldrás de la sala."}, "text": {"en": "Tomorrow, you will not leave the room."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "La semana que viene, él no saldrá de la sala."}, "text": {"en": "Next week, he will not leave the room."}},
+          "She": {"sentence": {"es": "Más tarde, ella no saldrá de la sala."}, "text": {"en": "Later, she will not leave the room."}},
+          "YouFormal": {"sentence": {"es": "Dentro de dos días, usted no saldrá de la sala."}, "text": {"en": "In two days, you will not leave the room."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Esta noche, no saldremos de la sala."}, "text": {"en": "Tonight, we will not leave the room."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Mañana, no saldréis de la sala."}, "text": {"en": "Tomorrow, you all will not leave the room."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "La semana que viene, no saldrán de la sala."}, "text": {"en": "Next week, they will not leave the room."}},
+          "YouPluralFormal": {"sentence": {"es": "Más tarde, ustedes no saldrán de la sala."}, "text": {"en": "Later, you all will not leave the room."}}
+        }
+      }
+    ],
+    "conditionalSimple": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Si fuera posible, yo saldría de la habitación."}, "text": {"en": "If possible, I would leave the room."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Con más tiempo, tú saldrías de la habitación."}, "text": {"en": "With more time, you would leave the room."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En ese caso, él saldría de la habitación."}, "text": {"en": "In that case, he would leave the room."}},
+          "She": {"sentence": {"es": "Si fuera posible, ella saldría de la habitación."}, "text": {"en": "If possible, she would leave the room."}},
+          "YouFormal": {"sentence": {"es": "Con más tiempo, usted saldría de la habitación."}, "text": {"en": "With more time, you would leave the room."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En ese caso, nosotros saldríamos de la habitación."}, "text": {"en": "In that case, we would leave the room."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Si fuera posible, vosotros saldríais de la habitación."}, "text": {"en": "If possible, you all would leave the room."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Con más tiempo, ellos saldrían de la habitación."}, "text": {"en": "With more time, they would leave the room."}},
+          "YouPluralFormal": {"sentence": {"es": "En ese caso, ustedes saldrían de la habitación."}, "text": {"en": "In that case, you all would leave the room."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Con más tiempo, saldría del edificio."}, "text": {"en": "With more time, I would leave the building."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Saldrías del edificio en ese caso?"}, "text": {"en": "Would you leave the building in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él saldría del edificio si fuera posible?"}, "text": {"en": "Would he leave the building if possible?"}},
+          "She": {"sentence": {"es": "¿Ella saldría del edificio con más tiempo?"}, "text": {"en": "Would she leave the building with more time?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted saldría del edificio en ese caso?"}, "text": {"en": "Would you leave the building in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Saldríamos del edificio si fuera posible?"}, "text": {"en": "Would we leave the building if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Saldríais del edificio con más tiempo?"}, "text": {"en": "Would you all leave the building with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Saldrían del edificio en ese caso?"}, "text": {"en": "Would they leave the building in that case?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes saldrían del edificio si fuera posible?"}, "text": {"en": "Would you all leave the building if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En ese caso, no saldría de la sala."}, "text": {"en": "In that case, I would not leave the room."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Si fuera posible, no saldrías de la sala."}, "text": {"en": "If possible, you would not leave the room."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Con más tiempo, él no saldría de la sala."}, "text": {"en": "With more time, he would not leave the room."}},
+          "She": {"sentence": {"es": "En ese caso, ella no saldría de la sala."}, "text": {"en": "In that case, she would not leave the room."}},
+          "YouFormal": {"sentence": {"es": "Si fuera posible, usted no saldría de la sala."}, "text": {"en": "If possible, you would not leave the room."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Con más tiempo, no saldríamos de la sala."}, "text": {"en": "With more time, we would not leave the room."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En ese caso, no saldríais de la sala."}, "text": {"en": "In that case, you all would not leave the room."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Si fuera posible, no saldrían de la sala."}, "text": {"en": "If possible, they would not leave the room."}},
+          "YouPluralFormal": {"sentence": {"es": "Con más tiempo, ustedes no saldrían de la sala."}, "text": {"en": "With more time, you all would not leave the room."}}
+        }
+      }
+    ],
+    "presentSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Es importante que yo salga de la habitación."}, "text": {"en": "It is important for me to leave the room."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Es importante que tú salgas de la habitación."}, "text": {"en": "It is important for you to leave the room."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Es importante que él salga de la habitación."}, "text": {"en": "It is important for him to leave the room."}},
+          "She": {"sentence": {"es": "Es importante que ella salga de la habitación."}, "text": {"en": "It is important for her to leave the room."}},
+          "YouFormal": {"sentence": {"es": "Es importante que usted salga de la habitación."}, "text": {"en": "It is important for you to leave the room."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Es importante que nosotros salgamos de la habitación."}, "text": {"en": "It is important for us to leave the room."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Es importante que vosotros salgáis de la habitación."}, "text": {"en": "It is important for you all to leave the room."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Es importante que ellos salgan de la habitación."}, "text": {"en": "It is important for them to leave the room."}},
+          "YouPluralFormal": {"sentence": {"es": "Es importante que ustedes salgan de la habitación."}, "text": {"en": "It is important for you all to leave the room."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Es necesario que salga del edificio?"}, "text": {"en": "Is it necessary for me to leave the building?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Es necesario que salgas del edificio?"}, "text": {"en": "Is it necessary for you to leave the building?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Es necesario que él salga del edificio?"}, "text": {"en": "Is it necessary for him to leave the building?"}},
+          "She": {"sentence": {"es": "¿Es necesario que ella salga del edificio?"}, "text": {"en": "Is it necessary for her to leave the building?"}},
+          "YouFormal": {"sentence": {"es": "¿Es necesario que usted salga del edificio?"}, "text": {"en": "Is it necessary for you to leave the building?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Es necesario que salgamos del edificio?"}, "text": {"en": "Is it necessary for us to leave the building?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Es necesario que salgáis del edificio?"}, "text": {"en": "Is it necessary for you all to leave the building?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Es necesario que salgan del edificio?"}, "text": {"en": "Is it necessary for them to leave the building?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Es necesario que ustedes salgan del edificio?"}, "text": {"en": "Is it necessary for you all to leave the building?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No es necesario que salga de la sala."}, "text": {"en": "It is not necessary for me to leave the room."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No es necesario que salgas de la sala."}, "text": {"en": "It is not necessary for you to leave the room."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No es necesario que él salga de la sala."}, "text": {"en": "It is not necessary for him to leave the room."}},
+          "She": {"sentence": {"es": "No es necesario que ella salga de la sala."}, "text": {"en": "It is not necessary for her to leave the room."}},
+          "YouFormal": {"sentence": {"es": "No es necesario que usted salga de la sala."}, "text": {"en": "It is not necessary for you to leave the room."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No es necesario que salgamos de la sala."}, "text": {"en": "It is not necessary for us to leave the room."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No es necesario que salgáis de la sala."}, "text": {"en": "It is not necessary for you all to leave the room."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No es necesario que salgan de la sala."}, "text": {"en": "It is not necessary for them to leave the room."}},
+          "YouPluralFormal": {"sentence": {"es": "No es necesario que ustedes salgan de la sala."}, "text": {"en": "It is not necessary for you all to leave the room."}}
+        }
+      }
+    ],
+    "imperfectSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Era importante que yo saliera de la habitación."}, "text": {"en": "It was important for me to leave the room."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Era importante que tú salieras de la habitación."}, "text": {"en": "It was important for you to leave the room."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Era importante que él saliera de la habitación."}, "text": {"en": "It was important for him to leave the room."}},
+          "She": {"sentence": {"es": "Era importante que ella saliera de la habitación."}, "text": {"en": "It was important for her to leave the room."}},
+          "YouFormal": {"sentence": {"es": "Era importante que usted saliera de la habitación."}, "text": {"en": "It was important for you to leave the room."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Era importante que nosotros saliéramos de la habitación."}, "text": {"en": "It was important for us to leave the room."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Era importante que vosotros salierais de la habitación."}, "text": {"en": "It was important for you all to leave the room."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Era importante que ellos salieran de la habitación."}, "text": {"en": "It was important for them to leave the room."}},
+          "YouPluralFormal": {"sentence": {"es": "Era importante que ustedes salieran de la habitación."}, "text": {"en": "It was important for you all to leave the room."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Era necesario que saliera del edificio?"}, "text": {"en": "Was it necessary for me to leave the building?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Era necesario que salieras del edificio?"}, "text": {"en": "Was it necessary for you to leave the building?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Era necesario que él saliera del edificio?"}, "text": {"en": "Was it necessary for him to leave the building?"}},
+          "She": {"sentence": {"es": "¿Era necesario que ella saliera del edificio?"}, "text": {"en": "Was it necessary for her to leave the building?"}},
+          "YouFormal": {"sentence": {"es": "¿Era necesario que usted saliera del edificio?"}, "text": {"en": "Was it necessary for you to leave the building?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Era necesario que saliéramos del edificio?"}, "text": {"en": "Was it necessary for us to leave the building?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Era necesario que salierais del edificio?"}, "text": {"en": "Was it necessary for you all to leave the building?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Era necesario que salieran del edificio?"}, "text": {"en": "Was it necessary for them to leave the building?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Era necesario que ustedes salieran del edificio?"}, "text": {"en": "Was it necessary for you all to leave the building?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No era necesario que saliera de la sala."}, "text": {"en": "It was not necessary for me to leave the room."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No era necesario que salieras de la sala."}, "text": {"en": "It was not necessary for you to leave the room."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No era necesario que él saliera de la sala."}, "text": {"en": "It was not necessary for him to leave the room."}},
+          "She": {"sentence": {"es": "No era necesario que ella saliera de la sala."}, "text": {"en": "It was not necessary for her to leave the room."}},
+          "YouFormal": {"sentence": {"es": "No era necesario que usted saliera de la sala."}, "text": {"en": "It was not necessary for you to leave the room."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No era necesario que saliéramos de la sala."}, "text": {"en": "It was not necessary for us to leave the room."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No era necesario que salierais de la sala."}, "text": {"en": "It was not necessary for you all to leave the room."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No era necesario que salieran de la sala."}, "text": {"en": "It was not necessary for them to leave the room."}},
+          "YouPluralFormal": {"sentence": {"es": "No era necesario que ustedes salieran de la sala."}, "text": {"en": "It was not necessary for you all to leave the room."}}
         }
       }
     ]

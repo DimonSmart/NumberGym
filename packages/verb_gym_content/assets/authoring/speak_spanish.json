@@ -9,477 +9,1459 @@
     "meaning": {
       "en": {
         "short": "to speak Spanish",
-        "description": "Practice to speak Spanish in present, past, and future sentences."
+        "description": "Practice this meaning in varied everyday contexts and verb forms."
       },
       "es": {
         "short": "hablar español",
-        "description": "Practicar hablar español en frases de presente, pasado y futuro."
+        "description": "Practica este significado en situaciones cotidianas y distintas formas verbales."
       }
     }
-  },
+  }
+,
   "examples": {
     "presentIndicative": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo hablo español."
-            },
-            "text": {
-              "en": "I speak Spanish."
-            }
-          }
+          "I": {"sentence": {"es": "Normalmente, yo hablo español."}, "text": {"en": "Normally, I speak Spanish."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú hablas español."
-            },
-            "text": {
-              "en": "You speak Spanish."
-            }
-          }
+          "You": {"sentence": {"es": "A menudo, tú hablas español."}, "text": {"en": "Often, you speak Spanish."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él habla español."
-            },
-            "text": {
-              "en": "He speaks Spanish."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella habla español."
-            },
-            "text": {
-              "en": "She speaks Spanish."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted habla español."
-            },
-            "text": {
-              "en": "You speak Spanish."
-            }
-          }
+          "He": {"sentence": {"es": "A veces, él habla español."}, "text": {"en": "Sometimes, he speaks Spanish."}},
+          "She": {"sentence": {"es": "Por lo general, ella habla español."}, "text": {"en": "Usually, she speaks Spanish."}},
+          "YouFormal": {"sentence": {"es": "Normalmente, usted habla español."}, "text": {"en": "Normally, you speak Spanish."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros hablamos español."
-            },
-            "text": {
-              "en": "We speak Spanish."
-            }
-          }
+          "We": {"sentence": {"es": "A menudo, nosotros hablamos español."}, "text": {"en": "Often, we speak Spanish."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros habláis español."
-            },
-            "text": {
-              "en": "You speak Spanish."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "A veces, vosotros habláis español."}, "text": {"en": "Sometimes, you all speak Spanish."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos hablan español."
-            },
-            "text": {
-              "en": "They speak Spanish."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes hablan español."
-            },
-            "text": {
-              "en": "You speak Spanish."
-            }
-          }
+          "They": {"sentence": {"es": "Por lo general, ellos hablan español."}, "text": {"en": "Usually, they speak Spanish."}},
+          "YouPluralFormal": {"sentence": {"es": "Normalmente, ustedes hablan español."}, "text": {"en": "Normally, you all speak Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "A menudo, hablo español con los vecinos."}, "text": {"en": "Often, I speak Spanish with the neighbors."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Hablas español con los vecinos?"}, "text": {"en": "Do you speak Spanish with the neighbors?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él habla español con los vecinos?"}, "text": {"en": "Does he speak Spanish with the neighbors?"}},
+          "She": {"sentence": {"es": "¿Ella habla español con los vecinos?"}, "text": {"en": "Does she speak Spanish with the neighbors?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted habla español con los vecinos?"}, "text": {"en": "Do you speak Spanish with the neighbors?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Hablamos español con los vecinos?"}, "text": {"en": "Do we speak Spanish with the neighbors?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Habláis español con los vecinos?"}, "text": {"en": "Do you all speak Spanish with the neighbors?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Hablan español con los vecinos?"}, "text": {"en": "Do they speak Spanish with the neighbors?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes hablan español con los vecinos?"}, "text": {"en": "Do you all speak Spanish with the neighbors?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "A veces, no hablo español en clase."}, "text": {"en": "Sometimes, I do not speak Spanish in class."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Por lo general, no hablas español en clase."}, "text": {"en": "Usually, you do not speak Spanish in class."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Normalmente, él no habla español en clase."}, "text": {"en": "Normally, he does not speak Spanish in class."}},
+          "She": {"sentence": {"es": "A menudo, ella no habla español en clase."}, "text": {"en": "Often, she does not speak Spanish in class."}},
+          "YouFormal": {"sentence": {"es": "A veces, usted no habla español en clase."}, "text": {"en": "Sometimes, you do not speak Spanish in class."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Por lo general, no hablamos español en clase."}, "text": {"en": "Usually, we do not speak Spanish in class."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Normalmente, no habláis español en clase."}, "text": {"en": "Normally, you all do not speak Spanish in class."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "A menudo, no hablan español en clase."}, "text": {"en": "Often, they do not speak Spanish in class."}},
+          "YouPluralFormal": {"sentence": {"es": "A veces, ustedes no hablan español en clase."}, "text": {"en": "Sometimes, you all do not speak Spanish in class."}}
+        }
+      }
+    ],
+    "presentPerfect": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Hoy, yo he hablado español."}, "text": {"en": "Today, I have spoken Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Esta semana, tú has hablado español."}, "text": {"en": "This week, you have spoken Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Esta mañana, él ha hablado español."}, "text": {"en": "This morning, he has spoken Spanish."}},
+          "She": {"sentence": {"es": "Últimamente, ella ha hablado español."}, "text": {"en": "Lately, she has spoken Spanish."}},
+          "YouFormal": {"sentence": {"es": "Hoy, usted ha hablado español."}, "text": {"en": "Today, you have spoken Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Esta semana, nosotros hemos hablado español."}, "text": {"en": "This week, we have spoken Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta mañana, vosotros habéis hablado español."}, "text": {"en": "This morning, you all have spoken Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Últimamente, ellos han hablado español."}, "text": {"en": "Lately, they have spoken Spanish."}},
+          "YouPluralFormal": {"sentence": {"es": "Hoy, ustedes han hablado español."}, "text": {"en": "Today, you all have spoken Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta semana, he hablado español con los vecinos."}, "text": {"en": "This week, I have spoken Spanish with the neighbors."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Has hablado español con los vecinos esta mañana?"}, "text": {"en": "Have you spoken Spanish with the neighbors this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él ha hablado español con los vecinos últimamente?"}, "text": {"en": "Has he spoken Spanish with the neighbors lately?"}},
+          "She": {"sentence": {"es": "¿Ella ha hablado español con los vecinos hoy?"}, "text": {"en": "Has she spoken Spanish with the neighbors today?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted ha hablado español con los vecinos esta semana?"}, "text": {"en": "Have you spoken Spanish with the neighbors this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Hemos hablado español con los vecinos esta mañana?"}, "text": {"en": "Have we spoken Spanish with the neighbors this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Habéis hablado español con los vecinos últimamente?"}, "text": {"en": "Have you all spoken Spanish with the neighbors lately?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Han hablado español con los vecinos hoy?"}, "text": {"en": "Have they spoken Spanish with the neighbors today?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes han hablado español con los vecinos esta semana?"}, "text": {"en": "Have you all spoken Spanish with the neighbors this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todavía no he hablado español en clase."}, "text": {"en": "I have not spoken Spanish in class yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todavía no has hablado español en clase."}, "text": {"en": "You have not spoken Spanish in class yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él todavía no ha hablado español en clase."}, "text": {"en": "He has not spoken Spanish in class yet."}},
+          "She": {"sentence": {"es": "Ella todavía no ha hablado español en clase."}, "text": {"en": "She has not spoken Spanish in class yet."}},
+          "YouFormal": {"sentence": {"es": "Usted todavía no ha hablado español en clase."}, "text": {"en": "You have not spoken Spanish in class yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todavía no hemos hablado español en clase."}, "text": {"en": "We have not spoken Spanish in class yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todavía no habéis hablado español en clase."}, "text": {"en": "You all have not spoken Spanish in class yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todavía no han hablado español en clase."}, "text": {"en": "They have not spoken Spanish in class yet."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes todavía no han hablado español en clase."}, "text": {"en": "You all have not spoken Spanish in class yet."}}
         }
       }
     ],
     "preterite": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo hablé español ayer."
-            },
-            "text": {
-              "en": "I spoke Spanish yesterday."
-            }
-          }
+          "I": {"sentence": {"es": "La semana pasada, yo hablé español."}, "text": {"en": "Last week, I spoke Spanish."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú hablaste español ayer."
-            },
-            "text": {
-              "en": "You spoke Spanish yesterday."
-            }
-          }
+          "You": {"sentence": {"es": "Hace dos días, tú hablaste español."}, "text": {"en": "Two days ago, you spoke Spanish."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él habló español ayer."
-            },
-            "text": {
-              "en": "He spoke Spanish yesterday."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella habló español ayer."
-            },
-            "text": {
-              "en": "She spoke Spanish yesterday."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted habló español ayer."
-            },
-            "text": {
-              "en": "You spoke Spanish yesterday."
-            }
-          }
+          "He": {"sentence": {"es": "El otro día, él habló español."}, "text": {"en": "The other day, he spoke Spanish."}},
+          "She": {"sentence": {"es": "Anoche, ella habló español."}, "text": {"en": "Last night, she spoke Spanish."}},
+          "YouFormal": {"sentence": {"es": "Ayer, usted habló español."}, "text": {"en": "Yesterday, you spoke Spanish."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros hablamos español ayer."
-            },
-            "text": {
-              "en": "We spoke Spanish yesterday."
-            }
-          }
+          "We": {"sentence": {"es": "El lunes pasado, nosotros hablamos español."}, "text": {"en": "Last Monday, we spoke Spanish."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros hablasteis español ayer."
-            },
-            "text": {
-              "en": "You spoke Spanish yesterday."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "La semana pasada, vosotros hablasteis español."}, "text": {"en": "Last week, you all spoke Spanish."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos hablaron español ayer."
-            },
-            "text": {
-              "en": "They spoke Spanish yesterday."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes hablaron español ayer."
-            },
-            "text": {
-              "en": "You spoke Spanish yesterday."
-            }
-          }
+          "They": {"sentence": {"es": "Hace dos días, ellos hablaron español."}, "text": {"en": "Two days ago, they spoke Spanish."}},
+          "YouPluralFormal": {"sentence": {"es": "El otro día, ustedes hablaron español."}, "text": {"en": "The other day, you all spoke Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Hace dos días, hablé español con los vecinos."}, "text": {"en": "Two days ago, I spoke Spanish with the neighbors."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Hablaste español con los vecinos el otro día?"}, "text": {"en": "Did you speak Spanish with the neighbors the other day?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él habló español con los vecinos anoche?"}, "text": {"en": "Did he speak Spanish with the neighbors last night?"}},
+          "She": {"sentence": {"es": "¿Ella habló español con los vecinos ayer?"}, "text": {"en": "Did she speak Spanish with the neighbors yesterday?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted habló español con los vecinos el lunes pasado?"}, "text": {"en": "Did you speak Spanish with the neighbors last Monday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Hablamos español con los vecinos la semana pasada?"}, "text": {"en": "Did we speak Spanish with the neighbors last week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Hablasteis español con los vecinos hace dos días?"}, "text": {"en": "Did you all speak Spanish with the neighbors two days ago?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Hablaron español con los vecinos el otro día?"}, "text": {"en": "Did they speak Spanish with the neighbors the other day?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes hablaron español con los vecinos anoche?"}, "text": {"en": "Did you all speak Spanish with the neighbors last night?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "El otro día, no hablé español en clase."}, "text": {"en": "The other day, I did not speak Spanish in class."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Anoche, no hablaste español en clase."}, "text": {"en": "Last night, you did not speak Spanish in class."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Ayer, él no habló español en clase."}, "text": {"en": "Yesterday, he did not speak Spanish in class."}},
+          "She": {"sentence": {"es": "El lunes pasado, ella no habló español en clase."}, "text": {"en": "Last Monday, she did not speak Spanish in class."}},
+          "YouFormal": {"sentence": {"es": "La semana pasada, usted no habló español en clase."}, "text": {"en": "Last week, you did not speak Spanish in class."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Hace dos días, no hablamos español en clase."}, "text": {"en": "Two days ago, we did not speak Spanish in class."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "El otro día, no hablasteis español en clase."}, "text": {"en": "The other day, you all did not speak Spanish in class."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Anoche, no hablaron español en clase."}, "text": {"en": "Last night, they did not speak Spanish in class."}},
+          "YouPluralFormal": {"sentence": {"es": "Ayer, ustedes no hablaron español en clase."}, "text": {"en": "Yesterday, you all did not speak Spanish in class."}}
+        }
+      }
+    ],
+    "imperfectIndicative": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Antes, yo hablaba español."}, "text": {"en": "In the past, I used to speak Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En aquella época, tú hablabas español."}, "text": {"en": "Back then, you used to speak Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Por aquel entonces, él hablaba español."}, "text": {"en": "At that time, he used to speak Spanish."}},
+          "She": {"sentence": {"es": "Todos los días en aquella época, ella hablaba español."}, "text": {"en": "Every day back then, she used to speak Spanish."}},
+          "YouFormal": {"sentence": {"es": "Antes, usted hablaba español."}, "text": {"en": "In the past, you used to speak Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En aquella época, nosotros hablábamos español."}, "text": {"en": "Back then, we used to speak Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Por aquel entonces, vosotros hablabais español."}, "text": {"en": "At that time, you all used to speak Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todos los días en aquella época, ellos hablaban español."}, "text": {"en": "Every day back then, they used to speak Spanish."}},
+          "YouPluralFormal": {"sentence": {"es": "Antes, ustedes hablaban español."}, "text": {"en": "In the past, you all used to speak Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En aquella época, hablaba español con los vecinos."}, "text": {"en": "Back then, I used to speak Spanish with the neighbors."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Hablabas español con los vecinos por aquel entonces?"}, "text": {"en": "Did you use to speak Spanish with the neighbors at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él hablaba español con los vecinos todos los días en aquella época?"}, "text": {"en": "Did he use to speak Spanish with the neighbors every day back then?"}},
+          "She": {"sentence": {"es": "¿Ella hablaba español con los vecinos antes?"}, "text": {"en": "Did she use to speak Spanish with the neighbors in the past?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted hablaba español con los vecinos en aquella época?"}, "text": {"en": "Did you use to speak Spanish with the neighbors back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Hablábamos español con los vecinos por aquel entonces?"}, "text": {"en": "Did we use to speak Spanish with the neighbors at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Hablabais español con los vecinos todos los días en aquella época?"}, "text": {"en": "Did you all use to speak Spanish with the neighbors every day back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Hablaban español con los vecinos antes?"}, "text": {"en": "Did they use to speak Spanish with the neighbors in the past?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes hablaban español con los vecinos en aquella época?"}, "text": {"en": "Did you all use to speak Spanish with the neighbors back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Por aquel entonces, no hablaba español en clase."}, "text": {"en": "At that time, I did not use to speak Spanish in class."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todos los días en aquella época, no hablabas español en clase."}, "text": {"en": "Every day back then, you did not use to speak Spanish in class."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Antes, él no hablaba español en clase."}, "text": {"en": "In the past, he did not use to speak Spanish in class."}},
+          "She": {"sentence": {"es": "En aquella época, ella no hablaba español en clase."}, "text": {"en": "Back then, she did not use to speak Spanish in class."}},
+          "YouFormal": {"sentence": {"es": "Por aquel entonces, usted no hablaba español en clase."}, "text": {"en": "At that time, you did not use to speak Spanish in class."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todos los días en aquella época, no hablábamos español en clase."}, "text": {"en": "Every day back then, we did not use to speak Spanish in class."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Antes, no hablabais español en clase."}, "text": {"en": "In the past, you all did not use to speak Spanish in class."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En aquella época, no hablaban español en clase."}, "text": {"en": "Back then, they did not use to speak Spanish in class."}},
+          "YouPluralFormal": {"sentence": {"es": "Por aquel entonces, ustedes no hablaban español en clase."}, "text": {"en": "At that time, you all did not use to speak Spanish in class."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Cuando sonó el teléfono, yo hablaba español."}, "text": {"en": "When the phone rang, I was speaking Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Cuando sonó el teléfono, tú hablabas español."}, "text": {"en": "When the phone rang, you were speaking Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Cuando sonó el teléfono, él hablaba español."}, "text": {"en": "When the phone rang, he was speaking Spanish."}},
+          "She": {"sentence": {"es": "Cuando sonó el teléfono, ella hablaba español."}, "text": {"en": "When the phone rang, she was speaking Spanish."}},
+          "YouFormal": {"sentence": {"es": "Cuando sonó el teléfono, usted hablaba español."}, "text": {"en": "When the phone rang, you were speaking Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Cuando sonó el teléfono, nosotros hablábamos español."}, "text": {"en": "When the phone rang, we were speaking Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Cuando sonó el teléfono, vosotros hablabais español."}, "text": {"en": "When the phone rang, you all were speaking Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Cuando sonó el teléfono, ellos hablaban español."}, "text": {"en": "When the phone rang, they were speaking Spanish."}},
+          "YouPluralFormal": {"sentence": {"es": "Cuando sonó el teléfono, ustedes hablaban español."}, "text": {"en": "When the phone rang, you all were speaking Spanish."}}
+        }
+      }
+    ],
+    "nearFuture": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Mañana, yo voy a hablar español."}, "text": {"en": "Tomorrow, I am going to speak Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Esta tarde, tú vas a hablar español."}, "text": {"en": "This afternoon, you are going to speak Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Dentro de un rato, él va a hablar español."}, "text": {"en": "In a little while, he is going to speak Spanish."}},
+          "She": {"sentence": {"es": "Este fin de semana, ella va a hablar español."}, "text": {"en": "This weekend, she is going to speak Spanish."}},
+          "YouFormal": {"sentence": {"es": "En unos minutos, usted va a hablar español."}, "text": {"en": "In a few minutes, you are going to speak Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Mañana, nosotros vamos a hablar español."}, "text": {"en": "Tomorrow, we are going to speak Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta tarde, vosotros vais a hablar español."}, "text": {"en": "This afternoon, you all are going to speak Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Dentro de un rato, ellos van a hablar español."}, "text": {"en": "In a little while, they are going to speak Spanish."}},
+          "YouPluralFormal": {"sentence": {"es": "Este fin de semana, ustedes van a hablar español."}, "text": {"en": "This weekend, you all are going to speak Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta tarde, voy a hablar español con los vecinos."}, "text": {"en": "This afternoon, I am going to speak Spanish with the neighbors."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Vas a hablar español con los vecinos dentro de un rato?"}, "text": {"en": "Are you going to speak Spanish with the neighbors in a little while?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él va a hablar español con los vecinos este fin de semana?"}, "text": {"en": "Is he going to speak Spanish with the neighbors this weekend?"}},
+          "She": {"sentence": {"es": "¿Ella va a hablar español con los vecinos en unos minutos?"}, "text": {"en": "Is she going to speak Spanish with the neighbors in a few minutes?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted va a hablar español con los vecinos mañana?"}, "text": {"en": "Are you going to speak Spanish with the neighbors tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Vamos a hablar español con los vecinos esta tarde?"}, "text": {"en": "Are we going to speak Spanish with the neighbors this afternoon?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Vais a hablar español con los vecinos dentro de un rato?"}, "text": {"en": "Are you all going to speak Spanish with the neighbors in a little while?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Van a hablar español con los vecinos este fin de semana?"}, "text": {"en": "Are they going to speak Spanish with the neighbors this weekend?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes van a hablar español con los vecinos en unos minutos?"}, "text": {"en": "Are you all going to speak Spanish with the neighbors in a few minutes?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Dentro de un rato, no voy a hablar español en clase."}, "text": {"en": "In a little while, I am not going to speak Spanish in class."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Este fin de semana, no vas a hablar español en clase."}, "text": {"en": "This weekend, you are not going to speak Spanish in class."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En unos minutos, él no va a hablar español en clase."}, "text": {"en": "In a few minutes, he is not going to speak Spanish in class."}},
+          "She": {"sentence": {"es": "Mañana, ella no va a hablar español en clase."}, "text": {"en": "Tomorrow, she is not going to speak Spanish in class."}},
+          "YouFormal": {"sentence": {"es": "Esta tarde, usted no va a hablar español en clase."}, "text": {"en": "This afternoon, you are not going to speak Spanish in class."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Dentro de un rato, no vamos a hablar español en clase."}, "text": {"en": "In a little while, we are not going to speak Spanish in class."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Este fin de semana, no vais a hablar español en clase."}, "text": {"en": "This weekend, you all are not going to speak Spanish in class."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En unos minutos, no van a hablar español en clase."}, "text": {"en": "In a few minutes, they are not going to speak Spanish in class."}},
+          "YouPluralFormal": {"sentence": {"es": "Mañana, ustedes no van a hablar español en clase."}, "text": {"en": "Tomorrow, you all are not going to speak Spanish in class."}}
         }
       }
     ],
     "futureSimple": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo hablaré español mañana."
-            },
-            "text": {
-              "en": "I will speak Spanish tomorrow."
-            }
-          }
+          "I": {"sentence": {"es": "Esta noche, yo hablaré español."}, "text": {"en": "Tonight, I will speak Spanish."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú hablarás español mañana."
-            },
-            "text": {
-              "en": "You will speak Spanish tomorrow."
-            }
-          }
+          "You": {"sentence": {"es": "Mañana, tú hablarás español."}, "text": {"en": "Tomorrow, you will speak Spanish."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él hablará español mañana."
-            },
-            "text": {
-              "en": "He will speak Spanish tomorrow."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella hablará español mañana."
-            },
-            "text": {
-              "en": "She will speak Spanish tomorrow."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted hablará español mañana."
-            },
-            "text": {
-              "en": "You will speak Spanish tomorrow."
-            }
-          }
+          "He": {"sentence": {"es": "La semana que viene, él hablará español."}, "text": {"en": "Next week, he will speak Spanish."}},
+          "She": {"sentence": {"es": "Más tarde, ella hablará español."}, "text": {"en": "Later, she will speak Spanish."}},
+          "YouFormal": {"sentence": {"es": "Dentro de dos días, usted hablará español."}, "text": {"en": "In two days, you will speak Spanish."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros hablaremos español mañana."
-            },
-            "text": {
-              "en": "We will speak Spanish tomorrow."
-            }
-          }
+          "We": {"sentence": {"es": "Esta noche, nosotros hablaremos español."}, "text": {"en": "Tonight, we will speak Spanish."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros hablaréis español mañana."
-            },
-            "text": {
-              "en": "You will speak Spanish tomorrow."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Mañana, vosotros hablaréis español."}, "text": {"en": "Tomorrow, you all will speak Spanish."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos hablarán español mañana."
-            },
-            "text": {
-              "en": "They will speak Spanish tomorrow."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes hablarán español mañana."
-            },
-            "text": {
-              "en": "You will speak Spanish tomorrow."
-            }
-          }
+          "They": {"sentence": {"es": "La semana que viene, ellos hablarán español."}, "text": {"en": "Next week, they will speak Spanish."}},
+          "YouPluralFormal": {"sentence": {"es": "Más tarde, ustedes hablarán español."}, "text": {"en": "Later, you all will speak Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Mañana, hablaré español con los vecinos."}, "text": {"en": "Tomorrow, I will speak Spanish with the neighbors."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Hablarás español con los vecinos la semana que viene?"}, "text": {"en": "Will you speak Spanish with the neighbors next week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él hablará español con los vecinos más tarde?"}, "text": {"en": "Will he speak Spanish with the neighbors later?"}},
+          "She": {"sentence": {"es": "¿Ella hablará español con los vecinos dentro de dos días?"}, "text": {"en": "Will she speak Spanish with the neighbors in two days?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted hablará español con los vecinos esta noche?"}, "text": {"en": "Will you speak Spanish with the neighbors tonight?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Hablaremos español con los vecinos mañana?"}, "text": {"en": "Will we speak Spanish with the neighbors tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Hablaréis español con los vecinos la semana que viene?"}, "text": {"en": "Will you all speak Spanish with the neighbors next week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Hablarán español con los vecinos más tarde?"}, "text": {"en": "Will they speak Spanish with the neighbors later?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes hablarán español con los vecinos dentro de dos días?"}, "text": {"en": "Will you all speak Spanish with the neighbors in two days?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "La semana que viene, no hablaré español en clase."}, "text": {"en": "Next week, I will not speak Spanish in class."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Más tarde, no hablarás español en clase."}, "text": {"en": "Later, you will not speak Spanish in class."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Dentro de dos días, él no hablará español en clase."}, "text": {"en": "In two days, he will not speak Spanish in class."}},
+          "She": {"sentence": {"es": "Esta noche, ella no hablará español en clase."}, "text": {"en": "Tonight, she will not speak Spanish in class."}},
+          "YouFormal": {"sentence": {"es": "Mañana, usted no hablará español en clase."}, "text": {"en": "Tomorrow, you will not speak Spanish in class."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "La semana que viene, no hablaremos español en clase."}, "text": {"en": "Next week, we will not speak Spanish in class."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Más tarde, no hablaréis español en clase."}, "text": {"en": "Later, you all will not speak Spanish in class."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Dentro de dos días, no hablarán español en clase."}, "text": {"en": "In two days, they will not speak Spanish in class."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta noche, ustedes no hablarán español en clase."}, "text": {"en": "Tonight, you all will not speak Spanish in class."}}
+        }
+      }
+    ],
+    "conditionalSimple": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Con más tiempo, yo hablaría español."}, "text": {"en": "With more time, I would speak Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En ese caso, tú hablarías español."}, "text": {"en": "In that case, you would speak Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Si fuera posible, él hablaría español."}, "text": {"en": "If possible, he would speak Spanish."}},
+          "She": {"sentence": {"es": "Con más tiempo, ella hablaría español."}, "text": {"en": "With more time, she would speak Spanish."}},
+          "YouFormal": {"sentence": {"es": "En ese caso, usted hablaría español."}, "text": {"en": "In that case, you would speak Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Si fuera posible, nosotros hablaríamos español."}, "text": {"en": "If possible, we would speak Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Con más tiempo, vosotros hablaríais español."}, "text": {"en": "With more time, you all would speak Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En ese caso, ellos hablarían español."}, "text": {"en": "In that case, they would speak Spanish."}},
+          "YouPluralFormal": {"sentence": {"es": "Si fuera posible, ustedes hablarían español."}, "text": {"en": "If possible, you all would speak Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En ese caso, hablaría español con los vecinos."}, "text": {"en": "In that case, I would speak Spanish with the neighbors."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Hablarías español con los vecinos si fuera posible?"}, "text": {"en": "Would you speak Spanish with the neighbors if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él hablaría español con los vecinos con más tiempo?"}, "text": {"en": "Would he speak Spanish with the neighbors with more time?"}},
+          "She": {"sentence": {"es": "¿Ella hablaría español con los vecinos en ese caso?"}, "text": {"en": "Would she speak Spanish with the neighbors in that case?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted hablaría español con los vecinos si fuera posible?"}, "text": {"en": "Would you speak Spanish with the neighbors if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Hablaríamos español con los vecinos con más tiempo?"}, "text": {"en": "Would we speak Spanish with the neighbors with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Hablaríais español con los vecinos en ese caso?"}, "text": {"en": "Would you all speak Spanish with the neighbors in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Hablarían español con los vecinos si fuera posible?"}, "text": {"en": "Would they speak Spanish with the neighbors if possible?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes hablarían español con los vecinos con más tiempo?"}, "text": {"en": "Would you all speak Spanish with the neighbors with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Si fuera posible, no hablaría español en clase."}, "text": {"en": "If possible, I would not speak Spanish in class."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Con más tiempo, no hablarías español en clase."}, "text": {"en": "With more time, you would not speak Spanish in class."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En ese caso, él no hablaría español en clase."}, "text": {"en": "In that case, he would not speak Spanish in class."}},
+          "She": {"sentence": {"es": "Si fuera posible, ella no hablaría español en clase."}, "text": {"en": "If possible, she would not speak Spanish in class."}},
+          "YouFormal": {"sentence": {"es": "Con más tiempo, usted no hablaría español en clase."}, "text": {"en": "With more time, you would not speak Spanish in class."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En ese caso, no hablaríamos español en clase."}, "text": {"en": "In that case, we would not speak Spanish in class."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Si fuera posible, no hablaríais español en clase."}, "text": {"en": "If possible, you all would not speak Spanish in class."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Con más tiempo, no hablarían español en clase."}, "text": {"en": "With more time, they would not speak Spanish in class."}},
+          "YouPluralFormal": {"sentence": {"es": "En ese caso, ustedes no hablarían español en clase."}, "text": {"en": "In that case, you all would not speak Spanish in class."}}
+        }
+      }
+    ],
+    "presentSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Es importante que yo hable español."}, "text": {"en": "It is important for me to speak Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Es importante que tú hables español."}, "text": {"en": "It is important for you to speak Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Es importante que él hable español."}, "text": {"en": "It is important for him to speak Spanish."}},
+          "She": {"sentence": {"es": "Es importante que ella hable español."}, "text": {"en": "It is important for her to speak Spanish."}},
+          "YouFormal": {"sentence": {"es": "Es importante que usted hable español."}, "text": {"en": "It is important for you to speak Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Es importante que nosotros hablemos español."}, "text": {"en": "It is important for us to speak Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Es importante que vosotros habléis español."}, "text": {"en": "It is important for you all to speak Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Es importante que ellos hablen español."}, "text": {"en": "It is important for them to speak Spanish."}},
+          "YouPluralFormal": {"sentence": {"es": "Es importante que ustedes hablen español."}, "text": {"en": "It is important for you all to speak Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Es necesario que hable español con los vecinos?"}, "text": {"en": "Is it necessary for me to speak Spanish with the neighbors?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Es necesario que hables español con los vecinos?"}, "text": {"en": "Is it necessary for you to speak Spanish with the neighbors?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Es necesario que él hable español con los vecinos?"}, "text": {"en": "Is it necessary for him to speak Spanish with the neighbors?"}},
+          "She": {"sentence": {"es": "¿Es necesario que ella hable español con los vecinos?"}, "text": {"en": "Is it necessary for her to speak Spanish with the neighbors?"}},
+          "YouFormal": {"sentence": {"es": "¿Es necesario que usted hable español con los vecinos?"}, "text": {"en": "Is it necessary for you to speak Spanish with the neighbors?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Es necesario que hablemos español con los vecinos?"}, "text": {"en": "Is it necessary for us to speak Spanish with the neighbors?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Es necesario que habléis español con los vecinos?"}, "text": {"en": "Is it necessary for you all to speak Spanish with the neighbors?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Es necesario que hablen español con los vecinos?"}, "text": {"en": "Is it necessary for them to speak Spanish with the neighbors?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Es necesario que ustedes hablen español con los vecinos?"}, "text": {"en": "Is it necessary for you all to speak Spanish with the neighbors?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No es necesario que hable español en clase."}, "text": {"en": "It is not necessary for me to speak Spanish in class."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No es necesario que hables español en clase."}, "text": {"en": "It is not necessary for you to speak Spanish in class."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No es necesario que él hable español en clase."}, "text": {"en": "It is not necessary for him to speak Spanish in class."}},
+          "She": {"sentence": {"es": "No es necesario que ella hable español en clase."}, "text": {"en": "It is not necessary for her to speak Spanish in class."}},
+          "YouFormal": {"sentence": {"es": "No es necesario que usted hable español en clase."}, "text": {"en": "It is not necessary for you to speak Spanish in class."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No es necesario que hablemos español en clase."}, "text": {"en": "It is not necessary for us to speak Spanish in class."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No es necesario que habléis español en clase."}, "text": {"en": "It is not necessary for you all to speak Spanish in class."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No es necesario que hablen español en clase."}, "text": {"en": "It is not necessary for them to speak Spanish in class."}},
+          "YouPluralFormal": {"sentence": {"es": "No es necesario que ustedes hablen español en clase."}, "text": {"en": "It is not necessary for you all to speak Spanish in class."}}
+        }
+      }
+    ],
+    "imperfectSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Era importante que yo hablara español."}, "text": {"en": "It was important for me to speak Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Era importante que tú hablaras español."}, "text": {"en": "It was important for you to speak Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Era importante que él hablara español."}, "text": {"en": "It was important for him to speak Spanish."}},
+          "She": {"sentence": {"es": "Era importante que ella hablara español."}, "text": {"en": "It was important for her to speak Spanish."}},
+          "YouFormal": {"sentence": {"es": "Era importante que usted hablara español."}, "text": {"en": "It was important for you to speak Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Era importante que nosotros habláramos español."}, "text": {"en": "It was important for us to speak Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Era importante que vosotros hablarais español."}, "text": {"en": "It was important for you all to speak Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Era importante que ellos hablaran español."}, "text": {"en": "It was important for them to speak Spanish."}},
+          "YouPluralFormal": {"sentence": {"es": "Era importante que ustedes hablaran español."}, "text": {"en": "It was important for you all to speak Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Era necesario que hablara español con los vecinos?"}, "text": {"en": "Was it necessary for me to speak Spanish with the neighbors?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Era necesario que hablaras español con los vecinos?"}, "text": {"en": "Was it necessary for you to speak Spanish with the neighbors?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Era necesario que él hablara español con los vecinos?"}, "text": {"en": "Was it necessary for him to speak Spanish with the neighbors?"}},
+          "She": {"sentence": {"es": "¿Era necesario que ella hablara español con los vecinos?"}, "text": {"en": "Was it necessary for her to speak Spanish with the neighbors?"}},
+          "YouFormal": {"sentence": {"es": "¿Era necesario que usted hablara español con los vecinos?"}, "text": {"en": "Was it necessary for you to speak Spanish with the neighbors?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Era necesario que habláramos español con los vecinos?"}, "text": {"en": "Was it necessary for us to speak Spanish with the neighbors?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Era necesario que hablarais español con los vecinos?"}, "text": {"en": "Was it necessary for you all to speak Spanish with the neighbors?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Era necesario que hablaran español con los vecinos?"}, "text": {"en": "Was it necessary for them to speak Spanish with the neighbors?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Era necesario que ustedes hablaran español con los vecinos?"}, "text": {"en": "Was it necessary for you all to speak Spanish with the neighbors?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No era necesario que hablara español en clase."}, "text": {"en": "It was not necessary for me to speak Spanish in class."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No era necesario que hablaras español en clase."}, "text": {"en": "It was not necessary for you to speak Spanish in class."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No era necesario que él hablara español en clase."}, "text": {"en": "It was not necessary for him to speak Spanish in class."}},
+          "She": {"sentence": {"es": "No era necesario que ella hablara español en clase."}, "text": {"en": "It was not necessary for her to speak Spanish in class."}},
+          "YouFormal": {"sentence": {"es": "No era necesario que usted hablara español en clase."}, "text": {"en": "It was not necessary for you to speak Spanish in class."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No era necesario que habláramos español en clase."}, "text": {"en": "It was not necessary for us to speak Spanish in class."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No era necesario que hablarais español en clase."}, "text": {"en": "It was not necessary for you all to speak Spanish in class."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No era necesario que hablaran español en clase."}, "text": {"en": "It was not necessary for them to speak Spanish in class."}},
+          "YouPluralFormal": {"sentence": {"es": "No era necesario que ustedes hablaran español en clase."}, "text": {"en": "It was not necessary for you all to speak Spanish in class."}}
         }
       }
     ]

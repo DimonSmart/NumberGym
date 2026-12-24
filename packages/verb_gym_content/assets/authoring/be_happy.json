@@ -9,477 +9,1408 @@
     "meaning": {
       "en": {
         "short": "to be happy",
-        "description": "Practice to be happy in present, past, and future sentences."
+        "description": "Practice this meaning in varied everyday contexts and verb forms."
       },
       "es": {
         "short": "estar feliz",
-        "description": "Practicar estar feliz en frases de presente, pasado y futuro."
+        "description": "Practica este significado en situaciones cotidianas y distintas formas verbales."
       }
     }
-  },
+  }
+,
   "examples": {
     "presentIndicative": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo estoy feliz."
-            },
-            "text": {
-              "en": "I am happy."
-            }
-          }
+          "I": {"sentence": {"es": "Yo estoy feliz."}, "text": {"en": "I am happy."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú estás feliz."
-            },
-            "text": {
-              "en": "You are happy."
-            }
-          }
+          "You": {"sentence": {"es": "Tú estás feliz."}, "text": {"en": "You are happy."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él está feliz."
-            },
-            "text": {
-              "en": "He is happy."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella está feliz."
-            },
-            "text": {
-              "en": "She is happy."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted está feliz."
-            },
-            "text": {
-              "en": "You are happy."
-            }
-          }
+          "He": {"sentence": {"es": "Él está feliz."}, "text": {"en": "He is happy."}},
+          "She": {"sentence": {"es": "Ella está feliz."}, "text": {"en": "She is happy."}},
+          "YouFormal": {"sentence": {"es": "Usted está feliz."}, "text": {"en": "You are happy."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros estamos felices."
-            },
-            "text": {
-              "en": "We are happy."
-            }
-          }
+          "We": {"sentence": {"es": "Nosotros estamos feliz."}, "text": {"en": "We are happy."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros estáis felices."
-            },
-            "text": {
-              "en": "You are happy."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Vosotros estáis feliz."}, "text": {"en": "You all are happy."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos están felices."
-            },
-            "text": {
-              "en": "They are happy."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes están felices."
-            },
-            "text": {
-              "en": "You are happy."
-            }
-          }
+          "They": {"sentence": {"es": "Ellos están feliz."}, "text": {"en": "They are happy."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes están feliz."}, "text": {"en": "You all are happy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Estoy contento."}, "text": {"en": "I am happy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Estás contento?"}, "text": {"en": "Are you happy?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él está contento?"}, "text": {"en": "Is he happy?"}},
+          "She": {"sentence": {"es": "¿Ella está contenta?"}, "text": {"en": "Is she happy?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted está contento?"}, "text": {"en": "Are you happy?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Estamos contentos?"}, "text": {"en": "Are we happy?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Estáis contentos?"}, "text": {"en": "Are you all happy?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Están contentos?"}, "text": {"en": "Are they happy?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes están contentos?"}, "text": {"en": "Are you all happy?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No estoy de buen humor."}, "text": {"en": "I am not in a good mood."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No estás de buen humor."}, "text": {"en": "You are not in a good mood."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él no está de buen humor."}, "text": {"en": "He is not in a good mood."}},
+          "She": {"sentence": {"es": "Ella no está de buen humor."}, "text": {"en": "She is not in a good mood."}},
+          "YouFormal": {"sentence": {"es": "Usted no está de buen humor."}, "text": {"en": "You are not in a good mood."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No estamos de buen humor."}, "text": {"en": "We are not in a good mood."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No estáis de buen humor."}, "text": {"en": "You all are not in a good mood."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No están de buen humor."}, "text": {"en": "They are not in a good mood."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes no están de buen humor."}, "text": {"en": "You all are not in a good mood."}}
+        }
+      }
+    ],
+    "presentPerfect": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta mañana, yo he estado feliz."}, "text": {"en": "This morning, I have been happy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Últimamente, tú has estado feliz."}, "text": {"en": "Lately, you have been happy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Hoy, él ha estado feliz."}, "text": {"en": "Today, he has been happy."}},
+          "She": {"sentence": {"es": "Esta semana, ella ha estado feliz."}, "text": {"en": "This week, she has been happy."}},
+          "YouFormal": {"sentence": {"es": "Esta mañana, usted ha estado feliz."}, "text": {"en": "This morning, you have been happy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Últimamente, nosotros hemos estado feliz."}, "text": {"en": "Lately, we have been happy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Hoy, vosotros habéis estado feliz."}, "text": {"en": "Today, you all have been happy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Esta semana, ellos han estado feliz."}, "text": {"en": "This week, they have been happy."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta mañana, ustedes han estado feliz."}, "text": {"en": "This morning, you all have been happy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Últimamente, he estado contento."}, "text": {"en": "Lately, I have been happy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Has estado contento hoy?"}, "text": {"en": "Have you been happy today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él ha estado contento esta semana?"}, "text": {"en": "Has he been happy this week?"}},
+          "She": {"sentence": {"es": "¿Ella ha estado contenta esta mañana?"}, "text": {"en": "Has she been happy this morning?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted ha estado contento últimamente?"}, "text": {"en": "Have you been happy lately?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Hemos estado contentos hoy?"}, "text": {"en": "Have we been happy today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Habéis estado contentos esta semana?"}, "text": {"en": "Have you all been happy this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Han estado contentos esta mañana?"}, "text": {"en": "Have they been happy this morning?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes han estado contentos últimamente?"}, "text": {"en": "Have you all been happy lately?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todavía no he estado de buen humor."}, "text": {"en": "I have not been in a good mood yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todavía no has estado de buen humor."}, "text": {"en": "You have not been in a good mood yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él todavía no ha estado de buen humor."}, "text": {"en": "He has not been in a good mood yet."}},
+          "She": {"sentence": {"es": "Ella todavía no ha estado de buen humor."}, "text": {"en": "She has not been in a good mood yet."}},
+          "YouFormal": {"sentence": {"es": "Usted todavía no ha estado de buen humor."}, "text": {"en": "You have not been in a good mood yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todavía no hemos estado de buen humor."}, "text": {"en": "We have not been in a good mood yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todavía no habéis estado de buen humor."}, "text": {"en": "You all have not been in a good mood yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todavía no han estado de buen humor."}, "text": {"en": "They have not been in a good mood yet."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes todavía no han estado de buen humor."}, "text": {"en": "You all have not been in a good mood yet."}}
         }
       }
     ],
     "preterite": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo estuve feliz ayer."
-            },
-            "text": {
-              "en": "I was happy yesterday."
-            }
-          }
+          "I": {"sentence": {"es": "El otro día, yo estuve feliz."}, "text": {"en": "The other day, I was happy."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú estuviste feliz ayer."
-            },
-            "text": {
-              "en": "You were happy yesterday."
-            }
-          }
+          "You": {"sentence": {"es": "Anoche, tú estuviste feliz."}, "text": {"en": "Last night, you were happy."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él estuvo feliz ayer."
-            },
-            "text": {
-              "en": "He was happy yesterday."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella estuvo feliz ayer."
-            },
-            "text": {
-              "en": "She was happy yesterday."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted estuvo feliz ayer."
-            },
-            "text": {
-              "en": "You were happy yesterday."
-            }
-          }
+          "He": {"sentence": {"es": "Ayer, él estuvo feliz."}, "text": {"en": "Yesterday, he was happy."}},
+          "She": {"sentence": {"es": "El lunes pasado, ella estuvo feliz."}, "text": {"en": "Last Monday, she was happy."}},
+          "YouFormal": {"sentence": {"es": "La semana pasada, usted estuvo feliz."}, "text": {"en": "Last week, you were happy."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros estuvimos felices ayer."
-            },
-            "text": {
-              "en": "We were happy yesterday."
-            }
-          }
+          "We": {"sentence": {"es": "Hace dos días, nosotros estuvimos feliz."}, "text": {"en": "Two days ago, we were happy."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros estuvisteis felices ayer."
-            },
-            "text": {
-              "en": "You were happy yesterday."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "El otro día, vosotros estuvisteis feliz."}, "text": {"en": "The other day, you all were happy."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos estuvieron felices ayer."
-            },
-            "text": {
-              "en": "They were happy yesterday."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes estuvieron felices ayer."
-            },
-            "text": {
-              "en": "You were happy yesterday."
-            }
-          }
+          "They": {"sentence": {"es": "Anoche, ellos estuvieron feliz."}, "text": {"en": "Last night, they were happy."}},
+          "YouPluralFormal": {"sentence": {"es": "Ayer, ustedes estuvieron feliz."}, "text": {"en": "Yesterday, you all were happy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Anoche, estuve contento."}, "text": {"en": "Last night, I was happy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Estuviste contento ayer?"}, "text": {"en": "Were you happy yesterday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él estuvo contento el lunes pasado?"}, "text": {"en": "Was he happy last Monday?"}},
+          "She": {"sentence": {"es": "¿Ella estuvo contenta la semana pasada?"}, "text": {"en": "Was she happy last week?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted estuvo contento hace dos días?"}, "text": {"en": "Were you happy two days ago?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Estuvimos contentos el otro día?"}, "text": {"en": "Were we happy the other day?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Estuvisteis contentos anoche?"}, "text": {"en": "Were you all happy last night?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Estuvieron contentos ayer?"}, "text": {"en": "Were they happy yesterday?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes estuvieron contentos el lunes pasado?"}, "text": {"en": "Were you all happy last Monday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Ayer, no estuve de buen humor."}, "text": {"en": "Yesterday, I was not in a good mood."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "El lunes pasado, no estuviste de buen humor."}, "text": {"en": "Last Monday, you were not in a good mood."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "La semana pasada, él no estuvo de buen humor."}, "text": {"en": "Last week, he was not in a good mood."}},
+          "She": {"sentence": {"es": "Hace dos días, ella no estuvo de buen humor."}, "text": {"en": "Two days ago, she was not in a good mood."}},
+          "YouFormal": {"sentence": {"es": "El otro día, usted no estuvo de buen humor."}, "text": {"en": "The other day, you were not in a good mood."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Anoche, no estuvimos de buen humor."}, "text": {"en": "Last night, we were not in a good mood."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Ayer, no estuvisteis de buen humor."}, "text": {"en": "Yesterday, you all were not in a good mood."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "El lunes pasado, no estuvieron de buen humor."}, "text": {"en": "Last Monday, they were not in a good mood."}},
+          "YouPluralFormal": {"sentence": {"es": "La semana pasada, ustedes no estuvieron de buen humor."}, "text": {"en": "Last week, you all were not in a good mood."}}
+        }
+      }
+    ],
+    "imperfectIndicative": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Por aquel entonces, yo estaba feliz."}, "text": {"en": "At that time, I was happy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todos los días en aquella época, tú estabas feliz."}, "text": {"en": "Every day back then, you were happy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Antes, él estaba feliz."}, "text": {"en": "In the past, he was happy."}},
+          "She": {"sentence": {"es": "En aquella época, ella estaba feliz."}, "text": {"en": "Back then, she was happy."}},
+          "YouFormal": {"sentence": {"es": "Por aquel entonces, usted estaba feliz."}, "text": {"en": "At that time, you were happy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todos los días en aquella época, nosotros estábamos feliz."}, "text": {"en": "Every day back then, we were happy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Antes, vosotros estabais feliz."}, "text": {"en": "In the past, you all were happy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En aquella época, ellos estaban feliz."}, "text": {"en": "Back then, they were happy."}},
+          "YouPluralFormal": {"sentence": {"es": "Por aquel entonces, ustedes estaban feliz."}, "text": {"en": "At that time, you all were happy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todos los días en aquella época, estaba contento."}, "text": {"en": "Every day back then, I was happy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Estabas contento antes?"}, "text": {"en": "Were you happy in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él estaba contento en aquella época?"}, "text": {"en": "Was he happy back then?"}},
+          "She": {"sentence": {"es": "¿Ella estaba contenta por aquel entonces?"}, "text": {"en": "Was she happy at that time?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted estaba contento todos los días en aquella época?"}, "text": {"en": "Were you happy every day back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Estábamos contentos antes?"}, "text": {"en": "Were we happy in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Estabais contentos en aquella época?"}, "text": {"en": "Were you all happy back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Estaban contentos por aquel entonces?"}, "text": {"en": "Were they happy at that time?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes estaban contentos todos los días en aquella época?"}, "text": {"en": "Were you all happy every day back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Antes, no estaba de buen humor."}, "text": {"en": "In the past, I was not in a good mood."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En aquella época, no estabas de buen humor."}, "text": {"en": "Back then, you were not in a good mood."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Por aquel entonces, él no estaba de buen humor."}, "text": {"en": "At that time, he was not in a good mood."}},
+          "She": {"sentence": {"es": "Todos los días en aquella época, ella no estaba de buen humor."}, "text": {"en": "Every day back then, she was not in a good mood."}},
+          "YouFormal": {"sentence": {"es": "Antes, usted no estaba de buen humor."}, "text": {"en": "In the past, you were not in a good mood."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En aquella época, no estábamos de buen humor."}, "text": {"en": "Back then, we were not in a good mood."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Por aquel entonces, no estabais de buen humor."}, "text": {"en": "At that time, you all were not in a good mood."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todos los días en aquella época, no estaban de buen humor."}, "text": {"en": "Every day back then, they were not in a good mood."}},
+          "YouPluralFormal": {"sentence": {"es": "Antes, ustedes no estaban de buen humor."}, "text": {"en": "In the past, you all were not in a good mood."}}
+        }
+      }
+    ],
+    "nearFuture": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Mañana, yo voy a estar feliz."}, "text": {"en": "Tomorrow, I am going to be happy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Esta tarde, tú vas a estar feliz."}, "text": {"en": "This afternoon, you are going to be happy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Dentro de un rato, él va a estar feliz."}, "text": {"en": "In a little while, he is going to be happy."}},
+          "She": {"sentence": {"es": "Este fin de semana, ella va a estar feliz."}, "text": {"en": "This weekend, she is going to be happy."}},
+          "YouFormal": {"sentence": {"es": "En unos minutos, usted va a estar feliz."}, "text": {"en": "In a few minutes, you are going to be happy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Mañana, nosotros vamos a estar feliz."}, "text": {"en": "Tomorrow, we are going to be happy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta tarde, vosotros vais a estar feliz."}, "text": {"en": "This afternoon, you all are going to be happy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Dentro de un rato, ellos van a estar feliz."}, "text": {"en": "In a little while, they are going to be happy."}},
+          "YouPluralFormal": {"sentence": {"es": "Este fin de semana, ustedes van a estar feliz."}, "text": {"en": "This weekend, you all are going to be happy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta tarde, voy a estar contento."}, "text": {"en": "This afternoon, I am going to be happy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Vas a estar contento dentro de un rato?"}, "text": {"en": "Are you going to be happy in a little while?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él va a estar contento este fin de semana?"}, "text": {"en": "Is he going to be happy this weekend?"}},
+          "She": {"sentence": {"es": "¿Ella va a estar contenta en unos minutos?"}, "text": {"en": "Is she going to be happy in a few minutes?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted va a estar contento mañana?"}, "text": {"en": "Are you going to be happy tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Vamos a estar contentos esta tarde?"}, "text": {"en": "Are we going to be happy this afternoon?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Vais a estar contentos dentro de un rato?"}, "text": {"en": "Are you all going to be happy in a little while?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Van a estar contentos este fin de semana?"}, "text": {"en": "Are they going to be happy this weekend?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes van a estar contentos en unos minutos?"}, "text": {"en": "Are you all going to be happy in a few minutes?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Dentro de un rato, no voy a estar de buen humor."}, "text": {"en": "In a little while, I am not going to be in a good mood."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Este fin de semana, no vas a estar de buen humor."}, "text": {"en": "This weekend, you are not going to be in a good mood."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En unos minutos, él no va a estar de buen humor."}, "text": {"en": "In a few minutes, he is not going to be in a good mood."}},
+          "She": {"sentence": {"es": "Mañana, ella no va a estar de buen humor."}, "text": {"en": "Tomorrow, she is not going to be in a good mood."}},
+          "YouFormal": {"sentence": {"es": "Esta tarde, usted no va a estar de buen humor."}, "text": {"en": "This afternoon, you are not going to be in a good mood."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Dentro de un rato, no vamos a estar de buen humor."}, "text": {"en": "In a little while, we are not going to be in a good mood."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Este fin de semana, no vais a estar de buen humor."}, "text": {"en": "This weekend, you all are not going to be in a good mood."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En unos minutos, no van a estar de buen humor."}, "text": {"en": "In a few minutes, they are not going to be in a good mood."}},
+          "YouPluralFormal": {"sentence": {"es": "Mañana, ustedes no van a estar de buen humor."}, "text": {"en": "Tomorrow, you all are not going to be in a good mood."}}
         }
       }
     ],
     "futureSimple": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo estaré feliz mañana."
-            },
-            "text": {
-              "en": "I will be happy tomorrow."
-            }
-          }
+          "I": {"sentence": {"es": "Esta noche, yo estaré feliz."}, "text": {"en": "Tonight, I will be happy."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú estarás feliz mañana."
-            },
-            "text": {
-              "en": "You will be happy tomorrow."
-            }
-          }
+          "You": {"sentence": {"es": "Mañana, tú estarás feliz."}, "text": {"en": "Tomorrow, you will be happy."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él estará feliz mañana."
-            },
-            "text": {
-              "en": "He will be happy tomorrow."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella estará feliz mañana."
-            },
-            "text": {
-              "en": "She will be happy tomorrow."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted estará feliz mañana."
-            },
-            "text": {
-              "en": "You will be happy tomorrow."
-            }
-          }
+          "He": {"sentence": {"es": "La semana que viene, él estará feliz."}, "text": {"en": "Next week, he will be happy."}},
+          "She": {"sentence": {"es": "Más tarde, ella estará feliz."}, "text": {"en": "Later, she will be happy."}},
+          "YouFormal": {"sentence": {"es": "Dentro de dos días, usted estará feliz."}, "text": {"en": "In two days, you will be happy."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros estaremos felices mañana."
-            },
-            "text": {
-              "en": "We will be happy tomorrow."
-            }
-          }
+          "We": {"sentence": {"es": "Esta noche, nosotros estaremos feliz."}, "text": {"en": "Tonight, we will be happy."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros estaréis felices mañana."
-            },
-            "text": {
-              "en": "You will be happy tomorrow."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Mañana, vosotros estaréis feliz."}, "text": {"en": "Tomorrow, you all will be happy."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos estarán felices mañana."
-            },
-            "text": {
-              "en": "They will be happy tomorrow."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes estarán felices mañana."
-            },
-            "text": {
-              "en": "You will be happy tomorrow."
-            }
-          }
+          "They": {"sentence": {"es": "La semana que viene, ellos estarán feliz."}, "text": {"en": "Next week, they will be happy."}},
+          "YouPluralFormal": {"sentence": {"es": "Más tarde, ustedes estarán feliz."}, "text": {"en": "Later, you all will be happy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Mañana, estaré contento."}, "text": {"en": "Tomorrow, I will be happy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Estarás contento la semana que viene?"}, "text": {"en": "Will you be happy next week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él estará contento más tarde?"}, "text": {"en": "Will he be happy later?"}},
+          "She": {"sentence": {"es": "¿Ella estará contenta dentro de dos días?"}, "text": {"en": "Will she be happy in two days?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted estará contento esta noche?"}, "text": {"en": "Will you be happy tonight?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Estaremos contentos mañana?"}, "text": {"en": "Will we be happy tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Estaréis contentos la semana que viene?"}, "text": {"en": "Will you all be happy next week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Estarán contentos más tarde?"}, "text": {"en": "Will they be happy later?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes estarán contentos dentro de dos días?"}, "text": {"en": "Will you all be happy in two days?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "La semana que viene, no estaré de buen humor."}, "text": {"en": "Next week, I will not be in a good mood."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Más tarde, no estarás de buen humor."}, "text": {"en": "Later, you will not be in a good mood."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Dentro de dos días, él no estará de buen humor."}, "text": {"en": "In two days, he will not be in a good mood."}},
+          "She": {"sentence": {"es": "Esta noche, ella no estará de buen humor."}, "text": {"en": "Tonight, she will not be in a good mood."}},
+          "YouFormal": {"sentence": {"es": "Mañana, usted no estará de buen humor."}, "text": {"en": "Tomorrow, you will not be in a good mood."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "La semana que viene, no estaremos de buen humor."}, "text": {"en": "Next week, we will not be in a good mood."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Más tarde, no estaréis de buen humor."}, "text": {"en": "Later, you all will not be in a good mood."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Dentro de dos días, no estarán de buen humor."}, "text": {"en": "In two days, they will not be in a good mood."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta noche, ustedes no estarán de buen humor."}, "text": {"en": "Tonight, you all will not be in a good mood."}}
+        }
+      }
+    ],
+    "conditionalSimple": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Si fuera posible, yo estaría feliz."}, "text": {"en": "If possible, I would be happy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Con más tiempo, tú estarías feliz."}, "text": {"en": "With more time, you would be happy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En ese caso, él estaría feliz."}, "text": {"en": "In that case, he would be happy."}},
+          "She": {"sentence": {"es": "Si fuera posible, ella estaría feliz."}, "text": {"en": "If possible, she would be happy."}},
+          "YouFormal": {"sentence": {"es": "Con más tiempo, usted estaría feliz."}, "text": {"en": "With more time, you would be happy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En ese caso, nosotros estaríamos feliz."}, "text": {"en": "In that case, we would be happy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Si fuera posible, vosotros estaríais feliz."}, "text": {"en": "If possible, you all would be happy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Con más tiempo, ellos estarían feliz."}, "text": {"en": "With more time, they would be happy."}},
+          "YouPluralFormal": {"sentence": {"es": "En ese caso, ustedes estarían feliz."}, "text": {"en": "In that case, you all would be happy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Con más tiempo, estaría contento."}, "text": {"en": "With more time, I would be happy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Estarías contento en ese caso?"}, "text": {"en": "Would you be happy in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él estaría contento si fuera posible?"}, "text": {"en": "Would he be happy if possible?"}},
+          "She": {"sentence": {"es": "¿Ella estaría contenta con más tiempo?"}, "text": {"en": "Would she be happy with more time?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted estaría contento en ese caso?"}, "text": {"en": "Would you be happy in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Estaríamos contentos si fuera posible?"}, "text": {"en": "Would we be happy if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Estaríais contentos con más tiempo?"}, "text": {"en": "Would you all be happy with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Estarían contentos en ese caso?"}, "text": {"en": "Would they be happy in that case?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes estarían contentos si fuera posible?"}, "text": {"en": "Would you all be happy if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En ese caso, no estaría de buen humor."}, "text": {"en": "In that case, I would not be in a good mood."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Si fuera posible, no estarías de buen humor."}, "text": {"en": "If possible, you would not be in a good mood."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Con más tiempo, él no estaría de buen humor."}, "text": {"en": "With more time, he would not be in a good mood."}},
+          "She": {"sentence": {"es": "En ese caso, ella no estaría de buen humor."}, "text": {"en": "In that case, she would not be in a good mood."}},
+          "YouFormal": {"sentence": {"es": "Si fuera posible, usted no estaría de buen humor."}, "text": {"en": "If possible, you would not be in a good mood."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Con más tiempo, no estaríamos de buen humor."}, "text": {"en": "With more time, we would not be in a good mood."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En ese caso, no estaríais de buen humor."}, "text": {"en": "In that case, you all would not be in a good mood."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Si fuera posible, no estarían de buen humor."}, "text": {"en": "If possible, they would not be in a good mood."}},
+          "YouPluralFormal": {"sentence": {"es": "Con más tiempo, ustedes no estarían de buen humor."}, "text": {"en": "With more time, you all would not be in a good mood."}}
+        }
+      }
+    ],
+    "presentSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Es importante que yo esté feliz."}, "text": {"en": "It is important for me to be happy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Es importante que tú estés feliz."}, "text": {"en": "It is important for you to be happy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Es importante que él esté feliz."}, "text": {"en": "It is important for him to be happy."}},
+          "She": {"sentence": {"es": "Es importante que ella esté feliz."}, "text": {"en": "It is important for her to be happy."}},
+          "YouFormal": {"sentence": {"es": "Es importante que usted esté feliz."}, "text": {"en": "It is important for you to be happy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Es importante que nosotros estemos feliz."}, "text": {"en": "It is important for us to be happy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Es importante que vosotros estéis feliz."}, "text": {"en": "It is important for you all to be happy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Es importante que ellos estén feliz."}, "text": {"en": "It is important for them to be happy."}},
+          "YouPluralFormal": {"sentence": {"es": "Es importante que ustedes estén feliz."}, "text": {"en": "It is important for you all to be happy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Es necesario que esté contento?"}, "text": {"en": "Is it necessary for me to be happy?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Es necesario que estés contento?"}, "text": {"en": "Is it necessary for you to be happy?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Es necesario que él esté contento?"}, "text": {"en": "Is it necessary for him to be happy?"}},
+          "She": {"sentence": {"es": "¿Es necesario que ella esté contenta?"}, "text": {"en": "Is it necessary for her to be happy?"}},
+          "YouFormal": {"sentence": {"es": "¿Es necesario que usted esté contento?"}, "text": {"en": "Is it necessary for you to be happy?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Es necesario que estemos contentos?"}, "text": {"en": "Is it necessary for us to be happy?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Es necesario que estéis contentos?"}, "text": {"en": "Is it necessary for you all to be happy?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Es necesario que estén contentos?"}, "text": {"en": "Is it necessary for them to be happy?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Es necesario que ustedes estén contentos?"}, "text": {"en": "Is it necessary for you all to be happy?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No es necesario que esté de buen humor."}, "text": {"en": "It is not necessary for me to be in a good mood."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No es necesario que estés de buen humor."}, "text": {"en": "It is not necessary for you to be in a good mood."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No es necesario que él esté de buen humor."}, "text": {"en": "It is not necessary for him to be in a good mood."}},
+          "She": {"sentence": {"es": "No es necesario que ella esté de buen humor."}, "text": {"en": "It is not necessary for her to be in a good mood."}},
+          "YouFormal": {"sentence": {"es": "No es necesario que usted esté de buen humor."}, "text": {"en": "It is not necessary for you to be in a good mood."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No es necesario que estemos de buen humor."}, "text": {"en": "It is not necessary for us to be in a good mood."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No es necesario que estéis de buen humor."}, "text": {"en": "It is not necessary for you all to be in a good mood."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No es necesario que estén de buen humor."}, "text": {"en": "It is not necessary for them to be in a good mood."}},
+          "YouPluralFormal": {"sentence": {"es": "No es necesario que ustedes estén de buen humor."}, "text": {"en": "It is not necessary for you all to be in a good mood."}}
+        }
+      }
+    ],
+    "imperfectSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Era importante que yo estuviera feliz."}, "text": {"en": "It was important for me to be happy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Era importante que tú estuvieras feliz."}, "text": {"en": "It was important for you to be happy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Era importante que él estuviera feliz."}, "text": {"en": "It was important for him to be happy."}},
+          "She": {"sentence": {"es": "Era importante que ella estuviera feliz."}, "text": {"en": "It was important for her to be happy."}},
+          "YouFormal": {"sentence": {"es": "Era importante que usted estuviera feliz."}, "text": {"en": "It was important for you to be happy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Era importante que nosotros estuviéramos feliz."}, "text": {"en": "It was important for us to be happy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Era importante que vosotros estuvierais feliz."}, "text": {"en": "It was important for you all to be happy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Era importante que ellos estuvieran feliz."}, "text": {"en": "It was important for them to be happy."}},
+          "YouPluralFormal": {"sentence": {"es": "Era importante que ustedes estuvieran feliz."}, "text": {"en": "It was important for you all to be happy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Era necesario que estuviera contento?"}, "text": {"en": "Was it necessary for me to be happy?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Era necesario que estuvieras contento?"}, "text": {"en": "Was it necessary for you to be happy?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Era necesario que él estuviera contento?"}, "text": {"en": "Was it necessary for him to be happy?"}},
+          "She": {"sentence": {"es": "¿Era necesario que ella estuviera contenta?"}, "text": {"en": "Was it necessary for her to be happy?"}},
+          "YouFormal": {"sentence": {"es": "¿Era necesario que usted estuviera contento?"}, "text": {"en": "Was it necessary for you to be happy?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Era necesario que estuviéramos contentos?"}, "text": {"en": "Was it necessary for us to be happy?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Era necesario que estuvierais contentos?"}, "text": {"en": "Was it necessary for you all to be happy?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Era necesario que estuvieran contentos?"}, "text": {"en": "Was it necessary for them to be happy?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Era necesario que ustedes estuvieran contentos?"}, "text": {"en": "Was it necessary for you all to be happy?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No era necesario que estuviera de buen humor."}, "text": {"en": "It was not necessary for me to be in a good mood."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No era necesario que estuvieras de buen humor."}, "text": {"en": "It was not necessary for you to be in a good mood."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No era necesario que él estuviera de buen humor."}, "text": {"en": "It was not necessary for him to be in a good mood."}},
+          "She": {"sentence": {"es": "No era necesario que ella estuviera de buen humor."}, "text": {"en": "It was not necessary for her to be in a good mood."}},
+          "YouFormal": {"sentence": {"es": "No era necesario que usted estuviera de buen humor."}, "text": {"en": "It was not necessary for you to be in a good mood."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No era necesario que estuviéramos de buen humor."}, "text": {"en": "It was not necessary for us to be in a good mood."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No era necesario que estuvierais de buen humor."}, "text": {"en": "It was not necessary for you all to be in a good mood."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No era necesario que estuvieran de buen humor."}, "text": {"en": "It was not necessary for them to be in a good mood."}},
+          "YouPluralFormal": {"sentence": {"es": "No era necesario que ustedes estuvieran de buen humor."}, "text": {"en": "It was not necessary for you all to be in a good mood."}}
         }
       }
     ]

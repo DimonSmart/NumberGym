@@ -9,477 +9,1408 @@
     "meaning": {
       "en": {
         "short": "to finish a task",
-        "description": "Practice to finish a task in present, past, and future sentences."
+        "description": "Practice this meaning in varied everyday contexts and verb forms."
       },
       "es": {
         "short": "terminar una tarea",
-        "description": "Practicar terminar una tarea en frases de presente, pasado y futuro."
+        "description": "Practica este significado en situaciones cotidianas y distintas formas verbales."
       }
     }
-  },
+  }
+,
   "examples": {
     "presentIndicative": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo termino una tarea."
-            },
-            "text": {
-              "en": "I finish a task."
-            }
-          }
+          "I": {"sentence": {"es": "Normalmente, yo termino una tarea."}, "text": {"en": "Normally, I finish a task."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú terminas una tarea."
-            },
-            "text": {
-              "en": "You finish a task."
-            }
-          }
+          "You": {"sentence": {"es": "A menudo, tú terminas una tarea."}, "text": {"en": "Often, you finish a task."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él termina una tarea."
-            },
-            "text": {
-              "en": "He finishes a task."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella termina una tarea."
-            },
-            "text": {
-              "en": "She finishes a task."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted termina una tarea."
-            },
-            "text": {
-              "en": "You finish a task."
-            }
-          }
+          "He": {"sentence": {"es": "A veces, él termina una tarea."}, "text": {"en": "Sometimes, he finishes a task."}},
+          "She": {"sentence": {"es": "Por lo general, ella termina una tarea."}, "text": {"en": "Usually, she finishes a task."}},
+          "YouFormal": {"sentence": {"es": "Normalmente, usted termina una tarea."}, "text": {"en": "Normally, you finish a task."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros terminamos una tarea."
-            },
-            "text": {
-              "en": "We finish a task."
-            }
-          }
+          "We": {"sentence": {"es": "A menudo, nosotros terminamos una tarea."}, "text": {"en": "Often, we finish a task."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros termináis una tarea."
-            },
-            "text": {
-              "en": "You finish a task."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "A veces, vosotros termináis una tarea."}, "text": {"en": "Sometimes, you all finish a task."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos terminan una tarea."
-            },
-            "text": {
-              "en": "They finish a task."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes terminan una tarea."
-            },
-            "text": {
-              "en": "You finish a task."
-            }
-          }
+          "They": {"sentence": {"es": "Por lo general, ellos terminan una tarea."}, "text": {"en": "Usually, they finish a task."}},
+          "YouPluralFormal": {"sentence": {"es": "Normalmente, ustedes terminan una tarea."}, "text": {"en": "Normally, you all finish a task."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "A menudo, termino el informe."}, "text": {"en": "Often, I finish the report."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Terminas el informe?"}, "text": {"en": "Do you finish the report?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él termina el informe?"}, "text": {"en": "Does he finish the report?"}},
+          "She": {"sentence": {"es": "¿Ella termina el informe?"}, "text": {"en": "Does she finish the report?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted termina el informe?"}, "text": {"en": "Do you finish the report?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Terminamos el informe?"}, "text": {"en": "Do we finish the report?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Termináis el informe?"}, "text": {"en": "Do you all finish the report?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Terminan el informe?"}, "text": {"en": "Do they finish the report?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes terminan el informe?"}, "text": {"en": "Do you all finish the report?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "A veces, no termino la lección."}, "text": {"en": "Sometimes, I do not finish the lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Por lo general, no terminas la lección."}, "text": {"en": "Usually, you do not finish the lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Normalmente, él no termina la lección."}, "text": {"en": "Normally, he does not finish the lesson."}},
+          "She": {"sentence": {"es": "A menudo, ella no termina la lección."}, "text": {"en": "Often, she does not finish the lesson."}},
+          "YouFormal": {"sentence": {"es": "A veces, usted no termina la lección."}, "text": {"en": "Sometimes, you do not finish the lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Por lo general, no terminamos la lección."}, "text": {"en": "Usually, we do not finish the lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Normalmente, no termináis la lección."}, "text": {"en": "Normally, you all do not finish the lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "A menudo, no terminan la lección."}, "text": {"en": "Often, they do not finish the lesson."}},
+          "YouPluralFormal": {"sentence": {"es": "A veces, ustedes no terminan la lección."}, "text": {"en": "Sometimes, you all do not finish the lesson."}}
+        }
+      }
+    ],
+    "presentPerfect": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Hoy, yo he terminado una tarea."}, "text": {"en": "Today, I have finished a task."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Esta semana, tú has terminado una tarea."}, "text": {"en": "This week, you have finished a task."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Esta mañana, él ha terminado una tarea."}, "text": {"en": "This morning, he has finished a task."}},
+          "She": {"sentence": {"es": "Últimamente, ella ha terminado una tarea."}, "text": {"en": "Lately, she has finished a task."}},
+          "YouFormal": {"sentence": {"es": "Hoy, usted ha terminado una tarea."}, "text": {"en": "Today, you have finished a task."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Esta semana, nosotros hemos terminado una tarea."}, "text": {"en": "This week, we have finished a task."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta mañana, vosotros habéis terminado una tarea."}, "text": {"en": "This morning, you all have finished a task."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Últimamente, ellos han terminado una tarea."}, "text": {"en": "Lately, they have finished a task."}},
+          "YouPluralFormal": {"sentence": {"es": "Hoy, ustedes han terminado una tarea."}, "text": {"en": "Today, you all have finished a task."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta semana, he terminado el informe."}, "text": {"en": "This week, I have finished the report."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Has terminado el informe esta mañana?"}, "text": {"en": "Have you finished the report this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él ha terminado el informe últimamente?"}, "text": {"en": "Has he finished the report lately?"}},
+          "She": {"sentence": {"es": "¿Ella ha terminado el informe hoy?"}, "text": {"en": "Has she finished the report today?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted ha terminado el informe esta semana?"}, "text": {"en": "Have you finished the report this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Hemos terminado el informe esta mañana?"}, "text": {"en": "Have we finished the report this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Habéis terminado el informe últimamente?"}, "text": {"en": "Have you all finished the report lately?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Han terminado el informe hoy?"}, "text": {"en": "Have they finished the report today?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes han terminado el informe esta semana?"}, "text": {"en": "Have you all finished the report this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todavía no he terminado la lección."}, "text": {"en": "I have not finished the lesson yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todavía no has terminado la lección."}, "text": {"en": "You have not finished the lesson yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él todavía no ha terminado la lección."}, "text": {"en": "He has not finished the lesson yet."}},
+          "She": {"sentence": {"es": "Ella todavía no ha terminado la lección."}, "text": {"en": "She has not finished the lesson yet."}},
+          "YouFormal": {"sentence": {"es": "Usted todavía no ha terminado la lección."}, "text": {"en": "You have not finished the lesson yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todavía no hemos terminado la lección."}, "text": {"en": "We have not finished the lesson yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todavía no habéis terminado la lección."}, "text": {"en": "You all have not finished the lesson yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todavía no han terminado la lección."}, "text": {"en": "They have not finished the lesson yet."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes todavía no han terminado la lección."}, "text": {"en": "You all have not finished the lesson yet."}}
         }
       }
     ],
     "preterite": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo terminé una tarea ayer."
-            },
-            "text": {
-              "en": "I finished a task yesterday."
-            }
-          }
+          "I": {"sentence": {"es": "La semana pasada, yo terminé una tarea."}, "text": {"en": "Last week, I finished a task."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú terminaste una tarea ayer."
-            },
-            "text": {
-              "en": "You finished a task yesterday."
-            }
-          }
+          "You": {"sentence": {"es": "Hace dos días, tú terminaste una tarea."}, "text": {"en": "Two days ago, you finished a task."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él terminó una tarea ayer."
-            },
-            "text": {
-              "en": "He finished a task yesterday."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella terminó una tarea ayer."
-            },
-            "text": {
-              "en": "She finished a task yesterday."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted terminó una tarea ayer."
-            },
-            "text": {
-              "en": "You finished a task yesterday."
-            }
-          }
+          "He": {"sentence": {"es": "El otro día, él terminó una tarea."}, "text": {"en": "The other day, he finished a task."}},
+          "She": {"sentence": {"es": "Anoche, ella terminó una tarea."}, "text": {"en": "Last night, she finished a task."}},
+          "YouFormal": {"sentence": {"es": "Ayer, usted terminó una tarea."}, "text": {"en": "Yesterday, you finished a task."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros terminamos una tarea ayer."
-            },
-            "text": {
-              "en": "We finished a task yesterday."
-            }
-          }
+          "We": {"sentence": {"es": "El lunes pasado, nosotros terminamos una tarea."}, "text": {"en": "Last Monday, we finished a task."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros terminasteis una tarea ayer."
-            },
-            "text": {
-              "en": "You finished a task yesterday."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "La semana pasada, vosotros terminasteis una tarea."}, "text": {"en": "Last week, you all finished a task."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos terminaron una tarea ayer."
-            },
-            "text": {
-              "en": "They finished a task yesterday."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes terminaron una tarea ayer."
-            },
-            "text": {
-              "en": "You finished a task yesterday."
-            }
-          }
+          "They": {"sentence": {"es": "Hace dos días, ellos terminaron una tarea."}, "text": {"en": "Two days ago, they finished a task."}},
+          "YouPluralFormal": {"sentence": {"es": "El otro día, ustedes terminaron una tarea."}, "text": {"en": "The other day, you all finished a task."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Hace dos días, terminé el informe."}, "text": {"en": "Two days ago, I finished the report."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Terminaste el informe el otro día?"}, "text": {"en": "Did you finish the report the other day?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él terminó el informe anoche?"}, "text": {"en": "Did he finish the report last night?"}},
+          "She": {"sentence": {"es": "¿Ella terminó el informe ayer?"}, "text": {"en": "Did she finish the report yesterday?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted terminó el informe el lunes pasado?"}, "text": {"en": "Did you finish the report last Monday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Terminamos el informe la semana pasada?"}, "text": {"en": "Did we finish the report last week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Terminasteis el informe hace dos días?"}, "text": {"en": "Did you all finish the report two days ago?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Terminaron el informe el otro día?"}, "text": {"en": "Did they finish the report the other day?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes terminaron el informe anoche?"}, "text": {"en": "Did you all finish the report last night?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "El otro día, no terminé la lección."}, "text": {"en": "The other day, I did not finish the lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Anoche, no terminaste la lección."}, "text": {"en": "Last night, you did not finish the lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Ayer, él no terminó la lección."}, "text": {"en": "Yesterday, he did not finish the lesson."}},
+          "She": {"sentence": {"es": "El lunes pasado, ella no terminó la lección."}, "text": {"en": "Last Monday, she did not finish the lesson."}},
+          "YouFormal": {"sentence": {"es": "La semana pasada, usted no terminó la lección."}, "text": {"en": "Last week, you did not finish the lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Hace dos días, no terminamos la lección."}, "text": {"en": "Two days ago, we did not finish the lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "El otro día, no terminasteis la lección."}, "text": {"en": "The other day, you all did not finish the lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Anoche, no terminaron la lección."}, "text": {"en": "Last night, they did not finish the lesson."}},
+          "YouPluralFormal": {"sentence": {"es": "Ayer, ustedes no terminaron la lección."}, "text": {"en": "Yesterday, you all did not finish the lesson."}}
+        }
+      }
+    ],
+    "imperfectIndicative": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Antes, yo terminaba una tarea."}, "text": {"en": "In the past, I used to finish a task."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En aquella época, tú terminabas una tarea."}, "text": {"en": "Back then, you used to finish a task."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Por aquel entonces, él terminaba una tarea."}, "text": {"en": "At that time, he used to finish a task."}},
+          "She": {"sentence": {"es": "Todos los días en aquella época, ella terminaba una tarea."}, "text": {"en": "Every day back then, she used to finish a task."}},
+          "YouFormal": {"sentence": {"es": "Antes, usted terminaba una tarea."}, "text": {"en": "In the past, you used to finish a task."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En aquella época, nosotros terminábamos una tarea."}, "text": {"en": "Back then, we used to finish a task."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Por aquel entonces, vosotros terminabais una tarea."}, "text": {"en": "At that time, you all used to finish a task."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todos los días en aquella época, ellos terminaban una tarea."}, "text": {"en": "Every day back then, they used to finish a task."}},
+          "YouPluralFormal": {"sentence": {"es": "Antes, ustedes terminaban una tarea."}, "text": {"en": "In the past, you all used to finish a task."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En aquella época, terminaba el informe."}, "text": {"en": "Back then, I used to finish the report."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Terminabas el informe por aquel entonces?"}, "text": {"en": "Did you use to finish the report at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él terminaba el informe todos los días en aquella época?"}, "text": {"en": "Did he use to finish the report every day back then?"}},
+          "She": {"sentence": {"es": "¿Ella terminaba el informe antes?"}, "text": {"en": "Did she use to finish the report in the past?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted terminaba el informe en aquella época?"}, "text": {"en": "Did you use to finish the report back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Terminábamos el informe por aquel entonces?"}, "text": {"en": "Did we use to finish the report at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Terminabais el informe todos los días en aquella época?"}, "text": {"en": "Did you all use to finish the report every day back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Terminaban el informe antes?"}, "text": {"en": "Did they use to finish the report in the past?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes terminaban el informe en aquella época?"}, "text": {"en": "Did you all use to finish the report back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Por aquel entonces, no terminaba la lección."}, "text": {"en": "At that time, I did not use to finish the lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todos los días en aquella época, no terminabas la lección."}, "text": {"en": "Every day back then, you did not use to finish the lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Antes, él no terminaba la lección."}, "text": {"en": "In the past, he did not use to finish the lesson."}},
+          "She": {"sentence": {"es": "En aquella época, ella no terminaba la lección."}, "text": {"en": "Back then, she did not use to finish the lesson."}},
+          "YouFormal": {"sentence": {"es": "Por aquel entonces, usted no terminaba la lección."}, "text": {"en": "At that time, you did not use to finish the lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todos los días en aquella época, no terminábamos la lección."}, "text": {"en": "Every day back then, we did not use to finish the lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Antes, no terminabais la lección."}, "text": {"en": "In the past, you all did not use to finish the lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En aquella época, no terminaban la lección."}, "text": {"en": "Back then, they did not use to finish the lesson."}},
+          "YouPluralFormal": {"sentence": {"es": "Por aquel entonces, ustedes no terminaban la lección."}, "text": {"en": "At that time, you all did not use to finish the lesson."}}
+        }
+      }
+    ],
+    "nearFuture": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En unos minutos, yo voy a terminar una tarea."}, "text": {"en": "In a few minutes, I am going to finish a task."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Mañana, tú vas a terminar una tarea."}, "text": {"en": "Tomorrow, you are going to finish a task."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Esta tarde, él va a terminar una tarea."}, "text": {"en": "This afternoon, he is going to finish a task."}},
+          "She": {"sentence": {"es": "Dentro de un rato, ella va a terminar una tarea."}, "text": {"en": "In a little while, she is going to finish a task."}},
+          "YouFormal": {"sentence": {"es": "Este fin de semana, usted va a terminar una tarea."}, "text": {"en": "This weekend, you are going to finish a task."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En unos minutos, nosotros vamos a terminar una tarea."}, "text": {"en": "In a few minutes, we are going to finish a task."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Mañana, vosotros vais a terminar una tarea."}, "text": {"en": "Tomorrow, you all are going to finish a task."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Esta tarde, ellos van a terminar una tarea."}, "text": {"en": "This afternoon, they are going to finish a task."}},
+          "YouPluralFormal": {"sentence": {"es": "Dentro de un rato, ustedes van a terminar una tarea."}, "text": {"en": "In a little while, you all are going to finish a task."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Mañana, voy a terminar el informe."}, "text": {"en": "Tomorrow, I am going to finish the report."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Vas a terminar el informe esta tarde?"}, "text": {"en": "Are you going to finish the report this afternoon?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él va a terminar el informe dentro de un rato?"}, "text": {"en": "Is he going to finish the report in a little while?"}},
+          "She": {"sentence": {"es": "¿Ella va a terminar el informe este fin de semana?"}, "text": {"en": "Is she going to finish the report this weekend?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted va a terminar el informe en unos minutos?"}, "text": {"en": "Are you going to finish the report in a few minutes?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Vamos a terminar el informe mañana?"}, "text": {"en": "Are we going to finish the report tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Vais a terminar el informe esta tarde?"}, "text": {"en": "Are you all going to finish the report this afternoon?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Van a terminar el informe dentro de un rato?"}, "text": {"en": "Are they going to finish the report in a little while?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes van a terminar el informe este fin de semana?"}, "text": {"en": "Are you all going to finish the report this weekend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta tarde, no voy a terminar la lección."}, "text": {"en": "This afternoon, I am not going to finish the lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Dentro de un rato, no vas a terminar la lección."}, "text": {"en": "In a little while, you are not going to finish the lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Este fin de semana, él no va a terminar la lección."}, "text": {"en": "This weekend, he is not going to finish the lesson."}},
+          "She": {"sentence": {"es": "En unos minutos, ella no va a terminar la lección."}, "text": {"en": "In a few minutes, she is not going to finish the lesson."}},
+          "YouFormal": {"sentence": {"es": "Mañana, usted no va a terminar la lección."}, "text": {"en": "Tomorrow, you are not going to finish the lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Esta tarde, no vamos a terminar la lección."}, "text": {"en": "This afternoon, we are not going to finish the lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Dentro de un rato, no vais a terminar la lección."}, "text": {"en": "In a little while, you all are not going to finish the lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Este fin de semana, no van a terminar la lección."}, "text": {"en": "This weekend, they are not going to finish the lesson."}},
+          "YouPluralFormal": {"sentence": {"es": "En unos minutos, ustedes no van a terminar la lección."}, "text": {"en": "In a few minutes, you all are not going to finish the lesson."}}
         }
       }
     ],
     "futureSimple": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo terminaré una tarea mañana."
-            },
-            "text": {
-              "en": "I will finish a task tomorrow."
-            }
-          }
+          "I": {"sentence": {"es": "Dentro de dos días, yo terminaré una tarea."}, "text": {"en": "In two days, I will finish a task."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú terminarás una tarea mañana."
-            },
-            "text": {
-              "en": "You will finish a task tomorrow."
-            }
-          }
+          "You": {"sentence": {"es": "Esta noche, tú terminarás una tarea."}, "text": {"en": "Tonight, you will finish a task."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él terminará una tarea mañana."
-            },
-            "text": {
-              "en": "He will finish a task tomorrow."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella terminará una tarea mañana."
-            },
-            "text": {
-              "en": "She will finish a task tomorrow."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted terminará una tarea mañana."
-            },
-            "text": {
-              "en": "You will finish a task tomorrow."
-            }
-          }
+          "He": {"sentence": {"es": "Mañana, él terminará una tarea."}, "text": {"en": "Tomorrow, he will finish a task."}},
+          "She": {"sentence": {"es": "La semana que viene, ella terminará una tarea."}, "text": {"en": "Next week, she will finish a task."}},
+          "YouFormal": {"sentence": {"es": "Más tarde, usted terminará una tarea."}, "text": {"en": "Later, you will finish a task."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros terminaremos una tarea mañana."
-            },
-            "text": {
-              "en": "We will finish a task tomorrow."
-            }
-          }
+          "We": {"sentence": {"es": "Dentro de dos días, nosotros terminaremos una tarea."}, "text": {"en": "In two days, we will finish a task."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros terminaréis una tarea mañana."
-            },
-            "text": {
-              "en": "You will finish a task tomorrow."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Esta noche, vosotros terminaréis una tarea."}, "text": {"en": "Tonight, you all will finish a task."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos terminarán una tarea mañana."
-            },
-            "text": {
-              "en": "They will finish a task tomorrow."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes terminarán una tarea mañana."
-            },
-            "text": {
-              "en": "You will finish a task tomorrow."
-            }
-          }
+          "They": {"sentence": {"es": "Mañana, ellos terminarán una tarea."}, "text": {"en": "Tomorrow, they will finish a task."}},
+          "YouPluralFormal": {"sentence": {"es": "La semana que viene, ustedes terminarán una tarea."}, "text": {"en": "Next week, you all will finish a task."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta noche, terminaré el informe."}, "text": {"en": "Tonight, I will finish the report."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Terminarás el informe mañana?"}, "text": {"en": "Will you finish the report tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él terminará el informe la semana que viene?"}, "text": {"en": "Will he finish the report next week?"}},
+          "She": {"sentence": {"es": "¿Ella terminará el informe más tarde?"}, "text": {"en": "Will she finish the report later?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted terminará el informe dentro de dos días?"}, "text": {"en": "Will you finish the report in two days?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Terminaremos el informe esta noche?"}, "text": {"en": "Will we finish the report tonight?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Terminaréis el informe mañana?"}, "text": {"en": "Will you all finish the report tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Terminarán el informe la semana que viene?"}, "text": {"en": "Will they finish the report next week?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes terminarán el informe más tarde?"}, "text": {"en": "Will you all finish the report later?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Mañana, no terminaré la lección."}, "text": {"en": "Tomorrow, I will not finish the lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "La semana que viene, no terminarás la lección."}, "text": {"en": "Next week, you will not finish the lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Más tarde, él no terminará la lección."}, "text": {"en": "Later, he will not finish the lesson."}},
+          "She": {"sentence": {"es": "Dentro de dos días, ella no terminará la lección."}, "text": {"en": "In two days, she will not finish the lesson."}},
+          "YouFormal": {"sentence": {"es": "Esta noche, usted no terminará la lección."}, "text": {"en": "Tonight, you will not finish the lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Mañana, no terminaremos la lección."}, "text": {"en": "Tomorrow, we will not finish the lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "La semana que viene, no terminaréis la lección."}, "text": {"en": "Next week, you all will not finish the lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Más tarde, no terminarán la lección."}, "text": {"en": "Later, they will not finish the lesson."}},
+          "YouPluralFormal": {"sentence": {"es": "Dentro de dos días, ustedes no terminarán la lección."}, "text": {"en": "In two days, you all will not finish the lesson."}}
+        }
+      }
+    ],
+    "conditionalSimple": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Con más tiempo, yo terminaría una tarea."}, "text": {"en": "With more time, I would finish a task."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En ese caso, tú terminarías una tarea."}, "text": {"en": "In that case, you would finish a task."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Si fuera posible, él terminaría una tarea."}, "text": {"en": "If possible, he would finish a task."}},
+          "She": {"sentence": {"es": "Con más tiempo, ella terminaría una tarea."}, "text": {"en": "With more time, she would finish a task."}},
+          "YouFormal": {"sentence": {"es": "En ese caso, usted terminaría una tarea."}, "text": {"en": "In that case, you would finish a task."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Si fuera posible, nosotros terminaríamos una tarea."}, "text": {"en": "If possible, we would finish a task."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Con más tiempo, vosotros terminaríais una tarea."}, "text": {"en": "With more time, you all would finish a task."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En ese caso, ellos terminarían una tarea."}, "text": {"en": "In that case, they would finish a task."}},
+          "YouPluralFormal": {"sentence": {"es": "Si fuera posible, ustedes terminarían una tarea."}, "text": {"en": "If possible, you all would finish a task."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En ese caso, terminaría el informe."}, "text": {"en": "In that case, I would finish the report."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Terminarías el informe si fuera posible?"}, "text": {"en": "Would you finish the report if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él terminaría el informe con más tiempo?"}, "text": {"en": "Would he finish the report with more time?"}},
+          "She": {"sentence": {"es": "¿Ella terminaría el informe en ese caso?"}, "text": {"en": "Would she finish the report in that case?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted terminaría el informe si fuera posible?"}, "text": {"en": "Would you finish the report if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Terminaríamos el informe con más tiempo?"}, "text": {"en": "Would we finish the report with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Terminaríais el informe en ese caso?"}, "text": {"en": "Would you all finish the report in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Terminarían el informe si fuera posible?"}, "text": {"en": "Would they finish the report if possible?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes terminarían el informe con más tiempo?"}, "text": {"en": "Would you all finish the report with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Si fuera posible, no terminaría la lección."}, "text": {"en": "If possible, I would not finish the lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Con más tiempo, no terminarías la lección."}, "text": {"en": "With more time, you would not finish the lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En ese caso, él no terminaría la lección."}, "text": {"en": "In that case, he would not finish the lesson."}},
+          "She": {"sentence": {"es": "Si fuera posible, ella no terminaría la lección."}, "text": {"en": "If possible, she would not finish the lesson."}},
+          "YouFormal": {"sentence": {"es": "Con más tiempo, usted no terminaría la lección."}, "text": {"en": "With more time, you would not finish the lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En ese caso, no terminaríamos la lección."}, "text": {"en": "In that case, we would not finish the lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Si fuera posible, no terminaríais la lección."}, "text": {"en": "If possible, you all would not finish the lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Con más tiempo, no terminarían la lección."}, "text": {"en": "With more time, they would not finish the lesson."}},
+          "YouPluralFormal": {"sentence": {"es": "En ese caso, ustedes no terminarían la lección."}, "text": {"en": "In that case, you all would not finish the lesson."}}
+        }
+      }
+    ],
+    "presentSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Es importante que yo termine una tarea."}, "text": {"en": "It is important for me to finish a task."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Es importante que tú termines una tarea."}, "text": {"en": "It is important for you to finish a task."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Es importante que él termine una tarea."}, "text": {"en": "It is important for him to finish a task."}},
+          "She": {"sentence": {"es": "Es importante que ella termine una tarea."}, "text": {"en": "It is important for her to finish a task."}},
+          "YouFormal": {"sentence": {"es": "Es importante que usted termine una tarea."}, "text": {"en": "It is important for you to finish a task."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Es importante que nosotros terminemos una tarea."}, "text": {"en": "It is important for us to finish a task."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Es importante que vosotros terminéis una tarea."}, "text": {"en": "It is important for you all to finish a task."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Es importante que ellos terminen una tarea."}, "text": {"en": "It is important for them to finish a task."}},
+          "YouPluralFormal": {"sentence": {"es": "Es importante que ustedes terminen una tarea."}, "text": {"en": "It is important for you all to finish a task."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Es necesario que termine el informe?"}, "text": {"en": "Is it necessary for me to finish the report?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Es necesario que termines el informe?"}, "text": {"en": "Is it necessary for you to finish the report?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Es necesario que él termine el informe?"}, "text": {"en": "Is it necessary for him to finish the report?"}},
+          "She": {"sentence": {"es": "¿Es necesario que ella termine el informe?"}, "text": {"en": "Is it necessary for her to finish the report?"}},
+          "YouFormal": {"sentence": {"es": "¿Es necesario que usted termine el informe?"}, "text": {"en": "Is it necessary for you to finish the report?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Es necesario que terminemos el informe?"}, "text": {"en": "Is it necessary for us to finish the report?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Es necesario que terminéis el informe?"}, "text": {"en": "Is it necessary for you all to finish the report?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Es necesario que terminen el informe?"}, "text": {"en": "Is it necessary for them to finish the report?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Es necesario que ustedes terminen el informe?"}, "text": {"en": "Is it necessary for you all to finish the report?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No es necesario que termine la lección."}, "text": {"en": "It is not necessary for me to finish the lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No es necesario que termines la lección."}, "text": {"en": "It is not necessary for you to finish the lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No es necesario que él termine la lección."}, "text": {"en": "It is not necessary for him to finish the lesson."}},
+          "She": {"sentence": {"es": "No es necesario que ella termine la lección."}, "text": {"en": "It is not necessary for her to finish the lesson."}},
+          "YouFormal": {"sentence": {"es": "No es necesario que usted termine la lección."}, "text": {"en": "It is not necessary for you to finish the lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No es necesario que terminemos la lección."}, "text": {"en": "It is not necessary for us to finish the lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No es necesario que terminéis la lección."}, "text": {"en": "It is not necessary for you all to finish the lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No es necesario que terminen la lección."}, "text": {"en": "It is not necessary for them to finish the lesson."}},
+          "YouPluralFormal": {"sentence": {"es": "No es necesario que ustedes terminen la lección."}, "text": {"en": "It is not necessary for you all to finish the lesson."}}
+        }
+      }
+    ],
+    "imperfectSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Era importante que yo terminara una tarea."}, "text": {"en": "It was important for me to finish a task."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Era importante que tú terminaras una tarea."}, "text": {"en": "It was important for you to finish a task."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Era importante que él terminara una tarea."}, "text": {"en": "It was important for him to finish a task."}},
+          "She": {"sentence": {"es": "Era importante que ella terminara una tarea."}, "text": {"en": "It was important for her to finish a task."}},
+          "YouFormal": {"sentence": {"es": "Era importante que usted terminara una tarea."}, "text": {"en": "It was important for you to finish a task."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Era importante que nosotros termináramos una tarea."}, "text": {"en": "It was important for us to finish a task."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Era importante que vosotros terminarais una tarea."}, "text": {"en": "It was important for you all to finish a task."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Era importante que ellos terminaran una tarea."}, "text": {"en": "It was important for them to finish a task."}},
+          "YouPluralFormal": {"sentence": {"es": "Era importante que ustedes terminaran una tarea."}, "text": {"en": "It was important for you all to finish a task."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Era necesario que terminara el informe?"}, "text": {"en": "Was it necessary for me to finish the report?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Era necesario que terminaras el informe?"}, "text": {"en": "Was it necessary for you to finish the report?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Era necesario que él terminara el informe?"}, "text": {"en": "Was it necessary for him to finish the report?"}},
+          "She": {"sentence": {"es": "¿Era necesario que ella terminara el informe?"}, "text": {"en": "Was it necessary for her to finish the report?"}},
+          "YouFormal": {"sentence": {"es": "¿Era necesario que usted terminara el informe?"}, "text": {"en": "Was it necessary for you to finish the report?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Era necesario que termináramos el informe?"}, "text": {"en": "Was it necessary for us to finish the report?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Era necesario que terminarais el informe?"}, "text": {"en": "Was it necessary for you all to finish the report?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Era necesario que terminaran el informe?"}, "text": {"en": "Was it necessary for them to finish the report?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Era necesario que ustedes terminaran el informe?"}, "text": {"en": "Was it necessary for you all to finish the report?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No era necesario que terminara la lección."}, "text": {"en": "It was not necessary for me to finish the lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No era necesario que terminaras la lección."}, "text": {"en": "It was not necessary for you to finish the lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No era necesario que él terminara la lección."}, "text": {"en": "It was not necessary for him to finish the lesson."}},
+          "She": {"sentence": {"es": "No era necesario que ella terminara la lección."}, "text": {"en": "It was not necessary for her to finish the lesson."}},
+          "YouFormal": {"sentence": {"es": "No era necesario que usted terminara la lección."}, "text": {"en": "It was not necessary for you to finish the lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No era necesario que termináramos la lección."}, "text": {"en": "It was not necessary for us to finish the lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No era necesario que terminarais la lección."}, "text": {"en": "It was not necessary for you all to finish the lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No era necesario que terminaran la lección."}, "text": {"en": "It was not necessary for them to finish the lesson."}},
+          "YouPluralFormal": {"sentence": {"es": "No era necesario que ustedes terminaran la lección."}, "text": {"en": "It was not necessary for you all to finish the lesson."}}
         }
       }
     ]

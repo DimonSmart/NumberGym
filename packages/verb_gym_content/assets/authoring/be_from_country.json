@@ -9,477 +9,1408 @@
     "meaning": {
       "en": {
         "short": "to be from Spain",
-        "description": "Practice to be from Spain in present, past, and future sentences."
+        "description": "Practice this meaning in varied everyday contexts and verb forms."
       },
       "es": {
         "short": "ser de España",
-        "description": "Practicar ser de España en frases de presente, pasado y futuro."
+        "description": "Practica este significado en situaciones cotidianas y distintas formas verbales."
       }
     }
-  },
+  }
+,
   "examples": {
     "presentIndicative": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo soy de España."
-            },
-            "text": {
-              "en": "I am from Spain."
-            }
-          }
+          "I": {"sentence": {"es": "Yo soy de España."}, "text": {"en": "I am from Spain."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú eres de España."
-            },
-            "text": {
-              "en": "You are from Spain."
-            }
-          }
+          "You": {"sentence": {"es": "Tú eres de España."}, "text": {"en": "You are from Spain."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él es de España."
-            },
-            "text": {
-              "en": "He is from Spain."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella es de España."
-            },
-            "text": {
-              "en": "She is from Spain."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted es de España."
-            },
-            "text": {
-              "en": "You are from Spain."
-            }
-          }
+          "He": {"sentence": {"es": "Él es de España."}, "text": {"en": "He is from Spain."}},
+          "She": {"sentence": {"es": "Ella es de España."}, "text": {"en": "She is from Spain."}},
+          "YouFormal": {"sentence": {"es": "Usted es de España."}, "text": {"en": "You are from Spain."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros somos de España."
-            },
-            "text": {
-              "en": "We are from Spain."
-            }
-          }
+          "We": {"sentence": {"es": "Nosotros somos de España."}, "text": {"en": "We are from Spain."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros sois de España."
-            },
-            "text": {
-              "en": "You are from Spain."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Vosotros sois de España."}, "text": {"en": "You all are from Spain."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos son de España."
-            },
-            "text": {
-              "en": "They are from Spain."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes son de España."
-            },
-            "text": {
-              "en": "You are from Spain."
-            }
-          }
+          "They": {"sentence": {"es": "Ellos son de España."}, "text": {"en": "They are from Spain."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes son de España."}, "text": {"en": "You all are from Spain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Soy de Málaga."}, "text": {"en": "I am from Málaga."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Eres de Málaga?"}, "text": {"en": "Are you from Málaga?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él es de Málaga?"}, "text": {"en": "Is he from Málaga?"}},
+          "She": {"sentence": {"es": "¿Ella es de Málaga?"}, "text": {"en": "Is she from Málaga?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted es de Málaga?"}, "text": {"en": "Are you from Málaga?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Somos de Málaga?"}, "text": {"en": "Are we from Málaga?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Sois de Málaga?"}, "text": {"en": "Are you all from Málaga?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Son de Málaga?"}, "text": {"en": "Are they from Málaga?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes son de Málaga?"}, "text": {"en": "Are you all from Málaga?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No soy de Andalucía."}, "text": {"en": "I am not from Andalusia."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No eres de Andalucía."}, "text": {"en": "You are not from Andalusia."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él no es de Andalucía."}, "text": {"en": "He is not from Andalusia."}},
+          "She": {"sentence": {"es": "Ella no es de Andalucía."}, "text": {"en": "She is not from Andalusia."}},
+          "YouFormal": {"sentence": {"es": "Usted no es de Andalucía."}, "text": {"en": "You are not from Andalusia."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No somos de Andalucía."}, "text": {"en": "We are not from Andalusia."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No sois de Andalucía."}, "text": {"en": "You all are not from Andalusia."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No son de Andalucía."}, "text": {"en": "They are not from Andalusia."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes no son de Andalucía."}, "text": {"en": "You all are not from Andalusia."}}
+        }
+      }
+    ],
+    "presentPerfect": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Hoy, yo he sido el único de España en el grupo."}, "text": {"en": "Today, I have been the only one from Spain in the group."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Esta semana, tú has sido el único de España en el grupo."}, "text": {"en": "This week, you have been the only one from Spain in the group."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Esta mañana, él ha sido el único de España en el grupo."}, "text": {"en": "This morning, he has been the only one from Spain in the group."}},
+          "She": {"sentence": {"es": "Últimamente, ella ha sido la única de España en el grupo."}, "text": {"en": "Lately, she has been the only one from Spain in the group."}},
+          "YouFormal": {"sentence": {"es": "Hoy, usted ha sido el único de España en el grupo."}, "text": {"en": "Today, you have been the only one from Spain in the group."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Esta semana, nosotros hemos sido los únicos de España en el grupo."}, "text": {"en": "This week, we have been the only ones from Spain in the group."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta mañana, vosotros habéis sido los únicos de España en el grupo."}, "text": {"en": "This morning, you all have been the only ones from Spain in the group."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Últimamente, ellos han sido los únicos de España en el grupo."}, "text": {"en": "Lately, they have been the only ones from Spain in the group."}},
+          "YouPluralFormal": {"sentence": {"es": "Hoy, ustedes han sido los únicos de España en el grupo."}, "text": {"en": "Today, you all have been the only ones from Spain in the group."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta semana, he sido el único de Málaga en el grupo."}, "text": {"en": "This week, I have been the only one from Málaga in the group."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Has sido el único de Málaga en el grupo esta mañana?"}, "text": {"en": "Have you been the only one from Málaga in the group this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él ha sido el único de Málaga en el grupo últimamente?"}, "text": {"en": "Has he been the only one from Málaga in the group lately?"}},
+          "She": {"sentence": {"es": "¿Ella ha sido la única de Málaga en el grupo hoy?"}, "text": {"en": "Has she been the only one from Málaga in the group today?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted ha sido el único de Málaga en el grupo esta semana?"}, "text": {"en": "Have you been the only one from Málaga in the group this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Hemos sido los únicos de Málaga en el grupo esta mañana?"}, "text": {"en": "Have we been the only ones from Málaga in the group this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Habéis sido los únicos de Málaga en el grupo últimamente?"}, "text": {"en": "Have you all been the only ones from Málaga in the group lately?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Han sido los únicos de Málaga en el grupo hoy?"}, "text": {"en": "Have they been the only ones from Málaga in the group today?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes han sido los únicos de Málaga en el grupo esta semana?"}, "text": {"en": "Have you all been the only ones from Málaga in the group this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todavía no he sido el único de Andalucía en el grupo."}, "text": {"en": "I have not been the only one from Andalusia in the group yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todavía no has sido el único de Andalucía en el grupo."}, "text": {"en": "You have not been the only one from Andalusia in the group yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él todavía no ha sido el único de Andalucía en el grupo."}, "text": {"en": "He has not been the only one from Andalusia in the group yet."}},
+          "She": {"sentence": {"es": "Ella todavía no ha sido la única de Andalucía en el grupo."}, "text": {"en": "She has not been the only one from Andalusia in the group yet."}},
+          "YouFormal": {"sentence": {"es": "Usted todavía no ha sido el único de Andalucía en el grupo."}, "text": {"en": "You have not been the only one from Andalusia in the group yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todavía no hemos sido los únicos de Andalucía en el grupo."}, "text": {"en": "We have not been the only ones from Andalusia in the group yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todavía no habéis sido los únicos de Andalucía en el grupo."}, "text": {"en": "You all have not been the only ones from Andalusia in the group yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todavía no han sido los únicos de Andalucía en el grupo."}, "text": {"en": "They have not been the only ones from Andalusia in the group yet."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes todavía no han sido los únicos de Andalucía en el grupo."}, "text": {"en": "You all have not been the only ones from Andalusia in the group yet."}}
         }
       }
     ],
     "preterite": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo fui de España ayer."
-            },
-            "text": {
-              "en": "I was from Spain yesterday."
-            }
-          }
+          "I": {"sentence": {"es": "Ayer, yo fui el único de España en el grupo."}, "text": {"en": "Yesterday, I was the only one from Spain in the group."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú fuiste de España ayer."
-            },
-            "text": {
-              "en": "You were from Spain yesterday."
-            }
-          }
+          "You": {"sentence": {"es": "El lunes pasado, tú fuiste el único de España en el grupo."}, "text": {"en": "Last Monday, you were the only one from Spain in the group."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él fue de España ayer."
-            },
-            "text": {
-              "en": "He was from Spain yesterday."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella fue de España ayer."
-            },
-            "text": {
-              "en": "She was from Spain yesterday."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted fue de España ayer."
-            },
-            "text": {
-              "en": "You were from Spain yesterday."
-            }
-          }
+          "He": {"sentence": {"es": "La semana pasada, él fue el único de España en el grupo."}, "text": {"en": "Last week, he was the only one from Spain in the group."}},
+          "She": {"sentence": {"es": "Hace dos días, ella fue la única de España en el grupo."}, "text": {"en": "Two days ago, she was the only one from Spain in the group."}},
+          "YouFormal": {"sentence": {"es": "El otro día, usted fue el único de España en el grupo."}, "text": {"en": "The other day, you were the only one from Spain in the group."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros fuimos de España ayer."
-            },
-            "text": {
-              "en": "We were from Spain yesterday."
-            }
-          }
+          "We": {"sentence": {"es": "Anoche, nosotros fuimos los únicos de España en el grupo."}, "text": {"en": "Last night, we were the only ones from Spain in the group."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros fuisteis de España ayer."
-            },
-            "text": {
-              "en": "You were from Spain yesterday."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Ayer, vosotros fuisteis los únicos de España en el grupo."}, "text": {"en": "Yesterday, you all were the only ones from Spain in the group."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos fueron de España ayer."
-            },
-            "text": {
-              "en": "They were from Spain yesterday."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes fueron de España ayer."
-            },
-            "text": {
-              "en": "You were from Spain yesterday."
-            }
-          }
+          "They": {"sentence": {"es": "El lunes pasado, ellos fueron los únicos de España en el grupo."}, "text": {"en": "Last Monday, they were the only ones from Spain in the group."}},
+          "YouPluralFormal": {"sentence": {"es": "La semana pasada, ustedes fueron los únicos de España en el grupo."}, "text": {"en": "Last week, you all were the only ones from Spain in the group."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "El lunes pasado, fui el único de Málaga en el grupo."}, "text": {"en": "Last Monday, I was the only one from Málaga in the group."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Fuiste el único de Málaga en el grupo la semana pasada?"}, "text": {"en": "Were you the only one from Málaga in the group last week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él fue el único de Málaga en el grupo hace dos días?"}, "text": {"en": "Was he the only one from Málaga in the group two days ago?"}},
+          "She": {"sentence": {"es": "¿Ella fue la única de Málaga en el grupo el otro día?"}, "text": {"en": "Was she the only one from Málaga in the group the other day?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted fue el único de Málaga en el grupo anoche?"}, "text": {"en": "Were you the only one from Málaga in the group last night?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Fuimos los únicos de Málaga en el grupo ayer?"}, "text": {"en": "Were we the only ones from Málaga in the group yesterday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Fuisteis los únicos de Málaga en el grupo el lunes pasado?"}, "text": {"en": "Were you all the only ones from Málaga in the group last Monday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Fueron los únicos de Málaga en el grupo la semana pasada?"}, "text": {"en": "Were they the only ones from Málaga in the group last week?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes fueron los únicos de Málaga en el grupo hace dos días?"}, "text": {"en": "Were you all the only ones from Málaga in the group two days ago?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "La semana pasada, no fui el único de Andalucía en el grupo."}, "text": {"en": "Last week, I was not the only one from Andalusia in the group."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Hace dos días, no fuiste el único de Andalucía en el grupo."}, "text": {"en": "Two days ago, you were not the only one from Andalusia in the group."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "El otro día, él no fue el único de Andalucía en el grupo."}, "text": {"en": "The other day, he was not the only one from Andalusia in the group."}},
+          "She": {"sentence": {"es": "Anoche, ella no fue la única de Andalucía en el grupo."}, "text": {"en": "Last night, she was not the only one from Andalusia in the group."}},
+          "YouFormal": {"sentence": {"es": "Ayer, usted no fue el único de Andalucía en el grupo."}, "text": {"en": "Yesterday, you were not the only one from Andalusia in the group."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "El lunes pasado, no fuimos los únicos de Andalucía en el grupo."}, "text": {"en": "Last Monday, we were not the only ones from Andalusia in the group."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "La semana pasada, no fuisteis los únicos de Andalucía en el grupo."}, "text": {"en": "Last week, you all were not the only ones from Andalusia in the group."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Hace dos días, no fueron los únicos de Andalucía en el grupo."}, "text": {"en": "Two days ago, they were not the only ones from Andalusia in the group."}},
+          "YouPluralFormal": {"sentence": {"es": "El otro día, ustedes no fueron los únicos de Andalucía en el grupo."}, "text": {"en": "The other day, you all were not the only ones from Andalusia in the group."}}
+        }
+      }
+    ],
+    "imperfectIndicative": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Antes, yo era el único de España en el grupo."}, "text": {"en": "In the past, I was the only one from Spain in the group."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En aquella época, tú eras el único de España en el grupo."}, "text": {"en": "Back then, you were the only one from Spain in the group."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Por aquel entonces, él era el único de España en el grupo."}, "text": {"en": "At that time, he was the only one from Spain in the group."}},
+          "She": {"sentence": {"es": "Todos los días en aquella época, ella era la única de España en el grupo."}, "text": {"en": "Every day back then, she was the only one from Spain in the group."}},
+          "YouFormal": {"sentence": {"es": "Antes, usted era el único de España en el grupo."}, "text": {"en": "In the past, you were the only one from Spain in the group."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En aquella época, nosotros éramos los únicos de España en el grupo."}, "text": {"en": "Back then, we were the only ones from Spain in the group."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Por aquel entonces, vosotros erais los únicos de España en el grupo."}, "text": {"en": "At that time, you all were the only ones from Spain in the group."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todos los días en aquella época, ellos eran los únicos de España en el grupo."}, "text": {"en": "Every day back then, they were the only ones from Spain in the group."}},
+          "YouPluralFormal": {"sentence": {"es": "Antes, ustedes eran los únicos de España en el grupo."}, "text": {"en": "In the past, you all were the only ones from Spain in the group."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En aquella época, era el único de Málaga en el grupo."}, "text": {"en": "Back then, I was the only one from Málaga in the group."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Eras el único de Málaga en el grupo por aquel entonces?"}, "text": {"en": "Were you the only one from Málaga in the group at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él era el único de Málaga en el grupo todos los días en aquella época?"}, "text": {"en": "Was he the only one from Málaga in the group every day back then?"}},
+          "She": {"sentence": {"es": "¿Ella era la única de Málaga en el grupo antes?"}, "text": {"en": "Was she the only one from Málaga in the group in the past?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted era el único de Málaga en el grupo en aquella época?"}, "text": {"en": "Were you the only one from Málaga in the group back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Éramos los únicos de Málaga en el grupo por aquel entonces?"}, "text": {"en": "Were we the only ones from Málaga in the group at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Erais los únicos de Málaga en el grupo todos los días en aquella época?"}, "text": {"en": "Were you all the only ones from Málaga in the group every day back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Eran los únicos de Málaga en el grupo antes?"}, "text": {"en": "Were they the only ones from Málaga in the group in the past?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes eran los únicos de Málaga en el grupo en aquella época?"}, "text": {"en": "Were you all the only ones from Málaga in the group back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Por aquel entonces, no era el único de Andalucía en el grupo."}, "text": {"en": "At that time, I was not the only one from Andalusia in the group."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todos los días en aquella época, no eras el único de Andalucía en el grupo."}, "text": {"en": "Every day back then, you were not the only one from Andalusia in the group."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Antes, él no era el único de Andalucía en el grupo."}, "text": {"en": "In the past, he was not the only one from Andalusia in the group."}},
+          "She": {"sentence": {"es": "En aquella época, ella no era la única de Andalucía en el grupo."}, "text": {"en": "Back then, she was not the only one from Andalusia in the group."}},
+          "YouFormal": {"sentence": {"es": "Por aquel entonces, usted no era el único de Andalucía en el grupo."}, "text": {"en": "At that time, you were not the only one from Andalusia in the group."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todos los días en aquella época, no éramos los únicos de Andalucía en el grupo."}, "text": {"en": "Every day back then, we were not the only ones from Andalusia in the group."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Antes, no erais los únicos de Andalucía en el grupo."}, "text": {"en": "In the past, you all were not the only ones from Andalusia in the group."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En aquella época, no eran los únicos de Andalucía en el grupo."}, "text": {"en": "Back then, they were not the only ones from Andalusia in the group."}},
+          "YouPluralFormal": {"sentence": {"es": "Por aquel entonces, ustedes no eran los únicos de Andalucía en el grupo."}, "text": {"en": "At that time, you all were not the only ones from Andalusia in the group."}}
+        }
+      }
+    ],
+    "nearFuture": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En unos minutos, yo voy a ser el único de España en el grupo."}, "text": {"en": "In a few minutes, I am going to be the only one from Spain in the group."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Mañana, tú vas a ser el único de España en el grupo."}, "text": {"en": "Tomorrow, you are going to be the only one from Spain in the group."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Esta tarde, él va a ser el único de España en el grupo."}, "text": {"en": "This afternoon, he is going to be the only one from Spain in the group."}},
+          "She": {"sentence": {"es": "Dentro de un rato, ella va a ser la única de España en el grupo."}, "text": {"en": "In a little while, she is going to be the only one from Spain in the group."}},
+          "YouFormal": {"sentence": {"es": "Este fin de semana, usted va a ser el único de España en el grupo."}, "text": {"en": "This weekend, you are going to be the only one from Spain in the group."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En unos minutos, nosotros vamos a ser los únicos de España en el grupo."}, "text": {"en": "In a few minutes, we are going to be the only ones from Spain in the group."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Mañana, vosotros vais a ser los únicos de España en el grupo."}, "text": {"en": "Tomorrow, you all are going to be the only ones from Spain in the group."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Esta tarde, ellos van a ser los únicos de España en el grupo."}, "text": {"en": "This afternoon, they are going to be the only ones from Spain in the group."}},
+          "YouPluralFormal": {"sentence": {"es": "Dentro de un rato, ustedes van a ser los únicos de España en el grupo."}, "text": {"en": "In a little while, you all are going to be the only ones from Spain in the group."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Mañana, voy a ser el único de Málaga en el grupo."}, "text": {"en": "Tomorrow, I am going to be the only one from Málaga in the group."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Vas a ser el único de Málaga en el grupo esta tarde?"}, "text": {"en": "Are you going to be the only one from Málaga in the group this afternoon?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él va a ser el único de Málaga en el grupo dentro de un rato?"}, "text": {"en": "Is he going to be the only one from Málaga in the group in a little while?"}},
+          "She": {"sentence": {"es": "¿Ella va a ser la única de Málaga en el grupo este fin de semana?"}, "text": {"en": "Is she going to be the only one from Málaga in the group this weekend?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted va a ser el único de Málaga en el grupo en unos minutos?"}, "text": {"en": "Are you going to be the only one from Málaga in the group in a few minutes?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Vamos a ser los únicos de Málaga en el grupo mañana?"}, "text": {"en": "Are we going to be the only ones from Málaga in the group tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Vais a ser los únicos de Málaga en el grupo esta tarde?"}, "text": {"en": "Are you all going to be the only ones from Málaga in the group this afternoon?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Van a ser los únicos de Málaga en el grupo dentro de un rato?"}, "text": {"en": "Are they going to be the only ones from Málaga in the group in a little while?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes van a ser los únicos de Málaga en el grupo este fin de semana?"}, "text": {"en": "Are you all going to be the only ones from Málaga in the group this weekend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta tarde, no voy a ser el único de Andalucía en el grupo."}, "text": {"en": "This afternoon, I am not going to be the only one from Andalusia in the group."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Dentro de un rato, no vas a ser el único de Andalucía en el grupo."}, "text": {"en": "In a little while, you are not going to be the only one from Andalusia in the group."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Este fin de semana, él no va a ser el único de Andalucía en el grupo."}, "text": {"en": "This weekend, he is not going to be the only one from Andalusia in the group."}},
+          "She": {"sentence": {"es": "En unos minutos, ella no va a ser la única de Andalucía en el grupo."}, "text": {"en": "In a few minutes, she is not going to be the only one from Andalusia in the group."}},
+          "YouFormal": {"sentence": {"es": "Mañana, usted no va a ser el único de Andalucía en el grupo."}, "text": {"en": "Tomorrow, you are not going to be the only one from Andalusia in the group."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Esta tarde, no vamos a ser los únicos de Andalucía en el grupo."}, "text": {"en": "This afternoon, we are not going to be the only ones from Andalusia in the group."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Dentro de un rato, no vais a ser los únicos de Andalucía en el grupo."}, "text": {"en": "In a little while, you all are not going to be the only ones from Andalusia in the group."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Este fin de semana, no van a ser los únicos de Andalucía en el grupo."}, "text": {"en": "This weekend, they are not going to be the only ones from Andalusia in the group."}},
+          "YouPluralFormal": {"sentence": {"es": "En unos minutos, ustedes no van a ser los únicos de Andalucía en el grupo."}, "text": {"en": "In a few minutes, you all are not going to be the only ones from Andalusia in the group."}}
         }
       }
     ],
     "futureSimple": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo seré de España mañana."
-            },
-            "text": {
-              "en": "I will be from Spain tomorrow."
-            }
-          }
+          "I": {"sentence": {"es": "Dentro de dos días, yo seré el único de España en el grupo."}, "text": {"en": "In two days, I will be the only one from Spain in the group."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú serás de España mañana."
-            },
-            "text": {
-              "en": "You will be from Spain tomorrow."
-            }
-          }
+          "You": {"sentence": {"es": "Esta noche, tú serás el único de España en el grupo."}, "text": {"en": "Tonight, you will be the only one from Spain in the group."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él será de España mañana."
-            },
-            "text": {
-              "en": "He will be from Spain tomorrow."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella será de España mañana."
-            },
-            "text": {
-              "en": "She will be from Spain tomorrow."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted será de España mañana."
-            },
-            "text": {
-              "en": "You will be from Spain tomorrow."
-            }
-          }
+          "He": {"sentence": {"es": "Mañana, él será el único de España en el grupo."}, "text": {"en": "Tomorrow, he will be the only one from Spain in the group."}},
+          "She": {"sentence": {"es": "La semana que viene, ella será la única de España en el grupo."}, "text": {"en": "Next week, she will be the only one from Spain in the group."}},
+          "YouFormal": {"sentence": {"es": "Más tarde, usted será el único de España en el grupo."}, "text": {"en": "Later, you will be the only one from Spain in the group."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros seremos de España mañana."
-            },
-            "text": {
-              "en": "We will be from Spain tomorrow."
-            }
-          }
+          "We": {"sentence": {"es": "Dentro de dos días, nosotros seremos los únicos de España en el grupo."}, "text": {"en": "In two days, we will be the only ones from Spain in the group."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros seréis de España mañana."
-            },
-            "text": {
-              "en": "You will be from Spain tomorrow."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Esta noche, vosotros seréis los únicos de España en el grupo."}, "text": {"en": "Tonight, you all will be the only ones from Spain in the group."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos serán de España mañana."
-            },
-            "text": {
-              "en": "They will be from Spain tomorrow."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes serán de España mañana."
-            },
-            "text": {
-              "en": "You will be from Spain tomorrow."
-            }
-          }
+          "They": {"sentence": {"es": "Mañana, ellos serán los únicos de España en el grupo."}, "text": {"en": "Tomorrow, they will be the only ones from Spain in the group."}},
+          "YouPluralFormal": {"sentence": {"es": "La semana que viene, ustedes serán los únicos de España en el grupo."}, "text": {"en": "Next week, you all will be the only ones from Spain in the group."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta noche, seré el único de Málaga en el grupo."}, "text": {"en": "Tonight, I will be the only one from Málaga in the group."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Serás el único de Málaga en el grupo mañana?"}, "text": {"en": "Will you be the only one from Málaga in the group tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él será el único de Málaga en el grupo la semana que viene?"}, "text": {"en": "Will he be the only one from Málaga in the group next week?"}},
+          "She": {"sentence": {"es": "¿Ella será la única de Málaga en el grupo más tarde?"}, "text": {"en": "Will she be the only one from Málaga in the group later?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted será el único de Málaga en el grupo dentro de dos días?"}, "text": {"en": "Will you be the only one from Málaga in the group in two days?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Seremos los únicos de Málaga en el grupo esta noche?"}, "text": {"en": "Will we be the only ones from Málaga in the group tonight?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Seréis los únicos de Málaga en el grupo mañana?"}, "text": {"en": "Will you all be the only ones from Málaga in the group tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Serán los únicos de Málaga en el grupo la semana que viene?"}, "text": {"en": "Will they be the only ones from Málaga in the group next week?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes serán los únicos de Málaga en el grupo más tarde?"}, "text": {"en": "Will you all be the only ones from Málaga in the group later?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Mañana, no seré el único de Andalucía en el grupo."}, "text": {"en": "Tomorrow, I will not be the only one from Andalusia in the group."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "La semana que viene, no serás el único de Andalucía en el grupo."}, "text": {"en": "Next week, you will not be the only one from Andalusia in the group."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Más tarde, él no será el único de Andalucía en el grupo."}, "text": {"en": "Later, he will not be the only one from Andalusia in the group."}},
+          "She": {"sentence": {"es": "Dentro de dos días, ella no será la única de Andalucía en el grupo."}, "text": {"en": "In two days, she will not be the only one from Andalusia in the group."}},
+          "YouFormal": {"sentence": {"es": "Esta noche, usted no será el único de Andalucía en el grupo."}, "text": {"en": "Tonight, you will not be the only one from Andalusia in the group."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Mañana, no seremos los únicos de Andalucía en el grupo."}, "text": {"en": "Tomorrow, we will not be the only ones from Andalusia in the group."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "La semana que viene, no seréis los únicos de Andalucía en el grupo."}, "text": {"en": "Next week, you all will not be the only ones from Andalusia in the group."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Más tarde, no serán los únicos de Andalucía en el grupo."}, "text": {"en": "Later, they will not be the only ones from Andalusia in the group."}},
+          "YouPluralFormal": {"sentence": {"es": "Dentro de dos días, ustedes no serán los únicos de Andalucía en el grupo."}, "text": {"en": "In two days, you all will not be the only ones from Andalusia in the group."}}
+        }
+      }
+    ],
+    "conditionalSimple": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En ese caso, yo sería el único de España en el grupo."}, "text": {"en": "In that case, I would be the only one from Spain in the group."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Si fuera posible, tú serías el único de España en el grupo."}, "text": {"en": "If possible, you would be the only one from Spain in the group."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Con más tiempo, él sería el único de España en el grupo."}, "text": {"en": "With more time, he would be the only one from Spain in the group."}},
+          "She": {"sentence": {"es": "En ese caso, ella sería la única de España en el grupo."}, "text": {"en": "In that case, she would be the only one from Spain in the group."}},
+          "YouFormal": {"sentence": {"es": "Si fuera posible, usted sería el único de España en el grupo."}, "text": {"en": "If possible, you would be the only one from Spain in the group."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Con más tiempo, nosotros seríamos los únicos de España en el grupo."}, "text": {"en": "With more time, we would be the only ones from Spain in the group."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En ese caso, vosotros seríais los únicos de España en el grupo."}, "text": {"en": "In that case, you all would be the only ones from Spain in the group."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Si fuera posible, ellos serían los únicos de España en el grupo."}, "text": {"en": "If possible, they would be the only ones from Spain in the group."}},
+          "YouPluralFormal": {"sentence": {"es": "Con más tiempo, ustedes serían los únicos de España en el grupo."}, "text": {"en": "With more time, you all would be the only ones from Spain in the group."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Si fuera posible, sería el único de Málaga en el grupo."}, "text": {"en": "If possible, I would be the only one from Málaga in the group."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Serías el único de Málaga en el grupo con más tiempo?"}, "text": {"en": "Would you be the only one from Málaga in the group with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él sería el único de Málaga en el grupo en ese caso?"}, "text": {"en": "Would he be the only one from Málaga in the group in that case?"}},
+          "She": {"sentence": {"es": "¿Ella sería la única de Málaga en el grupo si fuera posible?"}, "text": {"en": "Would she be the only one from Málaga in the group if possible?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted sería el único de Málaga en el grupo con más tiempo?"}, "text": {"en": "Would you be the only one from Málaga in the group with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Seríamos los únicos de Málaga en el grupo en ese caso?"}, "text": {"en": "Would we be the only ones from Málaga in the group in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Seríais los únicos de Málaga en el grupo si fuera posible?"}, "text": {"en": "Would you all be the only ones from Málaga in the group if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Serían los únicos de Málaga en el grupo con más tiempo?"}, "text": {"en": "Would they be the only ones from Málaga in the group with more time?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes serían los únicos de Málaga en el grupo en ese caso?"}, "text": {"en": "Would you all be the only ones from Málaga in the group in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Con más tiempo, no sería el único de Andalucía en el grupo."}, "text": {"en": "With more time, I would not be the only one from Andalusia in the group."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En ese caso, no serías el único de Andalucía en el grupo."}, "text": {"en": "In that case, you would not be the only one from Andalusia in the group."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Si fuera posible, él no sería el único de Andalucía en el grupo."}, "text": {"en": "If possible, he would not be the only one from Andalusia in the group."}},
+          "She": {"sentence": {"es": "Con más tiempo, ella no sería la única de Andalucía en el grupo."}, "text": {"en": "With more time, she would not be the only one from Andalusia in the group."}},
+          "YouFormal": {"sentence": {"es": "En ese caso, usted no sería el único de Andalucía en el grupo."}, "text": {"en": "In that case, you would not be the only one from Andalusia in the group."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Si fuera posible, no seríamos los únicos de Andalucía en el grupo."}, "text": {"en": "If possible, we would not be the only ones from Andalusia in the group."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Con más tiempo, no seríais los únicos de Andalucía en el grupo."}, "text": {"en": "With more time, you all would not be the only ones from Andalusia in the group."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En ese caso, no serían los únicos de Andalucía en el grupo."}, "text": {"en": "In that case, they would not be the only ones from Andalusia in the group."}},
+          "YouPluralFormal": {"sentence": {"es": "Si fuera posible, ustedes no serían los únicos de Andalucía en el grupo."}, "text": {"en": "If possible, you all would not be the only ones from Andalusia in the group."}}
+        }
+      }
+    ],
+    "presentSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Es posible que yo sea el único de España en el grupo."}, "text": {"en": "It is possible that I am the only one from Spain in the group."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Es posible que tú seas el único de España en el grupo."}, "text": {"en": "It is possible that you are the only one from Spain in the group."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Es posible que él sea el único de España en el grupo."}, "text": {"en": "It is possible that he is the only one from Spain in the group."}},
+          "She": {"sentence": {"es": "Es posible que ella sea la única de España en el grupo."}, "text": {"en": "It is possible that she is the only one from Spain in the group."}},
+          "YouFormal": {"sentence": {"es": "Es posible que usted sea el único de España en el grupo."}, "text": {"en": "It is possible that you are the only one from Spain in the group."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Es posible que nosotros seamos los únicos de España en el grupo."}, "text": {"en": "It is possible that we are the only ones from Spain in the group."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Es posible que vosotros seáis los únicos de España en el grupo."}, "text": {"en": "It is possible that you all are the only ones from Spain in the group."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Es posible que ellos sean los únicos de España en el grupo."}, "text": {"en": "It is possible that they are the only ones from Spain in the group."}},
+          "YouPluralFormal": {"sentence": {"es": "Es posible que ustedes sean los únicos de España en el grupo."}, "text": {"en": "It is possible that you all are the only ones from Spain in the group."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Es posible que sea el único de Málaga en el grupo?"}, "text": {"en": "Is it possible that I am the only one from Málaga in the group?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Es posible que seas el único de Málaga en el grupo?"}, "text": {"en": "Is it possible that you are the only one from Málaga in the group?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Es posible que él sea el único de Málaga en el grupo?"}, "text": {"en": "Is it possible that he is the only one from Málaga in the group?"}},
+          "She": {"sentence": {"es": "¿Es posible que ella sea la única de Málaga en el grupo?"}, "text": {"en": "Is it possible that she is the only one from Málaga in the group?"}},
+          "YouFormal": {"sentence": {"es": "¿Es posible que usted sea el único de Málaga en el grupo?"}, "text": {"en": "Is it possible that you are the only one from Málaga in the group?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Es posible que seamos los únicos de Málaga en el grupo?"}, "text": {"en": "Is it possible that we are the only ones from Málaga in the group?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Es posible que seáis los únicos de Málaga en el grupo?"}, "text": {"en": "Is it possible that you all are the only ones from Málaga in the group?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Es posible que sean los únicos de Málaga en el grupo?"}, "text": {"en": "Is it possible that they are the only ones from Málaga in the group?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Es posible que ustedes sean los únicos de Málaga en el grupo?"}, "text": {"en": "Is it possible that you all are the only ones from Málaga in the group?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No es seguro que sea el único de Andalucía en el grupo."}, "text": {"en": "It is not certain that I am the only one from Andalusia in the group."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No es seguro que seas el único de Andalucía en el grupo."}, "text": {"en": "It is not certain that you are the only one from Andalusia in the group."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No es seguro que él sea el único de Andalucía en el grupo."}, "text": {"en": "It is not certain that he is the only one from Andalusia in the group."}},
+          "She": {"sentence": {"es": "No es seguro que ella sea la única de Andalucía en el grupo."}, "text": {"en": "It is not certain that she is the only one from Andalusia in the group."}},
+          "YouFormal": {"sentence": {"es": "No es seguro que usted sea el único de Andalucía en el grupo."}, "text": {"en": "It is not certain that you are the only one from Andalusia in the group."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No es seguro que seamos los únicos de Andalucía en el grupo."}, "text": {"en": "It is not certain that we are the only ones from Andalusia in the group."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No es seguro que seáis los únicos de Andalucía en el grupo."}, "text": {"en": "It is not certain that you all are the only ones from Andalusia in the group."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No es seguro que sean los únicos de Andalucía en el grupo."}, "text": {"en": "It is not certain that they are the only ones from Andalusia in the group."}},
+          "YouPluralFormal": {"sentence": {"es": "No es seguro que ustedes sean los únicos de Andalucía en el grupo."}, "text": {"en": "It is not certain that you all are the only ones from Andalusia in the group."}}
+        }
+      }
+    ],
+    "imperfectSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Era posible que yo fuera el único de España en el grupo."}, "text": {"en": "It was possible that I was the only one from Spain in the group."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Era posible que tú fueras el único de España en el grupo."}, "text": {"en": "It was possible that you were the only one from Spain in the group."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Era posible que él fuera el único de España en el grupo."}, "text": {"en": "It was possible that he was the only one from Spain in the group."}},
+          "She": {"sentence": {"es": "Era posible que ella fuera la única de España en el grupo."}, "text": {"en": "It was possible that she was the only one from Spain in the group."}},
+          "YouFormal": {"sentence": {"es": "Era posible que usted fuera el único de España en el grupo."}, "text": {"en": "It was possible that you were the only one from Spain in the group."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Era posible que nosotros fuéramos los únicos de España en el grupo."}, "text": {"en": "It was possible that we were the only ones from Spain in the group."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Era posible que vosotros fuerais los únicos de España en el grupo."}, "text": {"en": "It was possible that you all were the only ones from Spain in the group."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Era posible que ellos fueran los únicos de España en el grupo."}, "text": {"en": "It was possible that they were the only ones from Spain in the group."}},
+          "YouPluralFormal": {"sentence": {"es": "Era posible que ustedes fueran los únicos de España en el grupo."}, "text": {"en": "It was possible that you all were the only ones from Spain in the group."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Era posible que fuera el único de Málaga en el grupo?"}, "text": {"en": "Was it possible that I was the only one from Málaga in the group?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Era posible que fueras el único de Málaga en el grupo?"}, "text": {"en": "Was it possible that you were the only one from Málaga in the group?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Era posible que él fuera el único de Málaga en el grupo?"}, "text": {"en": "Was it possible that he was the only one from Málaga in the group?"}},
+          "She": {"sentence": {"es": "¿Era posible que ella fuera la única de Málaga en el grupo?"}, "text": {"en": "Was it possible that she was the only one from Málaga in the group?"}},
+          "YouFormal": {"sentence": {"es": "¿Era posible que usted fuera el único de Málaga en el grupo?"}, "text": {"en": "Was it possible that you were the only one from Málaga in the group?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Era posible que fuéramos los únicos de Málaga en el grupo?"}, "text": {"en": "Was it possible that we were the only ones from Málaga in the group?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Era posible que fuerais los únicos de Málaga en el grupo?"}, "text": {"en": "Was it possible that you all were the only ones from Málaga in the group?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Era posible que fueran los únicos de Málaga en el grupo?"}, "text": {"en": "Was it possible that they were the only ones from Málaga in the group?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Era posible que ustedes fueran los únicos de Málaga en el grupo?"}, "text": {"en": "Was it possible that you all were the only ones from Málaga in the group?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No era seguro que fuera el único de Andalucía en el grupo."}, "text": {"en": "It was not certain that I was the only one from Andalusia in the group."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No era seguro que fueras el único de Andalucía en el grupo."}, "text": {"en": "It was not certain that you were the only one from Andalusia in the group."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No era seguro que él fuera el único de Andalucía en el grupo."}, "text": {"en": "It was not certain that he was the only one from Andalusia in the group."}},
+          "She": {"sentence": {"es": "No era seguro que ella fuera la única de Andalucía en el grupo."}, "text": {"en": "It was not certain that she was the only one from Andalusia in the group."}},
+          "YouFormal": {"sentence": {"es": "No era seguro que usted fuera el único de Andalucía en el grupo."}, "text": {"en": "It was not certain that you were the only one from Andalusia in the group."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No era seguro que fuéramos los únicos de Andalucía en el grupo."}, "text": {"en": "It was not certain that we were the only ones from Andalusia in the group."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No era seguro que fuerais los únicos de Andalucía en el grupo."}, "text": {"en": "It was not certain that you all were the only ones from Andalusia in the group."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No era seguro que fueran los únicos de Andalucía en el grupo."}, "text": {"en": "It was not certain that they were the only ones from Andalusia in the group."}},
+          "YouPluralFormal": {"sentence": {"es": "No era seguro que ustedes fueran los únicos de Andalucía en el grupo."}, "text": {"en": "It was not certain that you all were the only ones from Andalusia in the group."}}
         }
       }
     ]

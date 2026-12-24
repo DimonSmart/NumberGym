@@ -60,6 +60,7 @@ TrainingAppDefinition buildVerbGymAppDefinition({
       compactGridMaxColumns: 5,
     ),
     catalog: ExerciseCatalog(
+      newCardPolicy: NewCardPolicy.balancedFamilies,
       modules: <TrainingModule>[
         _VerbGymModule(
           runtimeCatalog: runtimeCatalog,
@@ -152,36 +153,72 @@ class _VerbGymModule implements ContextualTrainingModule {
       learningResources: learningResources,
       baseResources: baseResources,
     );
-    return seeds
-        .map((seed) {
-          return ExerciseCard(
-            id: seed.id,
-            progressId: seed.id,
-            family: seed.family,
-            language: context.learningLanguage,
-            displayText: seed.answerText,
-            promptText: seed.answerText,
-            acceptedAnswers: _acceptedAnswerVariants(seed.answerText),
-            celebrationText: '${seed.promptText} -> ${seed.answerText}',
-            concept: seed.concept,
-            chooseFromPrompt: ChoiceExerciseSpec(
-              prompt: seed.promptText,
-              correctOption: seed.answerText,
-              options: _buildAnswerOptions(seed, seeds),
-            ),
-            chooseFromAnswer: ChoiceExerciseSpec(
-              prompt: seed.answerText,
-              correctOption: seed.promptText,
-              options: _buildPromptOptions(seed, seeds),
-            ),
-            listenAndChoose: ListeningExerciseSpec(
-              speechText: seed.answerText,
-              correctOption: seed.promptText,
-              options: _buildPromptOptions(seed, seeds),
-            ),
-          );
-        })
-        .toList(growable: false);
+    final poolById = <ExerciseId, List<_VerbCardSeed>>{};
+    for (final seed in seeds) {
+      poolById.putIfAbsent(seed.id, () => []).add(seed);
+    }
+    final index = _VerbOptionIndex(seeds);
+    return [
+      for (final pool in poolById.values)
+        _buildPoolCard(pool, index, context.learningLanguage),
+    ];
+  }
+
+  ExerciseCard _buildPoolCard(
+    List<_VerbCardSeed> pool,
+    _VerbOptionIndex index,
+    LearningLanguage language,
+  ) {
+    // The existing first example retains its identity and is shown in statistics.
+    // The runtime cycles the authored contexts without adding progression cards.
+    var next = _random.nextInt(pool.length);
+    ExerciseCard materialize(
+      _VerbCardSeed seed, {
+      DynamicExerciseResolver? resolve,
+    }) {
+      final promptOptions = _buildOptions(seed, index, answers: false);
+      final role = _roleLabel(seed.role, language);
+      return ExerciseCard(
+        id: seed.id,
+        progressId: seed.id,
+        family: seed.family,
+        language: language,
+        displayText: seed.answerText,
+        promptText: seed.answerText,
+        acceptedAnswers: _acceptedAnswerVariants(seed.answerText),
+        celebrationText:
+            '${seed.concept.learningLabel} · ${seed.family.labelFor(language)} · $role',
+        progressLabel: role,
+        concept: seed.concept,
+        chooseFromPrompt: ChoiceExerciseSpec(
+          prompt: seed.promptText,
+          correctOption: seed.answerText,
+          options: _buildOptions(seed, index, answers: true),
+        ),
+        chooseFromAnswer: ChoiceExerciseSpec(
+          prompt: seed.answerText,
+          correctOption: seed.promptText,
+          options: promptOptions,
+        ),
+        listenAndChoose: ListeningExerciseSpec(
+          speechText: seed.answerText,
+          correctOption: seed.promptText,
+          options: promptOptions,
+        ),
+        dynamicResolver: resolve,
+      );
+    }
+
+    return materialize(
+      pool.first,
+      resolve: pool.length == 1
+          ? null
+          : () {
+              final seed = pool[next];
+              next = (next + 1) % pool.length;
+              return materialize(seed);
+            },
+    );
   }
 
   Set<String> _availableTenseIds({
@@ -227,8 +264,7 @@ class _VerbGymModule implements ContextualTrainingModule {
 
         for (final roleEntry in tenseEntry.value.entries) {
           final examples = roleEntry.value;
-          for (var index = 0; index < examples.length; index += 1) {
-            final example = examples[index];
+          for (final (contextIndex, example) in examples.indexed) {
             if (!_hasTextForCard(
               example,
               learningResources: learningResources,
@@ -237,19 +273,20 @@ class _VerbGymModule implements ContextualTrainingModule {
               continue;
             }
 
-            final suffix = examples.length == 1 ? '' : '::$index';
             seeds.add(
               _VerbCardSeed(
                 id: ExerciseId(
                   moduleId: moduleId,
                   familyId: family.id,
-                  variantId: '${concept.id.value}::${example.role}$suffix',
+                  variantId:
+                      '${concept.id.value}::${concept.id.value == 'there_is_problem' ? 'I' : example.role}',
                 ),
                 family: family,
                 concept: exerciseConcept,
                 conceptId: concept.id,
                 tenseId: tenseEntry.key,
                 role: example.role,
+                contextIndex: contextIndex,
                 promptText: _promptText(example, concept, baseResources),
                 answerText: example.text[learningResources.profile.code]!,
               ),
@@ -300,139 +337,59 @@ class _VerbGymModule implements ContextualTrainingModule {
         concept.id.value;
   }
 
-  List<String> _buildAnswerOptions(
+  List<String> _buildOptions(
     _VerbCardSeed seed,
-    List<_VerbCardSeed> allSeeds,
-  ) {
-    return _buildOptions(
-      seed: seed,
-      allSeeds: allSeeds,
-      valueOf: (candidate) => candidate.answerText,
-    );
-  }
-
-  List<String> _buildPromptOptions(
-    _VerbCardSeed seed,
-    List<_VerbCardSeed> allSeeds,
-  ) {
-    return _buildOptions(
-      seed: seed,
-      allSeeds: allSeeds,
-      valueOf: (candidate) => candidate.promptText,
-    );
-  }
-
-  List<String> _buildOptions({
-    required _VerbCardSeed seed,
-    required List<_VerbCardSeed> allSeeds,
-    required String Function(_VerbCardSeed candidate) valueOf,
+    _VerbOptionIndex index, {
+    required bool answers,
   }) {
+    String valueOf(_VerbCardSeed candidate) =>
+        answers ? candidate.answerText : candidate.promptText;
     final options = <String>[valueOf(seed)];
-    final seen = <String>{_optionKey(valueOf(seed))};
-    var sameConceptOtherTenseCount = 0;
-
-    sameConceptOtherTenseCount += _addRandomOptions(
-      options: options,
-      seen: seen,
-      candidates: _sameConceptOtherTenseSeeds(
-        seed: seed,
-        allSeeds: allSeeds,
-        sameRoleOnly: true,
-      ),
-      valueOf: valueOf,
-      maxToAdd: _minimumSameConceptOtherTenseDistractors,
-    );
-
-    if (sameConceptOtherTenseCount < _minimumSameConceptOtherTenseDistractors) {
-      sameConceptOtherTenseCount += _addRandomOptions(
-        options: options,
-        seen: seen,
-        candidates: _sameConceptOtherTenseSeeds(
-          seed: seed,
-          allSeeds: allSeeds,
-          sameRoleOnly: false,
-        ),
-        valueOf: valueOf,
-        maxToAdd:
-            _minimumSameConceptOtherTenseDistractors -
-            sameConceptOtherTenseCount,
-      );
+    // Do not present another valid translation as an incorrect distractor.
+    final equivalent = answers
+        ? index.answersByPrompt[_optionKey(seed.promptText)]
+        : index.promptsByAnswer[_optionKey(seed.answerText)];
+    final seen = <String>{_optionKey(valueOf(seed)), ...?equivalent};
+    final sameRole = index.byConceptRole[(seed.conceptId, seed.role)] ?? [];
+    final sameConcept = index.byConcept[seed.conceptId] ?? [];
+    final otherTenses = <String>{};
+    void addOtherTenses(Iterable<_VerbCardSeed> candidates) {
+      final shuffled = candidates.toList()..shuffle(_random);
+      for (final candidate in shuffled) {
+        if (otherTenses.length >= _minimumSameConceptOtherTenseDistractors) {
+          break;
+        }
+        if (candidate.tenseId == seed.tenseId ||
+            otherTenses.contains(candidate.tenseId)) {
+          continue;
+        }
+        final value = valueOf(candidate).trim();
+        if (value.isEmpty || !seen.add(_optionKey(value))) continue;
+        options.add(value);
+        otherTenses.add(candidate.tenseId);
+      }
     }
 
-    if (options.length < _verbChoiceOptionCount) {
+    addOtherTenses(sameRole.where((c) => c.contextIndex == seed.contextIndex));
+    addOtherTenses(sameRole);
+    addOtherTenses(sameConcept);
+    final sameTenseRole = index.byTenseRole[(seed.tenseId, seed.role)] ?? [];
+    for (final candidates in [
+      sameTenseRole.where((c) => c.contextIndex == seed.contextIndex),
+      sameTenseRole,
+      index.byTense[seed.tenseId] ?? [],
+      index.all,
+    ]) {
+      if (options.length >= _verbChoiceOptionCount) break;
       _addRandomOptions(
         options: options,
         seen: seen,
-        candidates: _otherConceptSeeds(
-          seed: seed,
-          allSeeds: allSeeds,
-          sameTenseOnly: true,
-          sameRoleOnly: true,
-        ),
+        candidates: candidates.where((c) => c.conceptId != seed.conceptId),
         valueOf: valueOf,
         maxToAdd: _verbChoiceOptionCount - options.length,
       );
     }
-
-    if (options.length < _verbChoiceOptionCount) {
-      _addRandomOptions(
-        options: options,
-        seen: seen,
-        candidates: _otherConceptSeeds(
-          seed: seed,
-          allSeeds: allSeeds,
-          sameTenseOnly: true,
-          sameRoleOnly: false,
-        ),
-        valueOf: valueOf,
-        maxToAdd: _verbChoiceOptionCount - options.length,
-      );
-    }
-
-    if (options.length < _verbChoiceOptionCount) {
-      _addRandomOptions(
-        options: options,
-        seen: seen,
-        candidates: _otherConceptSeeds(
-          seed: seed,
-          allSeeds: allSeeds,
-          sameTenseOnly: false,
-          sameRoleOnly: false,
-        ),
-        valueOf: valueOf,
-        maxToAdd: _verbChoiceOptionCount - options.length,
-      );
-    }
-
     return options;
-  }
-
-  Iterable<_VerbCardSeed> _sameConceptOtherTenseSeeds({
-    required _VerbCardSeed seed,
-    required List<_VerbCardSeed> allSeeds,
-    required bool sameRoleOnly,
-  }) {
-    return allSeeds.where(
-      (candidate) =>
-          candidate.id != seed.id &&
-          candidate.conceptId == seed.conceptId &&
-          candidate.tenseId != seed.tenseId &&
-          (!sameRoleOnly || candidate.role == seed.role),
-    );
-  }
-
-  Iterable<_VerbCardSeed> _otherConceptSeeds({
-    required _VerbCardSeed seed,
-    required List<_VerbCardSeed> allSeeds,
-    required bool sameTenseOnly,
-    required bool sameRoleOnly,
-  }) {
-    return allSeeds.where(
-      (candidate) =>
-          candidate.conceptId != seed.conceptId &&
-          (!sameTenseOnly || candidate.tenseId == seed.tenseId) &&
-          (!sameRoleOnly || candidate.role == seed.role),
-    );
   }
 
   int _addRandomOptions({
@@ -463,6 +420,30 @@ class _VerbGymModule implements ContextualTrainingModule {
   }
 }
 
+class _VerbOptionIndex {
+  _VerbOptionIndex(this.all) {
+    for (final seed in all) {
+      byConcept.putIfAbsent(seed.conceptId, () => []).add(seed);
+      byConceptRole
+          .putIfAbsent((seed.conceptId, seed.role), () => [])
+          .add(seed);
+      byTense.putIfAbsent(seed.tenseId, () => []).add(seed);
+      byTenseRole.putIfAbsent((seed.tenseId, seed.role), () => []).add(seed);
+      final prompt = seed.promptText.trim().toLowerCase();
+      final answer = seed.answerText.trim().toLowerCase();
+      answersByPrompt.putIfAbsent(prompt, () => {}).add(answer);
+      promptsByAnswer.putIfAbsent(answer, () => {}).add(prompt);
+    }
+  }
+  final List<_VerbCardSeed> all;
+  final byConcept = <VerbConceptId, List<_VerbCardSeed>>{};
+  final byConceptRole = <(VerbConceptId, String), List<_VerbCardSeed>>{};
+  final byTense = <String, List<_VerbCardSeed>>{};
+  final byTenseRole = <(String, String), List<_VerbCardSeed>>{};
+  final answersByPrompt = <String, Set<String>>{};
+  final promptsByAnswer = <String, Set<String>>{};
+}
+
 class _VerbLanguageResources {
   const _VerbLanguageResources({required this.profile});
 
@@ -477,6 +458,7 @@ class _VerbCardSeed {
     required this.conceptId,
     required this.tenseId,
     required this.role,
+    required this.contextIndex,
     required this.promptText,
     required this.answerText,
   });
@@ -487,6 +469,7 @@ class _VerbCardSeed {
   final VerbConceptId conceptId;
   final String tenseId;
   final String role;
+  final int contextIndex;
   final String promptText;
   final String answerText;
 }
@@ -530,6 +513,7 @@ const List<String> _tenseOrder = <String>[
   VerbTenseIds.presentPerfect,
   VerbTenseIds.preterite,
   VerbTenseIds.imperfectIndicative,
+  VerbTenseIds.nearFuture,
   VerbTenseIds.futureSimple,
   VerbTenseIds.conditionalSimple,
   VerbTenseIds.presentSubjunctive,
@@ -550,7 +534,7 @@ final Map<String, ExerciseFamily> _tenseFamilies =
         id: VerbTenseIds.presentPerfect,
         label: 'Present perfect',
         shortLabel: 'Present perfect',
-        spanishLabel: 'Pretérito perfecto',
+        spanishLabel: 'Pretérito perfecto compuesto',
         difficultyTier: ExerciseDifficultyTier.medium,
         defaultDuration: Duration(seconds: 20),
       ),
@@ -567,6 +551,14 @@ final Map<String, ExerciseFamily> _tenseFamilies =
         label: 'Imperfect indicative',
         shortLabel: 'Imperfect',
         spanishLabel: 'Pretérito imperfecto',
+        difficultyTier: ExerciseDifficultyTier.medium,
+        defaultDuration: Duration(seconds: 20),
+      ),
+      VerbTenseIds.nearFuture: const _VerbTenseFamilyDefinition(
+        id: VerbTenseIds.nearFuture,
+        label: 'Near future (ir a + infinitive)',
+        shortLabel: 'Near future',
+        spanishLabel: 'Futuro próximo (ir a + infinitivo)',
         difficultyTier: ExerciseDifficultyTier.medium,
         defaultDuration: Duration(seconds: 20),
       ),
@@ -606,6 +598,31 @@ final Map<String, ExerciseFamily> _tenseFamilies =
       (id, definition) =>
           MapEntry<String, ExerciseFamily>(id, definition.toFamily()),
     );
+
+String _roleLabel(String role, LearningLanguage language) {
+  if (language == LearningLanguage.spanish) {
+    return const {
+          'I': 'Yo',
+          'You': 'Tú',
+          'He': 'Él',
+          'She': 'Ella',
+          'YouFormal': 'Usted',
+          'We': 'Nosotros',
+          'YouPlural': 'Vosotros',
+          'They': 'Ellos',
+          'YouPluralFormal': 'Ustedes',
+          'It': 'Impersonal',
+        }[role] ??
+        role;
+  }
+  return const {
+        'YouFormal': 'You (formal)',
+        'YouPlural': 'You (plural)',
+        'YouPluralFormal': 'You (plural formal)',
+        'It': 'Impersonal',
+      }[role] ??
+      role;
+}
 
 List<String> _acceptedAnswerVariants(String answerText) {
   return _uniqueStrings(<String>[

@@ -9,477 +9,1408 @@
     "meaning": {
       "en": {
         "short": "to try again",
-        "description": "Practice to try again in present, past, and future sentences."
+        "description": "Practice this meaning in varied everyday contexts and verb forms."
       },
       "es": {
         "short": "intentar otra vez",
-        "description": "Practicar intentar otra vez en frases de presente, pasado y futuro."
+        "description": "Practica este significado en situaciones cotidianas y distintas formas verbales."
       }
     }
-  },
+  }
+,
   "examples": {
     "presentIndicative": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo intento otra vez."
-            },
-            "text": {
-              "en": "I try again."
-            }
-          }
+          "I": {"sentence": {"es": "A menudo, yo intento otra vez."}, "text": {"en": "Often, I try again."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú intentas otra vez."
-            },
-            "text": {
-              "en": "You try again."
-            }
-          }
+          "You": {"sentence": {"es": "A veces, tú intentas otra vez."}, "text": {"en": "Sometimes, you try again."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él intenta otra vez."
-            },
-            "text": {
-              "en": "He tries again."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella intenta otra vez."
-            },
-            "text": {
-              "en": "She tries again."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted intenta otra vez."
-            },
-            "text": {
-              "en": "You try again."
-            }
-          }
+          "He": {"sentence": {"es": "Por lo general, él intenta otra vez."}, "text": {"en": "Usually, he tries again."}},
+          "She": {"sentence": {"es": "Normalmente, ella intenta otra vez."}, "text": {"en": "Normally, she tries again."}},
+          "YouFormal": {"sentence": {"es": "A menudo, usted intenta otra vez."}, "text": {"en": "Often, you try again."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros intentamos otra vez."
-            },
-            "text": {
-              "en": "We try again."
-            }
-          }
+          "We": {"sentence": {"es": "A veces, nosotros intentamos otra vez."}, "text": {"en": "Sometimes, we try again."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros intentáis otra vez."
-            },
-            "text": {
-              "en": "You try again."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Por lo general, vosotros intentáis otra vez."}, "text": {"en": "Usually, you all try again."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos intentan otra vez."
-            },
-            "text": {
-              "en": "They try again."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes intentan otra vez."
-            },
-            "text": {
-              "en": "You try again."
-            }
-          }
+          "They": {"sentence": {"es": "Normalmente, ellos intentan otra vez."}, "text": {"en": "Normally, they try again."}},
+          "YouPluralFormal": {"sentence": {"es": "A menudo, ustedes intentan otra vez."}, "text": {"en": "Often, you all try again."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "A veces, intento hacerlo de nuevo."}, "text": {"en": "Sometimes, I try to do it again."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Intentas hacerlo de nuevo?"}, "text": {"en": "Do you try to do it again?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él intenta hacerlo de nuevo?"}, "text": {"en": "Does he try to do it again?"}},
+          "She": {"sentence": {"es": "¿Ella intenta hacerlo de nuevo?"}, "text": {"en": "Does she try to do it again?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted intenta hacerlo de nuevo?"}, "text": {"en": "Do you try to do it again?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Intentamos hacerlo de nuevo?"}, "text": {"en": "Do we try to do it again?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Intentáis hacerlo de nuevo?"}, "text": {"en": "Do you all try to do it again?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Intentan hacerlo de nuevo?"}, "text": {"en": "Do they try to do it again?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes intentan hacerlo de nuevo?"}, "text": {"en": "Do you all try to do it again?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Por lo general, no intento resolver el problema."}, "text": {"en": "Usually, I do not try to solve the problem."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Normalmente, no intentas resolver el problema."}, "text": {"en": "Normally, you do not try to solve the problem."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "A menudo, él no intenta resolver el problema."}, "text": {"en": "Often, he does not try to solve the problem."}},
+          "She": {"sentence": {"es": "A veces, ella no intenta resolver el problema."}, "text": {"en": "Sometimes, she does not try to solve the problem."}},
+          "YouFormal": {"sentence": {"es": "Por lo general, usted no intenta resolver el problema."}, "text": {"en": "Usually, you do not try to solve the problem."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Normalmente, no intentamos resolver el problema."}, "text": {"en": "Normally, we do not try to solve the problem."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "A menudo, no intentáis resolver el problema."}, "text": {"en": "Often, you all do not try to solve the problem."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "A veces, no intentan resolver el problema."}, "text": {"en": "Sometimes, they do not try to solve the problem."}},
+          "YouPluralFormal": {"sentence": {"es": "Por lo general, ustedes no intentan resolver el problema."}, "text": {"en": "Usually, you all do not try to solve the problem."}}
+        }
+      }
+    ],
+    "presentPerfect": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta semana, yo he intentado otra vez."}, "text": {"en": "This week, I have tried again."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Esta mañana, tú has intentado otra vez."}, "text": {"en": "This morning, you have tried again."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Últimamente, él ha intentado otra vez."}, "text": {"en": "Lately, he has tried again."}},
+          "She": {"sentence": {"es": "Hoy, ella ha intentado otra vez."}, "text": {"en": "Today, she has tried again."}},
+          "YouFormal": {"sentence": {"es": "Esta semana, usted ha intentado otra vez."}, "text": {"en": "This week, you have tried again."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Esta mañana, nosotros hemos intentado otra vez."}, "text": {"en": "This morning, we have tried again."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Últimamente, vosotros habéis intentado otra vez."}, "text": {"en": "Lately, you all have tried again."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Hoy, ellos han intentado otra vez."}, "text": {"en": "Today, they have tried again."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta semana, ustedes han intentado otra vez."}, "text": {"en": "This week, you all have tried again."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta mañana, he intentado hacerlo de nuevo."}, "text": {"en": "This morning, I have tried to do it again."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Has intentado hacerlo de nuevo últimamente?"}, "text": {"en": "Have you tried to do it again lately?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él ha intentado hacerlo de nuevo hoy?"}, "text": {"en": "Has he tried to do it again today?"}},
+          "She": {"sentence": {"es": "¿Ella ha intentado hacerlo de nuevo esta semana?"}, "text": {"en": "Has she tried to do it again this week?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted ha intentado hacerlo de nuevo esta mañana?"}, "text": {"en": "Have you tried to do it again this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Hemos intentado hacerlo de nuevo últimamente?"}, "text": {"en": "Have we tried to do it again lately?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Habéis intentado hacerlo de nuevo hoy?"}, "text": {"en": "Have you all tried to do it again today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Han intentado hacerlo de nuevo esta semana?"}, "text": {"en": "Have they tried to do it again this week?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes han intentado hacerlo de nuevo esta mañana?"}, "text": {"en": "Have you all tried to do it again this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todavía no he intentado resolver el problema."}, "text": {"en": "I have not tried to solve the problem yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todavía no has intentado resolver el problema."}, "text": {"en": "You have not tried to solve the problem yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él todavía no ha intentado resolver el problema."}, "text": {"en": "He has not tried to solve the problem yet."}},
+          "She": {"sentence": {"es": "Ella todavía no ha intentado resolver el problema."}, "text": {"en": "She has not tried to solve the problem yet."}},
+          "YouFormal": {"sentence": {"es": "Usted todavía no ha intentado resolver el problema."}, "text": {"en": "You have not tried to solve the problem yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todavía no hemos intentado resolver el problema."}, "text": {"en": "We have not tried to solve the problem yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todavía no habéis intentado resolver el problema."}, "text": {"en": "You all have not tried to solve the problem yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todavía no han intentado resolver el problema."}, "text": {"en": "They have not tried to solve the problem yet."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes todavía no han intentado resolver el problema."}, "text": {"en": "You all have not tried to solve the problem yet."}}
         }
       }
     ],
     "preterite": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo intenté otra vez ayer."
-            },
-            "text": {
-              "en": "I tried again yesterday."
-            }
-          }
+          "I": {"sentence": {"es": "Anoche, yo intenté otra vez."}, "text": {"en": "Last night, I tried again."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú intentaste otra vez ayer."
-            },
-            "text": {
-              "en": "You tried again yesterday."
-            }
-          }
+          "You": {"sentence": {"es": "Ayer, tú intentaste otra vez."}, "text": {"en": "Yesterday, you tried again."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él intentó otra vez ayer."
-            },
-            "text": {
-              "en": "He tried again yesterday."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella intentó otra vez ayer."
-            },
-            "text": {
-              "en": "She tried again yesterday."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted intentó otra vez ayer."
-            },
-            "text": {
-              "en": "You tried again yesterday."
-            }
-          }
+          "He": {"sentence": {"es": "El lunes pasado, él intentó otra vez."}, "text": {"en": "Last Monday, he tried again."}},
+          "She": {"sentence": {"es": "La semana pasada, ella intentó otra vez."}, "text": {"en": "Last week, she tried again."}},
+          "YouFormal": {"sentence": {"es": "Hace dos días, usted intentó otra vez."}, "text": {"en": "Two days ago, you tried again."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros intentamos otra vez ayer."
-            },
-            "text": {
-              "en": "We tried again yesterday."
-            }
-          }
+          "We": {"sentence": {"es": "El otro día, nosotros intentamos otra vez."}, "text": {"en": "The other day, we tried again."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros intentasteis otra vez ayer."
-            },
-            "text": {
-              "en": "You tried again yesterday."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Anoche, vosotros intentasteis otra vez."}, "text": {"en": "Last night, you all tried again."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos intentaron otra vez ayer."
-            },
-            "text": {
-              "en": "They tried again yesterday."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes intentaron otra vez ayer."
-            },
-            "text": {
-              "en": "You tried again yesterday."
-            }
-          }
+          "They": {"sentence": {"es": "Ayer, ellos intentaron otra vez."}, "text": {"en": "Yesterday, they tried again."}},
+          "YouPluralFormal": {"sentence": {"es": "El lunes pasado, ustedes intentaron otra vez."}, "text": {"en": "Last Monday, you all tried again."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Ayer, intenté hacerlo de nuevo."}, "text": {"en": "Yesterday, I tried to do it again."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Intentaste hacerlo de nuevo el lunes pasado?"}, "text": {"en": "Did you try to do it again last Monday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él intentó hacerlo de nuevo la semana pasada?"}, "text": {"en": "Did he try to do it again last week?"}},
+          "She": {"sentence": {"es": "¿Ella intentó hacerlo de nuevo hace dos días?"}, "text": {"en": "Did she try to do it again two days ago?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted intentó hacerlo de nuevo el otro día?"}, "text": {"en": "Did you try to do it again the other day?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Intentamos hacerlo de nuevo anoche?"}, "text": {"en": "Did we try to do it again last night?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Intentasteis hacerlo de nuevo ayer?"}, "text": {"en": "Did you all try to do it again yesterday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Intentaron hacerlo de nuevo el lunes pasado?"}, "text": {"en": "Did they try to do it again last Monday?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes intentaron hacerlo de nuevo la semana pasada?"}, "text": {"en": "Did you all try to do it again last week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "El lunes pasado, no intenté resolver el problema."}, "text": {"en": "Last Monday, I did not try to solve the problem."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "La semana pasada, no intentaste resolver el problema."}, "text": {"en": "Last week, you did not try to solve the problem."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Hace dos días, él no intentó resolver el problema."}, "text": {"en": "Two days ago, he did not try to solve the problem."}},
+          "She": {"sentence": {"es": "El otro día, ella no intentó resolver el problema."}, "text": {"en": "The other day, she did not try to solve the problem."}},
+          "YouFormal": {"sentence": {"es": "Anoche, usted no intentó resolver el problema."}, "text": {"en": "Last night, you did not try to solve the problem."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Ayer, no intentamos resolver el problema."}, "text": {"en": "Yesterday, we did not try to solve the problem."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "El lunes pasado, no intentasteis resolver el problema."}, "text": {"en": "Last Monday, you all did not try to solve the problem."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "La semana pasada, no intentaron resolver el problema."}, "text": {"en": "Last week, they did not try to solve the problem."}},
+          "YouPluralFormal": {"sentence": {"es": "Hace dos días, ustedes no intentaron resolver el problema."}, "text": {"en": "Two days ago, you all did not try to solve the problem."}}
+        }
+      }
+    ],
+    "imperfectIndicative": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En aquella época, yo intentaba otra vez."}, "text": {"en": "Back then, I used to try again."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Por aquel entonces, tú intentabas otra vez."}, "text": {"en": "At that time, you used to try again."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Todos los días en aquella época, él intentaba otra vez."}, "text": {"en": "Every day back then, he used to try again."}},
+          "She": {"sentence": {"es": "Antes, ella intentaba otra vez."}, "text": {"en": "In the past, she used to try again."}},
+          "YouFormal": {"sentence": {"es": "En aquella época, usted intentaba otra vez."}, "text": {"en": "Back then, you used to try again."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Por aquel entonces, nosotros intentábamos otra vez."}, "text": {"en": "At that time, we used to try again."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todos los días en aquella época, vosotros intentabais otra vez."}, "text": {"en": "Every day back then, you all used to try again."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Antes, ellos intentaban otra vez."}, "text": {"en": "In the past, they used to try again."}},
+          "YouPluralFormal": {"sentence": {"es": "En aquella época, ustedes intentaban otra vez."}, "text": {"en": "Back then, you all used to try again."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Por aquel entonces, intentaba hacerlo de nuevo."}, "text": {"en": "At that time, I used to try to do it again."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Intentabas hacerlo de nuevo todos los días en aquella época?"}, "text": {"en": "Did you use to try to do it again every day back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él intentaba hacerlo de nuevo antes?"}, "text": {"en": "Did he use to try to do it again in the past?"}},
+          "She": {"sentence": {"es": "¿Ella intentaba hacerlo de nuevo en aquella época?"}, "text": {"en": "Did she use to try to do it again back then?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted intentaba hacerlo de nuevo por aquel entonces?"}, "text": {"en": "Did you use to try to do it again at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Intentábamos hacerlo de nuevo todos los días en aquella época?"}, "text": {"en": "Did we use to try to do it again every day back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Intentabais hacerlo de nuevo antes?"}, "text": {"en": "Did you all use to try to do it again in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Intentaban hacerlo de nuevo en aquella época?"}, "text": {"en": "Did they use to try to do it again back then?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes intentaban hacerlo de nuevo por aquel entonces?"}, "text": {"en": "Did you all use to try to do it again at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todos los días en aquella época, no intentaba resolver el problema."}, "text": {"en": "Every day back then, I did not use to try to solve the problem."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Antes, no intentabas resolver el problema."}, "text": {"en": "In the past, you did not use to try to solve the problem."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En aquella época, él no intentaba resolver el problema."}, "text": {"en": "Back then, he did not use to try to solve the problem."}},
+          "She": {"sentence": {"es": "Por aquel entonces, ella no intentaba resolver el problema."}, "text": {"en": "At that time, she did not use to try to solve the problem."}},
+          "YouFormal": {"sentence": {"es": "Todos los días en aquella época, usted no intentaba resolver el problema."}, "text": {"en": "Every day back then, you did not use to try to solve the problem."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Antes, no intentábamos resolver el problema."}, "text": {"en": "In the past, we did not use to try to solve the problem."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En aquella época, no intentabais resolver el problema."}, "text": {"en": "Back then, you all did not use to try to solve the problem."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Por aquel entonces, no intentaban resolver el problema."}, "text": {"en": "At that time, they did not use to try to solve the problem."}},
+          "YouPluralFormal": {"sentence": {"es": "Todos los días en aquella época, ustedes no intentaban resolver el problema."}, "text": {"en": "Every day back then, you all did not use to try to solve the problem."}}
+        }
+      }
+    ],
+    "nearFuture": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Este fin de semana, yo voy a intentar otra vez."}, "text": {"en": "This weekend, I am going to try again."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En unos minutos, tú vas a intentar otra vez."}, "text": {"en": "In a few minutes, you are going to try again."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Mañana, él va a intentar otra vez."}, "text": {"en": "Tomorrow, he is going to try again."}},
+          "She": {"sentence": {"es": "Esta tarde, ella va a intentar otra vez."}, "text": {"en": "This afternoon, she is going to try again."}},
+          "YouFormal": {"sentence": {"es": "Dentro de un rato, usted va a intentar otra vez."}, "text": {"en": "In a little while, you are going to try again."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Este fin de semana, nosotros vamos a intentar otra vez."}, "text": {"en": "This weekend, we are going to try again."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En unos minutos, vosotros vais a intentar otra vez."}, "text": {"en": "In a few minutes, you all are going to try again."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Mañana, ellos van a intentar otra vez."}, "text": {"en": "Tomorrow, they are going to try again."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta tarde, ustedes van a intentar otra vez."}, "text": {"en": "This afternoon, you all are going to try again."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En unos minutos, voy a intentar hacerlo de nuevo."}, "text": {"en": "In a few minutes, I am going to try to do it again."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Vas a intentar hacerlo de nuevo mañana?"}, "text": {"en": "Are you going to try to do it again tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él va a intentar hacerlo de nuevo esta tarde?"}, "text": {"en": "Is he going to try to do it again this afternoon?"}},
+          "She": {"sentence": {"es": "¿Ella va a intentar hacerlo de nuevo dentro de un rato?"}, "text": {"en": "Is she going to try to do it again in a little while?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted va a intentar hacerlo de nuevo este fin de semana?"}, "text": {"en": "Are you going to try to do it again this weekend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Vamos a intentar hacerlo de nuevo en unos minutos?"}, "text": {"en": "Are we going to try to do it again in a few minutes?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Vais a intentar hacerlo de nuevo mañana?"}, "text": {"en": "Are you all going to try to do it again tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Van a intentar hacerlo de nuevo esta tarde?"}, "text": {"en": "Are they going to try to do it again this afternoon?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes van a intentar hacerlo de nuevo dentro de un rato?"}, "text": {"en": "Are you all going to try to do it again in a little while?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Mañana, no voy a intentar resolver el problema."}, "text": {"en": "Tomorrow, I am not going to try to solve the problem."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Esta tarde, no vas a intentar resolver el problema."}, "text": {"en": "This afternoon, you are not going to try to solve the problem."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Dentro de un rato, él no va a intentar resolver el problema."}, "text": {"en": "In a little while, he is not going to try to solve the problem."}},
+          "She": {"sentence": {"es": "Este fin de semana, ella no va a intentar resolver el problema."}, "text": {"en": "This weekend, she is not going to try to solve the problem."}},
+          "YouFormal": {"sentence": {"es": "En unos minutos, usted no va a intentar resolver el problema."}, "text": {"en": "In a few minutes, you are not going to try to solve the problem."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Mañana, no vamos a intentar resolver el problema."}, "text": {"en": "Tomorrow, we are not going to try to solve the problem."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta tarde, no vais a intentar resolver el problema."}, "text": {"en": "This afternoon, you all are not going to try to solve the problem."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Dentro de un rato, no van a intentar resolver el problema."}, "text": {"en": "In a little while, they are not going to try to solve the problem."}},
+          "YouPluralFormal": {"sentence": {"es": "Este fin de semana, ustedes no van a intentar resolver el problema."}, "text": {"en": "This weekend, you all are not going to try to solve the problem."}}
         }
       }
     ],
     "futureSimple": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo intentaré otra vez mañana."
-            },
-            "text": {
-              "en": "I will try again tomorrow."
-            }
-          }
+          "I": {"sentence": {"es": "Más tarde, yo intentaré otra vez."}, "text": {"en": "Later, I will try again."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú intentarás otra vez mañana."
-            },
-            "text": {
-              "en": "You will try again tomorrow."
-            }
-          }
+          "You": {"sentence": {"es": "Dentro de dos días, tú intentarás otra vez."}, "text": {"en": "In two days, you will try again."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él intentará otra vez mañana."
-            },
-            "text": {
-              "en": "He will try again tomorrow."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella intentará otra vez mañana."
-            },
-            "text": {
-              "en": "She will try again tomorrow."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted intentará otra vez mañana."
-            },
-            "text": {
-              "en": "You will try again tomorrow."
-            }
-          }
+          "He": {"sentence": {"es": "Esta noche, él intentará otra vez."}, "text": {"en": "Tonight, he will try again."}},
+          "She": {"sentence": {"es": "Mañana, ella intentará otra vez."}, "text": {"en": "Tomorrow, she will try again."}},
+          "YouFormal": {"sentence": {"es": "La semana que viene, usted intentará otra vez."}, "text": {"en": "Next week, you will try again."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros intentaremos otra vez mañana."
-            },
-            "text": {
-              "en": "We will try again tomorrow."
-            }
-          }
+          "We": {"sentence": {"es": "Más tarde, nosotros intentaremos otra vez."}, "text": {"en": "Later, we will try again."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros intentaréis otra vez mañana."
-            },
-            "text": {
-              "en": "You will try again tomorrow."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Dentro de dos días, vosotros intentaréis otra vez."}, "text": {"en": "In two days, you all will try again."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos intentarán otra vez mañana."
-            },
-            "text": {
-              "en": "They will try again tomorrow."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes intentarán otra vez mañana."
-            },
-            "text": {
-              "en": "You will try again tomorrow."
-            }
-          }
+          "They": {"sentence": {"es": "Esta noche, ellos intentarán otra vez."}, "text": {"en": "Tonight, they will try again."}},
+          "YouPluralFormal": {"sentence": {"es": "Mañana, ustedes intentarán otra vez."}, "text": {"en": "Tomorrow, you all will try again."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Dentro de dos días, intentaré hacerlo de nuevo."}, "text": {"en": "In two days, I will try to do it again."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Intentarás hacerlo de nuevo esta noche?"}, "text": {"en": "Will you try to do it again tonight?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él intentará hacerlo de nuevo mañana?"}, "text": {"en": "Will he try to do it again tomorrow?"}},
+          "She": {"sentence": {"es": "¿Ella intentará hacerlo de nuevo la semana que viene?"}, "text": {"en": "Will she try to do it again next week?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted intentará hacerlo de nuevo más tarde?"}, "text": {"en": "Will you try to do it again later?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Intentaremos hacerlo de nuevo dentro de dos días?"}, "text": {"en": "Will we try to do it again in two days?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Intentaréis hacerlo de nuevo esta noche?"}, "text": {"en": "Will you all try to do it again tonight?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Intentarán hacerlo de nuevo mañana?"}, "text": {"en": "Will they try to do it again tomorrow?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes intentarán hacerlo de nuevo la semana que viene?"}, "text": {"en": "Will you all try to do it again next week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta noche, no intentaré resolver el problema."}, "text": {"en": "Tonight, I will not try to solve the problem."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Mañana, no intentarás resolver el problema."}, "text": {"en": "Tomorrow, you will not try to solve the problem."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "La semana que viene, él no intentará resolver el problema."}, "text": {"en": "Next week, he will not try to solve the problem."}},
+          "She": {"sentence": {"es": "Más tarde, ella no intentará resolver el problema."}, "text": {"en": "Later, she will not try to solve the problem."}},
+          "YouFormal": {"sentence": {"es": "Dentro de dos días, usted no intentará resolver el problema."}, "text": {"en": "In two days, you will not try to solve the problem."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Esta noche, no intentaremos resolver el problema."}, "text": {"en": "Tonight, we will not try to solve the problem."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Mañana, no intentaréis resolver el problema."}, "text": {"en": "Tomorrow, you all will not try to solve the problem."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "La semana que viene, no intentarán resolver el problema."}, "text": {"en": "Next week, they will not try to solve the problem."}},
+          "YouPluralFormal": {"sentence": {"es": "Más tarde, ustedes no intentarán resolver el problema."}, "text": {"en": "Later, you all will not try to solve the problem."}}
+        }
+      }
+    ],
+    "conditionalSimple": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Con más tiempo, yo intentaría otra vez."}, "text": {"en": "With more time, I would try again."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En ese caso, tú intentarías otra vez."}, "text": {"en": "In that case, you would try again."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Si fuera posible, él intentaría otra vez."}, "text": {"en": "If possible, he would try again."}},
+          "She": {"sentence": {"es": "Con más tiempo, ella intentaría otra vez."}, "text": {"en": "With more time, she would try again."}},
+          "YouFormal": {"sentence": {"es": "En ese caso, usted intentaría otra vez."}, "text": {"en": "In that case, you would try again."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Si fuera posible, nosotros intentaríamos otra vez."}, "text": {"en": "If possible, we would try again."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Con más tiempo, vosotros intentaríais otra vez."}, "text": {"en": "With more time, you all would try again."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En ese caso, ellos intentarían otra vez."}, "text": {"en": "In that case, they would try again."}},
+          "YouPluralFormal": {"sentence": {"es": "Si fuera posible, ustedes intentarían otra vez."}, "text": {"en": "If possible, you all would try again."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En ese caso, intentaría hacerlo de nuevo."}, "text": {"en": "In that case, I would try to do it again."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Intentarías hacerlo de nuevo si fuera posible?"}, "text": {"en": "Would you try to do it again if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él intentaría hacerlo de nuevo con más tiempo?"}, "text": {"en": "Would he try to do it again with more time?"}},
+          "She": {"sentence": {"es": "¿Ella intentaría hacerlo de nuevo en ese caso?"}, "text": {"en": "Would she try to do it again in that case?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted intentaría hacerlo de nuevo si fuera posible?"}, "text": {"en": "Would you try to do it again if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Intentaríamos hacerlo de nuevo con más tiempo?"}, "text": {"en": "Would we try to do it again with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Intentaríais hacerlo de nuevo en ese caso?"}, "text": {"en": "Would you all try to do it again in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Intentarían hacerlo de nuevo si fuera posible?"}, "text": {"en": "Would they try to do it again if possible?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes intentarían hacerlo de nuevo con más tiempo?"}, "text": {"en": "Would you all try to do it again with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Si fuera posible, no intentaría resolver el problema."}, "text": {"en": "If possible, I would not try to solve the problem."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Con más tiempo, no intentarías resolver el problema."}, "text": {"en": "With more time, you would not try to solve the problem."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En ese caso, él no intentaría resolver el problema."}, "text": {"en": "In that case, he would not try to solve the problem."}},
+          "She": {"sentence": {"es": "Si fuera posible, ella no intentaría resolver el problema."}, "text": {"en": "If possible, she would not try to solve the problem."}},
+          "YouFormal": {"sentence": {"es": "Con más tiempo, usted no intentaría resolver el problema."}, "text": {"en": "With more time, you would not try to solve the problem."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En ese caso, no intentaríamos resolver el problema."}, "text": {"en": "In that case, we would not try to solve the problem."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Si fuera posible, no intentaríais resolver el problema."}, "text": {"en": "If possible, you all would not try to solve the problem."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Con más tiempo, no intentarían resolver el problema."}, "text": {"en": "With more time, they would not try to solve the problem."}},
+          "YouPluralFormal": {"sentence": {"es": "En ese caso, ustedes no intentarían resolver el problema."}, "text": {"en": "In that case, you all would not try to solve the problem."}}
+        }
+      }
+    ],
+    "presentSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Es importante que yo intente otra vez."}, "text": {"en": "It is important for me to try again."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Es importante que tú intentes otra vez."}, "text": {"en": "It is important for you to try again."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Es importante que él intente otra vez."}, "text": {"en": "It is important for him to try again."}},
+          "She": {"sentence": {"es": "Es importante que ella intente otra vez."}, "text": {"en": "It is important for her to try again."}},
+          "YouFormal": {"sentence": {"es": "Es importante que usted intente otra vez."}, "text": {"en": "It is important for you to try again."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Es importante que nosotros intentemos otra vez."}, "text": {"en": "It is important for us to try again."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Es importante que vosotros intentéis otra vez."}, "text": {"en": "It is important for you all to try again."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Es importante que ellos intenten otra vez."}, "text": {"en": "It is important for them to try again."}},
+          "YouPluralFormal": {"sentence": {"es": "Es importante que ustedes intenten otra vez."}, "text": {"en": "It is important for you all to try again."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Es necesario que intente hacerlo de nuevo?"}, "text": {"en": "Is it necessary for me to try to do it again?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Es necesario que intentes hacerlo de nuevo?"}, "text": {"en": "Is it necessary for you to try to do it again?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Es necesario que él intente hacerlo de nuevo?"}, "text": {"en": "Is it necessary for him to try to do it again?"}},
+          "She": {"sentence": {"es": "¿Es necesario que ella intente hacerlo de nuevo?"}, "text": {"en": "Is it necessary for her to try to do it again?"}},
+          "YouFormal": {"sentence": {"es": "¿Es necesario que usted intente hacerlo de nuevo?"}, "text": {"en": "Is it necessary for you to try to do it again?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Es necesario que intentemos hacerlo de nuevo?"}, "text": {"en": "Is it necessary for us to try to do it again?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Es necesario que intentéis hacerlo de nuevo?"}, "text": {"en": "Is it necessary for you all to try to do it again?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Es necesario que intenten hacerlo de nuevo?"}, "text": {"en": "Is it necessary for them to try to do it again?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Es necesario que ustedes intenten hacerlo de nuevo?"}, "text": {"en": "Is it necessary for you all to try to do it again?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No es necesario que intente resolver el problema."}, "text": {"en": "It is not necessary for me to try to solve the problem."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No es necesario que intentes resolver el problema."}, "text": {"en": "It is not necessary for you to try to solve the problem."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No es necesario que él intente resolver el problema."}, "text": {"en": "It is not necessary for him to try to solve the problem."}},
+          "She": {"sentence": {"es": "No es necesario que ella intente resolver el problema."}, "text": {"en": "It is not necessary for her to try to solve the problem."}},
+          "YouFormal": {"sentence": {"es": "No es necesario que usted intente resolver el problema."}, "text": {"en": "It is not necessary for you to try to solve the problem."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No es necesario que intentemos resolver el problema."}, "text": {"en": "It is not necessary for us to try to solve the problem."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No es necesario que intentéis resolver el problema."}, "text": {"en": "It is not necessary for you all to try to solve the problem."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No es necesario que intenten resolver el problema."}, "text": {"en": "It is not necessary for them to try to solve the problem."}},
+          "YouPluralFormal": {"sentence": {"es": "No es necesario que ustedes intenten resolver el problema."}, "text": {"en": "It is not necessary for you all to try to solve the problem."}}
+        }
+      }
+    ],
+    "imperfectSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Era importante que yo intentara otra vez."}, "text": {"en": "It was important for me to try again."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Era importante que tú intentaras otra vez."}, "text": {"en": "It was important for you to try again."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Era importante que él intentara otra vez."}, "text": {"en": "It was important for him to try again."}},
+          "She": {"sentence": {"es": "Era importante que ella intentara otra vez."}, "text": {"en": "It was important for her to try again."}},
+          "YouFormal": {"sentence": {"es": "Era importante que usted intentara otra vez."}, "text": {"en": "It was important for you to try again."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Era importante que nosotros intentáramos otra vez."}, "text": {"en": "It was important for us to try again."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Era importante que vosotros intentarais otra vez."}, "text": {"en": "It was important for you all to try again."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Era importante que ellos intentaran otra vez."}, "text": {"en": "It was important for them to try again."}},
+          "YouPluralFormal": {"sentence": {"es": "Era importante que ustedes intentaran otra vez."}, "text": {"en": "It was important for you all to try again."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Era necesario que intentara hacerlo de nuevo?"}, "text": {"en": "Was it necessary for me to try to do it again?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Era necesario que intentaras hacerlo de nuevo?"}, "text": {"en": "Was it necessary for you to try to do it again?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Era necesario que él intentara hacerlo de nuevo?"}, "text": {"en": "Was it necessary for him to try to do it again?"}},
+          "She": {"sentence": {"es": "¿Era necesario que ella intentara hacerlo de nuevo?"}, "text": {"en": "Was it necessary for her to try to do it again?"}},
+          "YouFormal": {"sentence": {"es": "¿Era necesario que usted intentara hacerlo de nuevo?"}, "text": {"en": "Was it necessary for you to try to do it again?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Era necesario que intentáramos hacerlo de nuevo?"}, "text": {"en": "Was it necessary for us to try to do it again?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Era necesario que intentarais hacerlo de nuevo?"}, "text": {"en": "Was it necessary for you all to try to do it again?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Era necesario que intentaran hacerlo de nuevo?"}, "text": {"en": "Was it necessary for them to try to do it again?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Era necesario que ustedes intentaran hacerlo de nuevo?"}, "text": {"en": "Was it necessary for you all to try to do it again?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No era necesario que intentara resolver el problema."}, "text": {"en": "It was not necessary for me to try to solve the problem."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No era necesario que intentaras resolver el problema."}, "text": {"en": "It was not necessary for you to try to solve the problem."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No era necesario que él intentara resolver el problema."}, "text": {"en": "It was not necessary for him to try to solve the problem."}},
+          "She": {"sentence": {"es": "No era necesario que ella intentara resolver el problema."}, "text": {"en": "It was not necessary for her to try to solve the problem."}},
+          "YouFormal": {"sentence": {"es": "No era necesario que usted intentara resolver el problema."}, "text": {"en": "It was not necessary for you to try to solve the problem."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No era necesario que intentáramos resolver el problema."}, "text": {"en": "It was not necessary for us to try to solve the problem."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No era necesario que intentarais resolver el problema."}, "text": {"en": "It was not necessary for you all to try to solve the problem."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No era necesario que intentaran resolver el problema."}, "text": {"en": "It was not necessary for them to try to solve the problem."}},
+          "YouPluralFormal": {"sentence": {"es": "No era necesario que ustedes intentaran resolver el problema."}, "text": {"en": "It was not necessary for you all to try to solve the problem."}}
         }
       }
     ]

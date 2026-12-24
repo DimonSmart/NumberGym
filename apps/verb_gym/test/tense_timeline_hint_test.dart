@@ -37,6 +37,16 @@ void main() {
     expect(cards[0].title, 'Presente de indicativo');
   });
 
+  test('near future compares with simple future', () {
+    final cards = buildVerbTenseTimelineCards(
+      currentTenseId: VerbTenseIds.nearFuture,
+      labels: VerbTenseTimelineLabels.spanish,
+    );
+    expect(cards.first.title, 'Futuro próximo');
+    expect(cards.first.isSelected, isTrue);
+    expect(cards[1].tenseId, VerbTenseIds.futureSimple);
+  });
+
   test('unknown tense produces no hint cards', () {
     final cards = buildVerbTenseTimelineCards(
       currentTenseId: 'unknownTense',

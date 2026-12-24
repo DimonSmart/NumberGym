@@ -8,478 +8,1409 @@
     "id": "be_busy",
     "meaning": {
       "en": {
-        "short": "to be busy",
-        "description": "Practice to be busy in present, past, and future sentences."
+        "short": "to have a lot of work",
+        "description": "Practice this meaning in varied everyday contexts and verb forms."
       },
       "es": {
         "short": "tener mucho trabajo",
-        "description": "Practicar tener mucho trabajo en frases de presente, pasado y futuro."
+        "description": "Practica este significado en situaciones cotidianas y distintas formas verbales."
       }
     }
-  },
+  }
+,
   "examples": {
     "presentIndicative": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo tengo mucho trabajo."
-            },
-            "text": {
-              "en": "I am busy."
-            }
-          }
+          "I": {"sentence": {"es": "Yo tengo mucho trabajo."}, "text": {"en": "I have a lot of work."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú tienes mucho trabajo."
-            },
-            "text": {
-              "en": "You are busy."
-            }
-          }
+          "You": {"sentence": {"es": "Tú tienes mucho trabajo."}, "text": {"en": "You have a lot of work."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él tiene mucho trabajo."
-            },
-            "text": {
-              "en": "He is busy."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella tiene mucho trabajo."
-            },
-            "text": {
-              "en": "She is busy."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted tiene mucho trabajo."
-            },
-            "text": {
-              "en": "You are busy."
-            }
-          }
+          "He": {"sentence": {"es": "Él tiene mucho trabajo."}, "text": {"en": "He has a lot of work."}},
+          "She": {"sentence": {"es": "Ella tiene mucho trabajo."}, "text": {"en": "She has a lot of work."}},
+          "YouFormal": {"sentence": {"es": "Usted tiene mucho trabajo."}, "text": {"en": "You have a lot of work."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros tenemos mucho trabajo."
-            },
-            "text": {
-              "en": "We are busy."
-            }
-          }
+          "We": {"sentence": {"es": "Nosotros tenemos mucho trabajo."}, "text": {"en": "We have a lot of work."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros tenéis mucho trabajo."
-            },
-            "text": {
-              "en": "You are busy."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Vosotros tenéis mucho trabajo."}, "text": {"en": "You all have a lot of work."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos tienen mucho trabajo."
-            },
-            "text": {
-              "en": "They are busy."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes tienen mucho trabajo."
-            },
-            "text": {
-              "en": "You are busy."
-            }
-          }
+          "They": {"sentence": {"es": "Ellos tienen mucho trabajo."}, "text": {"en": "They have a lot of work."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes tienen mucho trabajo."}, "text": {"en": "You all have a lot of work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Tengo demasiado trabajo."}, "text": {"en": "I have too much work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Tienes demasiado trabajo?"}, "text": {"en": "Do you have too much work?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él tiene demasiado trabajo?"}, "text": {"en": "Does he have too much work?"}},
+          "She": {"sentence": {"es": "¿Ella tiene demasiado trabajo?"}, "text": {"en": "Does she have too much work?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted tiene demasiado trabajo?"}, "text": {"en": "Do you have too much work?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Tenemos demasiado trabajo?"}, "text": {"en": "Do we have too much work?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Tenéis demasiado trabajo?"}, "text": {"en": "Do you all have too much work?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Tienen demasiado trabajo?"}, "text": {"en": "Do they have too much work?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes tienen demasiado trabajo?"}, "text": {"en": "Do you all have too much work?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No tengo muchas cosas que hacer."}, "text": {"en": "I do not have a lot to do."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No tienes muchas cosas que hacer."}, "text": {"en": "You do not have a lot to do."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él no tiene muchas cosas que hacer."}, "text": {"en": "He does not have a lot to do."}},
+          "She": {"sentence": {"es": "Ella no tiene muchas cosas que hacer."}, "text": {"en": "She does not have a lot to do."}},
+          "YouFormal": {"sentence": {"es": "Usted no tiene muchas cosas que hacer."}, "text": {"en": "You do not have a lot to do."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No tenemos muchas cosas que hacer."}, "text": {"en": "We do not have a lot to do."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No tenéis muchas cosas que hacer."}, "text": {"en": "You all do not have a lot to do."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No tienen muchas cosas que hacer."}, "text": {"en": "They do not have a lot to do."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes no tienen muchas cosas que hacer."}, "text": {"en": "You all do not have a lot to do."}}
+        }
+      }
+    ],
+    "presentPerfect": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Últimamente, yo he tenido mucho trabajo."}, "text": {"en": "Lately, I have had a lot of work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Hoy, tú has tenido mucho trabajo."}, "text": {"en": "Today, you have had a lot of work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Esta semana, él ha tenido mucho trabajo."}, "text": {"en": "This week, he has had a lot of work."}},
+          "She": {"sentence": {"es": "Esta mañana, ella ha tenido mucho trabajo."}, "text": {"en": "This morning, she has had a lot of work."}},
+          "YouFormal": {"sentence": {"es": "Últimamente, usted ha tenido mucho trabajo."}, "text": {"en": "Lately, you have had a lot of work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Hoy, nosotros hemos tenido mucho trabajo."}, "text": {"en": "Today, we have had a lot of work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta semana, vosotros habéis tenido mucho trabajo."}, "text": {"en": "This week, you all have had a lot of work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Esta mañana, ellos han tenido mucho trabajo."}, "text": {"en": "This morning, they have had a lot of work."}},
+          "YouPluralFormal": {"sentence": {"es": "Últimamente, ustedes han tenido mucho trabajo."}, "text": {"en": "Lately, you all have had a lot of work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Hoy, he tenido demasiado trabajo."}, "text": {"en": "Today, I have had too much work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Has tenido demasiado trabajo esta semana?"}, "text": {"en": "Have you had too much work this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él ha tenido demasiado trabajo esta mañana?"}, "text": {"en": "Has he had too much work this morning?"}},
+          "She": {"sentence": {"es": "¿Ella ha tenido demasiado trabajo últimamente?"}, "text": {"en": "Has she had too much work lately?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted ha tenido demasiado trabajo hoy?"}, "text": {"en": "Have you had too much work today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Hemos tenido demasiado trabajo esta semana?"}, "text": {"en": "Have we had too much work this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Habéis tenido demasiado trabajo esta mañana?"}, "text": {"en": "Have you all had too much work this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Han tenido demasiado trabajo últimamente?"}, "text": {"en": "Have they had too much work lately?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes han tenido demasiado trabajo hoy?"}, "text": {"en": "Have you all had too much work today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todavía no he tenido muchas cosas que hacer."}, "text": {"en": "I have not had a lot to do yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todavía no has tenido muchas cosas que hacer."}, "text": {"en": "You have not had a lot to do yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él todavía no ha tenido muchas cosas que hacer."}, "text": {"en": "He has not had a lot to do yet."}},
+          "She": {"sentence": {"es": "Ella todavía no ha tenido muchas cosas que hacer."}, "text": {"en": "She has not had a lot to do yet."}},
+          "YouFormal": {"sentence": {"es": "Usted todavía no ha tenido muchas cosas que hacer."}, "text": {"en": "You have not had a lot to do yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todavía no hemos tenido muchas cosas que hacer."}, "text": {"en": "We have not had a lot to do yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todavía no habéis tenido muchas cosas que hacer."}, "text": {"en": "You all have not had a lot to do yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todavía no han tenido muchas cosas que hacer."}, "text": {"en": "They have not had a lot to do yet."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes todavía no han tenido muchas cosas que hacer."}, "text": {"en": "You all have not had a lot to do yet."}}
         }
       }
     ],
     "preterite": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo tuve mucho trabajo ayer."
-            },
-            "text": {
-              "en": "I was busy yesterday."
-            }
-          }
+          "I": {"sentence": {"es": "Anoche, yo tuve mucho trabajo."}, "text": {"en": "Last night, I had a lot of work."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú tuviste mucho trabajo ayer."
-            },
-            "text": {
-              "en": "You were busy yesterday."
-            }
-          }
+          "You": {"sentence": {"es": "Ayer, tú tuviste mucho trabajo."}, "text": {"en": "Yesterday, you had a lot of work."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él tuvo mucho trabajo ayer."
-            },
-            "text": {
-              "en": "He was busy yesterday."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella tuvo mucho trabajo ayer."
-            },
-            "text": {
-              "en": "She was busy yesterday."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted tuvo mucho trabajo ayer."
-            },
-            "text": {
-              "en": "You were busy yesterday."
-            }
-          }
+          "He": {"sentence": {"es": "El lunes pasado, él tuvo mucho trabajo."}, "text": {"en": "Last Monday, he had a lot of work."}},
+          "She": {"sentence": {"es": "La semana pasada, ella tuvo mucho trabajo."}, "text": {"en": "Last week, she had a lot of work."}},
+          "YouFormal": {"sentence": {"es": "Hace dos días, usted tuvo mucho trabajo."}, "text": {"en": "Two days ago, you had a lot of work."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros tuvimos mucho trabajo ayer."
-            },
-            "text": {
-              "en": "We were busy yesterday."
-            }
-          }
+          "We": {"sentence": {"es": "El otro día, nosotros tuvimos mucho trabajo."}, "text": {"en": "The other day, we had a lot of work."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros tuvisteis mucho trabajo ayer."
-            },
-            "text": {
-              "en": "You were busy yesterday."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Anoche, vosotros tuvisteis mucho trabajo."}, "text": {"en": "Last night, you all had a lot of work."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos tuvieron mucho trabajo ayer."
-            },
-            "text": {
-              "en": "They were busy yesterday."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes tuvieron mucho trabajo ayer."
-            },
-            "text": {
-              "en": "You were busy yesterday."
-            }
-          }
+          "They": {"sentence": {"es": "Ayer, ellos tuvieron mucho trabajo."}, "text": {"en": "Yesterday, they had a lot of work."}},
+          "YouPluralFormal": {"sentence": {"es": "El lunes pasado, ustedes tuvieron mucho trabajo."}, "text": {"en": "Last Monday, you all had a lot of work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Ayer, tuve demasiado trabajo."}, "text": {"en": "Yesterday, I had too much work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Tuviste demasiado trabajo el lunes pasado?"}, "text": {"en": "Did you have too much work last Monday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él tuvo demasiado trabajo la semana pasada?"}, "text": {"en": "Did he have too much work last week?"}},
+          "She": {"sentence": {"es": "¿Ella tuvo demasiado trabajo hace dos días?"}, "text": {"en": "Did she have too much work two days ago?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted tuvo demasiado trabajo el otro día?"}, "text": {"en": "Did you have too much work the other day?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Tuvimos demasiado trabajo anoche?"}, "text": {"en": "Did we have too much work last night?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Tuvisteis demasiado trabajo ayer?"}, "text": {"en": "Did you all have too much work yesterday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Tuvieron demasiado trabajo el lunes pasado?"}, "text": {"en": "Did they have too much work last Monday?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes tuvieron demasiado trabajo la semana pasada?"}, "text": {"en": "Did you all have too much work last week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "El lunes pasado, no tuve muchas cosas que hacer."}, "text": {"en": "Last Monday, I did not have a lot to do."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "La semana pasada, no tuviste muchas cosas que hacer."}, "text": {"en": "Last week, you did not have a lot to do."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Hace dos días, él no tuvo muchas cosas que hacer."}, "text": {"en": "Two days ago, he did not have a lot to do."}},
+          "She": {"sentence": {"es": "El otro día, ella no tuvo muchas cosas que hacer."}, "text": {"en": "The other day, she did not have a lot to do."}},
+          "YouFormal": {"sentence": {"es": "Anoche, usted no tuvo muchas cosas que hacer."}, "text": {"en": "Last night, you did not have a lot to do."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Ayer, no tuvimos muchas cosas que hacer."}, "text": {"en": "Yesterday, we did not have a lot to do."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "El lunes pasado, no tuvisteis muchas cosas que hacer."}, "text": {"en": "Last Monday, you all did not have a lot to do."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "La semana pasada, no tuvieron muchas cosas que hacer."}, "text": {"en": "Last week, they did not have a lot to do."}},
+          "YouPluralFormal": {"sentence": {"es": "Hace dos días, ustedes no tuvieron muchas cosas que hacer."}, "text": {"en": "Two days ago, you all did not have a lot to do."}}
+        }
+      }
+    ],
+    "imperfectIndicative": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todos los días en aquella época, yo tenía mucho trabajo."}, "text": {"en": "Every day back then, I had a lot of work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Antes, tú tenías mucho trabajo."}, "text": {"en": "In the past, you had a lot of work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En aquella época, él tenía mucho trabajo."}, "text": {"en": "Back then, he had a lot of work."}},
+          "She": {"sentence": {"es": "Por aquel entonces, ella tenía mucho trabajo."}, "text": {"en": "At that time, she had a lot of work."}},
+          "YouFormal": {"sentence": {"es": "Todos los días en aquella época, usted tenía mucho trabajo."}, "text": {"en": "Every day back then, you had a lot of work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Antes, nosotros teníamos mucho trabajo."}, "text": {"en": "In the past, we had a lot of work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En aquella época, vosotros teníais mucho trabajo."}, "text": {"en": "Back then, you all had a lot of work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Por aquel entonces, ellos tenían mucho trabajo."}, "text": {"en": "At that time, they had a lot of work."}},
+          "YouPluralFormal": {"sentence": {"es": "Todos los días en aquella época, ustedes tenían mucho trabajo."}, "text": {"en": "Every day back then, you all had a lot of work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Antes, tenía demasiado trabajo."}, "text": {"en": "In the past, I had too much work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Tenías demasiado trabajo en aquella época?"}, "text": {"en": "Did you have too much work back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él tenía demasiado trabajo por aquel entonces?"}, "text": {"en": "Did he have too much work at that time?"}},
+          "She": {"sentence": {"es": "¿Ella tenía demasiado trabajo todos los días en aquella época?"}, "text": {"en": "Did she have too much work every day back then?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted tenía demasiado trabajo antes?"}, "text": {"en": "Did you have too much work in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Teníamos demasiado trabajo en aquella época?"}, "text": {"en": "Did we have too much work back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Teníais demasiado trabajo por aquel entonces?"}, "text": {"en": "Did you all have too much work at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Tenían demasiado trabajo todos los días en aquella época?"}, "text": {"en": "Did they have too much work every day back then?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes tenían demasiado trabajo antes?"}, "text": {"en": "Did you all have too much work in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En aquella época, no tenía muchas cosas que hacer."}, "text": {"en": "Back then, I did not have a lot to do."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Por aquel entonces, no tenías muchas cosas que hacer."}, "text": {"en": "At that time, you did not have a lot to do."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Todos los días en aquella época, él no tenía muchas cosas que hacer."}, "text": {"en": "Every day back then, he did not have a lot to do."}},
+          "She": {"sentence": {"es": "Antes, ella no tenía muchas cosas que hacer."}, "text": {"en": "In the past, she did not have a lot to do."}},
+          "YouFormal": {"sentence": {"es": "En aquella época, usted no tenía muchas cosas que hacer."}, "text": {"en": "Back then, you did not have a lot to do."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Por aquel entonces, no teníamos muchas cosas que hacer."}, "text": {"en": "At that time, we did not have a lot to do."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todos los días en aquella época, no teníais muchas cosas que hacer."}, "text": {"en": "Every day back then, you all did not have a lot to do."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Antes, no tenían muchas cosas que hacer."}, "text": {"en": "In the past, they did not have a lot to do."}},
+          "YouPluralFormal": {"sentence": {"es": "En aquella época, ustedes no tenían muchas cosas que hacer."}, "text": {"en": "Back then, you all did not have a lot to do."}}
+        }
+      }
+    ],
+    "nearFuture": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta tarde, yo voy a tener mucho trabajo."}, "text": {"en": "This afternoon, I am going to have a lot of work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Dentro de un rato, tú vas a tener mucho trabajo."}, "text": {"en": "In a little while, you are going to have a lot of work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Este fin de semana, él va a tener mucho trabajo."}, "text": {"en": "This weekend, he is going to have a lot of work."}},
+          "She": {"sentence": {"es": "En unos minutos, ella va a tener mucho trabajo."}, "text": {"en": "In a few minutes, she is going to have a lot of work."}},
+          "YouFormal": {"sentence": {"es": "Mañana, usted va a tener mucho trabajo."}, "text": {"en": "Tomorrow, you are going to have a lot of work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Esta tarde, nosotros vamos a tener mucho trabajo."}, "text": {"en": "This afternoon, we are going to have a lot of work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Dentro de un rato, vosotros vais a tener mucho trabajo."}, "text": {"en": "In a little while, you all are going to have a lot of work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Este fin de semana, ellos van a tener mucho trabajo."}, "text": {"en": "This weekend, they are going to have a lot of work."}},
+          "YouPluralFormal": {"sentence": {"es": "En unos minutos, ustedes van a tener mucho trabajo."}, "text": {"en": "In a few minutes, you all are going to have a lot of work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Dentro de un rato, voy a tener demasiado trabajo."}, "text": {"en": "In a little while, I am going to have too much work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Vas a tener demasiado trabajo este fin de semana?"}, "text": {"en": "Are you going to have too much work this weekend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él va a tener demasiado trabajo en unos minutos?"}, "text": {"en": "Is he going to have too much work in a few minutes?"}},
+          "She": {"sentence": {"es": "¿Ella va a tener demasiado trabajo mañana?"}, "text": {"en": "Is she going to have too much work tomorrow?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted va a tener demasiado trabajo esta tarde?"}, "text": {"en": "Are you going to have too much work this afternoon?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Vamos a tener demasiado trabajo dentro de un rato?"}, "text": {"en": "Are we going to have too much work in a little while?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Vais a tener demasiado trabajo este fin de semana?"}, "text": {"en": "Are you all going to have too much work this weekend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Van a tener demasiado trabajo en unos minutos?"}, "text": {"en": "Are they going to have too much work in a few minutes?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes van a tener demasiado trabajo mañana?"}, "text": {"en": "Are you all going to have too much work tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Este fin de semana, no voy a tener muchas cosas que hacer."}, "text": {"en": "This weekend, I am not going to have a lot to do."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En unos minutos, no vas a tener muchas cosas que hacer."}, "text": {"en": "In a few minutes, you are not going to have a lot to do."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Mañana, él no va a tener muchas cosas que hacer."}, "text": {"en": "Tomorrow, he is not going to have a lot to do."}},
+          "She": {"sentence": {"es": "Esta tarde, ella no va a tener muchas cosas que hacer."}, "text": {"en": "This afternoon, she is not going to have a lot to do."}},
+          "YouFormal": {"sentence": {"es": "Dentro de un rato, usted no va a tener muchas cosas que hacer."}, "text": {"en": "In a little while, you are not going to have a lot to do."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Este fin de semana, no vamos a tener muchas cosas que hacer."}, "text": {"en": "This weekend, we are not going to have a lot to do."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En unos minutos, no vais a tener muchas cosas que hacer."}, "text": {"en": "In a few minutes, you all are not going to have a lot to do."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Mañana, no van a tener muchas cosas que hacer."}, "text": {"en": "Tomorrow, they are not going to have a lot to do."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta tarde, ustedes no van a tener muchas cosas que hacer."}, "text": {"en": "This afternoon, you all are not going to have a lot to do."}}
         }
       }
     ],
     "futureSimple": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo tendré mucho trabajo mañana."
-            },
-            "text": {
-              "en": "I will be busy tomorrow."
-            }
-          }
+          "I": {"sentence": {"es": "Mañana, yo tendré mucho trabajo."}, "text": {"en": "Tomorrow, I will have a lot of work."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú tendrás mucho trabajo mañana."
-            },
-            "text": {
-              "en": "You will be busy tomorrow."
-            }
-          }
+          "You": {"sentence": {"es": "La semana que viene, tú tendrás mucho trabajo."}, "text": {"en": "Next week, you will have a lot of work."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él tendrá mucho trabajo mañana."
-            },
-            "text": {
-              "en": "He will be busy tomorrow."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella tendrá mucho trabajo mañana."
-            },
-            "text": {
-              "en": "She will be busy tomorrow."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted tendrá mucho trabajo mañana."
-            },
-            "text": {
-              "en": "You will be busy tomorrow."
-            }
-          }
+          "He": {"sentence": {"es": "Más tarde, él tendrá mucho trabajo."}, "text": {"en": "Later, he will have a lot of work."}},
+          "She": {"sentence": {"es": "Dentro de dos días, ella tendrá mucho trabajo."}, "text": {"en": "In two days, she will have a lot of work."}},
+          "YouFormal": {"sentence": {"es": "Esta noche, usted tendrá mucho trabajo."}, "text": {"en": "Tonight, you will have a lot of work."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros tendremos mucho trabajo mañana."
-            },
-            "text": {
-              "en": "We will be busy tomorrow."
-            }
-          }
+          "We": {"sentence": {"es": "Mañana, nosotros tendremos mucho trabajo."}, "text": {"en": "Tomorrow, we will have a lot of work."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros tendréis mucho trabajo mañana."
-            },
-            "text": {
-              "en": "You will be busy tomorrow."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "La semana que viene, vosotros tendréis mucho trabajo."}, "text": {"en": "Next week, you all will have a lot of work."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos tendrán mucho trabajo mañana."
-            },
-            "text": {
-              "en": "They will be busy tomorrow."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes tendrán mucho trabajo mañana."
-            },
-            "text": {
-              "en": "You will be busy tomorrow."
-            }
-          }
+          "They": {"sentence": {"es": "Más tarde, ellos tendrán mucho trabajo."}, "text": {"en": "Later, they will have a lot of work."}},
+          "YouPluralFormal": {"sentence": {"es": "Dentro de dos días, ustedes tendrán mucho trabajo."}, "text": {"en": "In two days, you all will have a lot of work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "La semana que viene, tendré demasiado trabajo."}, "text": {"en": "Next week, I will have too much work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Tendrás demasiado trabajo más tarde?"}, "text": {"en": "Will you have too much work later?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él tendrá demasiado trabajo dentro de dos días?"}, "text": {"en": "Will he have too much work in two days?"}},
+          "She": {"sentence": {"es": "¿Ella tendrá demasiado trabajo esta noche?"}, "text": {"en": "Will she have too much work tonight?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted tendrá demasiado trabajo mañana?"}, "text": {"en": "Will you have too much work tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Tendremos demasiado trabajo la semana que viene?"}, "text": {"en": "Will we have too much work next week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Tendréis demasiado trabajo más tarde?"}, "text": {"en": "Will you all have too much work later?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Tendrán demasiado trabajo dentro de dos días?"}, "text": {"en": "Will they have too much work in two days?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes tendrán demasiado trabajo esta noche?"}, "text": {"en": "Will you all have too much work tonight?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Más tarde, no tendré muchas cosas que hacer."}, "text": {"en": "Later, I will not have a lot to do."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Dentro de dos días, no tendrás muchas cosas que hacer."}, "text": {"en": "In two days, you will not have a lot to do."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Esta noche, él no tendrá muchas cosas que hacer."}, "text": {"en": "Tonight, he will not have a lot to do."}},
+          "She": {"sentence": {"es": "Mañana, ella no tendrá muchas cosas que hacer."}, "text": {"en": "Tomorrow, she will not have a lot to do."}},
+          "YouFormal": {"sentence": {"es": "La semana que viene, usted no tendrá muchas cosas que hacer."}, "text": {"en": "Next week, you will not have a lot to do."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Más tarde, no tendremos muchas cosas que hacer."}, "text": {"en": "Later, we will not have a lot to do."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Dentro de dos días, no tendréis muchas cosas que hacer."}, "text": {"en": "In two days, you all will not have a lot to do."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Esta noche, no tendrán muchas cosas que hacer."}, "text": {"en": "Tonight, they will not have a lot to do."}},
+          "YouPluralFormal": {"sentence": {"es": "Mañana, ustedes no tendrán muchas cosas que hacer."}, "text": {"en": "Tomorrow, you all will not have a lot to do."}}
+        }
+      }
+    ],
+    "conditionalSimple": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Con más tiempo, yo tendría mucho trabajo."}, "text": {"en": "With more time, I would have a lot of work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En ese caso, tú tendrías mucho trabajo."}, "text": {"en": "In that case, you would have a lot of work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Si fuera posible, él tendría mucho trabajo."}, "text": {"en": "If possible, he would have a lot of work."}},
+          "She": {"sentence": {"es": "Con más tiempo, ella tendría mucho trabajo."}, "text": {"en": "With more time, she would have a lot of work."}},
+          "YouFormal": {"sentence": {"es": "En ese caso, usted tendría mucho trabajo."}, "text": {"en": "In that case, you would have a lot of work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Si fuera posible, nosotros tendríamos mucho trabajo."}, "text": {"en": "If possible, we would have a lot of work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Con más tiempo, vosotros tendríais mucho trabajo."}, "text": {"en": "With more time, you all would have a lot of work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En ese caso, ellos tendrían mucho trabajo."}, "text": {"en": "In that case, they would have a lot of work."}},
+          "YouPluralFormal": {"sentence": {"es": "Si fuera posible, ustedes tendrían mucho trabajo."}, "text": {"en": "If possible, you all would have a lot of work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En ese caso, tendría demasiado trabajo."}, "text": {"en": "In that case, I would have too much work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Tendrías demasiado trabajo si fuera posible?"}, "text": {"en": "Would you have too much work if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él tendría demasiado trabajo con más tiempo?"}, "text": {"en": "Would he have too much work with more time?"}},
+          "She": {"sentence": {"es": "¿Ella tendría demasiado trabajo en ese caso?"}, "text": {"en": "Would she have too much work in that case?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted tendría demasiado trabajo si fuera posible?"}, "text": {"en": "Would you have too much work if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Tendríamos demasiado trabajo con más tiempo?"}, "text": {"en": "Would we have too much work with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Tendríais demasiado trabajo en ese caso?"}, "text": {"en": "Would you all have too much work in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Tendrían demasiado trabajo si fuera posible?"}, "text": {"en": "Would they have too much work if possible?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes tendrían demasiado trabajo con más tiempo?"}, "text": {"en": "Would you all have too much work with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Si fuera posible, no tendría muchas cosas que hacer."}, "text": {"en": "If possible, I would not have a lot to do."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Con más tiempo, no tendrías muchas cosas que hacer."}, "text": {"en": "With more time, you would not have a lot to do."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En ese caso, él no tendría muchas cosas que hacer."}, "text": {"en": "In that case, he would not have a lot to do."}},
+          "She": {"sentence": {"es": "Si fuera posible, ella no tendría muchas cosas que hacer."}, "text": {"en": "If possible, she would not have a lot to do."}},
+          "YouFormal": {"sentence": {"es": "Con más tiempo, usted no tendría muchas cosas que hacer."}, "text": {"en": "With more time, you would not have a lot to do."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En ese caso, no tendríamos muchas cosas que hacer."}, "text": {"en": "In that case, we would not have a lot to do."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Si fuera posible, no tendríais muchas cosas que hacer."}, "text": {"en": "If possible, you all would not have a lot to do."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Con más tiempo, no tendrían muchas cosas que hacer."}, "text": {"en": "With more time, they would not have a lot to do."}},
+          "YouPluralFormal": {"sentence": {"es": "En ese caso, ustedes no tendrían muchas cosas que hacer."}, "text": {"en": "In that case, you all would not have a lot to do."}}
+        }
+      }
+    ],
+    "presentSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Es importante que yo tenga mucho trabajo."}, "text": {"en": "It is important for me to have a lot of work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Es importante que tú tengas mucho trabajo."}, "text": {"en": "It is important for you to have a lot of work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Es importante que él tenga mucho trabajo."}, "text": {"en": "It is important for him to have a lot of work."}},
+          "She": {"sentence": {"es": "Es importante que ella tenga mucho trabajo."}, "text": {"en": "It is important for her to have a lot of work."}},
+          "YouFormal": {"sentence": {"es": "Es importante que usted tenga mucho trabajo."}, "text": {"en": "It is important for you to have a lot of work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Es importante que nosotros tengamos mucho trabajo."}, "text": {"en": "It is important for us to have a lot of work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Es importante que vosotros tengáis mucho trabajo."}, "text": {"en": "It is important for you all to have a lot of work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Es importante que ellos tengan mucho trabajo."}, "text": {"en": "It is important for them to have a lot of work."}},
+          "YouPluralFormal": {"sentence": {"es": "Es importante que ustedes tengan mucho trabajo."}, "text": {"en": "It is important for you all to have a lot of work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Es necesario que tenga demasiado trabajo?"}, "text": {"en": "Is it necessary for me to have too much work?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Es necesario que tengas demasiado trabajo?"}, "text": {"en": "Is it necessary for you to have too much work?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Es necesario que él tenga demasiado trabajo?"}, "text": {"en": "Is it necessary for him to have too much work?"}},
+          "She": {"sentence": {"es": "¿Es necesario que ella tenga demasiado trabajo?"}, "text": {"en": "Is it necessary for her to have too much work?"}},
+          "YouFormal": {"sentence": {"es": "¿Es necesario que usted tenga demasiado trabajo?"}, "text": {"en": "Is it necessary for you to have too much work?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Es necesario que tengamos demasiado trabajo?"}, "text": {"en": "Is it necessary for us to have too much work?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Es necesario que tengáis demasiado trabajo?"}, "text": {"en": "Is it necessary for you all to have too much work?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Es necesario que tengan demasiado trabajo?"}, "text": {"en": "Is it necessary for them to have too much work?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Es necesario que ustedes tengan demasiado trabajo?"}, "text": {"en": "Is it necessary for you all to have too much work?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No es necesario que tenga muchas cosas que hacer."}, "text": {"en": "It is not necessary for me to have a lot to do."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No es necesario que tengas muchas cosas que hacer."}, "text": {"en": "It is not necessary for you to have a lot to do."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No es necesario que él tenga muchas cosas que hacer."}, "text": {"en": "It is not necessary for him to have a lot to do."}},
+          "She": {"sentence": {"es": "No es necesario que ella tenga muchas cosas que hacer."}, "text": {"en": "It is not necessary for her to have a lot to do."}},
+          "YouFormal": {"sentence": {"es": "No es necesario que usted tenga muchas cosas que hacer."}, "text": {"en": "It is not necessary for you to have a lot to do."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No es necesario que tengamos muchas cosas que hacer."}, "text": {"en": "It is not necessary for us to have a lot to do."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No es necesario que tengáis muchas cosas que hacer."}, "text": {"en": "It is not necessary for you all to have a lot to do."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No es necesario que tengan muchas cosas que hacer."}, "text": {"en": "It is not necessary for them to have a lot to do."}},
+          "YouPluralFormal": {"sentence": {"es": "No es necesario que ustedes tengan muchas cosas que hacer."}, "text": {"en": "It is not necessary for you all to have a lot to do."}}
+        }
+      }
+    ],
+    "imperfectSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Era importante que yo tuviera mucho trabajo."}, "text": {"en": "It was important for me to have a lot of work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Era importante que tú tuvieras mucho trabajo."}, "text": {"en": "It was important for you to have a lot of work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Era importante que él tuviera mucho trabajo."}, "text": {"en": "It was important for him to have a lot of work."}},
+          "She": {"sentence": {"es": "Era importante que ella tuviera mucho trabajo."}, "text": {"en": "It was important for her to have a lot of work."}},
+          "YouFormal": {"sentence": {"es": "Era importante que usted tuviera mucho trabajo."}, "text": {"en": "It was important for you to have a lot of work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Era importante que nosotros tuviéramos mucho trabajo."}, "text": {"en": "It was important for us to have a lot of work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Era importante que vosotros tuvierais mucho trabajo."}, "text": {"en": "It was important for you all to have a lot of work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Era importante que ellos tuvieran mucho trabajo."}, "text": {"en": "It was important for them to have a lot of work."}},
+          "YouPluralFormal": {"sentence": {"es": "Era importante que ustedes tuvieran mucho trabajo."}, "text": {"en": "It was important for you all to have a lot of work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Era necesario que tuviera demasiado trabajo?"}, "text": {"en": "Was it necessary for me to have too much work?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Era necesario que tuvieras demasiado trabajo?"}, "text": {"en": "Was it necessary for you to have too much work?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Era necesario que él tuviera demasiado trabajo?"}, "text": {"en": "Was it necessary for him to have too much work?"}},
+          "She": {"sentence": {"es": "¿Era necesario que ella tuviera demasiado trabajo?"}, "text": {"en": "Was it necessary for her to have too much work?"}},
+          "YouFormal": {"sentence": {"es": "¿Era necesario que usted tuviera demasiado trabajo?"}, "text": {"en": "Was it necessary for you to have too much work?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Era necesario que tuviéramos demasiado trabajo?"}, "text": {"en": "Was it necessary for us to have too much work?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Era necesario que tuvierais demasiado trabajo?"}, "text": {"en": "Was it necessary for you all to have too much work?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Era necesario que tuvieran demasiado trabajo?"}, "text": {"en": "Was it necessary for them to have too much work?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Era necesario que ustedes tuvieran demasiado trabajo?"}, "text": {"en": "Was it necessary for you all to have too much work?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No era necesario que tuviera muchas cosas que hacer."}, "text": {"en": "It was not necessary for me to have a lot to do."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No era necesario que tuvieras muchas cosas que hacer."}, "text": {"en": "It was not necessary for you to have a lot to do."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No era necesario que él tuviera muchas cosas que hacer."}, "text": {"en": "It was not necessary for him to have a lot to do."}},
+          "She": {"sentence": {"es": "No era necesario que ella tuviera muchas cosas que hacer."}, "text": {"en": "It was not necessary for her to have a lot to do."}},
+          "YouFormal": {"sentence": {"es": "No era necesario que usted tuviera muchas cosas que hacer."}, "text": {"en": "It was not necessary for you to have a lot to do."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No era necesario que tuviéramos muchas cosas que hacer."}, "text": {"en": "It was not necessary for us to have a lot to do."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No era necesario que tuvierais muchas cosas que hacer."}, "text": {"en": "It was not necessary for you all to have a lot to do."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No era necesario que tuvieran muchas cosas que hacer."}, "text": {"en": "It was not necessary for them to have a lot to do."}},
+          "YouPluralFormal": {"sentence": {"es": "No era necesario que ustedes tuvieran muchas cosas que hacer."}, "text": {"en": "It was not necessary for you all to have a lot to do."}}
         }
       }
     ]

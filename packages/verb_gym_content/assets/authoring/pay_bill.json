@@ -9,477 +9,1459 @@
     "meaning": {
       "en": {
         "short": "to pay the bill",
-        "description": "Practice to pay the bill in present, past, and future sentences."
+        "description": "Practice this meaning in varied everyday contexts and verb forms."
       },
       "es": {
         "short": "pagar la cuenta",
-        "description": "Practicar pagar la cuenta en frases de presente, pasado y futuro."
+        "description": "Practica este significado en situaciones cotidianas y distintas formas verbales."
       }
     }
-  },
+  }
+,
   "examples": {
     "presentIndicative": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo pago la cuenta."
-            },
-            "text": {
-              "en": "I pay the bill."
-            }
-          }
+          "I": {"sentence": {"es": "Por lo general, yo pago la cuenta."}, "text": {"en": "Usually, I pay the bill."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú pagas la cuenta."
-            },
-            "text": {
-              "en": "You pay the bill."
-            }
-          }
+          "You": {"sentence": {"es": "Normalmente, tú pagas la cuenta."}, "text": {"en": "Normally, you pay the bill."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él paga la cuenta."
-            },
-            "text": {
-              "en": "He pays the bill."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella paga la cuenta."
-            },
-            "text": {
-              "en": "She pays the bill."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted paga la cuenta."
-            },
-            "text": {
-              "en": "You pay the bill."
-            }
-          }
+          "He": {"sentence": {"es": "A menudo, él paga la cuenta."}, "text": {"en": "Often, he pays the bill."}},
+          "She": {"sentence": {"es": "A veces, ella paga la cuenta."}, "text": {"en": "Sometimes, she pays the bill."}},
+          "YouFormal": {"sentence": {"es": "Por lo general, usted paga la cuenta."}, "text": {"en": "Usually, you pay the bill."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros pagamos la cuenta."
-            },
-            "text": {
-              "en": "We pay the bill."
-            }
-          }
+          "We": {"sentence": {"es": "Normalmente, nosotros pagamos la cuenta."}, "text": {"en": "Normally, we pay the bill."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros pagáis la cuenta."
-            },
-            "text": {
-              "en": "You pay the bill."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "A menudo, vosotros pagáis la cuenta."}, "text": {"en": "Often, you all pay the bill."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos pagan la cuenta."
-            },
-            "text": {
-              "en": "They pay the bill."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes pagan la cuenta."
-            },
-            "text": {
-              "en": "You pay the bill."
-            }
-          }
+          "They": {"sentence": {"es": "A veces, ellos pagan la cuenta."}, "text": {"en": "Sometimes, they pay the bill."}},
+          "YouPluralFormal": {"sentence": {"es": "Por lo general, ustedes pagan la cuenta."}, "text": {"en": "Usually, you all pay the bill."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Normalmente, pago con tarjeta."}, "text": {"en": "Normally, I pay by card."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Pagas con tarjeta?"}, "text": {"en": "Do you pay by card?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él paga con tarjeta?"}, "text": {"en": "Does he pay by card?"}},
+          "She": {"sentence": {"es": "¿Ella paga con tarjeta?"}, "text": {"en": "Does she pay by card?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted paga con tarjeta?"}, "text": {"en": "Do you pay by card?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Pagamos con tarjeta?"}, "text": {"en": "Do we pay by card?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Pagáis con tarjeta?"}, "text": {"en": "Do you all pay by card?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Pagan con tarjeta?"}, "text": {"en": "Do they pay by card?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes pagan con tarjeta?"}, "text": {"en": "Do you all pay by card?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "A menudo, no pago en efectivo."}, "text": {"en": "Often, I do not pay in cash."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "A veces, no pagas en efectivo."}, "text": {"en": "Sometimes, you do not pay in cash."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Por lo general, él no paga en efectivo."}, "text": {"en": "Usually, he does not pay in cash."}},
+          "She": {"sentence": {"es": "Normalmente, ella no paga en efectivo."}, "text": {"en": "Normally, she does not pay in cash."}},
+          "YouFormal": {"sentence": {"es": "A menudo, usted no paga en efectivo."}, "text": {"en": "Often, you do not pay in cash."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "A veces, no pagamos en efectivo."}, "text": {"en": "Sometimes, we do not pay in cash."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Por lo general, no pagáis en efectivo."}, "text": {"en": "Usually, you all do not pay in cash."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Normalmente, no pagan en efectivo."}, "text": {"en": "Normally, they do not pay in cash."}},
+          "YouPluralFormal": {"sentence": {"es": "A menudo, ustedes no pagan en efectivo."}, "text": {"en": "Often, you all do not pay in cash."}}
+        }
+      }
+    ],
+    "presentPerfect": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Últimamente, yo he pagado la cuenta."}, "text": {"en": "Lately, I have paid the bill."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Hoy, tú has pagado la cuenta."}, "text": {"en": "Today, you have paid the bill."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Esta semana, él ha pagado la cuenta."}, "text": {"en": "This week, he has paid the bill."}},
+          "She": {"sentence": {"es": "Esta mañana, ella ha pagado la cuenta."}, "text": {"en": "This morning, she has paid the bill."}},
+          "YouFormal": {"sentence": {"es": "Últimamente, usted ha pagado la cuenta."}, "text": {"en": "Lately, you have paid the bill."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Hoy, nosotros hemos pagado la cuenta."}, "text": {"en": "Today, we have paid the bill."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta semana, vosotros habéis pagado la cuenta."}, "text": {"en": "This week, you all have paid the bill."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Esta mañana, ellos han pagado la cuenta."}, "text": {"en": "This morning, they have paid the bill."}},
+          "YouPluralFormal": {"sentence": {"es": "Últimamente, ustedes han pagado la cuenta."}, "text": {"en": "Lately, you all have paid the bill."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Hoy, he pagado con tarjeta."}, "text": {"en": "Today, I have paid by card."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Has pagado con tarjeta esta semana?"}, "text": {"en": "Have you paid by card this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él ha pagado con tarjeta esta mañana?"}, "text": {"en": "Has he paid by card this morning?"}},
+          "She": {"sentence": {"es": "¿Ella ha pagado con tarjeta últimamente?"}, "text": {"en": "Has she paid by card lately?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted ha pagado con tarjeta hoy?"}, "text": {"en": "Have you paid by card today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Hemos pagado con tarjeta esta semana?"}, "text": {"en": "Have we paid by card this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Habéis pagado con tarjeta esta mañana?"}, "text": {"en": "Have you all paid by card this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Han pagado con tarjeta últimamente?"}, "text": {"en": "Have they paid by card lately?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes han pagado con tarjeta hoy?"}, "text": {"en": "Have you all paid by card today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todavía no he pagado en efectivo."}, "text": {"en": "I have not paid in cash yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todavía no has pagado en efectivo."}, "text": {"en": "You have not paid in cash yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él todavía no ha pagado en efectivo."}, "text": {"en": "He has not paid in cash yet."}},
+          "She": {"sentence": {"es": "Ella todavía no ha pagado en efectivo."}, "text": {"en": "She has not paid in cash yet."}},
+          "YouFormal": {"sentence": {"es": "Usted todavía no ha pagado en efectivo."}, "text": {"en": "You have not paid in cash yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todavía no hemos pagado en efectivo."}, "text": {"en": "We have not paid in cash yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todavía no habéis pagado en efectivo."}, "text": {"en": "You all have not paid in cash yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todavía no han pagado en efectivo."}, "text": {"en": "They have not paid in cash yet."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes todavía no han pagado en efectivo."}, "text": {"en": "You all have not paid in cash yet."}}
         }
       }
     ],
     "preterite": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo pagué la cuenta ayer."
-            },
-            "text": {
-              "en": "I paid the bill yesterday."
-            }
-          }
+          "I": {"sentence": {"es": "Hace dos días, yo pagué la cuenta."}, "text": {"en": "Two days ago, I paid the bill."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú pagaste la cuenta ayer."
-            },
-            "text": {
-              "en": "You paid the bill yesterday."
-            }
-          }
+          "You": {"sentence": {"es": "El otro día, tú pagaste la cuenta."}, "text": {"en": "The other day, you paid the bill."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él pagó la cuenta ayer."
-            },
-            "text": {
-              "en": "He paid the bill yesterday."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella pagó la cuenta ayer."
-            },
-            "text": {
-              "en": "She paid the bill yesterday."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted pagó la cuenta ayer."
-            },
-            "text": {
-              "en": "You paid the bill yesterday."
-            }
-          }
+          "He": {"sentence": {"es": "Anoche, él pagó la cuenta."}, "text": {"en": "Last night, he paid the bill."}},
+          "She": {"sentence": {"es": "Ayer, ella pagó la cuenta."}, "text": {"en": "Yesterday, she paid the bill."}},
+          "YouFormal": {"sentence": {"es": "El lunes pasado, usted pagó la cuenta."}, "text": {"en": "Last Monday, you paid the bill."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros pagamos la cuenta ayer."
-            },
-            "text": {
-              "en": "We paid the bill yesterday."
-            }
-          }
+          "We": {"sentence": {"es": "La semana pasada, nosotros pagamos la cuenta."}, "text": {"en": "Last week, we paid the bill."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros pagasteis la cuenta ayer."
-            },
-            "text": {
-              "en": "You paid the bill yesterday."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Hace dos días, vosotros pagasteis la cuenta."}, "text": {"en": "Two days ago, you all paid the bill."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos pagaron la cuenta ayer."
-            },
-            "text": {
-              "en": "They paid the bill yesterday."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes pagaron la cuenta ayer."
-            },
-            "text": {
-              "en": "You paid the bill yesterday."
-            }
-          }
+          "They": {"sentence": {"es": "El otro día, ellos pagaron la cuenta."}, "text": {"en": "The other day, they paid the bill."}},
+          "YouPluralFormal": {"sentence": {"es": "Anoche, ustedes pagaron la cuenta."}, "text": {"en": "Last night, you all paid the bill."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "El otro día, pagué con tarjeta."}, "text": {"en": "The other day, I paid by card."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Pagaste con tarjeta anoche?"}, "text": {"en": "Did you pay by card last night?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él pagó con tarjeta ayer?"}, "text": {"en": "Did he pay by card yesterday?"}},
+          "She": {"sentence": {"es": "¿Ella pagó con tarjeta el lunes pasado?"}, "text": {"en": "Did she pay by card last Monday?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted pagó con tarjeta la semana pasada?"}, "text": {"en": "Did you pay by card last week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Pagamos con tarjeta hace dos días?"}, "text": {"en": "Did we pay by card two days ago?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Pagasteis con tarjeta el otro día?"}, "text": {"en": "Did you all pay by card the other day?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Pagaron con tarjeta anoche?"}, "text": {"en": "Did they pay by card last night?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes pagaron con tarjeta ayer?"}, "text": {"en": "Did you all pay by card yesterday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Anoche, no pagué en efectivo."}, "text": {"en": "Last night, I did not pay in cash."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Ayer, no pagaste en efectivo."}, "text": {"en": "Yesterday, you did not pay in cash."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "El lunes pasado, él no pagó en efectivo."}, "text": {"en": "Last Monday, he did not pay in cash."}},
+          "She": {"sentence": {"es": "La semana pasada, ella no pagó en efectivo."}, "text": {"en": "Last week, she did not pay in cash."}},
+          "YouFormal": {"sentence": {"es": "Hace dos días, usted no pagó en efectivo."}, "text": {"en": "Two days ago, you did not pay in cash."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "El otro día, no pagamos en efectivo."}, "text": {"en": "The other day, we did not pay in cash."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Anoche, no pagasteis en efectivo."}, "text": {"en": "Last night, you all did not pay in cash."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Ayer, no pagaron en efectivo."}, "text": {"en": "Yesterday, they did not pay in cash."}},
+          "YouPluralFormal": {"sentence": {"es": "El lunes pasado, ustedes no pagaron en efectivo."}, "text": {"en": "Last Monday, you all did not pay in cash."}}
+        }
+      }
+    ],
+    "imperfectIndicative": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todos los días en aquella época, yo pagaba la cuenta."}, "text": {"en": "Every day back then, I used to pay the bill."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Antes, tú pagabas la cuenta."}, "text": {"en": "In the past, you used to pay the bill."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En aquella época, él pagaba la cuenta."}, "text": {"en": "Back then, he used to pay the bill."}},
+          "She": {"sentence": {"es": "Por aquel entonces, ella pagaba la cuenta."}, "text": {"en": "At that time, she used to pay the bill."}},
+          "YouFormal": {"sentence": {"es": "Todos los días en aquella época, usted pagaba la cuenta."}, "text": {"en": "Every day back then, you used to pay the bill."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Antes, nosotros pagábamos la cuenta."}, "text": {"en": "In the past, we used to pay the bill."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En aquella época, vosotros pagabais la cuenta."}, "text": {"en": "Back then, you all used to pay the bill."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Por aquel entonces, ellos pagaban la cuenta."}, "text": {"en": "At that time, they used to pay the bill."}},
+          "YouPluralFormal": {"sentence": {"es": "Todos los días en aquella época, ustedes pagaban la cuenta."}, "text": {"en": "Every day back then, you all used to pay the bill."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Antes, pagaba con tarjeta."}, "text": {"en": "In the past, I used to pay by card."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Pagabas con tarjeta en aquella época?"}, "text": {"en": "Did you use to pay by card back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él pagaba con tarjeta por aquel entonces?"}, "text": {"en": "Did he use to pay by card at that time?"}},
+          "She": {"sentence": {"es": "¿Ella pagaba con tarjeta todos los días en aquella época?"}, "text": {"en": "Did she use to pay by card every day back then?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted pagaba con tarjeta antes?"}, "text": {"en": "Did you use to pay by card in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Pagábamos con tarjeta en aquella época?"}, "text": {"en": "Did we use to pay by card back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Pagabais con tarjeta por aquel entonces?"}, "text": {"en": "Did you all use to pay by card at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Pagaban con tarjeta todos los días en aquella época?"}, "text": {"en": "Did they use to pay by card every day back then?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes pagaban con tarjeta antes?"}, "text": {"en": "Did you all use to pay by card in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En aquella época, no pagaba en efectivo."}, "text": {"en": "Back then, I did not use to pay in cash."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Por aquel entonces, no pagabas en efectivo."}, "text": {"en": "At that time, you did not use to pay in cash."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Todos los días en aquella época, él no pagaba en efectivo."}, "text": {"en": "Every day back then, he did not use to pay in cash."}},
+          "She": {"sentence": {"es": "Antes, ella no pagaba en efectivo."}, "text": {"en": "In the past, she did not use to pay in cash."}},
+          "YouFormal": {"sentence": {"es": "En aquella época, usted no pagaba en efectivo."}, "text": {"en": "Back then, you did not use to pay in cash."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Por aquel entonces, no pagábamos en efectivo."}, "text": {"en": "At that time, we did not use to pay in cash."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todos los días en aquella época, no pagabais en efectivo."}, "text": {"en": "Every day back then, you all did not use to pay in cash."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Antes, no pagaban en efectivo."}, "text": {"en": "In the past, they did not use to pay in cash."}},
+          "YouPluralFormal": {"sentence": {"es": "En aquella época, ustedes no pagaban en efectivo."}, "text": {"en": "Back then, you all did not use to pay in cash."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Cuando sonó el teléfono, yo pagaba la cuenta."}, "text": {"en": "When the phone rang, I was paying the bill."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Cuando sonó el teléfono, tú pagabas la cuenta."}, "text": {"en": "When the phone rang, you were paying the bill."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Cuando sonó el teléfono, él pagaba la cuenta."}, "text": {"en": "When the phone rang, he was paying the bill."}},
+          "She": {"sentence": {"es": "Cuando sonó el teléfono, ella pagaba la cuenta."}, "text": {"en": "When the phone rang, she was paying the bill."}},
+          "YouFormal": {"sentence": {"es": "Cuando sonó el teléfono, usted pagaba la cuenta."}, "text": {"en": "When the phone rang, you were paying the bill."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Cuando sonó el teléfono, nosotros pagábamos la cuenta."}, "text": {"en": "When the phone rang, we were paying the bill."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Cuando sonó el teléfono, vosotros pagabais la cuenta."}, "text": {"en": "When the phone rang, you all were paying the bill."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Cuando sonó el teléfono, ellos pagaban la cuenta."}, "text": {"en": "When the phone rang, they were paying the bill."}},
+          "YouPluralFormal": {"sentence": {"es": "Cuando sonó el teléfono, ustedes pagaban la cuenta."}, "text": {"en": "When the phone rang, you all were paying the bill."}}
+        }
+      }
+    ],
+    "nearFuture": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta tarde, yo voy a pagar la cuenta."}, "text": {"en": "This afternoon, I am going to pay the bill."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Dentro de un rato, tú vas a pagar la cuenta."}, "text": {"en": "In a little while, you are going to pay the bill."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Este fin de semana, él va a pagar la cuenta."}, "text": {"en": "This weekend, he is going to pay the bill."}},
+          "She": {"sentence": {"es": "En unos minutos, ella va a pagar la cuenta."}, "text": {"en": "In a few minutes, she is going to pay the bill."}},
+          "YouFormal": {"sentence": {"es": "Mañana, usted va a pagar la cuenta."}, "text": {"en": "Tomorrow, you are going to pay the bill."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Esta tarde, nosotros vamos a pagar la cuenta."}, "text": {"en": "This afternoon, we are going to pay the bill."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Dentro de un rato, vosotros vais a pagar la cuenta."}, "text": {"en": "In a little while, you all are going to pay the bill."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Este fin de semana, ellos van a pagar la cuenta."}, "text": {"en": "This weekend, they are going to pay the bill."}},
+          "YouPluralFormal": {"sentence": {"es": "En unos minutos, ustedes van a pagar la cuenta."}, "text": {"en": "In a few minutes, you all are going to pay the bill."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Dentro de un rato, voy a pagar con tarjeta."}, "text": {"en": "In a little while, I am going to pay by card."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Vas a pagar con tarjeta este fin de semana?"}, "text": {"en": "Are you going to pay by card this weekend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él va a pagar con tarjeta en unos minutos?"}, "text": {"en": "Is he going to pay by card in a few minutes?"}},
+          "She": {"sentence": {"es": "¿Ella va a pagar con tarjeta mañana?"}, "text": {"en": "Is she going to pay by card tomorrow?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted va a pagar con tarjeta esta tarde?"}, "text": {"en": "Are you going to pay by card this afternoon?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Vamos a pagar con tarjeta dentro de un rato?"}, "text": {"en": "Are we going to pay by card in a little while?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Vais a pagar con tarjeta este fin de semana?"}, "text": {"en": "Are you all going to pay by card this weekend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Van a pagar con tarjeta en unos minutos?"}, "text": {"en": "Are they going to pay by card in a few minutes?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes van a pagar con tarjeta mañana?"}, "text": {"en": "Are you all going to pay by card tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Este fin de semana, no voy a pagar en efectivo."}, "text": {"en": "This weekend, I am not going to pay in cash."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En unos minutos, no vas a pagar en efectivo."}, "text": {"en": "In a few minutes, you are not going to pay in cash."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Mañana, él no va a pagar en efectivo."}, "text": {"en": "Tomorrow, he is not going to pay in cash."}},
+          "She": {"sentence": {"es": "Esta tarde, ella no va a pagar en efectivo."}, "text": {"en": "This afternoon, she is not going to pay in cash."}},
+          "YouFormal": {"sentence": {"es": "Dentro de un rato, usted no va a pagar en efectivo."}, "text": {"en": "In a little while, you are not going to pay in cash."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Este fin de semana, no vamos a pagar en efectivo."}, "text": {"en": "This weekend, we are not going to pay in cash."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En unos minutos, no vais a pagar en efectivo."}, "text": {"en": "In a few minutes, you all are not going to pay in cash."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Mañana, no van a pagar en efectivo."}, "text": {"en": "Tomorrow, they are not going to pay in cash."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta tarde, ustedes no van a pagar en efectivo."}, "text": {"en": "This afternoon, you all are not going to pay in cash."}}
         }
       }
     ],
     "futureSimple": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo pagaré la cuenta mañana."
-            },
-            "text": {
-              "en": "I will pay the bill tomorrow."
-            }
-          }
+          "I": {"sentence": {"es": "Mañana, yo pagaré la cuenta."}, "text": {"en": "Tomorrow, I will pay the bill."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú pagarás la cuenta mañana."
-            },
-            "text": {
-              "en": "You will pay the bill tomorrow."
-            }
-          }
+          "You": {"sentence": {"es": "La semana que viene, tú pagarás la cuenta."}, "text": {"en": "Next week, you will pay the bill."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él pagará la cuenta mañana."
-            },
-            "text": {
-              "en": "He will pay the bill tomorrow."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella pagará la cuenta mañana."
-            },
-            "text": {
-              "en": "She will pay the bill tomorrow."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted pagará la cuenta mañana."
-            },
-            "text": {
-              "en": "You will pay the bill tomorrow."
-            }
-          }
+          "He": {"sentence": {"es": "Más tarde, él pagará la cuenta."}, "text": {"en": "Later, he will pay the bill."}},
+          "She": {"sentence": {"es": "Dentro de dos días, ella pagará la cuenta."}, "text": {"en": "In two days, she will pay the bill."}},
+          "YouFormal": {"sentence": {"es": "Esta noche, usted pagará la cuenta."}, "text": {"en": "Tonight, you will pay the bill."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros pagaremos la cuenta mañana."
-            },
-            "text": {
-              "en": "We will pay the bill tomorrow."
-            }
-          }
+          "We": {"sentence": {"es": "Mañana, nosotros pagaremos la cuenta."}, "text": {"en": "Tomorrow, we will pay the bill."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros pagaréis la cuenta mañana."
-            },
-            "text": {
-              "en": "You will pay the bill tomorrow."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "La semana que viene, vosotros pagaréis la cuenta."}, "text": {"en": "Next week, you all will pay the bill."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos pagarán la cuenta mañana."
-            },
-            "text": {
-              "en": "They will pay the bill tomorrow."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes pagarán la cuenta mañana."
-            },
-            "text": {
-              "en": "You will pay the bill tomorrow."
-            }
-          }
+          "They": {"sentence": {"es": "Más tarde, ellos pagarán la cuenta."}, "text": {"en": "Later, they will pay the bill."}},
+          "YouPluralFormal": {"sentence": {"es": "Dentro de dos días, ustedes pagarán la cuenta."}, "text": {"en": "In two days, you all will pay the bill."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "La semana que viene, pagaré con tarjeta."}, "text": {"en": "Next week, I will pay by card."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Pagarás con tarjeta más tarde?"}, "text": {"en": "Will you pay by card later?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él pagará con tarjeta dentro de dos días?"}, "text": {"en": "Will he pay by card in two days?"}},
+          "She": {"sentence": {"es": "¿Ella pagará con tarjeta esta noche?"}, "text": {"en": "Will she pay by card tonight?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted pagará con tarjeta mañana?"}, "text": {"en": "Will you pay by card tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Pagaremos con tarjeta la semana que viene?"}, "text": {"en": "Will we pay by card next week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Pagaréis con tarjeta más tarde?"}, "text": {"en": "Will you all pay by card later?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Pagarán con tarjeta dentro de dos días?"}, "text": {"en": "Will they pay by card in two days?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes pagarán con tarjeta esta noche?"}, "text": {"en": "Will you all pay by card tonight?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Más tarde, no pagaré en efectivo."}, "text": {"en": "Later, I will not pay in cash."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Dentro de dos días, no pagarás en efectivo."}, "text": {"en": "In two days, you will not pay in cash."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Esta noche, él no pagará en efectivo."}, "text": {"en": "Tonight, he will not pay in cash."}},
+          "She": {"sentence": {"es": "Mañana, ella no pagará en efectivo."}, "text": {"en": "Tomorrow, she will not pay in cash."}},
+          "YouFormal": {"sentence": {"es": "La semana que viene, usted no pagará en efectivo."}, "text": {"en": "Next week, you will not pay in cash."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Más tarde, no pagaremos en efectivo."}, "text": {"en": "Later, we will not pay in cash."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Dentro de dos días, no pagaréis en efectivo."}, "text": {"en": "In two days, you all will not pay in cash."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Esta noche, no pagarán en efectivo."}, "text": {"en": "Tonight, they will not pay in cash."}},
+          "YouPluralFormal": {"sentence": {"es": "Mañana, ustedes no pagarán en efectivo."}, "text": {"en": "Tomorrow, you all will not pay in cash."}}
+        }
+      }
+    ],
+    "conditionalSimple": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En ese caso, yo pagaría la cuenta."}, "text": {"en": "In that case, I would pay the bill."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Si fuera posible, tú pagarías la cuenta."}, "text": {"en": "If possible, you would pay the bill."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Con más tiempo, él pagaría la cuenta."}, "text": {"en": "With more time, he would pay the bill."}},
+          "She": {"sentence": {"es": "En ese caso, ella pagaría la cuenta."}, "text": {"en": "In that case, she would pay the bill."}},
+          "YouFormal": {"sentence": {"es": "Si fuera posible, usted pagaría la cuenta."}, "text": {"en": "If possible, you would pay the bill."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Con más tiempo, nosotros pagaríamos la cuenta."}, "text": {"en": "With more time, we would pay the bill."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En ese caso, vosotros pagaríais la cuenta."}, "text": {"en": "In that case, you all would pay the bill."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Si fuera posible, ellos pagarían la cuenta."}, "text": {"en": "If possible, they would pay the bill."}},
+          "YouPluralFormal": {"sentence": {"es": "Con más tiempo, ustedes pagarían la cuenta."}, "text": {"en": "With more time, you all would pay the bill."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Si fuera posible, pagaría con tarjeta."}, "text": {"en": "If possible, I would pay by card."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Pagarías con tarjeta con más tiempo?"}, "text": {"en": "Would you pay by card with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él pagaría con tarjeta en ese caso?"}, "text": {"en": "Would he pay by card in that case?"}},
+          "She": {"sentence": {"es": "¿Ella pagaría con tarjeta si fuera posible?"}, "text": {"en": "Would she pay by card if possible?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted pagaría con tarjeta con más tiempo?"}, "text": {"en": "Would you pay by card with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Pagaríamos con tarjeta en ese caso?"}, "text": {"en": "Would we pay by card in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Pagaríais con tarjeta si fuera posible?"}, "text": {"en": "Would you all pay by card if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Pagarían con tarjeta con más tiempo?"}, "text": {"en": "Would they pay by card with more time?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes pagarían con tarjeta en ese caso?"}, "text": {"en": "Would you all pay by card in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Con más tiempo, no pagaría en efectivo."}, "text": {"en": "With more time, I would not pay in cash."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En ese caso, no pagarías en efectivo."}, "text": {"en": "In that case, you would not pay in cash."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Si fuera posible, él no pagaría en efectivo."}, "text": {"en": "If possible, he would not pay in cash."}},
+          "She": {"sentence": {"es": "Con más tiempo, ella no pagaría en efectivo."}, "text": {"en": "With more time, she would not pay in cash."}},
+          "YouFormal": {"sentence": {"es": "En ese caso, usted no pagaría en efectivo."}, "text": {"en": "In that case, you would not pay in cash."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Si fuera posible, no pagaríamos en efectivo."}, "text": {"en": "If possible, we would not pay in cash."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Con más tiempo, no pagaríais en efectivo."}, "text": {"en": "With more time, you all would not pay in cash."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En ese caso, no pagarían en efectivo."}, "text": {"en": "In that case, they would not pay in cash."}},
+          "YouPluralFormal": {"sentence": {"es": "Si fuera posible, ustedes no pagarían en efectivo."}, "text": {"en": "If possible, you all would not pay in cash."}}
+        }
+      }
+    ],
+    "presentSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Es importante que yo pague la cuenta."}, "text": {"en": "It is important for me to pay the bill."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Es importante que tú pagues la cuenta."}, "text": {"en": "It is important for you to pay the bill."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Es importante que él pague la cuenta."}, "text": {"en": "It is important for him to pay the bill."}},
+          "She": {"sentence": {"es": "Es importante que ella pague la cuenta."}, "text": {"en": "It is important for her to pay the bill."}},
+          "YouFormal": {"sentence": {"es": "Es importante que usted pague la cuenta."}, "text": {"en": "It is important for you to pay the bill."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Es importante que nosotros paguemos la cuenta."}, "text": {"en": "It is important for us to pay the bill."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Es importante que vosotros paguéis la cuenta."}, "text": {"en": "It is important for you all to pay the bill."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Es importante que ellos paguen la cuenta."}, "text": {"en": "It is important for them to pay the bill."}},
+          "YouPluralFormal": {"sentence": {"es": "Es importante que ustedes paguen la cuenta."}, "text": {"en": "It is important for you all to pay the bill."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Es necesario que pague con tarjeta?"}, "text": {"en": "Is it necessary for me to pay by card?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Es necesario que pagues con tarjeta?"}, "text": {"en": "Is it necessary for you to pay by card?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Es necesario que él pague con tarjeta?"}, "text": {"en": "Is it necessary for him to pay by card?"}},
+          "She": {"sentence": {"es": "¿Es necesario que ella pague con tarjeta?"}, "text": {"en": "Is it necessary for her to pay by card?"}},
+          "YouFormal": {"sentence": {"es": "¿Es necesario que usted pague con tarjeta?"}, "text": {"en": "Is it necessary for you to pay by card?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Es necesario que paguemos con tarjeta?"}, "text": {"en": "Is it necessary for us to pay by card?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Es necesario que paguéis con tarjeta?"}, "text": {"en": "Is it necessary for you all to pay by card?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Es necesario que paguen con tarjeta?"}, "text": {"en": "Is it necessary for them to pay by card?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Es necesario que ustedes paguen con tarjeta?"}, "text": {"en": "Is it necessary for you all to pay by card?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No es necesario que pague en efectivo."}, "text": {"en": "It is not necessary for me to pay in cash."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No es necesario que pagues en efectivo."}, "text": {"en": "It is not necessary for you to pay in cash."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No es necesario que él pague en efectivo."}, "text": {"en": "It is not necessary for him to pay in cash."}},
+          "She": {"sentence": {"es": "No es necesario que ella pague en efectivo."}, "text": {"en": "It is not necessary for her to pay in cash."}},
+          "YouFormal": {"sentence": {"es": "No es necesario que usted pague en efectivo."}, "text": {"en": "It is not necessary for you to pay in cash."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No es necesario que paguemos en efectivo."}, "text": {"en": "It is not necessary for us to pay in cash."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No es necesario que paguéis en efectivo."}, "text": {"en": "It is not necessary for you all to pay in cash."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No es necesario que paguen en efectivo."}, "text": {"en": "It is not necessary for them to pay in cash."}},
+          "YouPluralFormal": {"sentence": {"es": "No es necesario que ustedes paguen en efectivo."}, "text": {"en": "It is not necessary for you all to pay in cash."}}
+        }
+      }
+    ],
+    "imperfectSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Era importante que yo pagara la cuenta."}, "text": {"en": "It was important for me to pay the bill."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Era importante que tú pagaras la cuenta."}, "text": {"en": "It was important for you to pay the bill."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Era importante que él pagara la cuenta."}, "text": {"en": "It was important for him to pay the bill."}},
+          "She": {"sentence": {"es": "Era importante que ella pagara la cuenta."}, "text": {"en": "It was important for her to pay the bill."}},
+          "YouFormal": {"sentence": {"es": "Era importante que usted pagara la cuenta."}, "text": {"en": "It was important for you to pay the bill."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Era importante que nosotros pagáramos la cuenta."}, "text": {"en": "It was important for us to pay the bill."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Era importante que vosotros pagarais la cuenta."}, "text": {"en": "It was important for you all to pay the bill."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Era importante que ellos pagaran la cuenta."}, "text": {"en": "It was important for them to pay the bill."}},
+          "YouPluralFormal": {"sentence": {"es": "Era importante que ustedes pagaran la cuenta."}, "text": {"en": "It was important for you all to pay the bill."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Era necesario que pagara con tarjeta?"}, "text": {"en": "Was it necessary for me to pay by card?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Era necesario que pagaras con tarjeta?"}, "text": {"en": "Was it necessary for you to pay by card?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Era necesario que él pagara con tarjeta?"}, "text": {"en": "Was it necessary for him to pay by card?"}},
+          "She": {"sentence": {"es": "¿Era necesario que ella pagara con tarjeta?"}, "text": {"en": "Was it necessary for her to pay by card?"}},
+          "YouFormal": {"sentence": {"es": "¿Era necesario que usted pagara con tarjeta?"}, "text": {"en": "Was it necessary for you to pay by card?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Era necesario que pagáramos con tarjeta?"}, "text": {"en": "Was it necessary for us to pay by card?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Era necesario que pagarais con tarjeta?"}, "text": {"en": "Was it necessary for you all to pay by card?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Era necesario que pagaran con tarjeta?"}, "text": {"en": "Was it necessary for them to pay by card?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Era necesario que ustedes pagaran con tarjeta?"}, "text": {"en": "Was it necessary for you all to pay by card?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No era necesario que pagara en efectivo."}, "text": {"en": "It was not necessary for me to pay in cash."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No era necesario que pagaras en efectivo."}, "text": {"en": "It was not necessary for you to pay in cash."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No era necesario que él pagara en efectivo."}, "text": {"en": "It was not necessary for him to pay in cash."}},
+          "She": {"sentence": {"es": "No era necesario que ella pagara en efectivo."}, "text": {"en": "It was not necessary for her to pay in cash."}},
+          "YouFormal": {"sentence": {"es": "No era necesario que usted pagara en efectivo."}, "text": {"en": "It was not necessary for you to pay in cash."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No era necesario que pagáramos en efectivo."}, "text": {"en": "It was not necessary for us to pay in cash."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No era necesario que pagarais en efectivo."}, "text": {"en": "It was not necessary for you all to pay in cash."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No era necesario que pagaran en efectivo."}, "text": {"en": "It was not necessary for them to pay in cash."}},
+          "YouPluralFormal": {"sentence": {"es": "No era necesario que ustedes pagaran en efectivo."}, "text": {"en": "It was not necessary for you all to pay in cash."}}
         }
       }
     ]

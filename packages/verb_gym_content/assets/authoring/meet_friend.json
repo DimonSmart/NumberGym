@@ -8,478 +8,1409 @@
     "id": "meet_friend",
     "meaning": {
       "en": {
-        "short": "to meet a friend",
-        "description": "Practice to meet a friend in present, past, and future sentences."
+        "short": "to meet up with a friend",
+        "description": "Practice this meaning in varied everyday contexts and verb forms."
       },
       "es": {
         "short": "quedar con un amigo",
-        "description": "Practicar quedar con un amigo en frases de presente, pasado y futuro."
+        "description": "Practica este significado en situaciones cotidianas y distintas formas verbales."
       }
     }
-  },
+  }
+,
   "examples": {
     "presentIndicative": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo quedo con un amigo."
-            },
-            "text": {
-              "en": "I meet a friend."
-            }
-          }
+          "I": {"sentence": {"es": "Por lo general, yo quedo con un amigo."}, "text": {"en": "Usually, I meet up with a friend."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú quedas con un amigo."
-            },
-            "text": {
-              "en": "You meet a friend."
-            }
-          }
+          "You": {"sentence": {"es": "Normalmente, tú quedas con un amigo."}, "text": {"en": "Normally, you meet up with a friend."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él queda con un amigo."
-            },
-            "text": {
-              "en": "He meets a friend."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella queda con un amigo."
-            },
-            "text": {
-              "en": "She meets a friend."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted queda con un amigo."
-            },
-            "text": {
-              "en": "You meet a friend."
-            }
-          }
+          "He": {"sentence": {"es": "A menudo, él queda con un amigo."}, "text": {"en": "Often, he meets up with a friend."}},
+          "She": {"sentence": {"es": "A veces, ella queda con un amigo."}, "text": {"en": "Sometimes, she meets up with a friend."}},
+          "YouFormal": {"sentence": {"es": "Por lo general, usted queda con un amigo."}, "text": {"en": "Usually, you meet up with a friend."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros quedamos con un amigo."
-            },
-            "text": {
-              "en": "We meet a friend."
-            }
-          }
+          "We": {"sentence": {"es": "Normalmente, nosotros quedamos con un amigo."}, "text": {"en": "Normally, we meet up with a friend."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros quedáis con un amigo."
-            },
-            "text": {
-              "en": "You meet a friend."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "A menudo, vosotros quedáis con un amigo."}, "text": {"en": "Often, you all meet up with a friend."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos quedan con un amigo."
-            },
-            "text": {
-              "en": "They meet a friend."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes quedan con un amigo."
-            },
-            "text": {
-              "en": "You meet a friend."
-            }
-          }
+          "They": {"sentence": {"es": "A veces, ellos quedan con un amigo."}, "text": {"en": "Sometimes, they meet up with a friend."}},
+          "YouPluralFormal": {"sentence": {"es": "Por lo general, ustedes quedan con un amigo."}, "text": {"en": "Usually, you all meet up with a friend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Normalmente, quedo con Ana."}, "text": {"en": "Normally, I meet up with Ana."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Quedas con Ana?"}, "text": {"en": "Do you meet up with Ana?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él queda con Ana?"}, "text": {"en": "Does he meet up with Ana?"}},
+          "She": {"sentence": {"es": "¿Ella queda con Ana?"}, "text": {"en": "Does she meet up with Ana?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted queda con Ana?"}, "text": {"en": "Do you meet up with Ana?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Quedamos con Ana?"}, "text": {"en": "Do we meet up with Ana?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Quedáis con Ana?"}, "text": {"en": "Do you all meet up with Ana?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Quedan con Ana?"}, "text": {"en": "Do they meet up with Ana?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes quedan con Ana?"}, "text": {"en": "Do you all meet up with Ana?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "A menudo, no quedo con los compañeros."}, "text": {"en": "Often, I do not meet up with the colleagues."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "A veces, no quedas con los compañeros."}, "text": {"en": "Sometimes, you do not meet up with the colleagues."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Por lo general, él no queda con los compañeros."}, "text": {"en": "Usually, he does not meet up with the colleagues."}},
+          "She": {"sentence": {"es": "Normalmente, ella no queda con los compañeros."}, "text": {"en": "Normally, she does not meet up with the colleagues."}},
+          "YouFormal": {"sentence": {"es": "A menudo, usted no queda con los compañeros."}, "text": {"en": "Often, you do not meet up with the colleagues."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "A veces, no quedamos con los compañeros."}, "text": {"en": "Sometimes, we do not meet up with the colleagues."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Por lo general, no quedáis con los compañeros."}, "text": {"en": "Usually, you all do not meet up with the colleagues."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Normalmente, no quedan con los compañeros."}, "text": {"en": "Normally, they do not meet up with the colleagues."}},
+          "YouPluralFormal": {"sentence": {"es": "A menudo, ustedes no quedan con los compañeros."}, "text": {"en": "Often, you all do not meet up with the colleagues."}}
+        }
+      }
+    ],
+    "presentPerfect": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Últimamente, yo he quedado con un amigo."}, "text": {"en": "Lately, I have met up with a friend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Hoy, tú has quedado con un amigo."}, "text": {"en": "Today, you have met up with a friend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Esta semana, él ha quedado con un amigo."}, "text": {"en": "This week, he has met up with a friend."}},
+          "She": {"sentence": {"es": "Esta mañana, ella ha quedado con un amigo."}, "text": {"en": "This morning, she has met up with a friend."}},
+          "YouFormal": {"sentence": {"es": "Últimamente, usted ha quedado con un amigo."}, "text": {"en": "Lately, you have met up with a friend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Hoy, nosotros hemos quedado con un amigo."}, "text": {"en": "Today, we have met up with a friend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta semana, vosotros habéis quedado con un amigo."}, "text": {"en": "This week, you all have met up with a friend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Esta mañana, ellos han quedado con un amigo."}, "text": {"en": "This morning, they have met up with a friend."}},
+          "YouPluralFormal": {"sentence": {"es": "Últimamente, ustedes han quedado con un amigo."}, "text": {"en": "Lately, you all have met up with a friend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Hoy, he quedado con Ana."}, "text": {"en": "Today, I have met up with Ana."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Has quedado con Ana esta semana?"}, "text": {"en": "Have you met up with Ana this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él ha quedado con Ana esta mañana?"}, "text": {"en": "Has he met up with Ana this morning?"}},
+          "She": {"sentence": {"es": "¿Ella ha quedado con Ana últimamente?"}, "text": {"en": "Has she met up with Ana lately?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted ha quedado con Ana hoy?"}, "text": {"en": "Have you met up with Ana today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Hemos quedado con Ana esta semana?"}, "text": {"en": "Have we met up with Ana this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Habéis quedado con Ana esta mañana?"}, "text": {"en": "Have you all met up with Ana this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Han quedado con Ana últimamente?"}, "text": {"en": "Have they met up with Ana lately?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes han quedado con Ana hoy?"}, "text": {"en": "Have you all met up with Ana today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todavía no he quedado con los compañeros."}, "text": {"en": "I have not met up with the colleagues yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todavía no has quedado con los compañeros."}, "text": {"en": "You have not met up with the colleagues yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él todavía no ha quedado con los compañeros."}, "text": {"en": "He has not met up with the colleagues yet."}},
+          "She": {"sentence": {"es": "Ella todavía no ha quedado con los compañeros."}, "text": {"en": "She has not met up with the colleagues yet."}},
+          "YouFormal": {"sentence": {"es": "Usted todavía no ha quedado con los compañeros."}, "text": {"en": "You have not met up with the colleagues yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todavía no hemos quedado con los compañeros."}, "text": {"en": "We have not met up with the colleagues yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todavía no habéis quedado con los compañeros."}, "text": {"en": "You all have not met up with the colleagues yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todavía no han quedado con los compañeros."}, "text": {"en": "They have not met up with the colleagues yet."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes todavía no han quedado con los compañeros."}, "text": {"en": "You all have not met up with the colleagues yet."}}
         }
       }
     ],
     "preterite": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo quedé con un amigo ayer."
-            },
-            "text": {
-              "en": "I met a friend yesterday."
-            }
-          }
+          "I": {"sentence": {"es": "Anoche, yo quedé con un amigo."}, "text": {"en": "Last night, I met up with a friend."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú quedaste con un amigo ayer."
-            },
-            "text": {
-              "en": "You met a friend yesterday."
-            }
-          }
+          "You": {"sentence": {"es": "Ayer, tú quedaste con un amigo."}, "text": {"en": "Yesterday, you met up with a friend."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él quedó con un amigo ayer."
-            },
-            "text": {
-              "en": "He met a friend yesterday."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella quedó con un amigo ayer."
-            },
-            "text": {
-              "en": "She met a friend yesterday."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted quedó con un amigo ayer."
-            },
-            "text": {
-              "en": "You met a friend yesterday."
-            }
-          }
+          "He": {"sentence": {"es": "El lunes pasado, él quedó con un amigo."}, "text": {"en": "Last Monday, he met up with a friend."}},
+          "She": {"sentence": {"es": "La semana pasada, ella quedó con un amigo."}, "text": {"en": "Last week, she met up with a friend."}},
+          "YouFormal": {"sentence": {"es": "Hace dos días, usted quedó con un amigo."}, "text": {"en": "Two days ago, you met up with a friend."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros quedamos con un amigo ayer."
-            },
-            "text": {
-              "en": "We met a friend yesterday."
-            }
-          }
+          "We": {"sentence": {"es": "El otro día, nosotros quedamos con un amigo."}, "text": {"en": "The other day, we met up with a friend."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros quedasteis con un amigo ayer."
-            },
-            "text": {
-              "en": "You met a friend yesterday."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Anoche, vosotros quedasteis con un amigo."}, "text": {"en": "Last night, you all met up with a friend."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos quedaron con un amigo ayer."
-            },
-            "text": {
-              "en": "They met a friend yesterday."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes quedaron con un amigo ayer."
-            },
-            "text": {
-              "en": "You met a friend yesterday."
-            }
-          }
+          "They": {"sentence": {"es": "Ayer, ellos quedaron con un amigo."}, "text": {"en": "Yesterday, they met up with a friend."}},
+          "YouPluralFormal": {"sentence": {"es": "El lunes pasado, ustedes quedaron con un amigo."}, "text": {"en": "Last Monday, you all met up with a friend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Ayer, quedé con Ana."}, "text": {"en": "Yesterday, I met up with Ana."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Quedaste con Ana el lunes pasado?"}, "text": {"en": "Did you meet up with Ana last Monday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él quedó con Ana la semana pasada?"}, "text": {"en": "Did he meet up with Ana last week?"}},
+          "She": {"sentence": {"es": "¿Ella quedó con Ana hace dos días?"}, "text": {"en": "Did she meet up with Ana two days ago?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted quedó con Ana el otro día?"}, "text": {"en": "Did you meet up with Ana the other day?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Quedamos con Ana anoche?"}, "text": {"en": "Did we meet up with Ana last night?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Quedasteis con Ana ayer?"}, "text": {"en": "Did you all meet up with Ana yesterday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Quedaron con Ana el lunes pasado?"}, "text": {"en": "Did they meet up with Ana last Monday?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes quedaron con Ana la semana pasada?"}, "text": {"en": "Did you all meet up with Ana last week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "El lunes pasado, no quedé con los compañeros."}, "text": {"en": "Last Monday, I did not meet up with the colleagues."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "La semana pasada, no quedaste con los compañeros."}, "text": {"en": "Last week, you did not meet up with the colleagues."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Hace dos días, él no quedó con los compañeros."}, "text": {"en": "Two days ago, he did not meet up with the colleagues."}},
+          "She": {"sentence": {"es": "El otro día, ella no quedó con los compañeros."}, "text": {"en": "The other day, she did not meet up with the colleagues."}},
+          "YouFormal": {"sentence": {"es": "Anoche, usted no quedó con los compañeros."}, "text": {"en": "Last night, you did not meet up with the colleagues."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Ayer, no quedamos con los compañeros."}, "text": {"en": "Yesterday, we did not meet up with the colleagues."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "El lunes pasado, no quedasteis con los compañeros."}, "text": {"en": "Last Monday, you all did not meet up with the colleagues."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "La semana pasada, no quedaron con los compañeros."}, "text": {"en": "Last week, they did not meet up with the colleagues."}},
+          "YouPluralFormal": {"sentence": {"es": "Hace dos días, ustedes no quedaron con los compañeros."}, "text": {"en": "Two days ago, you all did not meet up with the colleagues."}}
+        }
+      }
+    ],
+    "imperfectIndicative": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todos los días en aquella época, yo quedaba con un amigo."}, "text": {"en": "Every day back then, I used to meet up with a friend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Antes, tú quedabas con un amigo."}, "text": {"en": "In the past, you used to meet up with a friend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En aquella época, él quedaba con un amigo."}, "text": {"en": "Back then, he used to meet up with a friend."}},
+          "She": {"sentence": {"es": "Por aquel entonces, ella quedaba con un amigo."}, "text": {"en": "At that time, she used to meet up with a friend."}},
+          "YouFormal": {"sentence": {"es": "Todos los días en aquella época, usted quedaba con un amigo."}, "text": {"en": "Every day back then, you used to meet up with a friend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Antes, nosotros quedábamos con un amigo."}, "text": {"en": "In the past, we used to meet up with a friend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En aquella época, vosotros quedabais con un amigo."}, "text": {"en": "Back then, you all used to meet up with a friend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Por aquel entonces, ellos quedaban con un amigo."}, "text": {"en": "At that time, they used to meet up with a friend."}},
+          "YouPluralFormal": {"sentence": {"es": "Todos los días en aquella época, ustedes quedaban con un amigo."}, "text": {"en": "Every day back then, you all used to meet up with a friend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Antes, quedaba con Ana."}, "text": {"en": "In the past, I used to meet up with Ana."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Quedabas con Ana en aquella época?"}, "text": {"en": "Did you use to meet up with Ana back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él quedaba con Ana por aquel entonces?"}, "text": {"en": "Did he use to meet up with Ana at that time?"}},
+          "She": {"sentence": {"es": "¿Ella quedaba con Ana todos los días en aquella época?"}, "text": {"en": "Did she use to meet up with Ana every day back then?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted quedaba con Ana antes?"}, "text": {"en": "Did you use to meet up with Ana in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Quedábamos con Ana en aquella época?"}, "text": {"en": "Did we use to meet up with Ana back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Quedabais con Ana por aquel entonces?"}, "text": {"en": "Did you all use to meet up with Ana at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Quedaban con Ana todos los días en aquella época?"}, "text": {"en": "Did they use to meet up with Ana every day back then?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes quedaban con Ana antes?"}, "text": {"en": "Did you all use to meet up with Ana in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En aquella época, no quedaba con los compañeros."}, "text": {"en": "Back then, I did not use to meet up with the colleagues."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Por aquel entonces, no quedabas con los compañeros."}, "text": {"en": "At that time, you did not use to meet up with the colleagues."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Todos los días en aquella época, él no quedaba con los compañeros."}, "text": {"en": "Every day back then, he did not use to meet up with the colleagues."}},
+          "She": {"sentence": {"es": "Antes, ella no quedaba con los compañeros."}, "text": {"en": "In the past, she did not use to meet up with the colleagues."}},
+          "YouFormal": {"sentence": {"es": "En aquella época, usted no quedaba con los compañeros."}, "text": {"en": "Back then, you did not use to meet up with the colleagues."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Por aquel entonces, no quedábamos con los compañeros."}, "text": {"en": "At that time, we did not use to meet up with the colleagues."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todos los días en aquella época, no quedabais con los compañeros."}, "text": {"en": "Every day back then, you all did not use to meet up with the colleagues."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Antes, no quedaban con los compañeros."}, "text": {"en": "In the past, they did not use to meet up with the colleagues."}},
+          "YouPluralFormal": {"sentence": {"es": "En aquella época, ustedes no quedaban con los compañeros."}, "text": {"en": "Back then, you all did not use to meet up with the colleagues."}}
+        }
+      }
+    ],
+    "nearFuture": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Dentro de un rato, yo voy a quedar con un amigo."}, "text": {"en": "In a little while, I am going to meet up with a friend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Este fin de semana, tú vas a quedar con un amigo."}, "text": {"en": "This weekend, you are going to meet up with a friend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En unos minutos, él va a quedar con un amigo."}, "text": {"en": "In a few minutes, he is going to meet up with a friend."}},
+          "She": {"sentence": {"es": "Mañana, ella va a quedar con un amigo."}, "text": {"en": "Tomorrow, she is going to meet up with a friend."}},
+          "YouFormal": {"sentence": {"es": "Esta tarde, usted va a quedar con un amigo."}, "text": {"en": "This afternoon, you are going to meet up with a friend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Dentro de un rato, nosotros vamos a quedar con un amigo."}, "text": {"en": "In a little while, we are going to meet up with a friend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Este fin de semana, vosotros vais a quedar con un amigo."}, "text": {"en": "This weekend, you all are going to meet up with a friend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En unos minutos, ellos van a quedar con un amigo."}, "text": {"en": "In a few minutes, they are going to meet up with a friend."}},
+          "YouPluralFormal": {"sentence": {"es": "Mañana, ustedes van a quedar con un amigo."}, "text": {"en": "Tomorrow, you all are going to meet up with a friend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Este fin de semana, voy a quedar con Ana."}, "text": {"en": "This weekend, I am going to meet up with Ana."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Vas a quedar con Ana en unos minutos?"}, "text": {"en": "Are you going to meet up with Ana in a few minutes?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él va a quedar con Ana mañana?"}, "text": {"en": "Is he going to meet up with Ana tomorrow?"}},
+          "She": {"sentence": {"es": "¿Ella va a quedar con Ana esta tarde?"}, "text": {"en": "Is she going to meet up with Ana this afternoon?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted va a quedar con Ana dentro de un rato?"}, "text": {"en": "Are you going to meet up with Ana in a little while?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Vamos a quedar con Ana este fin de semana?"}, "text": {"en": "Are we going to meet up with Ana this weekend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Vais a quedar con Ana en unos minutos?"}, "text": {"en": "Are you all going to meet up with Ana in a few minutes?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Van a quedar con Ana mañana?"}, "text": {"en": "Are they going to meet up with Ana tomorrow?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes van a quedar con Ana esta tarde?"}, "text": {"en": "Are you all going to meet up with Ana this afternoon?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En unos minutos, no voy a quedar con los compañeros."}, "text": {"en": "In a few minutes, I am not going to meet up with the colleagues."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Mañana, no vas a quedar con los compañeros."}, "text": {"en": "Tomorrow, you are not going to meet up with the colleagues."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Esta tarde, él no va a quedar con los compañeros."}, "text": {"en": "This afternoon, he is not going to meet up with the colleagues."}},
+          "She": {"sentence": {"es": "Dentro de un rato, ella no va a quedar con los compañeros."}, "text": {"en": "In a little while, she is not going to meet up with the colleagues."}},
+          "YouFormal": {"sentence": {"es": "Este fin de semana, usted no va a quedar con los compañeros."}, "text": {"en": "This weekend, you are not going to meet up with the colleagues."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En unos minutos, no vamos a quedar con los compañeros."}, "text": {"en": "In a few minutes, we are not going to meet up with the colleagues."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Mañana, no vais a quedar con los compañeros."}, "text": {"en": "Tomorrow, you all are not going to meet up with the colleagues."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Esta tarde, no van a quedar con los compañeros."}, "text": {"en": "This afternoon, they are not going to meet up with the colleagues."}},
+          "YouPluralFormal": {"sentence": {"es": "Dentro de un rato, ustedes no van a quedar con los compañeros."}, "text": {"en": "In a little while, you all are not going to meet up with the colleagues."}}
         }
       }
     ],
     "futureSimple": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo quedaré con un amigo mañana."
-            },
-            "text": {
-              "en": "I will meet a friend tomorrow."
-            }
-          }
+          "I": {"sentence": {"es": "La semana que viene, yo quedaré con un amigo."}, "text": {"en": "Next week, I will meet up with a friend."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú quedarás con un amigo mañana."
-            },
-            "text": {
-              "en": "You will meet a friend tomorrow."
-            }
-          }
+          "You": {"sentence": {"es": "Más tarde, tú quedarás con un amigo."}, "text": {"en": "Later, you will meet up with a friend."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él quedará con un amigo mañana."
-            },
-            "text": {
-              "en": "He will meet a friend tomorrow."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella quedará con un amigo mañana."
-            },
-            "text": {
-              "en": "She will meet a friend tomorrow."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted quedará con un amigo mañana."
-            },
-            "text": {
-              "en": "You will meet a friend tomorrow."
-            }
-          }
+          "He": {"sentence": {"es": "Dentro de dos días, él quedará con un amigo."}, "text": {"en": "In two days, he will meet up with a friend."}},
+          "She": {"sentence": {"es": "Esta noche, ella quedará con un amigo."}, "text": {"en": "Tonight, she will meet up with a friend."}},
+          "YouFormal": {"sentence": {"es": "Mañana, usted quedará con un amigo."}, "text": {"en": "Tomorrow, you will meet up with a friend."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros quedaremos con un amigo mañana."
-            },
-            "text": {
-              "en": "We will meet a friend tomorrow."
-            }
-          }
+          "We": {"sentence": {"es": "La semana que viene, nosotros quedaremos con un amigo."}, "text": {"en": "Next week, we will meet up with a friend."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros quedaréis con un amigo mañana."
-            },
-            "text": {
-              "en": "You will meet a friend tomorrow."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Más tarde, vosotros quedaréis con un amigo."}, "text": {"en": "Later, you all will meet up with a friend."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos quedarán con un amigo mañana."
-            },
-            "text": {
-              "en": "They will meet a friend tomorrow."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes quedarán con un amigo mañana."
-            },
-            "text": {
-              "en": "You will meet a friend tomorrow."
-            }
-          }
+          "They": {"sentence": {"es": "Dentro de dos días, ellos quedarán con un amigo."}, "text": {"en": "In two days, they will meet up with a friend."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta noche, ustedes quedarán con un amigo."}, "text": {"en": "Tonight, you all will meet up with a friend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Más tarde, quedaré con Ana."}, "text": {"en": "Later, I will meet up with Ana."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Quedarás con Ana dentro de dos días?"}, "text": {"en": "Will you meet up with Ana in two days?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él quedará con Ana esta noche?"}, "text": {"en": "Will he meet up with Ana tonight?"}},
+          "She": {"sentence": {"es": "¿Ella quedará con Ana mañana?"}, "text": {"en": "Will she meet up with Ana tomorrow?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted quedará con Ana la semana que viene?"}, "text": {"en": "Will you meet up with Ana next week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Quedaremos con Ana más tarde?"}, "text": {"en": "Will we meet up with Ana later?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Quedaréis con Ana dentro de dos días?"}, "text": {"en": "Will you all meet up with Ana in two days?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Quedarán con Ana esta noche?"}, "text": {"en": "Will they meet up with Ana tonight?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes quedarán con Ana mañana?"}, "text": {"en": "Will you all meet up with Ana tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Dentro de dos días, no quedaré con los compañeros."}, "text": {"en": "In two days, I will not meet up with the colleagues."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Esta noche, no quedarás con los compañeros."}, "text": {"en": "Tonight, you will not meet up with the colleagues."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Mañana, él no quedará con los compañeros."}, "text": {"en": "Tomorrow, he will not meet up with the colleagues."}},
+          "She": {"sentence": {"es": "La semana que viene, ella no quedará con los compañeros."}, "text": {"en": "Next week, she will not meet up with the colleagues."}},
+          "YouFormal": {"sentence": {"es": "Más tarde, usted no quedará con los compañeros."}, "text": {"en": "Later, you will not meet up with the colleagues."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Dentro de dos días, no quedaremos con los compañeros."}, "text": {"en": "In two days, we will not meet up with the colleagues."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta noche, no quedaréis con los compañeros."}, "text": {"en": "Tonight, you all will not meet up with the colleagues."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Mañana, no quedarán con los compañeros."}, "text": {"en": "Tomorrow, they will not meet up with the colleagues."}},
+          "YouPluralFormal": {"sentence": {"es": "La semana que viene, ustedes no quedarán con los compañeros."}, "text": {"en": "Next week, you all will not meet up with the colleagues."}}
+        }
+      }
+    ],
+    "conditionalSimple": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Con más tiempo, yo quedaría con un amigo."}, "text": {"en": "With more time, I would meet up with a friend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En ese caso, tú quedarías con un amigo."}, "text": {"en": "In that case, you would meet up with a friend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Si fuera posible, él quedaría con un amigo."}, "text": {"en": "If possible, he would meet up with a friend."}},
+          "She": {"sentence": {"es": "Con más tiempo, ella quedaría con un amigo."}, "text": {"en": "With more time, she would meet up with a friend."}},
+          "YouFormal": {"sentence": {"es": "En ese caso, usted quedaría con un amigo."}, "text": {"en": "In that case, you would meet up with a friend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Si fuera posible, nosotros quedaríamos con un amigo."}, "text": {"en": "If possible, we would meet up with a friend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Con más tiempo, vosotros quedaríais con un amigo."}, "text": {"en": "With more time, you all would meet up with a friend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En ese caso, ellos quedarían con un amigo."}, "text": {"en": "In that case, they would meet up with a friend."}},
+          "YouPluralFormal": {"sentence": {"es": "Si fuera posible, ustedes quedarían con un amigo."}, "text": {"en": "If possible, you all would meet up with a friend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En ese caso, quedaría con Ana."}, "text": {"en": "In that case, I would meet up with Ana."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Quedarías con Ana si fuera posible?"}, "text": {"en": "Would you meet up with Ana if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él quedaría con Ana con más tiempo?"}, "text": {"en": "Would he meet up with Ana with more time?"}},
+          "She": {"sentence": {"es": "¿Ella quedaría con Ana en ese caso?"}, "text": {"en": "Would she meet up with Ana in that case?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted quedaría con Ana si fuera posible?"}, "text": {"en": "Would you meet up with Ana if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Quedaríamos con Ana con más tiempo?"}, "text": {"en": "Would we meet up with Ana with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Quedaríais con Ana en ese caso?"}, "text": {"en": "Would you all meet up with Ana in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Quedarían con Ana si fuera posible?"}, "text": {"en": "Would they meet up with Ana if possible?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes quedarían con Ana con más tiempo?"}, "text": {"en": "Would you all meet up with Ana with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Si fuera posible, no quedaría con los compañeros."}, "text": {"en": "If possible, I would not meet up with the colleagues."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Con más tiempo, no quedarías con los compañeros."}, "text": {"en": "With more time, you would not meet up with the colleagues."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En ese caso, él no quedaría con los compañeros."}, "text": {"en": "In that case, he would not meet up with the colleagues."}},
+          "She": {"sentence": {"es": "Si fuera posible, ella no quedaría con los compañeros."}, "text": {"en": "If possible, she would not meet up with the colleagues."}},
+          "YouFormal": {"sentence": {"es": "Con más tiempo, usted no quedaría con los compañeros."}, "text": {"en": "With more time, you would not meet up with the colleagues."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En ese caso, no quedaríamos con los compañeros."}, "text": {"en": "In that case, we would not meet up with the colleagues."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Si fuera posible, no quedaríais con los compañeros."}, "text": {"en": "If possible, you all would not meet up with the colleagues."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Con más tiempo, no quedarían con los compañeros."}, "text": {"en": "With more time, they would not meet up with the colleagues."}},
+          "YouPluralFormal": {"sentence": {"es": "En ese caso, ustedes no quedarían con los compañeros."}, "text": {"en": "In that case, you all would not meet up with the colleagues."}}
+        }
+      }
+    ],
+    "presentSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Es importante que yo quede con un amigo."}, "text": {"en": "It is important for me to meet up with a friend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Es importante que tú quedes con un amigo."}, "text": {"en": "It is important for you to meet up with a friend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Es importante que él quede con un amigo."}, "text": {"en": "It is important for him to meet up with a friend."}},
+          "She": {"sentence": {"es": "Es importante que ella quede con un amigo."}, "text": {"en": "It is important for her to meet up with a friend."}},
+          "YouFormal": {"sentence": {"es": "Es importante que usted quede con un amigo."}, "text": {"en": "It is important for you to meet up with a friend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Es importante que nosotros quedemos con un amigo."}, "text": {"en": "It is important for us to meet up with a friend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Es importante que vosotros quedéis con un amigo."}, "text": {"en": "It is important for you all to meet up with a friend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Es importante que ellos queden con un amigo."}, "text": {"en": "It is important for them to meet up with a friend."}},
+          "YouPluralFormal": {"sentence": {"es": "Es importante que ustedes queden con un amigo."}, "text": {"en": "It is important for you all to meet up with a friend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Es necesario que quede con Ana?"}, "text": {"en": "Is it necessary for me to meet up with Ana?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Es necesario que quedes con Ana?"}, "text": {"en": "Is it necessary for you to meet up with Ana?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Es necesario que él quede con Ana?"}, "text": {"en": "Is it necessary for him to meet up with Ana?"}},
+          "She": {"sentence": {"es": "¿Es necesario que ella quede con Ana?"}, "text": {"en": "Is it necessary for her to meet up with Ana?"}},
+          "YouFormal": {"sentence": {"es": "¿Es necesario que usted quede con Ana?"}, "text": {"en": "Is it necessary for you to meet up with Ana?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Es necesario que quedemos con Ana?"}, "text": {"en": "Is it necessary for us to meet up with Ana?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Es necesario que quedéis con Ana?"}, "text": {"en": "Is it necessary for you all to meet up with Ana?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Es necesario que queden con Ana?"}, "text": {"en": "Is it necessary for them to meet up with Ana?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Es necesario que ustedes queden con Ana?"}, "text": {"en": "Is it necessary for you all to meet up with Ana?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No es necesario que quede con los compañeros."}, "text": {"en": "It is not necessary for me to meet up with the colleagues."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No es necesario que quedes con los compañeros."}, "text": {"en": "It is not necessary for you to meet up with the colleagues."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No es necesario que él quede con los compañeros."}, "text": {"en": "It is not necessary for him to meet up with the colleagues."}},
+          "She": {"sentence": {"es": "No es necesario que ella quede con los compañeros."}, "text": {"en": "It is not necessary for her to meet up with the colleagues."}},
+          "YouFormal": {"sentence": {"es": "No es necesario que usted quede con los compañeros."}, "text": {"en": "It is not necessary for you to meet up with the colleagues."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No es necesario que quedemos con los compañeros."}, "text": {"en": "It is not necessary for us to meet up with the colleagues."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No es necesario que quedéis con los compañeros."}, "text": {"en": "It is not necessary for you all to meet up with the colleagues."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No es necesario que queden con los compañeros."}, "text": {"en": "It is not necessary for them to meet up with the colleagues."}},
+          "YouPluralFormal": {"sentence": {"es": "No es necesario que ustedes queden con los compañeros."}, "text": {"en": "It is not necessary for you all to meet up with the colleagues."}}
+        }
+      }
+    ],
+    "imperfectSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Era importante que yo quedara con un amigo."}, "text": {"en": "It was important for me to meet up with a friend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Era importante que tú quedaras con un amigo."}, "text": {"en": "It was important for you to meet up with a friend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Era importante que él quedara con un amigo."}, "text": {"en": "It was important for him to meet up with a friend."}},
+          "She": {"sentence": {"es": "Era importante que ella quedara con un amigo."}, "text": {"en": "It was important for her to meet up with a friend."}},
+          "YouFormal": {"sentence": {"es": "Era importante que usted quedara con un amigo."}, "text": {"en": "It was important for you to meet up with a friend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Era importante que nosotros quedáramos con un amigo."}, "text": {"en": "It was important for us to meet up with a friend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Era importante que vosotros quedarais con un amigo."}, "text": {"en": "It was important for you all to meet up with a friend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Era importante que ellos quedaran con un amigo."}, "text": {"en": "It was important for them to meet up with a friend."}},
+          "YouPluralFormal": {"sentence": {"es": "Era importante que ustedes quedaran con un amigo."}, "text": {"en": "It was important for you all to meet up with a friend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Era necesario que quedara con Ana?"}, "text": {"en": "Was it necessary for me to meet up with Ana?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Era necesario que quedaras con Ana?"}, "text": {"en": "Was it necessary for you to meet up with Ana?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Era necesario que él quedara con Ana?"}, "text": {"en": "Was it necessary for him to meet up with Ana?"}},
+          "She": {"sentence": {"es": "¿Era necesario que ella quedara con Ana?"}, "text": {"en": "Was it necessary for her to meet up with Ana?"}},
+          "YouFormal": {"sentence": {"es": "¿Era necesario que usted quedara con Ana?"}, "text": {"en": "Was it necessary for you to meet up with Ana?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Era necesario que quedáramos con Ana?"}, "text": {"en": "Was it necessary for us to meet up with Ana?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Era necesario que quedarais con Ana?"}, "text": {"en": "Was it necessary for you all to meet up with Ana?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Era necesario que quedaran con Ana?"}, "text": {"en": "Was it necessary for them to meet up with Ana?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Era necesario que ustedes quedaran con Ana?"}, "text": {"en": "Was it necessary for you all to meet up with Ana?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No era necesario que quedara con los compañeros."}, "text": {"en": "It was not necessary for me to meet up with the colleagues."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No era necesario que quedaras con los compañeros."}, "text": {"en": "It was not necessary for you to meet up with the colleagues."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No era necesario que él quedara con los compañeros."}, "text": {"en": "It was not necessary for him to meet up with the colleagues."}},
+          "She": {"sentence": {"es": "No era necesario que ella quedara con los compañeros."}, "text": {"en": "It was not necessary for her to meet up with the colleagues."}},
+          "YouFormal": {"sentence": {"es": "No era necesario que usted quedara con los compañeros."}, "text": {"en": "It was not necessary for you to meet up with the colleagues."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No era necesario que quedáramos con los compañeros."}, "text": {"en": "It was not necessary for us to meet up with the colleagues."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No era necesario que quedarais con los compañeros."}, "text": {"en": "It was not necessary for you all to meet up with the colleagues."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No era necesario que quedaran con los compañeros."}, "text": {"en": "It was not necessary for them to meet up with the colleagues."}},
+          "YouPluralFormal": {"sentence": {"es": "No era necesario que ustedes quedaran con los compañeros."}, "text": {"en": "It was not necessary for you all to meet up with the colleagues."}}
         }
       }
     ]

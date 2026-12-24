@@ -9,477 +9,1408 @@
     "meaning": {
       "en": {
         "short": "to be able to do it",
-        "description": "Practice to be able to do it in present, past, and future sentences."
+        "description": "Practice this meaning in varied everyday contexts and verb forms."
       },
       "es": {
         "short": "poder hacerlo",
-        "description": "Practicar poder hacerlo en frases de presente, pasado y futuro."
+        "description": "Practica este significado en situaciones cotidianas y distintas formas verbales."
       }
     }
-  },
+  }
+,
   "examples": {
     "presentIndicative": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo puedo hacerlo."
-            },
-            "text": {
-              "en": "I can do it."
-            }
-          }
+          "I": {"sentence": {"es": "Yo puedo hacerlo."}, "text": {"en": "I am able to do it."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú puedes hacerlo."
-            },
-            "text": {
-              "en": "You can do it."
-            }
-          }
+          "You": {"sentence": {"es": "Tú puedes hacerlo."}, "text": {"en": "You are able to do it."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él puede hacerlo."
-            },
-            "text": {
-              "en": "He can do it."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella puede hacerlo."
-            },
-            "text": {
-              "en": "She can do it."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted puede hacerlo."
-            },
-            "text": {
-              "en": "You can do it."
-            }
-          }
+          "He": {"sentence": {"es": "Él puede hacerlo."}, "text": {"en": "He is able to do it."}},
+          "She": {"sentence": {"es": "Ella puede hacerlo."}, "text": {"en": "She is able to do it."}},
+          "YouFormal": {"sentence": {"es": "Usted puede hacerlo."}, "text": {"en": "You are able to do it."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros podemos hacerlo."
-            },
-            "text": {
-              "en": "We can do it."
-            }
-          }
+          "We": {"sentence": {"es": "Nosotros podemos hacerlo."}, "text": {"en": "We are able to do it."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros podéis hacerlo."
-            },
-            "text": {
-              "en": "You can do it."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Vosotros podéis hacerlo."}, "text": {"en": "You all are able to do it."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos pueden hacerlo."
-            },
-            "text": {
-              "en": "They can do it."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes pueden hacerlo."
-            },
-            "text": {
-              "en": "You can do it."
-            }
-          }
+          "They": {"sentence": {"es": "Ellos pueden hacerlo."}, "text": {"en": "They are able to do it."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes pueden hacerlo."}, "text": {"en": "You all are able to do it."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Puedo terminarlo."}, "text": {"en": "I am able to finish it."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Puedes terminarlo?"}, "text": {"en": "Are you able to finish it?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él puede terminarlo?"}, "text": {"en": "Is he able to finish it?"}},
+          "She": {"sentence": {"es": "¿Ella puede terminarlo?"}, "text": {"en": "Is she able to finish it?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted puede terminarlo?"}, "text": {"en": "Are you able to finish it?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Podemos terminarlo?"}, "text": {"en": "Are we able to finish it?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Podéis terminarlo?"}, "text": {"en": "Are you all able to finish it?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Pueden terminarlo?"}, "text": {"en": "Are they able to finish it?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes pueden terminarlo?"}, "text": {"en": "Are you all able to finish it?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No puedo resolver el problema."}, "text": {"en": "I am not able to solve the problem."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No puedes resolver el problema."}, "text": {"en": "You are not able to solve the problem."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él no puede resolver el problema."}, "text": {"en": "He is not able to solve the problem."}},
+          "She": {"sentence": {"es": "Ella no puede resolver el problema."}, "text": {"en": "She is not able to solve the problem."}},
+          "YouFormal": {"sentence": {"es": "Usted no puede resolver el problema."}, "text": {"en": "You are not able to solve the problem."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No podemos resolver el problema."}, "text": {"en": "We are not able to solve the problem."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No podéis resolver el problema."}, "text": {"en": "You all are not able to solve the problem."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No pueden resolver el problema."}, "text": {"en": "They are not able to solve the problem."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes no pueden resolver el problema."}, "text": {"en": "You all are not able to solve the problem."}}
+        }
+      }
+    ],
+    "presentPerfect": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Hoy, yo he podido hacerlo."}, "text": {"en": "Today, I have been able to do it."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Esta semana, tú has podido hacerlo."}, "text": {"en": "This week, you have been able to do it."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Esta mañana, él ha podido hacerlo."}, "text": {"en": "This morning, he has been able to do it."}},
+          "She": {"sentence": {"es": "Últimamente, ella ha podido hacerlo."}, "text": {"en": "Lately, she has been able to do it."}},
+          "YouFormal": {"sentence": {"es": "Hoy, usted ha podido hacerlo."}, "text": {"en": "Today, you have been able to do it."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Esta semana, nosotros hemos podido hacerlo."}, "text": {"en": "This week, we have been able to do it."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta mañana, vosotros habéis podido hacerlo."}, "text": {"en": "This morning, you all have been able to do it."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Últimamente, ellos han podido hacerlo."}, "text": {"en": "Lately, they have been able to do it."}},
+          "YouPluralFormal": {"sentence": {"es": "Hoy, ustedes han podido hacerlo."}, "text": {"en": "Today, you all have been able to do it."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta semana, he podido terminarlo."}, "text": {"en": "This week, I have been able to finish it."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Has podido terminarlo esta mañana?"}, "text": {"en": "Have you been able to finish it this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él ha podido terminarlo últimamente?"}, "text": {"en": "Has he been able to finish it lately?"}},
+          "She": {"sentence": {"es": "¿Ella ha podido terminarlo hoy?"}, "text": {"en": "Has she been able to finish it today?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted ha podido terminarlo esta semana?"}, "text": {"en": "Have you been able to finish it this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Hemos podido terminarlo esta mañana?"}, "text": {"en": "Have we been able to finish it this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Habéis podido terminarlo últimamente?"}, "text": {"en": "Have you all been able to finish it lately?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Han podido terminarlo hoy?"}, "text": {"en": "Have they been able to finish it today?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes han podido terminarlo esta semana?"}, "text": {"en": "Have you all been able to finish it this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todavía no he podido resolver el problema."}, "text": {"en": "I have not been able to solve the problem yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todavía no has podido resolver el problema."}, "text": {"en": "You have not been able to solve the problem yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él todavía no ha podido resolver el problema."}, "text": {"en": "He has not been able to solve the problem yet."}},
+          "She": {"sentence": {"es": "Ella todavía no ha podido resolver el problema."}, "text": {"en": "She has not been able to solve the problem yet."}},
+          "YouFormal": {"sentence": {"es": "Usted todavía no ha podido resolver el problema."}, "text": {"en": "You have not been able to solve the problem yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todavía no hemos podido resolver el problema."}, "text": {"en": "We have not been able to solve the problem yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todavía no habéis podido resolver el problema."}, "text": {"en": "You all have not been able to solve the problem yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todavía no han podido resolver el problema."}, "text": {"en": "They have not been able to solve the problem yet."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes todavía no han podido resolver el problema."}, "text": {"en": "You all have not been able to solve the problem yet."}}
         }
       }
     ],
     "preterite": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo pude hacerlo ayer."
-            },
-            "text": {
-              "en": "I could do it yesterday."
-            }
-          }
+          "I": {"sentence": {"es": "La semana pasada, yo pude hacerlo."}, "text": {"en": "Last week, I was able to do it."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú pudiste hacerlo ayer."
-            },
-            "text": {
-              "en": "You could do it yesterday."
-            }
-          }
+          "You": {"sentence": {"es": "Hace dos días, tú pudiste hacerlo."}, "text": {"en": "Two days ago, you were able to do it."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él pudo hacerlo ayer."
-            },
-            "text": {
-              "en": "He could do it yesterday."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella pudo hacerlo ayer."
-            },
-            "text": {
-              "en": "She could do it yesterday."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted pudo hacerlo ayer."
-            },
-            "text": {
-              "en": "You could do it yesterday."
-            }
-          }
+          "He": {"sentence": {"es": "El otro día, él pudo hacerlo."}, "text": {"en": "The other day, he was able to do it."}},
+          "She": {"sentence": {"es": "Anoche, ella pudo hacerlo."}, "text": {"en": "Last night, she was able to do it."}},
+          "YouFormal": {"sentence": {"es": "Ayer, usted pudo hacerlo."}, "text": {"en": "Yesterday, you were able to do it."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros pudimos hacerlo ayer."
-            },
-            "text": {
-              "en": "We could do it yesterday."
-            }
-          }
+          "We": {"sentence": {"es": "El lunes pasado, nosotros pudimos hacerlo."}, "text": {"en": "Last Monday, we were able to do it."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros pudisteis hacerlo ayer."
-            },
-            "text": {
-              "en": "You could do it yesterday."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "La semana pasada, vosotros pudisteis hacerlo."}, "text": {"en": "Last week, you all were able to do it."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos pudieron hacerlo ayer."
-            },
-            "text": {
-              "en": "They could do it yesterday."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes pudieron hacerlo ayer."
-            },
-            "text": {
-              "en": "You could do it yesterday."
-            }
-          }
+          "They": {"sentence": {"es": "Hace dos días, ellos pudieron hacerlo."}, "text": {"en": "Two days ago, they were able to do it."}},
+          "YouPluralFormal": {"sentence": {"es": "El otro día, ustedes pudieron hacerlo."}, "text": {"en": "The other day, you all were able to do it."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Al final pude terminarlo."}, "text": {"en": "In the end I managed to finish it."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Pudiste terminarlo el otro día?"}, "text": {"en": "Were you able to finish it the other day?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él pudo terminarlo anoche?"}, "text": {"en": "Was he able to finish it last night?"}},
+          "She": {"sentence": {"es": "¿Ella pudo terminarlo ayer?"}, "text": {"en": "Was she able to finish it yesterday?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted pudo terminarlo el lunes pasado?"}, "text": {"en": "Were you able to finish it last Monday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Pudimos terminarlo la semana pasada?"}, "text": {"en": "Were we able to finish it last week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Pudisteis terminarlo hace dos días?"}, "text": {"en": "Were you all able to finish it two days ago?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Pudieron terminarlo el otro día?"}, "text": {"en": "Were they able to finish it the other day?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes pudieron terminarlo anoche?"}, "text": {"en": "Were you all able to finish it last night?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "El otro día, no pude resolver el problema."}, "text": {"en": "The other day, I was not able to solve the problem."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Anoche, no pudiste resolver el problema."}, "text": {"en": "Last night, you were not able to solve the problem."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Ayer, él no pudo resolver el problema."}, "text": {"en": "Yesterday, he was not able to solve the problem."}},
+          "She": {"sentence": {"es": "El lunes pasado, ella no pudo resolver el problema."}, "text": {"en": "Last Monday, she was not able to solve the problem."}},
+          "YouFormal": {"sentence": {"es": "La semana pasada, usted no pudo resolver el problema."}, "text": {"en": "Last week, you were not able to solve the problem."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Hace dos días, no pudimos resolver el problema."}, "text": {"en": "Two days ago, we were not able to solve the problem."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "El otro día, no pudisteis resolver el problema."}, "text": {"en": "The other day, you all were not able to solve the problem."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Anoche, no pudieron resolver el problema."}, "text": {"en": "Last night, they were not able to solve the problem."}},
+          "YouPluralFormal": {"sentence": {"es": "Ayer, ustedes no pudieron resolver el problema."}, "text": {"en": "Yesterday, you all were not able to solve the problem."}}
+        }
+      }
+    ],
+    "imperfectIndicative": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Antes, yo podía hacerlo."}, "text": {"en": "In the past, I was able to do it."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En aquella época, tú podías hacerlo."}, "text": {"en": "Back then, you were able to do it."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Por aquel entonces, él podía hacerlo."}, "text": {"en": "At that time, he was able to do it."}},
+          "She": {"sentence": {"es": "Todos los días en aquella época, ella podía hacerlo."}, "text": {"en": "Every day back then, she was able to do it."}},
+          "YouFormal": {"sentence": {"es": "Antes, usted podía hacerlo."}, "text": {"en": "In the past, you were able to do it."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En aquella época, nosotros podíamos hacerlo."}, "text": {"en": "Back then, we were able to do it."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Por aquel entonces, vosotros podíais hacerlo."}, "text": {"en": "At that time, you all were able to do it."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todos los días en aquella época, ellos podían hacerlo."}, "text": {"en": "Every day back then, they were able to do it."}},
+          "YouPluralFormal": {"sentence": {"es": "Antes, ustedes podían hacerlo."}, "text": {"en": "In the past, you all were able to do it."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Antes podía correr diez kilómetros."}, "text": {"en": "I used to be able to run ten kilometers."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Podías terminarlo por aquel entonces?"}, "text": {"en": "Were you able to finish it at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él podía terminarlo todos los días en aquella época?"}, "text": {"en": "Was he able to finish it every day back then?"}},
+          "She": {"sentence": {"es": "¿Ella podía terminarlo antes?"}, "text": {"en": "Was she able to finish it in the past?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted podía terminarlo en aquella época?"}, "text": {"en": "Were you able to finish it back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Podíamos terminarlo por aquel entonces?"}, "text": {"en": "Were we able to finish it at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Podíais terminarlo todos los días en aquella época?"}, "text": {"en": "Were you all able to finish it every day back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Podían terminarlo antes?"}, "text": {"en": "Were they able to finish it in the past?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes podían terminarlo en aquella época?"}, "text": {"en": "Were you all able to finish it back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Por aquel entonces, no podía resolver el problema."}, "text": {"en": "At that time, I was not able to solve the problem."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todos los días en aquella época, no podías resolver el problema."}, "text": {"en": "Every day back then, you were not able to solve the problem."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Antes, él no podía resolver el problema."}, "text": {"en": "In the past, he was not able to solve the problem."}},
+          "She": {"sentence": {"es": "En aquella época, ella no podía resolver el problema."}, "text": {"en": "Back then, she was not able to solve the problem."}},
+          "YouFormal": {"sentence": {"es": "Por aquel entonces, usted no podía resolver el problema."}, "text": {"en": "At that time, you were not able to solve the problem."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todos los días en aquella época, no podíamos resolver el problema."}, "text": {"en": "Every day back then, we were not able to solve the problem."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Antes, no podíais resolver el problema."}, "text": {"en": "In the past, you all were not able to solve the problem."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En aquella época, no podían resolver el problema."}, "text": {"en": "Back then, they were not able to solve the problem."}},
+          "YouPluralFormal": {"sentence": {"es": "Por aquel entonces, ustedes no podían resolver el problema."}, "text": {"en": "At that time, you all were not able to solve the problem."}}
+        }
+      }
+    ],
+    "nearFuture": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Mañana, yo voy a poder hacerlo."}, "text": {"en": "Tomorrow, I am going to be able to do it."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Esta tarde, tú vas a poder hacerlo."}, "text": {"en": "This afternoon, you are going to be able to do it."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Dentro de un rato, él va a poder hacerlo."}, "text": {"en": "In a little while, he is going to be able to do it."}},
+          "She": {"sentence": {"es": "Este fin de semana, ella va a poder hacerlo."}, "text": {"en": "This weekend, she is going to be able to do it."}},
+          "YouFormal": {"sentence": {"es": "En unos minutos, usted va a poder hacerlo."}, "text": {"en": "In a few minutes, you are going to be able to do it."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Mañana, nosotros vamos a poder hacerlo."}, "text": {"en": "Tomorrow, we are going to be able to do it."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta tarde, vosotros vais a poder hacerlo."}, "text": {"en": "This afternoon, you all are going to be able to do it."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Dentro de un rato, ellos van a poder hacerlo."}, "text": {"en": "In a little while, they are going to be able to do it."}},
+          "YouPluralFormal": {"sentence": {"es": "Este fin de semana, ustedes van a poder hacerlo."}, "text": {"en": "This weekend, you all are going to be able to do it."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta tarde, voy a poder terminarlo."}, "text": {"en": "This afternoon, I am going to be able to finish it."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Vas a poder terminarlo dentro de un rato?"}, "text": {"en": "Are you going to be able to finish it in a little while?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él va a poder terminarlo este fin de semana?"}, "text": {"en": "Is he going to be able to finish it this weekend?"}},
+          "She": {"sentence": {"es": "¿Ella va a poder terminarlo en unos minutos?"}, "text": {"en": "Is she going to be able to finish it in a few minutes?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted va a poder terminarlo mañana?"}, "text": {"en": "Are you going to be able to finish it tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Vamos a poder terminarlo esta tarde?"}, "text": {"en": "Are we going to be able to finish it this afternoon?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Vais a poder terminarlo dentro de un rato?"}, "text": {"en": "Are you all going to be able to finish it in a little while?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Van a poder terminarlo este fin de semana?"}, "text": {"en": "Are they going to be able to finish it this weekend?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes van a poder terminarlo en unos minutos?"}, "text": {"en": "Are you all going to be able to finish it in a few minutes?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Dentro de un rato, no voy a poder resolver el problema."}, "text": {"en": "In a little while, I am not going to be able to solve the problem."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Este fin de semana, no vas a poder resolver el problema."}, "text": {"en": "This weekend, you are not going to be able to solve the problem."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En unos minutos, él no va a poder resolver el problema."}, "text": {"en": "In a few minutes, he is not going to be able to solve the problem."}},
+          "She": {"sentence": {"es": "Mañana, ella no va a poder resolver el problema."}, "text": {"en": "Tomorrow, she is not going to be able to solve the problem."}},
+          "YouFormal": {"sentence": {"es": "Esta tarde, usted no va a poder resolver el problema."}, "text": {"en": "This afternoon, you are not going to be able to solve the problem."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Dentro de un rato, no vamos a poder resolver el problema."}, "text": {"en": "In a little while, we are not going to be able to solve the problem."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Este fin de semana, no vais a poder resolver el problema."}, "text": {"en": "This weekend, you all are not going to be able to solve the problem."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En unos minutos, no van a poder resolver el problema."}, "text": {"en": "In a few minutes, they are not going to be able to solve the problem."}},
+          "YouPluralFormal": {"sentence": {"es": "Mañana, ustedes no van a poder resolver el problema."}, "text": {"en": "Tomorrow, you all are not going to be able to solve the problem."}}
         }
       }
     ],
     "futureSimple": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo podré hacerlo mañana."
-            },
-            "text": {
-              "en": "I will be able to do it tomorrow."
-            }
-          }
+          "I": {"sentence": {"es": "Esta noche, yo podré hacerlo."}, "text": {"en": "Tonight, I will be able to do it."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú podrás hacerlo mañana."
-            },
-            "text": {
-              "en": "You will be able to do it tomorrow."
-            }
-          }
+          "You": {"sentence": {"es": "Mañana, tú podrás hacerlo."}, "text": {"en": "Tomorrow, you will be able to do it."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él podrá hacerlo mañana."
-            },
-            "text": {
-              "en": "He will be able to do it tomorrow."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella podrá hacerlo mañana."
-            },
-            "text": {
-              "en": "She will be able to do it tomorrow."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted podrá hacerlo mañana."
-            },
-            "text": {
-              "en": "You will be able to do it tomorrow."
-            }
-          }
+          "He": {"sentence": {"es": "La semana que viene, él podrá hacerlo."}, "text": {"en": "Next week, he will be able to do it."}},
+          "She": {"sentence": {"es": "Más tarde, ella podrá hacerlo."}, "text": {"en": "Later, she will be able to do it."}},
+          "YouFormal": {"sentence": {"es": "Dentro de dos días, usted podrá hacerlo."}, "text": {"en": "In two days, you will be able to do it."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros podremos hacerlo mañana."
-            },
-            "text": {
-              "en": "We will be able to do it tomorrow."
-            }
-          }
+          "We": {"sentence": {"es": "Esta noche, nosotros podremos hacerlo."}, "text": {"en": "Tonight, we will be able to do it."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros podréis hacerlo mañana."
-            },
-            "text": {
-              "en": "You will be able to do it tomorrow."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Mañana, vosotros podréis hacerlo."}, "text": {"en": "Tomorrow, you all will be able to do it."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos podrán hacerlo mañana."
-            },
-            "text": {
-              "en": "They will be able to do it tomorrow."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes podrán hacerlo mañana."
-            },
-            "text": {
-              "en": "You will be able to do it tomorrow."
-            }
-          }
+          "They": {"sentence": {"es": "La semana que viene, ellos podrán hacerlo."}, "text": {"en": "Next week, they will be able to do it."}},
+          "YouPluralFormal": {"sentence": {"es": "Más tarde, ustedes podrán hacerlo."}, "text": {"en": "Later, you all will be able to do it."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Mañana, podré terminarlo."}, "text": {"en": "Tomorrow, I will be able to finish it."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Podrás terminarlo la semana que viene?"}, "text": {"en": "Will you be able to finish it next week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él podrá terminarlo más tarde?"}, "text": {"en": "Will he be able to finish it later?"}},
+          "She": {"sentence": {"es": "¿Ella podrá terminarlo dentro de dos días?"}, "text": {"en": "Will she be able to finish it in two days?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted podrá terminarlo esta noche?"}, "text": {"en": "Will you be able to finish it tonight?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Podremos terminarlo mañana?"}, "text": {"en": "Will we be able to finish it tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Podréis terminarlo la semana que viene?"}, "text": {"en": "Will you all be able to finish it next week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Podrán terminarlo más tarde?"}, "text": {"en": "Will they be able to finish it later?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes podrán terminarlo dentro de dos días?"}, "text": {"en": "Will you all be able to finish it in two days?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "La semana que viene, no podré resolver el problema."}, "text": {"en": "Next week, I will not be able to solve the problem."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Más tarde, no podrás resolver el problema."}, "text": {"en": "Later, you will not be able to solve the problem."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Dentro de dos días, él no podrá resolver el problema."}, "text": {"en": "In two days, he will not be able to solve the problem."}},
+          "She": {"sentence": {"es": "Esta noche, ella no podrá resolver el problema."}, "text": {"en": "Tonight, she will not be able to solve the problem."}},
+          "YouFormal": {"sentence": {"es": "Mañana, usted no podrá resolver el problema."}, "text": {"en": "Tomorrow, you will not be able to solve the problem."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "La semana que viene, no podremos resolver el problema."}, "text": {"en": "Next week, we will not be able to solve the problem."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Más tarde, no podréis resolver el problema."}, "text": {"en": "Later, you all will not be able to solve the problem."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Dentro de dos días, no podrán resolver el problema."}, "text": {"en": "In two days, they will not be able to solve the problem."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta noche, ustedes no podrán resolver el problema."}, "text": {"en": "Tonight, you all will not be able to solve the problem."}}
+        }
+      }
+    ],
+    "conditionalSimple": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Con más tiempo, yo podría hacerlo."}, "text": {"en": "With more time, I would be able to do it."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En ese caso, tú podrías hacerlo."}, "text": {"en": "In that case, you would be able to do it."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Si fuera posible, él podría hacerlo."}, "text": {"en": "If possible, he would be able to do it."}},
+          "She": {"sentence": {"es": "Con más tiempo, ella podría hacerlo."}, "text": {"en": "With more time, she would be able to do it."}},
+          "YouFormal": {"sentence": {"es": "En ese caso, usted podría hacerlo."}, "text": {"en": "In that case, you would be able to do it."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Si fuera posible, nosotros podríamos hacerlo."}, "text": {"en": "If possible, we would be able to do it."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Con más tiempo, vosotros podríais hacerlo."}, "text": {"en": "With more time, you all would be able to do it."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En ese caso, ellos podrían hacerlo."}, "text": {"en": "In that case, they would be able to do it."}},
+          "YouPluralFormal": {"sentence": {"es": "Si fuera posible, ustedes podrían hacerlo."}, "text": {"en": "If possible, you all would be able to do it."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En ese caso, podría terminarlo."}, "text": {"en": "In that case, I would be able to finish it."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Podrías terminarlo si fuera posible?"}, "text": {"en": "Would you be able to finish it if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él podría terminarlo con más tiempo?"}, "text": {"en": "Would he be able to finish it with more time?"}},
+          "She": {"sentence": {"es": "¿Ella podría terminarlo en ese caso?"}, "text": {"en": "Would she be able to finish it in that case?"}},
+          "YouFormal": {"sentence": {"es": "¿Podría ayudarme un momento?"}, "text": {"en": "Could you help me for a moment?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Podríamos terminarlo con más tiempo?"}, "text": {"en": "Would we be able to finish it with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Podríais terminarlo en ese caso?"}, "text": {"en": "Would you all be able to finish it in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Podrían terminarlo si fuera posible?"}, "text": {"en": "Would they be able to finish it if possible?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes podrían terminarlo con más tiempo?"}, "text": {"en": "Would you all be able to finish it with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Si fuera posible, no podría resolver el problema."}, "text": {"en": "If possible, I would not be able to solve the problem."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Con más tiempo, no podrías resolver el problema."}, "text": {"en": "With more time, you would not be able to solve the problem."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En ese caso, él no podría resolver el problema."}, "text": {"en": "In that case, he would not be able to solve the problem."}},
+          "She": {"sentence": {"es": "Si fuera posible, ella no podría resolver el problema."}, "text": {"en": "If possible, she would not be able to solve the problem."}},
+          "YouFormal": {"sentence": {"es": "Con más tiempo, usted no podría resolver el problema."}, "text": {"en": "With more time, you would not be able to solve the problem."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En ese caso, no podríamos resolver el problema."}, "text": {"en": "In that case, we would not be able to solve the problem."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Si fuera posible, no podríais resolver el problema."}, "text": {"en": "If possible, you all would not be able to solve the problem."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Con más tiempo, no podrían resolver el problema."}, "text": {"en": "With more time, they would not be able to solve the problem."}},
+          "YouPluralFormal": {"sentence": {"es": "En ese caso, ustedes no podrían resolver el problema."}, "text": {"en": "In that case, you all would not be able to solve the problem."}}
+        }
+      }
+    ],
+    "presentSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Es importante que yo pueda hacerlo."}, "text": {"en": "It is important for me to be able to do it."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Es importante que tú puedas hacerlo."}, "text": {"en": "It is important for you to be able to do it."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Es importante que él pueda hacerlo."}, "text": {"en": "It is important for him to be able to do it."}},
+          "She": {"sentence": {"es": "Es importante que ella pueda hacerlo."}, "text": {"en": "It is important for her to be able to do it."}},
+          "YouFormal": {"sentence": {"es": "Es importante que usted pueda hacerlo."}, "text": {"en": "It is important for you to be able to do it."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Es importante que nosotros podamos hacerlo."}, "text": {"en": "It is important for us to be able to do it."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Es importante que vosotros podáis hacerlo."}, "text": {"en": "It is important for you all to be able to do it."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Es importante que ellos puedan hacerlo."}, "text": {"en": "It is important for them to be able to do it."}},
+          "YouPluralFormal": {"sentence": {"es": "Es importante que ustedes puedan hacerlo."}, "text": {"en": "It is important for you all to be able to do it."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Es necesario que pueda terminarlo?"}, "text": {"en": "Is it necessary for me to be able to finish it?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Es necesario que puedas terminarlo?"}, "text": {"en": "Is it necessary for you to be able to finish it?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Es necesario que él pueda terminarlo?"}, "text": {"en": "Is it necessary for him to be able to finish it?"}},
+          "She": {"sentence": {"es": "¿Es necesario que ella pueda terminarlo?"}, "text": {"en": "Is it necessary for her to be able to finish it?"}},
+          "YouFormal": {"sentence": {"es": "¿Es necesario que usted pueda terminarlo?"}, "text": {"en": "Is it necessary for you to be able to finish it?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Es necesario que podamos terminarlo?"}, "text": {"en": "Is it necessary for us to be able to finish it?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Es necesario que podáis terminarlo?"}, "text": {"en": "Is it necessary for you all to be able to finish it?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Es necesario que puedan terminarlo?"}, "text": {"en": "Is it necessary for them to be able to finish it?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Es necesario que ustedes puedan terminarlo?"}, "text": {"en": "Is it necessary for you all to be able to finish it?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No es necesario que pueda resolver el problema."}, "text": {"en": "It is not necessary for me to be able to solve the problem."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No es necesario que puedas resolver el problema."}, "text": {"en": "It is not necessary for you to be able to solve the problem."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No es necesario que él pueda resolver el problema."}, "text": {"en": "It is not necessary for him to be able to solve the problem."}},
+          "She": {"sentence": {"es": "No es necesario que ella pueda resolver el problema."}, "text": {"en": "It is not necessary for her to be able to solve the problem."}},
+          "YouFormal": {"sentence": {"es": "No es necesario que usted pueda resolver el problema."}, "text": {"en": "It is not necessary for you to be able to solve the problem."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No es necesario que podamos resolver el problema."}, "text": {"en": "It is not necessary for us to be able to solve the problem."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No es necesario que podáis resolver el problema."}, "text": {"en": "It is not necessary for you all to be able to solve the problem."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No es necesario que puedan resolver el problema."}, "text": {"en": "It is not necessary for them to be able to solve the problem."}},
+          "YouPluralFormal": {"sentence": {"es": "No es necesario que ustedes puedan resolver el problema."}, "text": {"en": "It is not necessary for you all to be able to solve the problem."}}
+        }
+      }
+    ],
+    "imperfectSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Era importante que yo pudiera hacerlo."}, "text": {"en": "It was important for me to be able to do it."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Era importante que tú pudieras hacerlo."}, "text": {"en": "It was important for you to be able to do it."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Era importante que él pudiera hacerlo."}, "text": {"en": "It was important for him to be able to do it."}},
+          "She": {"sentence": {"es": "Era importante que ella pudiera hacerlo."}, "text": {"en": "It was important for her to be able to do it."}},
+          "YouFormal": {"sentence": {"es": "Era importante que usted pudiera hacerlo."}, "text": {"en": "It was important for you to be able to do it."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Era importante que nosotros pudiéramos hacerlo."}, "text": {"en": "It was important for us to be able to do it."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Era importante que vosotros pudierais hacerlo."}, "text": {"en": "It was important for you all to be able to do it."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Era importante que ellos pudieran hacerlo."}, "text": {"en": "It was important for them to be able to do it."}},
+          "YouPluralFormal": {"sentence": {"es": "Era importante que ustedes pudieran hacerlo."}, "text": {"en": "It was important for you all to be able to do it."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Era necesario que pudiera terminarlo?"}, "text": {"en": "Was it necessary for me to be able to finish it?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Era necesario que pudieras terminarlo?"}, "text": {"en": "Was it necessary for you to be able to finish it?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Era necesario que él pudiera terminarlo?"}, "text": {"en": "Was it necessary for him to be able to finish it?"}},
+          "She": {"sentence": {"es": "¿Era necesario que ella pudiera terminarlo?"}, "text": {"en": "Was it necessary for her to be able to finish it?"}},
+          "YouFormal": {"sentence": {"es": "¿Era necesario que usted pudiera terminarlo?"}, "text": {"en": "Was it necessary for you to be able to finish it?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Era necesario que pudiéramos terminarlo?"}, "text": {"en": "Was it necessary for us to be able to finish it?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Era necesario que pudierais terminarlo?"}, "text": {"en": "Was it necessary for you all to be able to finish it?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Era necesario que pudieran terminarlo?"}, "text": {"en": "Was it necessary for them to be able to finish it?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Era necesario que ustedes pudieran terminarlo?"}, "text": {"en": "Was it necessary for you all to be able to finish it?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No era necesario que pudiera resolver el problema."}, "text": {"en": "It was not necessary for me to be able to solve the problem."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No era necesario que pudieras resolver el problema."}, "text": {"en": "It was not necessary for you to be able to solve the problem."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No era necesario que él pudiera resolver el problema."}, "text": {"en": "It was not necessary for him to be able to solve the problem."}},
+          "She": {"sentence": {"es": "No era necesario que ella pudiera resolver el problema."}, "text": {"en": "It was not necessary for her to be able to solve the problem."}},
+          "YouFormal": {"sentence": {"es": "No era necesario que usted pudiera resolver el problema."}, "text": {"en": "It was not necessary for you to be able to solve the problem."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No era necesario que pudiéramos resolver el problema."}, "text": {"en": "It was not necessary for us to be able to solve the problem."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No era necesario que pudierais resolver el problema."}, "text": {"en": "It was not necessary for you all to be able to solve the problem."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No era necesario que pudieran resolver el problema."}, "text": {"en": "It was not necessary for them to be able to solve the problem."}},
+          "YouPluralFormal": {"sentence": {"es": "No era necesario que ustedes pudieran resolver el problema."}, "text": {"en": "It was not necessary for you all to be able to solve the problem."}}
         }
       }
     ]

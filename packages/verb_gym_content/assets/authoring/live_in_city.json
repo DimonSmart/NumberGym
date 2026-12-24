@@ -9,477 +9,1408 @@
     "meaning": {
       "en": {
         "short": "to live in the city",
-        "description": "Practice to live in the city in present, past, and future sentences."
+        "description": "Practice this meaning in varied everyday contexts and verb forms."
       },
       "es": {
         "short": "vivir en la ciudad",
-        "description": "Practicar vivir en la ciudad en frases de presente, pasado y futuro."
+        "description": "Practica este significado en situaciones cotidianas y distintas formas verbales."
       }
     }
-  },
+  }
+,
   "examples": {
     "presentIndicative": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo vivo en la ciudad."
-            },
-            "text": {
-              "en": "I live in the city."
-            }
-          }
+          "I": {"sentence": {"es": "Yo vivo en la ciudad."}, "text": {"en": "I live in the city."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú vives en la ciudad."
-            },
-            "text": {
-              "en": "You live in the city."
-            }
-          }
+          "You": {"sentence": {"es": "Tú vives en la ciudad."}, "text": {"en": "You live in the city."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él vive en la ciudad."
-            },
-            "text": {
-              "en": "He lives in the city."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella vive en la ciudad."
-            },
-            "text": {
-              "en": "She lives in the city."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted vive en la ciudad."
-            },
-            "text": {
-              "en": "You live in the city."
-            }
-          }
+          "He": {"sentence": {"es": "Él vive en la ciudad."}, "text": {"en": "He lives in the city."}},
+          "She": {"sentence": {"es": "Ella vive en la ciudad."}, "text": {"en": "She lives in the city."}},
+          "YouFormal": {"sentence": {"es": "Usted vive en la ciudad."}, "text": {"en": "You live in the city."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros vivimos en la ciudad."
-            },
-            "text": {
-              "en": "We live in the city."
-            }
-          }
+          "We": {"sentence": {"es": "Nosotros vivimos en la ciudad."}, "text": {"en": "We live in the city."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros vivís en la ciudad."
-            },
-            "text": {
-              "en": "You live in the city."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Vosotros vivís en la ciudad."}, "text": {"en": "You all live in the city."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos viven en la ciudad."
-            },
-            "text": {
-              "en": "They live in the city."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes viven en la ciudad."
-            },
-            "text": {
-              "en": "You live in the city."
-            }
-          }
+          "They": {"sentence": {"es": "Ellos viven en la ciudad."}, "text": {"en": "They live in the city."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes viven en la ciudad."}, "text": {"en": "You all live in the city."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Vivo en Málaga."}, "text": {"en": "I live in Málaga."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Vives en Málaga?"}, "text": {"en": "Do you live in Málaga?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él vive en Málaga?"}, "text": {"en": "Does he live in Málaga?"}},
+          "She": {"sentence": {"es": "¿Ella vive en Málaga?"}, "text": {"en": "Does she live in Málaga?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted vive en Málaga?"}, "text": {"en": "Do you live in Málaga?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Vivimos en Málaga?"}, "text": {"en": "Do we live in Málaga?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Vivís en Málaga?"}, "text": {"en": "Do you all live in Málaga?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Viven en Málaga?"}, "text": {"en": "Do they live in Málaga?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes viven en Málaga?"}, "text": {"en": "Do you all live in Málaga?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No vivo cerca del mar."}, "text": {"en": "I do not live near the sea."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No vives cerca del mar."}, "text": {"en": "You do not live near the sea."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él no vive cerca del mar."}, "text": {"en": "He does not live near the sea."}},
+          "She": {"sentence": {"es": "Ella no vive cerca del mar."}, "text": {"en": "She does not live near the sea."}},
+          "YouFormal": {"sentence": {"es": "Usted no vive cerca del mar."}, "text": {"en": "You do not live near the sea."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No vivimos cerca del mar."}, "text": {"en": "We do not live near the sea."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No vivís cerca del mar."}, "text": {"en": "You all do not live near the sea."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No viven cerca del mar."}, "text": {"en": "They do not live near the sea."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes no viven cerca del mar."}, "text": {"en": "You all do not live near the sea."}}
+        }
+      }
+    ],
+    "presentPerfect": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Hoy, yo he vivido en la ciudad."}, "text": {"en": "Today, I have lived in the city."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Esta semana, tú has vivido en la ciudad."}, "text": {"en": "This week, you have lived in the city."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Esta mañana, él ha vivido en la ciudad."}, "text": {"en": "This morning, he has lived in the city."}},
+          "She": {"sentence": {"es": "Últimamente, ella ha vivido en la ciudad."}, "text": {"en": "Lately, she has lived in the city."}},
+          "YouFormal": {"sentence": {"es": "Hoy, usted ha vivido en la ciudad."}, "text": {"en": "Today, you have lived in the city."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Esta semana, nosotros hemos vivido en la ciudad."}, "text": {"en": "This week, we have lived in the city."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta mañana, vosotros habéis vivido en la ciudad."}, "text": {"en": "This morning, you all have lived in the city."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Últimamente, ellos han vivido en la ciudad."}, "text": {"en": "Lately, they have lived in the city."}},
+          "YouPluralFormal": {"sentence": {"es": "Hoy, ustedes han vivido en la ciudad."}, "text": {"en": "Today, you all have lived in the city."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta semana, he vivido en Málaga."}, "text": {"en": "This week, I have lived in Málaga."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Has vivido en Málaga esta mañana?"}, "text": {"en": "Have you lived in Málaga this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él ha vivido en Málaga últimamente?"}, "text": {"en": "Has he lived in Málaga lately?"}},
+          "She": {"sentence": {"es": "¿Ella ha vivido en Málaga hoy?"}, "text": {"en": "Has she lived in Málaga today?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted ha vivido en Málaga esta semana?"}, "text": {"en": "Have you lived in Málaga this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Hemos vivido en Málaga esta mañana?"}, "text": {"en": "Have we lived in Málaga this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Habéis vivido en Málaga últimamente?"}, "text": {"en": "Have you all lived in Málaga lately?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Han vivido en Málaga hoy?"}, "text": {"en": "Have they lived in Málaga today?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes han vivido en Málaga esta semana?"}, "text": {"en": "Have you all lived in Málaga this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todavía no he vivido cerca del mar."}, "text": {"en": "I have not lived near the sea yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todavía no has vivido cerca del mar."}, "text": {"en": "You have not lived near the sea yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él todavía no ha vivido cerca del mar."}, "text": {"en": "He has not lived near the sea yet."}},
+          "She": {"sentence": {"es": "Ella todavía no ha vivido cerca del mar."}, "text": {"en": "She has not lived near the sea yet."}},
+          "YouFormal": {"sentence": {"es": "Usted todavía no ha vivido cerca del mar."}, "text": {"en": "You have not lived near the sea yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todavía no hemos vivido cerca del mar."}, "text": {"en": "We have not lived near the sea yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todavía no habéis vivido cerca del mar."}, "text": {"en": "You all have not lived near the sea yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todavía no han vivido cerca del mar."}, "text": {"en": "They have not lived near the sea yet."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes todavía no han vivido cerca del mar."}, "text": {"en": "You all have not lived near the sea yet."}}
         }
       }
     ],
     "preterite": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo viví en la ciudad ayer."
-            },
-            "text": {
-              "en": "I lived in the city yesterday."
-            }
-          }
+          "I": {"sentence": {"es": "Durante dos años, yo viví en la ciudad."}, "text": {"en": "For two years, I lived in the city."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú viviste en la ciudad ayer."
-            },
-            "text": {
-              "en": "You lived in the city yesterday."
-            }
-          }
+          "You": {"sentence": {"es": "Durante dos años, tú viviste en la ciudad."}, "text": {"en": "For two years, you lived in the city."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él vivió en la ciudad ayer."
-            },
-            "text": {
-              "en": "He lived in the city yesterday."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella vivió en la ciudad ayer."
-            },
-            "text": {
-              "en": "She lived in the city yesterday."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted vivió en la ciudad ayer."
-            },
-            "text": {
-              "en": "You lived in the city yesterday."
-            }
-          }
+          "He": {"sentence": {"es": "Durante dos años, él vivió en la ciudad."}, "text": {"en": "For two years, he lived in the city."}},
+          "She": {"sentence": {"es": "Durante dos años, ella vivió en la ciudad."}, "text": {"en": "For two years, she lived in the city."}},
+          "YouFormal": {"sentence": {"es": "Durante dos años, usted vivió en la ciudad."}, "text": {"en": "For two years, you lived in the city."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros vivimos en la ciudad ayer."
-            },
-            "text": {
-              "en": "We lived in the city yesterday."
-            }
-          }
+          "We": {"sentence": {"es": "Durante dos años, nosotros vivimos en la ciudad."}, "text": {"en": "For two years, we lived in the city."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros vivisteis en la ciudad ayer."
-            },
-            "text": {
-              "en": "You lived in the city yesterday."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Durante dos años, vosotros vivisteis en la ciudad."}, "text": {"en": "For two years, you all lived in the city."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos vivieron en la ciudad ayer."
-            },
-            "text": {
-              "en": "They lived in the city yesterday."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes vivieron en la ciudad ayer."
-            },
-            "text": {
-              "en": "You lived in the city yesterday."
-            }
-          }
+          "They": {"sentence": {"es": "Durante dos años, ellos vivieron en la ciudad."}, "text": {"en": "For two years, they lived in the city."}},
+          "YouPluralFormal": {"sentence": {"es": "Durante dos años, ustedes vivieron en la ciudad."}, "text": {"en": "For two years, you all lived in the city."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "El año pasado, viví en Málaga."}, "text": {"en": "Last year, I lived in Málaga."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Viviste en Málaga el año pasado?"}, "text": {"en": "Did you live in Málaga last year?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él vivió en Málaga el año pasado?"}, "text": {"en": "Did he live in Málaga last year?"}},
+          "She": {"sentence": {"es": "¿Ella vivió en Málaga el año pasado?"}, "text": {"en": "Did she live in Málaga last year?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted vivió en Málaga el año pasado?"}, "text": {"en": "Did you live in Málaga last year?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Vivimos en Málaga el año pasado?"}, "text": {"en": "Did we live in Málaga last year?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Vivisteis en Málaga el año pasado?"}, "text": {"en": "Did you all live in Málaga last year?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Vivieron en Málaga el año pasado?"}, "text": {"en": "Did they live in Málaga last year?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes vivieron en Málaga el año pasado?"}, "text": {"en": "Did you all live in Málaga last year?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Durante un mes, no viví cerca del mar."}, "text": {"en": "For a month, I did not live near the sea."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Durante un mes, no viviste cerca del mar."}, "text": {"en": "For a month, you did not live near the sea."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Durante un mes, él no vivió cerca del mar."}, "text": {"en": "For a month, he did not live near the sea."}},
+          "She": {"sentence": {"es": "Durante un mes, ella no vivió cerca del mar."}, "text": {"en": "For a month, she did not live near the sea."}},
+          "YouFormal": {"sentence": {"es": "Durante un mes, usted no vivió cerca del mar."}, "text": {"en": "For a month, you did not live near the sea."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Durante un mes, no vivimos cerca del mar."}, "text": {"en": "For a month, we did not live near the sea."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Durante un mes, no vivisteis cerca del mar."}, "text": {"en": "For a month, you all did not live near the sea."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Durante un mes, no vivieron cerca del mar."}, "text": {"en": "For a month, they did not live near the sea."}},
+          "YouPluralFormal": {"sentence": {"es": "Durante un mes, ustedes no vivieron cerca del mar."}, "text": {"en": "For a month, you all did not live near the sea."}}
+        }
+      }
+    ],
+    "imperfectIndicative": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Antes, yo vivía en la ciudad."}, "text": {"en": "In the past, I lived in the city."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En aquella época, tú vivías en la ciudad."}, "text": {"en": "Back then, you lived in the city."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Por aquel entonces, él vivía en la ciudad."}, "text": {"en": "At that time, he lived in the city."}},
+          "She": {"sentence": {"es": "Todos los días en aquella época, ella vivía en la ciudad."}, "text": {"en": "Every day back then, she lived in the city."}},
+          "YouFormal": {"sentence": {"es": "Antes, usted vivía en la ciudad."}, "text": {"en": "In the past, you lived in the city."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En aquella época, nosotros vivíamos en la ciudad."}, "text": {"en": "Back then, we lived in the city."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Por aquel entonces, vosotros vivíais en la ciudad."}, "text": {"en": "At that time, you all lived in the city."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todos los días en aquella época, ellos vivían en la ciudad."}, "text": {"en": "Every day back then, they lived in the city."}},
+          "YouPluralFormal": {"sentence": {"es": "Antes, ustedes vivían en la ciudad."}, "text": {"en": "In the past, you all lived in the city."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En aquella época, vivía en Málaga."}, "text": {"en": "Back then, I lived in Málaga."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Vivías en Málaga por aquel entonces?"}, "text": {"en": "Did you live in Málaga at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él vivía en Málaga todos los días en aquella época?"}, "text": {"en": "Did he live in Málaga every day back then?"}},
+          "She": {"sentence": {"es": "¿Ella vivía en Málaga antes?"}, "text": {"en": "Did she live in Málaga in the past?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted vivía en Málaga en aquella época?"}, "text": {"en": "Did you live in Málaga back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Vivíamos en Málaga por aquel entonces?"}, "text": {"en": "Did we live in Málaga at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Vivíais en Málaga todos los días en aquella época?"}, "text": {"en": "Did you all live in Málaga every day back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Vivían en Málaga antes?"}, "text": {"en": "Did they live in Málaga in the past?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes vivían en Málaga en aquella época?"}, "text": {"en": "Did you all live in Málaga back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Por aquel entonces, no vivía cerca del mar."}, "text": {"en": "At that time, I did not live near the sea."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todos los días en aquella época, no vivías cerca del mar."}, "text": {"en": "Every day back then, you did not live near the sea."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Antes, él no vivía cerca del mar."}, "text": {"en": "In the past, he did not live near the sea."}},
+          "She": {"sentence": {"es": "En aquella época, ella no vivía cerca del mar."}, "text": {"en": "Back then, she did not live near the sea."}},
+          "YouFormal": {"sentence": {"es": "Por aquel entonces, usted no vivía cerca del mar."}, "text": {"en": "At that time, you did not live near the sea."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todos los días en aquella época, no vivíamos cerca del mar."}, "text": {"en": "Every day back then, we did not live near the sea."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Antes, no vivíais cerca del mar."}, "text": {"en": "In the past, you all did not live near the sea."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En aquella época, no vivían cerca del mar."}, "text": {"en": "Back then, they did not live near the sea."}},
+          "YouPluralFormal": {"sentence": {"es": "Por aquel entonces, ustedes no vivían cerca del mar."}, "text": {"en": "At that time, you all did not live near the sea."}}
+        }
+      }
+    ],
+    "nearFuture": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "El año que viene, yo voy a vivir en la ciudad."}, "text": {"en": "Next year, I am going to live in the city."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "El año que viene, tú vas a vivir en la ciudad."}, "text": {"en": "Next year, you are going to live in the city."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "El año que viene, él va a vivir en la ciudad."}, "text": {"en": "Next year, he is going to live in the city."}},
+          "She": {"sentence": {"es": "El año que viene, ella va a vivir en la ciudad."}, "text": {"en": "Next year, she is going to live in the city."}},
+          "YouFormal": {"sentence": {"es": "El año que viene, usted va a vivir en la ciudad."}, "text": {"en": "Next year, you are going to live in the city."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "El año que viene, nosotros vamos a vivir en la ciudad."}, "text": {"en": "Next year, we are going to live in the city."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "El año que viene, vosotros vais a vivir en la ciudad."}, "text": {"en": "Next year, you all are going to live in the city."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "El año que viene, ellos van a vivir en la ciudad."}, "text": {"en": "Next year, they are going to live in the city."}},
+          "YouPluralFormal": {"sentence": {"es": "El año que viene, ustedes van a vivir en la ciudad."}, "text": {"en": "Next year, you all are going to live in the city."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "El mes que viene, voy a vivir en Málaga."}, "text": {"en": "Next month, I am going to live in Málaga."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Vas a vivir en Málaga el mes que viene?"}, "text": {"en": "Are you going to live in Málaga next month?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él va a vivir en Málaga el mes que viene?"}, "text": {"en": "Is he going to live in Málaga next month?"}},
+          "She": {"sentence": {"es": "¿Ella va a vivir en Málaga el mes que viene?"}, "text": {"en": "Is she going to live in Málaga next month?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted va a vivir en Málaga el mes que viene?"}, "text": {"en": "Are you going to live in Málaga next month?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Vamos a vivir en Málaga el mes que viene?"}, "text": {"en": "Are we going to live in Málaga next month?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Vais a vivir en Málaga el mes que viene?"}, "text": {"en": "Are you all going to live in Málaga next month?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Van a vivir en Málaga el mes que viene?"}, "text": {"en": "Are they going to live in Málaga next month?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes van a vivir en Málaga el mes que viene?"}, "text": {"en": "Are you all going to live in Málaga next month?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "A partir de julio, no voy a vivir cerca del mar."}, "text": {"en": "From July onward, I am not going to live near the sea."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "A partir de julio, no vas a vivir cerca del mar."}, "text": {"en": "From July onward, you are not going to live near the sea."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "A partir de julio, él no va a vivir cerca del mar."}, "text": {"en": "From July onward, he is not going to live near the sea."}},
+          "She": {"sentence": {"es": "A partir de julio, ella no va a vivir cerca del mar."}, "text": {"en": "From July onward, she is not going to live near the sea."}},
+          "YouFormal": {"sentence": {"es": "A partir de julio, usted no va a vivir cerca del mar."}, "text": {"en": "From July onward, you are not going to live near the sea."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "A partir de julio, no vamos a vivir cerca del mar."}, "text": {"en": "From July onward, we are not going to live near the sea."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "A partir de julio, no vais a vivir cerca del mar."}, "text": {"en": "From July onward, you all are not going to live near the sea."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "A partir de julio, no van a vivir cerca del mar."}, "text": {"en": "From July onward, they are not going to live near the sea."}},
+          "YouPluralFormal": {"sentence": {"es": "A partir de julio, ustedes no van a vivir cerca del mar."}, "text": {"en": "From July onward, you all are not going to live near the sea."}}
         }
       }
     ],
     "futureSimple": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo viviré en la ciudad mañana."
-            },
-            "text": {
-              "en": "I will live in the city tomorrow."
-            }
-          }
+          "I": {"sentence": {"es": "El año que viene, yo viviré en la ciudad."}, "text": {"en": "Next year, I will live in the city."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú vivirás en la ciudad mañana."
-            },
-            "text": {
-              "en": "You will live in the city tomorrow."
-            }
-          }
+          "You": {"sentence": {"es": "El año que viene, tú vivirás en la ciudad."}, "text": {"en": "Next year, you will live in the city."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él vivirá en la ciudad mañana."
-            },
-            "text": {
-              "en": "He will live in the city tomorrow."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella vivirá en la ciudad mañana."
-            },
-            "text": {
-              "en": "She will live in the city tomorrow."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted vivirá en la ciudad mañana."
-            },
-            "text": {
-              "en": "You will live in the city tomorrow."
-            }
-          }
+          "He": {"sentence": {"es": "El año que viene, él vivirá en la ciudad."}, "text": {"en": "Next year, he will live in the city."}},
+          "She": {"sentence": {"es": "El año que viene, ella vivirá en la ciudad."}, "text": {"en": "Next year, she will live in the city."}},
+          "YouFormal": {"sentence": {"es": "El año que viene, usted vivirá en la ciudad."}, "text": {"en": "Next year, you will live in the city."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros viviremos en la ciudad mañana."
-            },
-            "text": {
-              "en": "We will live in the city tomorrow."
-            }
-          }
+          "We": {"sentence": {"es": "El año que viene, nosotros viviremos en la ciudad."}, "text": {"en": "Next year, we will live in the city."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros viviréis en la ciudad mañana."
-            },
-            "text": {
-              "en": "You will live in the city tomorrow."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "El año que viene, vosotros viviréis en la ciudad."}, "text": {"en": "Next year, you all will live in the city."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos vivirán en la ciudad mañana."
-            },
-            "text": {
-              "en": "They will live in the city tomorrow."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes vivirán en la ciudad mañana."
-            },
-            "text": {
-              "en": "You will live in the city tomorrow."
-            }
-          }
+          "They": {"sentence": {"es": "El año que viene, ellos vivirán en la ciudad."}, "text": {"en": "Next year, they will live in the city."}},
+          "YouPluralFormal": {"sentence": {"es": "El año que viene, ustedes vivirán en la ciudad."}, "text": {"en": "Next year, you all will live in the city."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "El mes que viene, viviré en Málaga."}, "text": {"en": "Next month, I will live in Málaga."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Vivirás en Málaga el mes que viene?"}, "text": {"en": "Will you live in Málaga next month?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él vivirá en Málaga el mes que viene?"}, "text": {"en": "Will he live in Málaga next month?"}},
+          "She": {"sentence": {"es": "¿Ella vivirá en Málaga el mes que viene?"}, "text": {"en": "Will she live in Málaga next month?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted vivirá en Málaga el mes que viene?"}, "text": {"en": "Will you live in Málaga next month?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Viviremos en Málaga el mes que viene?"}, "text": {"en": "Will we live in Málaga next month?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Viviréis en Málaga el mes que viene?"}, "text": {"en": "Will you all live in Málaga next month?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Vivirán en Málaga el mes que viene?"}, "text": {"en": "Will they live in Málaga next month?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes vivirán en Málaga el mes que viene?"}, "text": {"en": "Will you all live in Málaga next month?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "A partir de julio, no viviré cerca del mar."}, "text": {"en": "From July onward, I will not live near the sea."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "A partir de julio, no vivirás cerca del mar."}, "text": {"en": "From July onward, you will not live near the sea."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "A partir de julio, él no vivirá cerca del mar."}, "text": {"en": "From July onward, he will not live near the sea."}},
+          "She": {"sentence": {"es": "A partir de julio, ella no vivirá cerca del mar."}, "text": {"en": "From July onward, she will not live near the sea."}},
+          "YouFormal": {"sentence": {"es": "A partir de julio, usted no vivirá cerca del mar."}, "text": {"en": "From July onward, you will not live near the sea."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "A partir de julio, no viviremos cerca del mar."}, "text": {"en": "From July onward, we will not live near the sea."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "A partir de julio, no viviréis cerca del mar."}, "text": {"en": "From July onward, you all will not live near the sea."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "A partir de julio, no vivirán cerca del mar."}, "text": {"en": "From July onward, they will not live near the sea."}},
+          "YouPluralFormal": {"sentence": {"es": "A partir de julio, ustedes no vivirán cerca del mar."}, "text": {"en": "From July onward, you all will not live near the sea."}}
+        }
+      }
+    ],
+    "conditionalSimple": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En ese caso, yo viviría en la ciudad."}, "text": {"en": "In that case, I would live in the city."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Si fuera posible, tú vivirías en la ciudad."}, "text": {"en": "If possible, you would live in the city."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Con más tiempo, él viviría en la ciudad."}, "text": {"en": "With more time, he would live in the city."}},
+          "She": {"sentence": {"es": "En ese caso, ella viviría en la ciudad."}, "text": {"en": "In that case, she would live in the city."}},
+          "YouFormal": {"sentence": {"es": "Si fuera posible, usted viviría en la ciudad."}, "text": {"en": "If possible, you would live in the city."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Con más tiempo, nosotros viviríamos en la ciudad."}, "text": {"en": "With more time, we would live in the city."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En ese caso, vosotros viviríais en la ciudad."}, "text": {"en": "In that case, you all would live in the city."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Si fuera posible, ellos vivirían en la ciudad."}, "text": {"en": "If possible, they would live in the city."}},
+          "YouPluralFormal": {"sentence": {"es": "Con más tiempo, ustedes vivirían en la ciudad."}, "text": {"en": "With more time, you all would live in the city."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Si fuera posible, viviría en Málaga."}, "text": {"en": "If possible, I would live in Málaga."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Vivirías en Málaga con más tiempo?"}, "text": {"en": "Would you live in Málaga with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él viviría en Málaga en ese caso?"}, "text": {"en": "Would he live in Málaga in that case?"}},
+          "She": {"sentence": {"es": "¿Ella viviría en Málaga si fuera posible?"}, "text": {"en": "Would she live in Málaga if possible?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted viviría en Málaga con más tiempo?"}, "text": {"en": "Would you live in Málaga with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Viviríamos en Málaga en ese caso?"}, "text": {"en": "Would we live in Málaga in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Viviríais en Málaga si fuera posible?"}, "text": {"en": "Would you all live in Málaga if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Vivirían en Málaga con más tiempo?"}, "text": {"en": "Would they live in Málaga with more time?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes vivirían en Málaga en ese caso?"}, "text": {"en": "Would you all live in Málaga in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Con más tiempo, no viviría cerca del mar."}, "text": {"en": "With more time, I would not live near the sea."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En ese caso, no vivirías cerca del mar."}, "text": {"en": "In that case, you would not live near the sea."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Si fuera posible, él no viviría cerca del mar."}, "text": {"en": "If possible, he would not live near the sea."}},
+          "She": {"sentence": {"es": "Con más tiempo, ella no viviría cerca del mar."}, "text": {"en": "With more time, she would not live near the sea."}},
+          "YouFormal": {"sentence": {"es": "En ese caso, usted no viviría cerca del mar."}, "text": {"en": "In that case, you would not live near the sea."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Si fuera posible, no viviríamos cerca del mar."}, "text": {"en": "If possible, we would not live near the sea."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Con más tiempo, no viviríais cerca del mar."}, "text": {"en": "With more time, you all would not live near the sea."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En ese caso, no vivirían cerca del mar."}, "text": {"en": "In that case, they would not live near the sea."}},
+          "YouPluralFormal": {"sentence": {"es": "Si fuera posible, ustedes no vivirían cerca del mar."}, "text": {"en": "If possible, you all would not live near the sea."}}
+        }
+      }
+    ],
+    "presentSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Es importante que yo viva en la ciudad."}, "text": {"en": "It is important for me to live in the city."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Es importante que tú vivas en la ciudad."}, "text": {"en": "It is important for you to live in the city."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Es importante que él viva en la ciudad."}, "text": {"en": "It is important for him to live in the city."}},
+          "She": {"sentence": {"es": "Es importante que ella viva en la ciudad."}, "text": {"en": "It is important for her to live in the city."}},
+          "YouFormal": {"sentence": {"es": "Es importante que usted viva en la ciudad."}, "text": {"en": "It is important for you to live in the city."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Es importante que nosotros vivamos en la ciudad."}, "text": {"en": "It is important for us to live in the city."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Es importante que vosotros viváis en la ciudad."}, "text": {"en": "It is important for you all to live in the city."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Es importante que ellos vivan en la ciudad."}, "text": {"en": "It is important for them to live in the city."}},
+          "YouPluralFormal": {"sentence": {"es": "Es importante que ustedes vivan en la ciudad."}, "text": {"en": "It is important for you all to live in the city."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Es necesario que viva en Málaga?"}, "text": {"en": "Is it necessary for me to live in Málaga?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Es necesario que vivas en Málaga?"}, "text": {"en": "Is it necessary for you to live in Málaga?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Es necesario que él viva en Málaga?"}, "text": {"en": "Is it necessary for him to live in Málaga?"}},
+          "She": {"sentence": {"es": "¿Es necesario que ella viva en Málaga?"}, "text": {"en": "Is it necessary for her to live in Málaga?"}},
+          "YouFormal": {"sentence": {"es": "¿Es necesario que usted viva en Málaga?"}, "text": {"en": "Is it necessary for you to live in Málaga?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Es necesario que vivamos en Málaga?"}, "text": {"en": "Is it necessary for us to live in Málaga?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Es necesario que viváis en Málaga?"}, "text": {"en": "Is it necessary for you all to live in Málaga?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Es necesario que vivan en Málaga?"}, "text": {"en": "Is it necessary for them to live in Málaga?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Es necesario que ustedes vivan en Málaga?"}, "text": {"en": "Is it necessary for you all to live in Málaga?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No es necesario que viva cerca del mar."}, "text": {"en": "It is not necessary for me to live near the sea."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No es necesario que vivas cerca del mar."}, "text": {"en": "It is not necessary for you to live near the sea."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No es necesario que él viva cerca del mar."}, "text": {"en": "It is not necessary for him to live near the sea."}},
+          "She": {"sentence": {"es": "No es necesario que ella viva cerca del mar."}, "text": {"en": "It is not necessary for her to live near the sea."}},
+          "YouFormal": {"sentence": {"es": "No es necesario que usted viva cerca del mar."}, "text": {"en": "It is not necessary for you to live near the sea."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No es necesario que vivamos cerca del mar."}, "text": {"en": "It is not necessary for us to live near the sea."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No es necesario que viváis cerca del mar."}, "text": {"en": "It is not necessary for you all to live near the sea."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No es necesario que vivan cerca del mar."}, "text": {"en": "It is not necessary for them to live near the sea."}},
+          "YouPluralFormal": {"sentence": {"es": "No es necesario que ustedes vivan cerca del mar."}, "text": {"en": "It is not necessary for you all to live near the sea."}}
+        }
+      }
+    ],
+    "imperfectSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Era importante que yo viviera en la ciudad."}, "text": {"en": "It was important for me to live in the city."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Era importante que tú vivieras en la ciudad."}, "text": {"en": "It was important for you to live in the city."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Era importante que él viviera en la ciudad."}, "text": {"en": "It was important for him to live in the city."}},
+          "She": {"sentence": {"es": "Era importante que ella viviera en la ciudad."}, "text": {"en": "It was important for her to live in the city."}},
+          "YouFormal": {"sentence": {"es": "Era importante que usted viviera en la ciudad."}, "text": {"en": "It was important for you to live in the city."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Era importante que nosotros viviéramos en la ciudad."}, "text": {"en": "It was important for us to live in the city."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Era importante que vosotros vivierais en la ciudad."}, "text": {"en": "It was important for you all to live in the city."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Era importante que ellos vivieran en la ciudad."}, "text": {"en": "It was important for them to live in the city."}},
+          "YouPluralFormal": {"sentence": {"es": "Era importante que ustedes vivieran en la ciudad."}, "text": {"en": "It was important for you all to live in the city."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Era necesario que viviera en Málaga?"}, "text": {"en": "Was it necessary for me to live in Málaga?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Era necesario que vivieras en Málaga?"}, "text": {"en": "Was it necessary for you to live in Málaga?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Era necesario que él viviera en Málaga?"}, "text": {"en": "Was it necessary for him to live in Málaga?"}},
+          "She": {"sentence": {"es": "¿Era necesario que ella viviera en Málaga?"}, "text": {"en": "Was it necessary for her to live in Málaga?"}},
+          "YouFormal": {"sentence": {"es": "¿Era necesario que usted viviera en Málaga?"}, "text": {"en": "Was it necessary for you to live in Málaga?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Era necesario que viviéramos en Málaga?"}, "text": {"en": "Was it necessary for us to live in Málaga?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Era necesario que vivierais en Málaga?"}, "text": {"en": "Was it necessary for you all to live in Málaga?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Era necesario que vivieran en Málaga?"}, "text": {"en": "Was it necessary for them to live in Málaga?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Era necesario que ustedes vivieran en Málaga?"}, "text": {"en": "Was it necessary for you all to live in Málaga?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No era necesario que viviera cerca del mar."}, "text": {"en": "It was not necessary for me to live near the sea."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No era necesario que vivieras cerca del mar."}, "text": {"en": "It was not necessary for you to live near the sea."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No era necesario que él viviera cerca del mar."}, "text": {"en": "It was not necessary for him to live near the sea."}},
+          "She": {"sentence": {"es": "No era necesario que ella viviera cerca del mar."}, "text": {"en": "It was not necessary for her to live near the sea."}},
+          "YouFormal": {"sentence": {"es": "No era necesario que usted viviera cerca del mar."}, "text": {"en": "It was not necessary for you to live near the sea."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No era necesario que viviéramos cerca del mar."}, "text": {"en": "It was not necessary for us to live near the sea."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No era necesario que vivierais cerca del mar."}, "text": {"en": "It was not necessary for you all to live near the sea."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No era necesario que vivieran cerca del mar."}, "text": {"en": "It was not necessary for them to live near the sea."}},
+          "YouPluralFormal": {"sentence": {"es": "No era necesario que ustedes vivieran cerca del mar."}, "text": {"en": "It was not necessary for you all to live near the sea."}}
         }
       }
     ]

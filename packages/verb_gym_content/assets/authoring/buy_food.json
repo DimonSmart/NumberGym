@@ -9,477 +9,1459 @@
     "meaning": {
       "en": {
         "short": "to buy food",
-        "description": "Practice to buy food in present, past, and future sentences."
+        "description": "Practice this meaning in varied everyday contexts and verb forms."
       },
       "es": {
         "short": "comprar comida",
-        "description": "Practicar comprar comida en frases de presente, pasado y futuro."
+        "description": "Practica este significado en situaciones cotidianas y distintas formas verbales."
       }
     }
-  },
+  }
+,
   "examples": {
     "presentIndicative": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo compro comida."
-            },
-            "text": {
-              "en": "I buy food."
-            }
-          }
+          "I": {"sentence": {"es": "A veces, yo compro comida."}, "text": {"en": "Sometimes, I buy food."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú compras comida."
-            },
-            "text": {
-              "en": "You buy food."
-            }
-          }
+          "You": {"sentence": {"es": "Por lo general, tú compras comida."}, "text": {"en": "Usually, you buy food."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él compra comida."
-            },
-            "text": {
-              "en": "He buys food."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella compra comida."
-            },
-            "text": {
-              "en": "She buys food."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted compra comida."
-            },
-            "text": {
-              "en": "You buy food."
-            }
-          }
+          "He": {"sentence": {"es": "Normalmente, él compra comida."}, "text": {"en": "Normally, he buys food."}},
+          "She": {"sentence": {"es": "A menudo, ella compra comida."}, "text": {"en": "Often, she buys food."}},
+          "YouFormal": {"sentence": {"es": "A veces, usted compra comida."}, "text": {"en": "Sometimes, you buy food."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros compramos comida."
-            },
-            "text": {
-              "en": "We buy food."
-            }
-          }
+          "We": {"sentence": {"es": "Por lo general, nosotros compramos comida."}, "text": {"en": "Usually, we buy food."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros compráis comida."
-            },
-            "text": {
-              "en": "You buy food."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Normalmente, vosotros compráis comida."}, "text": {"en": "Normally, you all buy food."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos compran comida."
-            },
-            "text": {
-              "en": "They buy food."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes compran comida."
-            },
-            "text": {
-              "en": "You buy food."
-            }
-          }
+          "They": {"sentence": {"es": "A menudo, ellos compran comida."}, "text": {"en": "Often, they buy food."}},
+          "YouPluralFormal": {"sentence": {"es": "A veces, ustedes compran comida."}, "text": {"en": "Sometimes, you all buy food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Por lo general, compro fruta."}, "text": {"en": "Usually, I buy fruit."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Compras fruta?"}, "text": {"en": "Do you buy fruit?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él compra fruta?"}, "text": {"en": "Does he buy fruit?"}},
+          "She": {"sentence": {"es": "¿Ella compra fruta?"}, "text": {"en": "Does she buy fruit?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted compra fruta?"}, "text": {"en": "Do you buy fruit?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Compramos fruta?"}, "text": {"en": "Do we buy fruit?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Compráis fruta?"}, "text": {"en": "Do you all buy fruit?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Compran fruta?"}, "text": {"en": "Do they buy fruit?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes compran fruta?"}, "text": {"en": "Do you all buy fruit?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Normalmente, no compro pan."}, "text": {"en": "Normally, I do not buy bread."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "A menudo, no compras pan."}, "text": {"en": "Often, you do not buy bread."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "A veces, él no compra pan."}, "text": {"en": "Sometimes, he does not buy bread."}},
+          "She": {"sentence": {"es": "Por lo general, ella no compra pan."}, "text": {"en": "Usually, she does not buy bread."}},
+          "YouFormal": {"sentence": {"es": "Normalmente, usted no compra pan."}, "text": {"en": "Normally, you do not buy bread."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "A menudo, no compramos pan."}, "text": {"en": "Often, we do not buy bread."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "A veces, no compráis pan."}, "text": {"en": "Sometimes, you all do not buy bread."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Por lo general, no compran pan."}, "text": {"en": "Usually, they do not buy bread."}},
+          "YouPluralFormal": {"sentence": {"es": "Normalmente, ustedes no compran pan."}, "text": {"en": "Normally, you all do not buy bread."}}
+        }
+      }
+    ],
+    "presentPerfect": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta mañana, yo he comprado comida."}, "text": {"en": "This morning, I have bought food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Últimamente, tú has comprado comida."}, "text": {"en": "Lately, you have bought food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Hoy, él ha comprado comida."}, "text": {"en": "Today, he has bought food."}},
+          "She": {"sentence": {"es": "Esta semana, ella ha comprado comida."}, "text": {"en": "This week, she has bought food."}},
+          "YouFormal": {"sentence": {"es": "Esta mañana, usted ha comprado comida."}, "text": {"en": "This morning, you have bought food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Últimamente, nosotros hemos comprado comida."}, "text": {"en": "Lately, we have bought food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Hoy, vosotros habéis comprado comida."}, "text": {"en": "Today, you all have bought food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Esta semana, ellos han comprado comida."}, "text": {"en": "This week, they have bought food."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta mañana, ustedes han comprado comida."}, "text": {"en": "This morning, you all have bought food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Últimamente, he comprado fruta."}, "text": {"en": "Lately, I have bought fruit."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Has comprado fruta hoy?"}, "text": {"en": "Have you bought fruit today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él ha comprado fruta esta semana?"}, "text": {"en": "Has he bought fruit this week?"}},
+          "She": {"sentence": {"es": "¿Ella ha comprado fruta esta mañana?"}, "text": {"en": "Has she bought fruit this morning?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted ha comprado fruta últimamente?"}, "text": {"en": "Have you bought fruit lately?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Hemos comprado fruta hoy?"}, "text": {"en": "Have we bought fruit today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Habéis comprado fruta esta semana?"}, "text": {"en": "Have you all bought fruit this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Han comprado fruta esta mañana?"}, "text": {"en": "Have they bought fruit this morning?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes han comprado fruta últimamente?"}, "text": {"en": "Have you all bought fruit lately?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todavía no he comprado pan."}, "text": {"en": "I have not bought bread yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todavía no has comprado pan."}, "text": {"en": "You have not bought bread yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él todavía no ha comprado pan."}, "text": {"en": "He has not bought bread yet."}},
+          "She": {"sentence": {"es": "Ella todavía no ha comprado pan."}, "text": {"en": "She has not bought bread yet."}},
+          "YouFormal": {"sentence": {"es": "Usted todavía no ha comprado pan."}, "text": {"en": "You have not bought bread yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todavía no hemos comprado pan."}, "text": {"en": "We have not bought bread yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todavía no habéis comprado pan."}, "text": {"en": "You all have not bought bread yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todavía no han comprado pan."}, "text": {"en": "They have not bought bread yet."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes todavía no han comprado pan."}, "text": {"en": "You all have not bought bread yet."}}
         }
       }
     ],
     "preterite": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo compré comida ayer."
-            },
-            "text": {
-              "en": "I bought food yesterday."
-            }
-          }
+          "I": {"sentence": {"es": "La semana pasada, yo compré comida."}, "text": {"en": "Last week, I bought food."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú compraste comida ayer."
-            },
-            "text": {
-              "en": "You bought food yesterday."
-            }
-          }
+          "You": {"sentence": {"es": "Hace dos días, tú compraste comida."}, "text": {"en": "Two days ago, you bought food."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él compró comida ayer."
-            },
-            "text": {
-              "en": "He bought food yesterday."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella compró comida ayer."
-            },
-            "text": {
-              "en": "She bought food yesterday."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted compró comida ayer."
-            },
-            "text": {
-              "en": "You bought food yesterday."
-            }
-          }
+          "He": {"sentence": {"es": "El otro día, él compró comida."}, "text": {"en": "The other day, he bought food."}},
+          "She": {"sentence": {"es": "Anoche, ella compró comida."}, "text": {"en": "Last night, she bought food."}},
+          "YouFormal": {"sentence": {"es": "Ayer, usted compró comida."}, "text": {"en": "Yesterday, you bought food."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros compramos comida ayer."
-            },
-            "text": {
-              "en": "We bought food yesterday."
-            }
-          }
+          "We": {"sentence": {"es": "El lunes pasado, nosotros compramos comida."}, "text": {"en": "Last Monday, we bought food."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros comprasteis comida ayer."
-            },
-            "text": {
-              "en": "You bought food yesterday."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "La semana pasada, vosotros comprasteis comida."}, "text": {"en": "Last week, you all bought food."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos compraron comida ayer."
-            },
-            "text": {
-              "en": "They bought food yesterday."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes compraron comida ayer."
-            },
-            "text": {
-              "en": "You bought food yesterday."
-            }
-          }
+          "They": {"sentence": {"es": "Hace dos días, ellos compraron comida."}, "text": {"en": "Two days ago, they bought food."}},
+          "YouPluralFormal": {"sentence": {"es": "El otro día, ustedes compraron comida."}, "text": {"en": "The other day, you all bought food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Hace dos días, compré fruta."}, "text": {"en": "Two days ago, I bought fruit."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Compraste fruta el otro día?"}, "text": {"en": "Did you buy fruit the other day?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él compró fruta anoche?"}, "text": {"en": "Did he buy fruit last night?"}},
+          "She": {"sentence": {"es": "¿Ella compró fruta ayer?"}, "text": {"en": "Did she buy fruit yesterday?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted compró fruta el lunes pasado?"}, "text": {"en": "Did you buy fruit last Monday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Compramos fruta la semana pasada?"}, "text": {"en": "Did we buy fruit last week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Comprasteis fruta hace dos días?"}, "text": {"en": "Did you all buy fruit two days ago?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Compraron fruta el otro día?"}, "text": {"en": "Did they buy fruit the other day?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes compraron fruta anoche?"}, "text": {"en": "Did you all buy fruit last night?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "El otro día, no compré pan."}, "text": {"en": "The other day, I did not buy bread."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Anoche, no compraste pan."}, "text": {"en": "Last night, you did not buy bread."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Ayer, él no compró pan."}, "text": {"en": "Yesterday, he did not buy bread."}},
+          "She": {"sentence": {"es": "El lunes pasado, ella no compró pan."}, "text": {"en": "Last Monday, she did not buy bread."}},
+          "YouFormal": {"sentence": {"es": "La semana pasada, usted no compró pan."}, "text": {"en": "Last week, you did not buy bread."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Hace dos días, no compramos pan."}, "text": {"en": "Two days ago, we did not buy bread."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "El otro día, no comprasteis pan."}, "text": {"en": "The other day, you all did not buy bread."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Anoche, no compraron pan."}, "text": {"en": "Last night, they did not buy bread."}},
+          "YouPluralFormal": {"sentence": {"es": "Ayer, ustedes no compraron pan."}, "text": {"en": "Yesterday, you all did not buy bread."}}
+        }
+      }
+    ],
+    "imperfectIndicative": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Por aquel entonces, yo compraba comida."}, "text": {"en": "At that time, I used to buy food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todos los días en aquella época, tú comprabas comida."}, "text": {"en": "Every day back then, you used to buy food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Antes, él compraba comida."}, "text": {"en": "In the past, he used to buy food."}},
+          "She": {"sentence": {"es": "En aquella época, ella compraba comida."}, "text": {"en": "Back then, she used to buy food."}},
+          "YouFormal": {"sentence": {"es": "Por aquel entonces, usted compraba comida."}, "text": {"en": "At that time, you used to buy food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todos los días en aquella época, nosotros comprábamos comida."}, "text": {"en": "Every day back then, we used to buy food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Antes, vosotros comprabais comida."}, "text": {"en": "In the past, you all used to buy food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En aquella época, ellos compraban comida."}, "text": {"en": "Back then, they used to buy food."}},
+          "YouPluralFormal": {"sentence": {"es": "Por aquel entonces, ustedes compraban comida."}, "text": {"en": "At that time, you all used to buy food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todos los días en aquella época, compraba fruta."}, "text": {"en": "Every day back then, I used to buy fruit."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Comprabas fruta antes?"}, "text": {"en": "Did you use to buy fruit in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él compraba fruta en aquella época?"}, "text": {"en": "Did he use to buy fruit back then?"}},
+          "She": {"sentence": {"es": "¿Ella compraba fruta por aquel entonces?"}, "text": {"en": "Did she use to buy fruit at that time?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted compraba fruta todos los días en aquella época?"}, "text": {"en": "Did you use to buy fruit every day back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Comprábamos fruta antes?"}, "text": {"en": "Did we use to buy fruit in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Comprabais fruta en aquella época?"}, "text": {"en": "Did you all use to buy fruit back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Compraban fruta por aquel entonces?"}, "text": {"en": "Did they use to buy fruit at that time?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes compraban fruta todos los días en aquella época?"}, "text": {"en": "Did you all use to buy fruit every day back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Antes, no compraba pan."}, "text": {"en": "In the past, I did not use to buy bread."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En aquella época, no comprabas pan."}, "text": {"en": "Back then, you did not use to buy bread."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Por aquel entonces, él no compraba pan."}, "text": {"en": "At that time, he did not use to buy bread."}},
+          "She": {"sentence": {"es": "Todos los días en aquella época, ella no compraba pan."}, "text": {"en": "Every day back then, she did not use to buy bread."}},
+          "YouFormal": {"sentence": {"es": "Antes, usted no compraba pan."}, "text": {"en": "In the past, you did not use to buy bread."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En aquella época, no comprábamos pan."}, "text": {"en": "Back then, we did not use to buy bread."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Por aquel entonces, no comprabais pan."}, "text": {"en": "At that time, you all did not use to buy bread."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todos los días en aquella época, no compraban pan."}, "text": {"en": "Every day back then, they did not use to buy bread."}},
+          "YouPluralFormal": {"sentence": {"es": "Antes, ustedes no compraban pan."}, "text": {"en": "In the past, you all did not use to buy bread."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Cuando sonó el teléfono, yo compraba comida."}, "text": {"en": "When the phone rang, I was buying food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Cuando sonó el teléfono, tú comprabas comida."}, "text": {"en": "When the phone rang, you were buying food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Cuando sonó el teléfono, él compraba comida."}, "text": {"en": "When the phone rang, he was buying food."}},
+          "She": {"sentence": {"es": "Cuando sonó el teléfono, ella compraba comida."}, "text": {"en": "When the phone rang, she was buying food."}},
+          "YouFormal": {"sentence": {"es": "Cuando sonó el teléfono, usted compraba comida."}, "text": {"en": "When the phone rang, you were buying food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Cuando sonó el teléfono, nosotros comprábamos comida."}, "text": {"en": "When the phone rang, we were buying food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Cuando sonó el teléfono, vosotros comprabais comida."}, "text": {"en": "When the phone rang, you all were buying food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Cuando sonó el teléfono, ellos compraban comida."}, "text": {"en": "When the phone rang, they were buying food."}},
+          "YouPluralFormal": {"sentence": {"es": "Cuando sonó el teléfono, ustedes compraban comida."}, "text": {"en": "When the phone rang, you all were buying food."}}
+        }
+      }
+    ],
+    "nearFuture": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Mañana, yo voy a comprar comida."}, "text": {"en": "Tomorrow, I am going to buy food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Esta tarde, tú vas a comprar comida."}, "text": {"en": "This afternoon, you are going to buy food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Dentro de un rato, él va a comprar comida."}, "text": {"en": "In a little while, he is going to buy food."}},
+          "She": {"sentence": {"es": "Este fin de semana, ella va a comprar comida."}, "text": {"en": "This weekend, she is going to buy food."}},
+          "YouFormal": {"sentence": {"es": "En unos minutos, usted va a comprar comida."}, "text": {"en": "In a few minutes, you are going to buy food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Mañana, nosotros vamos a comprar comida."}, "text": {"en": "Tomorrow, we are going to buy food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta tarde, vosotros vais a comprar comida."}, "text": {"en": "This afternoon, you all are going to buy food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Dentro de un rato, ellos van a comprar comida."}, "text": {"en": "In a little while, they are going to buy food."}},
+          "YouPluralFormal": {"sentence": {"es": "Este fin de semana, ustedes van a comprar comida."}, "text": {"en": "This weekend, you all are going to buy food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta tarde, voy a comprar fruta."}, "text": {"en": "This afternoon, I am going to buy fruit."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Vas a comprar fruta dentro de un rato?"}, "text": {"en": "Are you going to buy fruit in a little while?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él va a comprar fruta este fin de semana?"}, "text": {"en": "Is he going to buy fruit this weekend?"}},
+          "She": {"sentence": {"es": "¿Ella va a comprar fruta en unos minutos?"}, "text": {"en": "Is she going to buy fruit in a few minutes?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted va a comprar fruta mañana?"}, "text": {"en": "Are you going to buy fruit tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Vamos a comprar fruta esta tarde?"}, "text": {"en": "Are we going to buy fruit this afternoon?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Vais a comprar fruta dentro de un rato?"}, "text": {"en": "Are you all going to buy fruit in a little while?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Van a comprar fruta este fin de semana?"}, "text": {"en": "Are they going to buy fruit this weekend?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes van a comprar fruta en unos minutos?"}, "text": {"en": "Are you all going to buy fruit in a few minutes?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Dentro de un rato, no voy a comprar pan."}, "text": {"en": "In a little while, I am not going to buy bread."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Este fin de semana, no vas a comprar pan."}, "text": {"en": "This weekend, you are not going to buy bread."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En unos minutos, él no va a comprar pan."}, "text": {"en": "In a few minutes, he is not going to buy bread."}},
+          "She": {"sentence": {"es": "Mañana, ella no va a comprar pan."}, "text": {"en": "Tomorrow, she is not going to buy bread."}},
+          "YouFormal": {"sentence": {"es": "Esta tarde, usted no va a comprar pan."}, "text": {"en": "This afternoon, you are not going to buy bread."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Dentro de un rato, no vamos a comprar pan."}, "text": {"en": "In a little while, we are not going to buy bread."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Este fin de semana, no vais a comprar pan."}, "text": {"en": "This weekend, you all are not going to buy bread."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En unos minutos, no van a comprar pan."}, "text": {"en": "In a few minutes, they are not going to buy bread."}},
+          "YouPluralFormal": {"sentence": {"es": "Mañana, ustedes no van a comprar pan."}, "text": {"en": "Tomorrow, you all are not going to buy bread."}}
         }
       }
     ],
     "futureSimple": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo compraré comida mañana."
-            },
-            "text": {
-              "en": "I will buy food tomorrow."
-            }
-          }
+          "I": {"sentence": {"es": "Esta noche, yo compraré comida."}, "text": {"en": "Tonight, I will buy food."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú comprarás comida mañana."
-            },
-            "text": {
-              "en": "You will buy food tomorrow."
-            }
-          }
+          "You": {"sentence": {"es": "Mañana, tú comprarás comida."}, "text": {"en": "Tomorrow, you will buy food."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él comprará comida mañana."
-            },
-            "text": {
-              "en": "He will buy food tomorrow."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella comprará comida mañana."
-            },
-            "text": {
-              "en": "She will buy food tomorrow."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted comprará comida mañana."
-            },
-            "text": {
-              "en": "You will buy food tomorrow."
-            }
-          }
+          "He": {"sentence": {"es": "La semana que viene, él comprará comida."}, "text": {"en": "Next week, he will buy food."}},
+          "She": {"sentence": {"es": "Más tarde, ella comprará comida."}, "text": {"en": "Later, she will buy food."}},
+          "YouFormal": {"sentence": {"es": "Dentro de dos días, usted comprará comida."}, "text": {"en": "In two days, you will buy food."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros compraremos comida mañana."
-            },
-            "text": {
-              "en": "We will buy food tomorrow."
-            }
-          }
+          "We": {"sentence": {"es": "Esta noche, nosotros compraremos comida."}, "text": {"en": "Tonight, we will buy food."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros compraréis comida mañana."
-            },
-            "text": {
-              "en": "You will buy food tomorrow."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Mañana, vosotros compraréis comida."}, "text": {"en": "Tomorrow, you all will buy food."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos comprarán comida mañana."
-            },
-            "text": {
-              "en": "They will buy food tomorrow."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes comprarán comida mañana."
-            },
-            "text": {
-              "en": "You will buy food tomorrow."
-            }
-          }
+          "They": {"sentence": {"es": "La semana que viene, ellos comprarán comida."}, "text": {"en": "Next week, they will buy food."}},
+          "YouPluralFormal": {"sentence": {"es": "Más tarde, ustedes comprarán comida."}, "text": {"en": "Later, you all will buy food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Mañana, compraré fruta."}, "text": {"en": "Tomorrow, I will buy fruit."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Comprarás fruta la semana que viene?"}, "text": {"en": "Will you buy fruit next week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él comprará fruta más tarde?"}, "text": {"en": "Will he buy fruit later?"}},
+          "She": {"sentence": {"es": "¿Ella comprará fruta dentro de dos días?"}, "text": {"en": "Will she buy fruit in two days?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted comprará fruta esta noche?"}, "text": {"en": "Will you buy fruit tonight?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Compraremos fruta mañana?"}, "text": {"en": "Will we buy fruit tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Compraréis fruta la semana que viene?"}, "text": {"en": "Will you all buy fruit next week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Comprarán fruta más tarde?"}, "text": {"en": "Will they buy fruit later?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes comprarán fruta dentro de dos días?"}, "text": {"en": "Will you all buy fruit in two days?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "La semana que viene, no compraré pan."}, "text": {"en": "Next week, I will not buy bread."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Más tarde, no comprarás pan."}, "text": {"en": "Later, you will not buy bread."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Dentro de dos días, él no comprará pan."}, "text": {"en": "In two days, he will not buy bread."}},
+          "She": {"sentence": {"es": "Esta noche, ella no comprará pan."}, "text": {"en": "Tonight, she will not buy bread."}},
+          "YouFormal": {"sentence": {"es": "Mañana, usted no comprará pan."}, "text": {"en": "Tomorrow, you will not buy bread."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "La semana que viene, no compraremos pan."}, "text": {"en": "Next week, we will not buy bread."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Más tarde, no compraréis pan."}, "text": {"en": "Later, you all will not buy bread."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Dentro de dos días, no comprarán pan."}, "text": {"en": "In two days, they will not buy bread."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta noche, ustedes no comprarán pan."}, "text": {"en": "Tonight, you all will not buy bread."}}
+        }
+      }
+    ],
+    "conditionalSimple": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Con más tiempo, yo compraría comida."}, "text": {"en": "With more time, I would buy food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En ese caso, tú comprarías comida."}, "text": {"en": "In that case, you would buy food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Si fuera posible, él compraría comida."}, "text": {"en": "If possible, he would buy food."}},
+          "She": {"sentence": {"es": "Con más tiempo, ella compraría comida."}, "text": {"en": "With more time, she would buy food."}},
+          "YouFormal": {"sentence": {"es": "En ese caso, usted compraría comida."}, "text": {"en": "In that case, you would buy food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Si fuera posible, nosotros compraríamos comida."}, "text": {"en": "If possible, we would buy food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Con más tiempo, vosotros compraríais comida."}, "text": {"en": "With more time, you all would buy food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En ese caso, ellos comprarían comida."}, "text": {"en": "In that case, they would buy food."}},
+          "YouPluralFormal": {"sentence": {"es": "Si fuera posible, ustedes comprarían comida."}, "text": {"en": "If possible, you all would buy food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En ese caso, compraría fruta."}, "text": {"en": "In that case, I would buy fruit."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Comprarías fruta si fuera posible?"}, "text": {"en": "Would you buy fruit if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él compraría fruta con más tiempo?"}, "text": {"en": "Would he buy fruit with more time?"}},
+          "She": {"sentence": {"es": "¿Ella compraría fruta en ese caso?"}, "text": {"en": "Would she buy fruit in that case?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted compraría fruta si fuera posible?"}, "text": {"en": "Would you buy fruit if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Compraríamos fruta con más tiempo?"}, "text": {"en": "Would we buy fruit with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Compraríais fruta en ese caso?"}, "text": {"en": "Would you all buy fruit in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Comprarían fruta si fuera posible?"}, "text": {"en": "Would they buy fruit if possible?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes comprarían fruta con más tiempo?"}, "text": {"en": "Would you all buy fruit with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Si fuera posible, no compraría pan."}, "text": {"en": "If possible, I would not buy bread."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Con más tiempo, no comprarías pan."}, "text": {"en": "With more time, you would not buy bread."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En ese caso, él no compraría pan."}, "text": {"en": "In that case, he would not buy bread."}},
+          "She": {"sentence": {"es": "Si fuera posible, ella no compraría pan."}, "text": {"en": "If possible, she would not buy bread."}},
+          "YouFormal": {"sentence": {"es": "Con más tiempo, usted no compraría pan."}, "text": {"en": "With more time, you would not buy bread."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En ese caso, no compraríamos pan."}, "text": {"en": "In that case, we would not buy bread."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Si fuera posible, no compraríais pan."}, "text": {"en": "If possible, you all would not buy bread."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Con más tiempo, no comprarían pan."}, "text": {"en": "With more time, they would not buy bread."}},
+          "YouPluralFormal": {"sentence": {"es": "En ese caso, ustedes no comprarían pan."}, "text": {"en": "In that case, you all would not buy bread."}}
+        }
+      }
+    ],
+    "presentSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Es importante que yo compre comida."}, "text": {"en": "It is important for me to buy food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Es importante que tú compres comida."}, "text": {"en": "It is important for you to buy food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Es importante que él compre comida."}, "text": {"en": "It is important for him to buy food."}},
+          "She": {"sentence": {"es": "Es importante que ella compre comida."}, "text": {"en": "It is important for her to buy food."}},
+          "YouFormal": {"sentence": {"es": "Es importante que usted compre comida."}, "text": {"en": "It is important for you to buy food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Es importante que nosotros compremos comida."}, "text": {"en": "It is important for us to buy food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Es importante que vosotros compréis comida."}, "text": {"en": "It is important for you all to buy food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Es importante que ellos compren comida."}, "text": {"en": "It is important for them to buy food."}},
+          "YouPluralFormal": {"sentence": {"es": "Es importante que ustedes compren comida."}, "text": {"en": "It is important for you all to buy food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Es necesario que compre fruta?"}, "text": {"en": "Is it necessary for me to buy fruit?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Es necesario que compres fruta?"}, "text": {"en": "Is it necessary for you to buy fruit?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Es necesario que él compre fruta?"}, "text": {"en": "Is it necessary for him to buy fruit?"}},
+          "She": {"sentence": {"es": "¿Es necesario que ella compre fruta?"}, "text": {"en": "Is it necessary for her to buy fruit?"}},
+          "YouFormal": {"sentence": {"es": "¿Es necesario que usted compre fruta?"}, "text": {"en": "Is it necessary for you to buy fruit?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Es necesario que compremos fruta?"}, "text": {"en": "Is it necessary for us to buy fruit?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Es necesario que compréis fruta?"}, "text": {"en": "Is it necessary for you all to buy fruit?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Es necesario que compren fruta?"}, "text": {"en": "Is it necessary for them to buy fruit?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Es necesario que ustedes compren fruta?"}, "text": {"en": "Is it necessary for you all to buy fruit?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No es necesario que compre pan."}, "text": {"en": "It is not necessary for me to buy bread."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No es necesario que compres pan."}, "text": {"en": "It is not necessary for you to buy bread."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No es necesario que él compre pan."}, "text": {"en": "It is not necessary for him to buy bread."}},
+          "She": {"sentence": {"es": "No es necesario que ella compre pan."}, "text": {"en": "It is not necessary for her to buy bread."}},
+          "YouFormal": {"sentence": {"es": "No es necesario que usted compre pan."}, "text": {"en": "It is not necessary for you to buy bread."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No es necesario que compremos pan."}, "text": {"en": "It is not necessary for us to buy bread."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No es necesario que compréis pan."}, "text": {"en": "It is not necessary for you all to buy bread."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No es necesario que compren pan."}, "text": {"en": "It is not necessary for them to buy bread."}},
+          "YouPluralFormal": {"sentence": {"es": "No es necesario que ustedes compren pan."}, "text": {"en": "It is not necessary for you all to buy bread."}}
+        }
+      }
+    ],
+    "imperfectSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Era importante que yo comprara comida."}, "text": {"en": "It was important for me to buy food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Era importante que tú compraras comida."}, "text": {"en": "It was important for you to buy food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Era importante que él comprara comida."}, "text": {"en": "It was important for him to buy food."}},
+          "She": {"sentence": {"es": "Era importante que ella comprara comida."}, "text": {"en": "It was important for her to buy food."}},
+          "YouFormal": {"sentence": {"es": "Era importante que usted comprara comida."}, "text": {"en": "It was important for you to buy food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Era importante que nosotros compráramos comida."}, "text": {"en": "It was important for us to buy food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Era importante que vosotros comprarais comida."}, "text": {"en": "It was important for you all to buy food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Era importante que ellos compraran comida."}, "text": {"en": "It was important for them to buy food."}},
+          "YouPluralFormal": {"sentence": {"es": "Era importante que ustedes compraran comida."}, "text": {"en": "It was important for you all to buy food."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Era necesario que comprara fruta?"}, "text": {"en": "Was it necessary for me to buy fruit?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Era necesario que compraras fruta?"}, "text": {"en": "Was it necessary for you to buy fruit?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Era necesario que él comprara fruta?"}, "text": {"en": "Was it necessary for him to buy fruit?"}},
+          "She": {"sentence": {"es": "¿Era necesario que ella comprara fruta?"}, "text": {"en": "Was it necessary for her to buy fruit?"}},
+          "YouFormal": {"sentence": {"es": "¿Era necesario que usted comprara fruta?"}, "text": {"en": "Was it necessary for you to buy fruit?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Era necesario que compráramos fruta?"}, "text": {"en": "Was it necessary for us to buy fruit?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Era necesario que comprarais fruta?"}, "text": {"en": "Was it necessary for you all to buy fruit?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Era necesario que compraran fruta?"}, "text": {"en": "Was it necessary for them to buy fruit?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Era necesario que ustedes compraran fruta?"}, "text": {"en": "Was it necessary for you all to buy fruit?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No era necesario que comprara pan."}, "text": {"en": "It was not necessary for me to buy bread."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No era necesario que compraras pan."}, "text": {"en": "It was not necessary for you to buy bread."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No era necesario que él comprara pan."}, "text": {"en": "It was not necessary for him to buy bread."}},
+          "She": {"sentence": {"es": "No era necesario que ella comprara pan."}, "text": {"en": "It was not necessary for her to buy bread."}},
+          "YouFormal": {"sentence": {"es": "No era necesario que usted comprara pan."}, "text": {"en": "It was not necessary for you to buy bread."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No era necesario que compráramos pan."}, "text": {"en": "It was not necessary for us to buy bread."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No era necesario que comprarais pan."}, "text": {"en": "It was not necessary for you all to buy bread."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No era necesario que compraran pan."}, "text": {"en": "It was not necessary for them to buy bread."}},
+          "YouPluralFormal": {"sentence": {"es": "No era necesario que ustedes compraran pan."}, "text": {"en": "It was not necessary for you all to buy bread."}}
         }
       }
     ]

@@ -8,478 +8,1409 @@
     "id": "bring_item",
     "meaning": {
       "en": {
-        "short": "to bring the item",
-        "description": "Practice to bring the item in present, past, and future sentences."
+        "short": "to bring the package",
+        "description": "Practice this meaning in varied everyday contexts and verb forms."
       },
       "es": {
-        "short": "traer el objeto",
-        "description": "Practicar traer el objeto en frases de presente, pasado y futuro."
+        "short": "traer el paquete",
+        "description": "Practica este significado en situaciones cotidianas y distintas formas verbales."
       }
     }
-  },
+  }
+,
   "examples": {
     "presentIndicative": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo traigo el objeto."
-            },
-            "text": {
-              "en": "I bring the item."
-            }
-          }
+          "I": {"sentence": {"es": "Normalmente, yo traigo el paquete."}, "text": {"en": "Normally, I bring the package."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú traes el objeto."
-            },
-            "text": {
-              "en": "You bring the item."
-            }
-          }
+          "You": {"sentence": {"es": "A menudo, tú traes el paquete."}, "text": {"en": "Often, you bring the package."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él trae el objeto."
-            },
-            "text": {
-              "en": "He brings the item."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella trae el objeto."
-            },
-            "text": {
-              "en": "She brings the item."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted trae el objeto."
-            },
-            "text": {
-              "en": "You bring the item."
-            }
-          }
+          "He": {"sentence": {"es": "A veces, él trae el paquete."}, "text": {"en": "Sometimes, he brings the package."}},
+          "She": {"sentence": {"es": "Por lo general, ella trae el paquete."}, "text": {"en": "Usually, she brings the package."}},
+          "YouFormal": {"sentence": {"es": "Normalmente, usted trae el paquete."}, "text": {"en": "Normally, you bring the package."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros traemos el objeto."
-            },
-            "text": {
-              "en": "We bring the item."
-            }
-          }
+          "We": {"sentence": {"es": "A menudo, nosotros traemos el paquete."}, "text": {"en": "Often, we bring the package."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros traéis el objeto."
-            },
-            "text": {
-              "en": "You bring the item."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "A veces, vosotros traéis el paquete."}, "text": {"en": "Sometimes, you all bring the package."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos traen el objeto."
-            },
-            "text": {
-              "en": "They bring the item."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes traen el objeto."
-            },
-            "text": {
-              "en": "You bring the item."
-            }
-          }
+          "They": {"sentence": {"es": "Por lo general, ellos traen el paquete."}, "text": {"en": "Usually, they bring the package."}},
+          "YouPluralFormal": {"sentence": {"es": "Normalmente, ustedes traen el paquete."}, "text": {"en": "Normally, you all bring the package."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "A menudo, traigo la mochila."}, "text": {"en": "Often, I bring the backpack."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Traes la mochila?"}, "text": {"en": "Do you bring the backpack?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él trae la mochila?"}, "text": {"en": "Does he bring the backpack?"}},
+          "She": {"sentence": {"es": "¿Ella trae la mochila?"}, "text": {"en": "Does she bring the backpack?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted trae la mochila?"}, "text": {"en": "Do you bring the backpack?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Traemos la mochila?"}, "text": {"en": "Do we bring the backpack?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Traéis la mochila?"}, "text": {"en": "Do you all bring the backpack?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Traen la mochila?"}, "text": {"en": "Do they bring the backpack?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes traen la mochila?"}, "text": {"en": "Do you all bring the backpack?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "A veces, no traigo el cargador."}, "text": {"en": "Sometimes, I do not bring the charger."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Por lo general, no traes el cargador."}, "text": {"en": "Usually, you do not bring the charger."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Normalmente, él no trae el cargador."}, "text": {"en": "Normally, he does not bring the charger."}},
+          "She": {"sentence": {"es": "A menudo, ella no trae el cargador."}, "text": {"en": "Often, she does not bring the charger."}},
+          "YouFormal": {"sentence": {"es": "A veces, usted no trae el cargador."}, "text": {"en": "Sometimes, you do not bring the charger."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Por lo general, no traemos el cargador."}, "text": {"en": "Usually, we do not bring the charger."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Normalmente, no traéis el cargador."}, "text": {"en": "Normally, you all do not bring the charger."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "A menudo, no traen el cargador."}, "text": {"en": "Often, they do not bring the charger."}},
+          "YouPluralFormal": {"sentence": {"es": "A veces, ustedes no traen el cargador."}, "text": {"en": "Sometimes, you all do not bring the charger."}}
+        }
+      }
+    ],
+    "presentPerfect": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Hoy, yo he traído el paquete."}, "text": {"en": "Today, I have brought the package."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Esta semana, tú has traído el paquete."}, "text": {"en": "This week, you have brought the package."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Esta mañana, él ha traído el paquete."}, "text": {"en": "This morning, he has brought the package."}},
+          "She": {"sentence": {"es": "Últimamente, ella ha traído el paquete."}, "text": {"en": "Lately, she has brought the package."}},
+          "YouFormal": {"sentence": {"es": "Hoy, usted ha traído el paquete."}, "text": {"en": "Today, you have brought the package."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Esta semana, nosotros hemos traído el paquete."}, "text": {"en": "This week, we have brought the package."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta mañana, vosotros habéis traído el paquete."}, "text": {"en": "This morning, you all have brought the package."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Últimamente, ellos han traído el paquete."}, "text": {"en": "Lately, they have brought the package."}},
+          "YouPluralFormal": {"sentence": {"es": "Hoy, ustedes han traído el paquete."}, "text": {"en": "Today, you all have brought the package."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta semana, he traído la mochila."}, "text": {"en": "This week, I have brought the backpack."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Has traído la mochila esta mañana?"}, "text": {"en": "Have you brought the backpack this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él ha traído la mochila últimamente?"}, "text": {"en": "Has he brought the backpack lately?"}},
+          "She": {"sentence": {"es": "¿Ella ha traído la mochila hoy?"}, "text": {"en": "Has she brought the backpack today?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted ha traído la mochila esta semana?"}, "text": {"en": "Have you brought the backpack this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Hemos traído la mochila esta mañana?"}, "text": {"en": "Have we brought the backpack this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Habéis traído la mochila últimamente?"}, "text": {"en": "Have you all brought the backpack lately?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Han traído la mochila hoy?"}, "text": {"en": "Have they brought the backpack today?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes han traído la mochila esta semana?"}, "text": {"en": "Have you all brought the backpack this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todavía no he traído el cargador."}, "text": {"en": "I have not brought the charger yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todavía no has traído el cargador."}, "text": {"en": "You have not brought the charger yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él todavía no ha traído el cargador."}, "text": {"en": "He has not brought the charger yet."}},
+          "She": {"sentence": {"es": "Ella todavía no ha traído el cargador."}, "text": {"en": "She has not brought the charger yet."}},
+          "YouFormal": {"sentence": {"es": "Usted todavía no ha traído el cargador."}, "text": {"en": "You have not brought the charger yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todavía no hemos traído el cargador."}, "text": {"en": "We have not brought the charger yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todavía no habéis traído el cargador."}, "text": {"en": "You all have not brought the charger yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todavía no han traído el cargador."}, "text": {"en": "They have not brought the charger yet."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes todavía no han traído el cargador."}, "text": {"en": "You all have not brought the charger yet."}}
         }
       }
     ],
     "preterite": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo traje el objeto ayer."
-            },
-            "text": {
-              "en": "I brought the item yesterday."
-            }
-          }
+          "I": {"sentence": {"es": "El otro día, yo traje el paquete."}, "text": {"en": "The other day, I brought the package."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú trajiste el objeto ayer."
-            },
-            "text": {
-              "en": "You brought the item yesterday."
-            }
-          }
+          "You": {"sentence": {"es": "Anoche, tú trajiste el paquete."}, "text": {"en": "Last night, you brought the package."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él trajo el objeto ayer."
-            },
-            "text": {
-              "en": "He brought the item yesterday."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella trajo el objeto ayer."
-            },
-            "text": {
-              "en": "She brought the item yesterday."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted trajo el objeto ayer."
-            },
-            "text": {
-              "en": "You brought the item yesterday."
-            }
-          }
+          "He": {"sentence": {"es": "Ayer, él trajo el paquete."}, "text": {"en": "Yesterday, he brought the package."}},
+          "She": {"sentence": {"es": "El lunes pasado, ella trajo el paquete."}, "text": {"en": "Last Monday, she brought the package."}},
+          "YouFormal": {"sentence": {"es": "La semana pasada, usted trajo el paquete."}, "text": {"en": "Last week, you brought the package."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros trajimos el objeto ayer."
-            },
-            "text": {
-              "en": "We brought the item yesterday."
-            }
-          }
+          "We": {"sentence": {"es": "Hace dos días, nosotros trajimos el paquete."}, "text": {"en": "Two days ago, we brought the package."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros trajisteis el objeto ayer."
-            },
-            "text": {
-              "en": "You brought the item yesterday."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "El otro día, vosotros trajisteis el paquete."}, "text": {"en": "The other day, you all brought the package."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos trajeron el objeto ayer."
-            },
-            "text": {
-              "en": "They brought the item yesterday."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes trajeron el objeto ayer."
-            },
-            "text": {
-              "en": "You brought the item yesterday."
-            }
-          }
+          "They": {"sentence": {"es": "Anoche, ellos trajeron el paquete."}, "text": {"en": "Last night, they brought the package."}},
+          "YouPluralFormal": {"sentence": {"es": "Ayer, ustedes trajeron el paquete."}, "text": {"en": "Yesterday, you all brought the package."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Anoche, traje la mochila."}, "text": {"en": "Last night, I brought the backpack."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Trajiste la mochila ayer?"}, "text": {"en": "Did you bring the backpack yesterday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él trajo la mochila el lunes pasado?"}, "text": {"en": "Did he bring the backpack last Monday?"}},
+          "She": {"sentence": {"es": "¿Ella trajo la mochila la semana pasada?"}, "text": {"en": "Did she bring the backpack last week?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted trajo la mochila hace dos días?"}, "text": {"en": "Did you bring the backpack two days ago?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Trajimos la mochila el otro día?"}, "text": {"en": "Did we bring the backpack the other day?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Trajisteis la mochila anoche?"}, "text": {"en": "Did you all bring the backpack last night?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Trajeron la mochila ayer?"}, "text": {"en": "Did they bring the backpack yesterday?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes trajeron la mochila el lunes pasado?"}, "text": {"en": "Did you all bring the backpack last Monday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Ayer, no traje el cargador."}, "text": {"en": "Yesterday, I did not bring the charger."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "El lunes pasado, no trajiste el cargador."}, "text": {"en": "Last Monday, you did not bring the charger."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "La semana pasada, él no trajo el cargador."}, "text": {"en": "Last week, he did not bring the charger."}},
+          "She": {"sentence": {"es": "Hace dos días, ella no trajo el cargador."}, "text": {"en": "Two days ago, she did not bring the charger."}},
+          "YouFormal": {"sentence": {"es": "El otro día, usted no trajo el cargador."}, "text": {"en": "The other day, you did not bring the charger."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Anoche, no trajimos el cargador."}, "text": {"en": "Last night, we did not bring the charger."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Ayer, no trajisteis el cargador."}, "text": {"en": "Yesterday, you all did not bring the charger."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "El lunes pasado, no trajeron el cargador."}, "text": {"en": "Last Monday, they did not bring the charger."}},
+          "YouPluralFormal": {"sentence": {"es": "La semana pasada, ustedes no trajeron el cargador."}, "text": {"en": "Last week, you all did not bring the charger."}}
+        }
+      }
+    ],
+    "imperfectIndicative": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Antes, yo traía el paquete."}, "text": {"en": "In the past, I used to bring the package."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En aquella época, tú traías el paquete."}, "text": {"en": "Back then, you used to bring the package."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Por aquel entonces, él traía el paquete."}, "text": {"en": "At that time, he used to bring the package."}},
+          "She": {"sentence": {"es": "Todos los días en aquella época, ella traía el paquete."}, "text": {"en": "Every day back then, she used to bring the package."}},
+          "YouFormal": {"sentence": {"es": "Antes, usted traía el paquete."}, "text": {"en": "In the past, you used to bring the package."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En aquella época, nosotros traíamos el paquete."}, "text": {"en": "Back then, we used to bring the package."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Por aquel entonces, vosotros traíais el paquete."}, "text": {"en": "At that time, you all used to bring the package."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todos los días en aquella época, ellos traían el paquete."}, "text": {"en": "Every day back then, they used to bring the package."}},
+          "YouPluralFormal": {"sentence": {"es": "Antes, ustedes traían el paquete."}, "text": {"en": "In the past, you all used to bring the package."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En aquella época, traía la mochila."}, "text": {"en": "Back then, I used to bring the backpack."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Traías la mochila por aquel entonces?"}, "text": {"en": "Did you use to bring the backpack at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él traía la mochila todos los días en aquella época?"}, "text": {"en": "Did he use to bring the backpack every day back then?"}},
+          "She": {"sentence": {"es": "¿Ella traía la mochila antes?"}, "text": {"en": "Did she use to bring the backpack in the past?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted traía la mochila en aquella época?"}, "text": {"en": "Did you use to bring the backpack back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Traíamos la mochila por aquel entonces?"}, "text": {"en": "Did we use to bring the backpack at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Traíais la mochila todos los días en aquella época?"}, "text": {"en": "Did you all use to bring the backpack every day back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Traían la mochila antes?"}, "text": {"en": "Did they use to bring the backpack in the past?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes traían la mochila en aquella época?"}, "text": {"en": "Did you all use to bring the backpack back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Por aquel entonces, no traía el cargador."}, "text": {"en": "At that time, I did not use to bring the charger."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todos los días en aquella época, no traías el cargador."}, "text": {"en": "Every day back then, you did not use to bring the charger."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Antes, él no traía el cargador."}, "text": {"en": "In the past, he did not use to bring the charger."}},
+          "She": {"sentence": {"es": "En aquella época, ella no traía el cargador."}, "text": {"en": "Back then, she did not use to bring the charger."}},
+          "YouFormal": {"sentence": {"es": "Por aquel entonces, usted no traía el cargador."}, "text": {"en": "At that time, you did not use to bring the charger."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todos los días en aquella época, no traíamos el cargador."}, "text": {"en": "Every day back then, we did not use to bring the charger."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Antes, no traíais el cargador."}, "text": {"en": "In the past, you all did not use to bring the charger."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En aquella época, no traían el cargador."}, "text": {"en": "Back then, they did not use to bring the charger."}},
+          "YouPluralFormal": {"sentence": {"es": "Por aquel entonces, ustedes no traían el cargador."}, "text": {"en": "At that time, you all did not use to bring the charger."}}
+        }
+      }
+    ],
+    "nearFuture": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta tarde, yo voy a traer el paquete."}, "text": {"en": "This afternoon, I am going to bring the package."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Dentro de un rato, tú vas a traer el paquete."}, "text": {"en": "In a little while, you are going to bring the package."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Este fin de semana, él va a traer el paquete."}, "text": {"en": "This weekend, he is going to bring the package."}},
+          "She": {"sentence": {"es": "En unos minutos, ella va a traer el paquete."}, "text": {"en": "In a few minutes, she is going to bring the package."}},
+          "YouFormal": {"sentence": {"es": "Mañana, usted va a traer el paquete."}, "text": {"en": "Tomorrow, you are going to bring the package."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Esta tarde, nosotros vamos a traer el paquete."}, "text": {"en": "This afternoon, we are going to bring the package."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Dentro de un rato, vosotros vais a traer el paquete."}, "text": {"en": "In a little while, you all are going to bring the package."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Este fin de semana, ellos van a traer el paquete."}, "text": {"en": "This weekend, they are going to bring the package."}},
+          "YouPluralFormal": {"sentence": {"es": "En unos minutos, ustedes van a traer el paquete."}, "text": {"en": "In a few minutes, you all are going to bring the package."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Dentro de un rato, voy a traer la mochila."}, "text": {"en": "In a little while, I am going to bring the backpack."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Vas a traer la mochila este fin de semana?"}, "text": {"en": "Are you going to bring the backpack this weekend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él va a traer la mochila en unos minutos?"}, "text": {"en": "Is he going to bring the backpack in a few minutes?"}},
+          "She": {"sentence": {"es": "¿Ella va a traer la mochila mañana?"}, "text": {"en": "Is she going to bring the backpack tomorrow?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted va a traer la mochila esta tarde?"}, "text": {"en": "Are you going to bring the backpack this afternoon?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Vamos a traer la mochila dentro de un rato?"}, "text": {"en": "Are we going to bring the backpack in a little while?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Vais a traer la mochila este fin de semana?"}, "text": {"en": "Are you all going to bring the backpack this weekend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Van a traer la mochila en unos minutos?"}, "text": {"en": "Are they going to bring the backpack in a few minutes?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes van a traer la mochila mañana?"}, "text": {"en": "Are you all going to bring the backpack tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Este fin de semana, no voy a traer el cargador."}, "text": {"en": "This weekend, I am not going to bring the charger."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En unos minutos, no vas a traer el cargador."}, "text": {"en": "In a few minutes, you are not going to bring the charger."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Mañana, él no va a traer el cargador."}, "text": {"en": "Tomorrow, he is not going to bring the charger."}},
+          "She": {"sentence": {"es": "Esta tarde, ella no va a traer el cargador."}, "text": {"en": "This afternoon, she is not going to bring the charger."}},
+          "YouFormal": {"sentence": {"es": "Dentro de un rato, usted no va a traer el cargador."}, "text": {"en": "In a little while, you are not going to bring the charger."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Este fin de semana, no vamos a traer el cargador."}, "text": {"en": "This weekend, we are not going to bring the charger."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En unos minutos, no vais a traer el cargador."}, "text": {"en": "In a few minutes, you all are not going to bring the charger."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Mañana, no van a traer el cargador."}, "text": {"en": "Tomorrow, they are not going to bring the charger."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta tarde, ustedes no van a traer el cargador."}, "text": {"en": "This afternoon, you all are not going to bring the charger."}}
         }
       }
     ],
     "futureSimple": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo traeré el objeto mañana."
-            },
-            "text": {
-              "en": "I will bring the item tomorrow."
-            }
-          }
+          "I": {"sentence": {"es": "Mañana, yo traeré el paquete."}, "text": {"en": "Tomorrow, I will bring the package."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú traerás el objeto mañana."
-            },
-            "text": {
-              "en": "You will bring the item tomorrow."
-            }
-          }
+          "You": {"sentence": {"es": "La semana que viene, tú traerás el paquete."}, "text": {"en": "Next week, you will bring the package."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él traerá el objeto mañana."
-            },
-            "text": {
-              "en": "He will bring the item tomorrow."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella traerá el objeto mañana."
-            },
-            "text": {
-              "en": "She will bring the item tomorrow."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted traerá el objeto mañana."
-            },
-            "text": {
-              "en": "You will bring the item tomorrow."
-            }
-          }
+          "He": {"sentence": {"es": "Más tarde, él traerá el paquete."}, "text": {"en": "Later, he will bring the package."}},
+          "She": {"sentence": {"es": "Dentro de dos días, ella traerá el paquete."}, "text": {"en": "In two days, she will bring the package."}},
+          "YouFormal": {"sentence": {"es": "Esta noche, usted traerá el paquete."}, "text": {"en": "Tonight, you will bring the package."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros traeremos el objeto mañana."
-            },
-            "text": {
-              "en": "We will bring the item tomorrow."
-            }
-          }
+          "We": {"sentence": {"es": "Mañana, nosotros traeremos el paquete."}, "text": {"en": "Tomorrow, we will bring the package."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros traeréis el objeto mañana."
-            },
-            "text": {
-              "en": "You will bring the item tomorrow."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "La semana que viene, vosotros traeréis el paquete."}, "text": {"en": "Next week, you all will bring the package."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos traerán el objeto mañana."
-            },
-            "text": {
-              "en": "They will bring the item tomorrow."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes traerán el objeto mañana."
-            },
-            "text": {
-              "en": "You will bring the item tomorrow."
-            }
-          }
+          "They": {"sentence": {"es": "Más tarde, ellos traerán el paquete."}, "text": {"en": "Later, they will bring the package."}},
+          "YouPluralFormal": {"sentence": {"es": "Dentro de dos días, ustedes traerán el paquete."}, "text": {"en": "In two days, you all will bring the package."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "La semana que viene, traeré la mochila."}, "text": {"en": "Next week, I will bring the backpack."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Traerás la mochila más tarde?"}, "text": {"en": "Will you bring the backpack later?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él traerá la mochila dentro de dos días?"}, "text": {"en": "Will he bring the backpack in two days?"}},
+          "She": {"sentence": {"es": "¿Ella traerá la mochila esta noche?"}, "text": {"en": "Will she bring the backpack tonight?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted traerá la mochila mañana?"}, "text": {"en": "Will you bring the backpack tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Traeremos la mochila la semana que viene?"}, "text": {"en": "Will we bring the backpack next week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Traeréis la mochila más tarde?"}, "text": {"en": "Will you all bring the backpack later?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Traerán la mochila dentro de dos días?"}, "text": {"en": "Will they bring the backpack in two days?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes traerán la mochila esta noche?"}, "text": {"en": "Will you all bring the backpack tonight?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Más tarde, no traeré el cargador."}, "text": {"en": "Later, I will not bring the charger."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Dentro de dos días, no traerás el cargador."}, "text": {"en": "In two days, you will not bring the charger."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Esta noche, él no traerá el cargador."}, "text": {"en": "Tonight, he will not bring the charger."}},
+          "She": {"sentence": {"es": "Mañana, ella no traerá el cargador."}, "text": {"en": "Tomorrow, she will not bring the charger."}},
+          "YouFormal": {"sentence": {"es": "La semana que viene, usted no traerá el cargador."}, "text": {"en": "Next week, you will not bring the charger."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Más tarde, no traeremos el cargador."}, "text": {"en": "Later, we will not bring the charger."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Dentro de dos días, no traeréis el cargador."}, "text": {"en": "In two days, you all will not bring the charger."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Esta noche, no traerán el cargador."}, "text": {"en": "Tonight, they will not bring the charger."}},
+          "YouPluralFormal": {"sentence": {"es": "Mañana, ustedes no traerán el cargador."}, "text": {"en": "Tomorrow, you all will not bring the charger."}}
+        }
+      }
+    ],
+    "conditionalSimple": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Si fuera posible, yo traería el paquete."}, "text": {"en": "If possible, I would bring the package."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Con más tiempo, tú traerías el paquete."}, "text": {"en": "With more time, you would bring the package."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En ese caso, él traería el paquete."}, "text": {"en": "In that case, he would bring the package."}},
+          "She": {"sentence": {"es": "Si fuera posible, ella traería el paquete."}, "text": {"en": "If possible, she would bring the package."}},
+          "YouFormal": {"sentence": {"es": "Con más tiempo, usted traería el paquete."}, "text": {"en": "With more time, you would bring the package."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En ese caso, nosotros traeríamos el paquete."}, "text": {"en": "In that case, we would bring the package."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Si fuera posible, vosotros traeríais el paquete."}, "text": {"en": "If possible, you all would bring the package."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Con más tiempo, ellos traerían el paquete."}, "text": {"en": "With more time, they would bring the package."}},
+          "YouPluralFormal": {"sentence": {"es": "En ese caso, ustedes traerían el paquete."}, "text": {"en": "In that case, you all would bring the package."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Con más tiempo, traería la mochila."}, "text": {"en": "With more time, I would bring the backpack."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Traerías la mochila en ese caso?"}, "text": {"en": "Would you bring the backpack in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él traería la mochila si fuera posible?"}, "text": {"en": "Would he bring the backpack if possible?"}},
+          "She": {"sentence": {"es": "¿Ella traería la mochila con más tiempo?"}, "text": {"en": "Would she bring the backpack with more time?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted traería la mochila en ese caso?"}, "text": {"en": "Would you bring the backpack in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Traeríamos la mochila si fuera posible?"}, "text": {"en": "Would we bring the backpack if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Traeríais la mochila con más tiempo?"}, "text": {"en": "Would you all bring the backpack with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Traerían la mochila en ese caso?"}, "text": {"en": "Would they bring the backpack in that case?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes traerían la mochila si fuera posible?"}, "text": {"en": "Would you all bring the backpack if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En ese caso, no traería el cargador."}, "text": {"en": "In that case, I would not bring the charger."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Si fuera posible, no traerías el cargador."}, "text": {"en": "If possible, you would not bring the charger."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Con más tiempo, él no traería el cargador."}, "text": {"en": "With more time, he would not bring the charger."}},
+          "She": {"sentence": {"es": "En ese caso, ella no traería el cargador."}, "text": {"en": "In that case, she would not bring the charger."}},
+          "YouFormal": {"sentence": {"es": "Si fuera posible, usted no traería el cargador."}, "text": {"en": "If possible, you would not bring the charger."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Con más tiempo, no traeríamos el cargador."}, "text": {"en": "With more time, we would not bring the charger."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En ese caso, no traeríais el cargador."}, "text": {"en": "In that case, you all would not bring the charger."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Si fuera posible, no traerían el cargador."}, "text": {"en": "If possible, they would not bring the charger."}},
+          "YouPluralFormal": {"sentence": {"es": "Con más tiempo, ustedes no traerían el cargador."}, "text": {"en": "With more time, you all would not bring the charger."}}
+        }
+      }
+    ],
+    "presentSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Es importante que yo traiga el paquete."}, "text": {"en": "It is important for me to bring the package."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Es importante que tú traigas el paquete."}, "text": {"en": "It is important for you to bring the package."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Es importante que él traiga el paquete."}, "text": {"en": "It is important for him to bring the package."}},
+          "She": {"sentence": {"es": "Es importante que ella traiga el paquete."}, "text": {"en": "It is important for her to bring the package."}},
+          "YouFormal": {"sentence": {"es": "Es importante que usted traiga el paquete."}, "text": {"en": "It is important for you to bring the package."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Es importante que nosotros traigamos el paquete."}, "text": {"en": "It is important for us to bring the package."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Es importante que vosotros traigáis el paquete."}, "text": {"en": "It is important for you all to bring the package."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Es importante que ellos traigan el paquete."}, "text": {"en": "It is important for them to bring the package."}},
+          "YouPluralFormal": {"sentence": {"es": "Es importante que ustedes traigan el paquete."}, "text": {"en": "It is important for you all to bring the package."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Es necesario que traiga la mochila?"}, "text": {"en": "Is it necessary for me to bring the backpack?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Es necesario que traigas la mochila?"}, "text": {"en": "Is it necessary for you to bring the backpack?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Es necesario que él traiga la mochila?"}, "text": {"en": "Is it necessary for him to bring the backpack?"}},
+          "She": {"sentence": {"es": "¿Es necesario que ella traiga la mochila?"}, "text": {"en": "Is it necessary for her to bring the backpack?"}},
+          "YouFormal": {"sentence": {"es": "¿Es necesario que usted traiga la mochila?"}, "text": {"en": "Is it necessary for you to bring the backpack?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Es necesario que traigamos la mochila?"}, "text": {"en": "Is it necessary for us to bring the backpack?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Es necesario que traigáis la mochila?"}, "text": {"en": "Is it necessary for you all to bring the backpack?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Es necesario que traigan la mochila?"}, "text": {"en": "Is it necessary for them to bring the backpack?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Es necesario que ustedes traigan la mochila?"}, "text": {"en": "Is it necessary for you all to bring the backpack?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No es necesario que traiga el cargador."}, "text": {"en": "It is not necessary for me to bring the charger."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No es necesario que traigas el cargador."}, "text": {"en": "It is not necessary for you to bring the charger."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No es necesario que él traiga el cargador."}, "text": {"en": "It is not necessary for him to bring the charger."}},
+          "She": {"sentence": {"es": "No es necesario que ella traiga el cargador."}, "text": {"en": "It is not necessary for her to bring the charger."}},
+          "YouFormal": {"sentence": {"es": "No es necesario que usted traiga el cargador."}, "text": {"en": "It is not necessary for you to bring the charger."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No es necesario que traigamos el cargador."}, "text": {"en": "It is not necessary for us to bring the charger."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No es necesario que traigáis el cargador."}, "text": {"en": "It is not necessary for you all to bring the charger."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No es necesario que traigan el cargador."}, "text": {"en": "It is not necessary for them to bring the charger."}},
+          "YouPluralFormal": {"sentence": {"es": "No es necesario que ustedes traigan el cargador."}, "text": {"en": "It is not necessary for you all to bring the charger."}}
+        }
+      }
+    ],
+    "imperfectSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Era importante que yo trajera el paquete."}, "text": {"en": "It was important for me to bring the package."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Era importante que tú trajeras el paquete."}, "text": {"en": "It was important for you to bring the package."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Era importante que él trajera el paquete."}, "text": {"en": "It was important for him to bring the package."}},
+          "She": {"sentence": {"es": "Era importante que ella trajera el paquete."}, "text": {"en": "It was important for her to bring the package."}},
+          "YouFormal": {"sentence": {"es": "Era importante que usted trajera el paquete."}, "text": {"en": "It was important for you to bring the package."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Era importante que nosotros trajéramos el paquete."}, "text": {"en": "It was important for us to bring the package."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Era importante que vosotros trajerais el paquete."}, "text": {"en": "It was important for you all to bring the package."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Era importante que ellos trajeran el paquete."}, "text": {"en": "It was important for them to bring the package."}},
+          "YouPluralFormal": {"sentence": {"es": "Era importante que ustedes trajeran el paquete."}, "text": {"en": "It was important for you all to bring the package."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Era necesario que trajera la mochila?"}, "text": {"en": "Was it necessary for me to bring the backpack?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Era necesario que trajeras la mochila?"}, "text": {"en": "Was it necessary for you to bring the backpack?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Era necesario que él trajera la mochila?"}, "text": {"en": "Was it necessary for him to bring the backpack?"}},
+          "She": {"sentence": {"es": "¿Era necesario que ella trajera la mochila?"}, "text": {"en": "Was it necessary for her to bring the backpack?"}},
+          "YouFormal": {"sentence": {"es": "¿Era necesario que usted trajera la mochila?"}, "text": {"en": "Was it necessary for you to bring the backpack?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Era necesario que trajéramos la mochila?"}, "text": {"en": "Was it necessary for us to bring the backpack?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Era necesario que trajerais la mochila?"}, "text": {"en": "Was it necessary for you all to bring the backpack?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Era necesario que trajeran la mochila?"}, "text": {"en": "Was it necessary for them to bring the backpack?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Era necesario que ustedes trajeran la mochila?"}, "text": {"en": "Was it necessary for you all to bring the backpack?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No era necesario que trajera el cargador."}, "text": {"en": "It was not necessary for me to bring the charger."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No era necesario que trajeras el cargador."}, "text": {"en": "It was not necessary for you to bring the charger."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No era necesario que él trajera el cargador."}, "text": {"en": "It was not necessary for him to bring the charger."}},
+          "She": {"sentence": {"es": "No era necesario que ella trajera el cargador."}, "text": {"en": "It was not necessary for her to bring the charger."}},
+          "YouFormal": {"sentence": {"es": "No era necesario que usted trajera el cargador."}, "text": {"en": "It was not necessary for you to bring the charger."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No era necesario que trajéramos el cargador."}, "text": {"en": "It was not necessary for us to bring the charger."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No era necesario que trajerais el cargador."}, "text": {"en": "It was not necessary for you all to bring the charger."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No era necesario que trajeran el cargador."}, "text": {"en": "It was not necessary for them to bring the charger."}},
+          "YouPluralFormal": {"sentence": {"es": "No era necesario que ustedes trajeran el cargador."}, "text": {"en": "It was not necessary for you all to bring the charger."}}
         }
       }
     ]

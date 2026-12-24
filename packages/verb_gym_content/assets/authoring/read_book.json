@@ -9,477 +9,1459 @@
     "meaning": {
       "en": {
         "short": "to read a book",
-        "description": "Practice to read a book in present, past, and future sentences."
+        "description": "Practice this meaning in varied everyday contexts and verb forms."
       },
       "es": {
         "short": "leer un libro",
-        "description": "Practicar leer un libro en frases de presente, pasado y futuro."
+        "description": "Practica este significado en situaciones cotidianas y distintas formas verbales."
       }
     }
-  },
+  }
+,
   "examples": {
     "presentIndicative": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo leo un libro."
-            },
-            "text": {
-              "en": "I read a book."
-            }
-          }
+          "I": {"sentence": {"es": "Normalmente, yo leo un libro."}, "text": {"en": "Normally, I read a book."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú lees un libro."
-            },
-            "text": {
-              "en": "You read a book."
-            }
-          }
+          "You": {"sentence": {"es": "A menudo, tú lees un libro."}, "text": {"en": "Often, you read a book."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él lee un libro."
-            },
-            "text": {
-              "en": "He reads a book."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella lee un libro."
-            },
-            "text": {
-              "en": "She reads a book."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted lee un libro."
-            },
-            "text": {
-              "en": "You read a book."
-            }
-          }
+          "He": {"sentence": {"es": "A veces, él lee un libro."}, "text": {"en": "Sometimes, he reads a book."}},
+          "She": {"sentence": {"es": "Por lo general, ella lee un libro."}, "text": {"en": "Usually, she reads a book."}},
+          "YouFormal": {"sentence": {"es": "Normalmente, usted lee un libro."}, "text": {"en": "Normally, you read a book."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros leemos un libro."
-            },
-            "text": {
-              "en": "We read a book."
-            }
-          }
+          "We": {"sentence": {"es": "A menudo, nosotros leemos un libro."}, "text": {"en": "Often, we read a book."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros leéis un libro."
-            },
-            "text": {
-              "en": "You read a book."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "A veces, vosotros leéis un libro."}, "text": {"en": "Sometimes, you all read a book."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos leen un libro."
-            },
-            "text": {
-              "en": "They read a book."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes leen un libro."
-            },
-            "text": {
-              "en": "You read a book."
-            }
-          }
+          "They": {"sentence": {"es": "Por lo general, ellos leen un libro."}, "text": {"en": "Usually, they read a book."}},
+          "YouPluralFormal": {"sentence": {"es": "Normalmente, ustedes leen un libro."}, "text": {"en": "Normally, you all read a book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "A menudo, leo el periódico."}, "text": {"en": "Often, I read the newspaper."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Lees el periódico?"}, "text": {"en": "Do you read the newspaper?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él lee el periódico?"}, "text": {"en": "Does he read the newspaper?"}},
+          "She": {"sentence": {"es": "¿Ella lee el periódico?"}, "text": {"en": "Does she read the newspaper?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted lee el periódico?"}, "text": {"en": "Do you read the newspaper?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Leemos el periódico?"}, "text": {"en": "Do we read the newspaper?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Leéis el periódico?"}, "text": {"en": "Do you all read the newspaper?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Leen el periódico?"}, "text": {"en": "Do they read the newspaper?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes leen el periódico?"}, "text": {"en": "Do you all read the newspaper?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "A veces, no leo un mensaje."}, "text": {"en": "Sometimes, I do not read a message."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Por lo general, no lees un mensaje."}, "text": {"en": "Usually, you do not read a message."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Normalmente, él no lee un mensaje."}, "text": {"en": "Normally, he does not read a message."}},
+          "She": {"sentence": {"es": "A menudo, ella no lee un mensaje."}, "text": {"en": "Often, she does not read a message."}},
+          "YouFormal": {"sentence": {"es": "A veces, usted no lee un mensaje."}, "text": {"en": "Sometimes, you do not read a message."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Por lo general, no leemos un mensaje."}, "text": {"en": "Usually, we do not read a message."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Normalmente, no leéis un mensaje."}, "text": {"en": "Normally, you all do not read a message."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "A menudo, no leen un mensaje."}, "text": {"en": "Often, they do not read a message."}},
+          "YouPluralFormal": {"sentence": {"es": "A veces, ustedes no leen un mensaje."}, "text": {"en": "Sometimes, you all do not read a message."}}
+        }
+      }
+    ],
+    "presentPerfect": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Hoy, yo he leído un libro."}, "text": {"en": "Today, I have read a book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Esta semana, tú has leído un libro."}, "text": {"en": "This week, you have read a book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Esta mañana, él ha leído un libro."}, "text": {"en": "This morning, he has read a book."}},
+          "She": {"sentence": {"es": "Últimamente, ella ha leído un libro."}, "text": {"en": "Lately, she has read a book."}},
+          "YouFormal": {"sentence": {"es": "Hoy, usted ha leído un libro."}, "text": {"en": "Today, you have read a book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Esta semana, nosotros hemos leído un libro."}, "text": {"en": "This week, we have read a book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta mañana, vosotros habéis leído un libro."}, "text": {"en": "This morning, you all have read a book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Últimamente, ellos han leído un libro."}, "text": {"en": "Lately, they have read a book."}},
+          "YouPluralFormal": {"sentence": {"es": "Hoy, ustedes han leído un libro."}, "text": {"en": "Today, you all have read a book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta semana, he leído el periódico."}, "text": {"en": "This week, I have read the newspaper."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Has leído el periódico esta mañana?"}, "text": {"en": "Have you read the newspaper this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él ha leído el periódico últimamente?"}, "text": {"en": "Has he read the newspaper lately?"}},
+          "She": {"sentence": {"es": "¿Ella ha leído el periódico hoy?"}, "text": {"en": "Has she read the newspaper today?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted ha leído el periódico esta semana?"}, "text": {"en": "Have you read the newspaper this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Hemos leído el periódico esta mañana?"}, "text": {"en": "Have we read the newspaper this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Habéis leído el periódico últimamente?"}, "text": {"en": "Have you all read the newspaper lately?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Han leído el periódico hoy?"}, "text": {"en": "Have they read the newspaper today?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes han leído el periódico esta semana?"}, "text": {"en": "Have you all read the newspaper this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todavía no he leído un mensaje."}, "text": {"en": "I have not read a message yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todavía no has leído un mensaje."}, "text": {"en": "You have not read a message yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él todavía no ha leído un mensaje."}, "text": {"en": "He has not read a message yet."}},
+          "She": {"sentence": {"es": "Ella todavía no ha leído un mensaje."}, "text": {"en": "She has not read a message yet."}},
+          "YouFormal": {"sentence": {"es": "Usted todavía no ha leído un mensaje."}, "text": {"en": "You have not read a message yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todavía no hemos leído un mensaje."}, "text": {"en": "We have not read a message yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todavía no habéis leído un mensaje."}, "text": {"en": "You all have not read a message yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todavía no han leído un mensaje."}, "text": {"en": "They have not read a message yet."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes todavía no han leído un mensaje."}, "text": {"en": "You all have not read a message yet."}}
         }
       }
     ],
     "preterite": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo leí un libro ayer."
-            },
-            "text": {
-              "en": "I read a book yesterday."
-            }
-          }
+          "I": {"sentence": {"es": "La semana pasada, yo leí un libro."}, "text": {"en": "Last week, I read a book."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú leíste un libro ayer."
-            },
-            "text": {
-              "en": "You read a book yesterday."
-            }
-          }
+          "You": {"sentence": {"es": "Hace dos días, tú leíste un libro."}, "text": {"en": "Two days ago, you read a book."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él leyó un libro ayer."
-            },
-            "text": {
-              "en": "He read a book yesterday."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella leyó un libro ayer."
-            },
-            "text": {
-              "en": "She read a book yesterday."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted leyó un libro ayer."
-            },
-            "text": {
-              "en": "You read a book yesterday."
-            }
-          }
+          "He": {"sentence": {"es": "El otro día, él leyó un libro."}, "text": {"en": "The other day, he read a book."}},
+          "She": {"sentence": {"es": "Anoche, ella leyó un libro."}, "text": {"en": "Last night, she read a book."}},
+          "YouFormal": {"sentence": {"es": "Ayer, usted leyó un libro."}, "text": {"en": "Yesterday, you read a book."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros leímos un libro ayer."
-            },
-            "text": {
-              "en": "We read a book yesterday."
-            }
-          }
+          "We": {"sentence": {"es": "El lunes pasado, nosotros leímos un libro."}, "text": {"en": "Last Monday, we read a book."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros leísteis un libro ayer."
-            },
-            "text": {
-              "en": "You read a book yesterday."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "La semana pasada, vosotros leísteis un libro."}, "text": {"en": "Last week, you all read a book."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos leyeron un libro ayer."
-            },
-            "text": {
-              "en": "They read a book yesterday."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes leyeron un libro ayer."
-            },
-            "text": {
-              "en": "You read a book yesterday."
-            }
-          }
+          "They": {"sentence": {"es": "Hace dos días, ellos leyeron un libro."}, "text": {"en": "Two days ago, they read a book."}},
+          "YouPluralFormal": {"sentence": {"es": "El otro día, ustedes leyeron un libro."}, "text": {"en": "The other day, you all read a book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Hace dos días, leí el periódico."}, "text": {"en": "Two days ago, I read the newspaper."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Leíste el periódico el otro día?"}, "text": {"en": "Did you read the newspaper the other day?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él leyó el periódico anoche?"}, "text": {"en": "Did he read the newspaper last night?"}},
+          "She": {"sentence": {"es": "¿Ella leyó el periódico ayer?"}, "text": {"en": "Did she read the newspaper yesterday?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted leyó el periódico el lunes pasado?"}, "text": {"en": "Did you read the newspaper last Monday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Leímos el periódico la semana pasada?"}, "text": {"en": "Did we read the newspaper last week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Leísteis el periódico hace dos días?"}, "text": {"en": "Did you all read the newspaper two days ago?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Leyeron el periódico el otro día?"}, "text": {"en": "Did they read the newspaper the other day?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes leyeron el periódico anoche?"}, "text": {"en": "Did you all read the newspaper last night?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "El otro día, no leí un mensaje."}, "text": {"en": "The other day, I did not read a message."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Anoche, no leíste un mensaje."}, "text": {"en": "Last night, you did not read a message."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Ayer, él no leyó un mensaje."}, "text": {"en": "Yesterday, he did not read a message."}},
+          "She": {"sentence": {"es": "El lunes pasado, ella no leyó un mensaje."}, "text": {"en": "Last Monday, she did not read a message."}},
+          "YouFormal": {"sentence": {"es": "La semana pasada, usted no leyó un mensaje."}, "text": {"en": "Last week, you did not read a message."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Hace dos días, no leímos un mensaje."}, "text": {"en": "Two days ago, we did not read a message."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "El otro día, no leísteis un mensaje."}, "text": {"en": "The other day, you all did not read a message."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Anoche, no leyeron un mensaje."}, "text": {"en": "Last night, they did not read a message."}},
+          "YouPluralFormal": {"sentence": {"es": "Ayer, ustedes no leyeron un mensaje."}, "text": {"en": "Yesterday, you all did not read a message."}}
+        }
+      }
+    ],
+    "imperfectIndicative": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Antes, yo leía un libro."}, "text": {"en": "In the past, I used to read a book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En aquella época, tú leías un libro."}, "text": {"en": "Back then, you used to read a book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Por aquel entonces, él leía un libro."}, "text": {"en": "At that time, he used to read a book."}},
+          "She": {"sentence": {"es": "Todos los días en aquella época, ella leía un libro."}, "text": {"en": "Every day back then, she used to read a book."}},
+          "YouFormal": {"sentence": {"es": "Antes, usted leía un libro."}, "text": {"en": "In the past, you used to read a book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En aquella época, nosotros leíamos un libro."}, "text": {"en": "Back then, we used to read a book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Por aquel entonces, vosotros leíais un libro."}, "text": {"en": "At that time, you all used to read a book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todos los días en aquella época, ellos leían un libro."}, "text": {"en": "Every day back then, they used to read a book."}},
+          "YouPluralFormal": {"sentence": {"es": "Antes, ustedes leían un libro."}, "text": {"en": "In the past, you all used to read a book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En aquella época, leía el periódico."}, "text": {"en": "Back then, I used to read the newspaper."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Leías el periódico por aquel entonces?"}, "text": {"en": "Did you use to read the newspaper at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él leía el periódico todos los días en aquella época?"}, "text": {"en": "Did he use to read the newspaper every day back then?"}},
+          "She": {"sentence": {"es": "¿Ella leía el periódico antes?"}, "text": {"en": "Did she use to read the newspaper in the past?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted leía el periódico en aquella época?"}, "text": {"en": "Did you use to read the newspaper back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Leíamos el periódico por aquel entonces?"}, "text": {"en": "Did we use to read the newspaper at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Leíais el periódico todos los días en aquella época?"}, "text": {"en": "Did you all use to read the newspaper every day back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Leían el periódico antes?"}, "text": {"en": "Did they use to read the newspaper in the past?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes leían el periódico en aquella época?"}, "text": {"en": "Did you all use to read the newspaper back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Por aquel entonces, no leía un mensaje."}, "text": {"en": "At that time, I did not use to read a message."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todos los días en aquella época, no leías un mensaje."}, "text": {"en": "Every day back then, you did not use to read a message."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Antes, él no leía un mensaje."}, "text": {"en": "In the past, he did not use to read a message."}},
+          "She": {"sentence": {"es": "En aquella época, ella no leía un mensaje."}, "text": {"en": "Back then, she did not use to read a message."}},
+          "YouFormal": {"sentence": {"es": "Por aquel entonces, usted no leía un mensaje."}, "text": {"en": "At that time, you did not use to read a message."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todos los días en aquella época, no leíamos un mensaje."}, "text": {"en": "Every day back then, we did not use to read a message."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Antes, no leíais un mensaje."}, "text": {"en": "In the past, you all did not use to read a message."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En aquella época, no leían un mensaje."}, "text": {"en": "Back then, they did not use to read a message."}},
+          "YouPluralFormal": {"sentence": {"es": "Por aquel entonces, ustedes no leían un mensaje."}, "text": {"en": "At that time, you all did not use to read a message."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Cuando sonó el teléfono, yo leía un libro."}, "text": {"en": "When the phone rang, I was reading a book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Cuando sonó el teléfono, tú leías un libro."}, "text": {"en": "When the phone rang, you were reading a book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Cuando sonó el teléfono, él leía un libro."}, "text": {"en": "When the phone rang, he was reading a book."}},
+          "She": {"sentence": {"es": "Cuando sonó el teléfono, ella leía un libro."}, "text": {"en": "When the phone rang, she was reading a book."}},
+          "YouFormal": {"sentence": {"es": "Cuando sonó el teléfono, usted leía un libro."}, "text": {"en": "When the phone rang, you were reading a book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Cuando sonó el teléfono, nosotros leíamos un libro."}, "text": {"en": "When the phone rang, we were reading a book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Cuando sonó el teléfono, vosotros leíais un libro."}, "text": {"en": "When the phone rang, you all were reading a book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Cuando sonó el teléfono, ellos leían un libro."}, "text": {"en": "When the phone rang, they were reading a book."}},
+          "YouPluralFormal": {"sentence": {"es": "Cuando sonó el teléfono, ustedes leían un libro."}, "text": {"en": "When the phone rang, you all were reading a book."}}
+        }
+      }
+    ],
+    "nearFuture": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Dentro de un rato, yo voy a leer un libro."}, "text": {"en": "In a little while, I am going to read a book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Este fin de semana, tú vas a leer un libro."}, "text": {"en": "This weekend, you are going to read a book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En unos minutos, él va a leer un libro."}, "text": {"en": "In a few minutes, he is going to read a book."}},
+          "She": {"sentence": {"es": "Mañana, ella va a leer un libro."}, "text": {"en": "Tomorrow, she is going to read a book."}},
+          "YouFormal": {"sentence": {"es": "Esta tarde, usted va a leer un libro."}, "text": {"en": "This afternoon, you are going to read a book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Dentro de un rato, nosotros vamos a leer un libro."}, "text": {"en": "In a little while, we are going to read a book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Este fin de semana, vosotros vais a leer un libro."}, "text": {"en": "This weekend, you all are going to read a book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En unos minutos, ellos van a leer un libro."}, "text": {"en": "In a few minutes, they are going to read a book."}},
+          "YouPluralFormal": {"sentence": {"es": "Mañana, ustedes van a leer un libro."}, "text": {"en": "Tomorrow, you all are going to read a book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Este fin de semana, voy a leer el periódico."}, "text": {"en": "This weekend, I am going to read the newspaper."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Vas a leer el periódico en unos minutos?"}, "text": {"en": "Are you going to read the newspaper in a few minutes?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él va a leer el periódico mañana?"}, "text": {"en": "Is he going to read the newspaper tomorrow?"}},
+          "She": {"sentence": {"es": "¿Ella va a leer el periódico esta tarde?"}, "text": {"en": "Is she going to read the newspaper this afternoon?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted va a leer el periódico dentro de un rato?"}, "text": {"en": "Are you going to read the newspaper in a little while?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Vamos a leer el periódico este fin de semana?"}, "text": {"en": "Are we going to read the newspaper this weekend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Vais a leer el periódico en unos minutos?"}, "text": {"en": "Are you all going to read the newspaper in a few minutes?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Van a leer el periódico mañana?"}, "text": {"en": "Are they going to read the newspaper tomorrow?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes van a leer el periódico esta tarde?"}, "text": {"en": "Are you all going to read the newspaper this afternoon?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En unos minutos, no voy a leer un mensaje."}, "text": {"en": "In a few minutes, I am not going to read a message."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Mañana, no vas a leer un mensaje."}, "text": {"en": "Tomorrow, you are not going to read a message."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Esta tarde, él no va a leer un mensaje."}, "text": {"en": "This afternoon, he is not going to read a message."}},
+          "She": {"sentence": {"es": "Dentro de un rato, ella no va a leer un mensaje."}, "text": {"en": "In a little while, she is not going to read a message."}},
+          "YouFormal": {"sentence": {"es": "Este fin de semana, usted no va a leer un mensaje."}, "text": {"en": "This weekend, you are not going to read a message."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En unos minutos, no vamos a leer un mensaje."}, "text": {"en": "In a few minutes, we are not going to read a message."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Mañana, no vais a leer un mensaje."}, "text": {"en": "Tomorrow, you all are not going to read a message."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Esta tarde, no van a leer un mensaje."}, "text": {"en": "This afternoon, they are not going to read a message."}},
+          "YouPluralFormal": {"sentence": {"es": "Dentro de un rato, ustedes no van a leer un mensaje."}, "text": {"en": "In a little while, you all are not going to read a message."}}
         }
       }
     ],
     "futureSimple": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo leeré un libro mañana."
-            },
-            "text": {
-              "en": "I will read a book tomorrow."
-            }
-          }
+          "I": {"sentence": {"es": "La semana que viene, yo leeré un libro."}, "text": {"en": "Next week, I will read a book."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú leerás un libro mañana."
-            },
-            "text": {
-              "en": "You will read a book tomorrow."
-            }
-          }
+          "You": {"sentence": {"es": "Más tarde, tú leerás un libro."}, "text": {"en": "Later, you will read a book."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él leerá un libro mañana."
-            },
-            "text": {
-              "en": "He will read a book tomorrow."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella leerá un libro mañana."
-            },
-            "text": {
-              "en": "She will read a book tomorrow."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted leerá un libro mañana."
-            },
-            "text": {
-              "en": "You will read a book tomorrow."
-            }
-          }
+          "He": {"sentence": {"es": "Dentro de dos días, él leerá un libro."}, "text": {"en": "In two days, he will read a book."}},
+          "She": {"sentence": {"es": "Esta noche, ella leerá un libro."}, "text": {"en": "Tonight, she will read a book."}},
+          "YouFormal": {"sentence": {"es": "Mañana, usted leerá un libro."}, "text": {"en": "Tomorrow, you will read a book."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros leeremos un libro mañana."
-            },
-            "text": {
-              "en": "We will read a book tomorrow."
-            }
-          }
+          "We": {"sentence": {"es": "La semana que viene, nosotros leeremos un libro."}, "text": {"en": "Next week, we will read a book."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros leeréis un libro mañana."
-            },
-            "text": {
-              "en": "You will read a book tomorrow."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Más tarde, vosotros leeréis un libro."}, "text": {"en": "Later, you all will read a book."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos leerán un libro mañana."
-            },
-            "text": {
-              "en": "They will read a book tomorrow."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes leerán un libro mañana."
-            },
-            "text": {
-              "en": "You will read a book tomorrow."
-            }
-          }
+          "They": {"sentence": {"es": "Dentro de dos días, ellos leerán un libro."}, "text": {"en": "In two days, they will read a book."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta noche, ustedes leerán un libro."}, "text": {"en": "Tonight, you all will read a book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Más tarde, leeré el periódico."}, "text": {"en": "Later, I will read the newspaper."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Leerás el periódico dentro de dos días?"}, "text": {"en": "Will you read the newspaper in two days?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él leerá el periódico esta noche?"}, "text": {"en": "Will he read the newspaper tonight?"}},
+          "She": {"sentence": {"es": "¿Ella leerá el periódico mañana?"}, "text": {"en": "Will she read the newspaper tomorrow?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted leerá el periódico la semana que viene?"}, "text": {"en": "Will you read the newspaper next week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Leeremos el periódico más tarde?"}, "text": {"en": "Will we read the newspaper later?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Leeréis el periódico dentro de dos días?"}, "text": {"en": "Will you all read the newspaper in two days?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Leerán el periódico esta noche?"}, "text": {"en": "Will they read the newspaper tonight?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes leerán el periódico mañana?"}, "text": {"en": "Will you all read the newspaper tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Dentro de dos días, no leeré un mensaje."}, "text": {"en": "In two days, I will not read a message."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Esta noche, no leerás un mensaje."}, "text": {"en": "Tonight, you will not read a message."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Mañana, él no leerá un mensaje."}, "text": {"en": "Tomorrow, he will not read a message."}},
+          "She": {"sentence": {"es": "La semana que viene, ella no leerá un mensaje."}, "text": {"en": "Next week, she will not read a message."}},
+          "YouFormal": {"sentence": {"es": "Más tarde, usted no leerá un mensaje."}, "text": {"en": "Later, you will not read a message."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Dentro de dos días, no leeremos un mensaje."}, "text": {"en": "In two days, we will not read a message."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta noche, no leeréis un mensaje."}, "text": {"en": "Tonight, you all will not read a message."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Mañana, no leerán un mensaje."}, "text": {"en": "Tomorrow, they will not read a message."}},
+          "YouPluralFormal": {"sentence": {"es": "La semana que viene, ustedes no leerán un mensaje."}, "text": {"en": "Next week, you all will not read a message."}}
+        }
+      }
+    ],
+    "conditionalSimple": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Con más tiempo, yo leería un libro."}, "text": {"en": "With more time, I would read a book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En ese caso, tú leerías un libro."}, "text": {"en": "In that case, you would read a book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Si fuera posible, él leería un libro."}, "text": {"en": "If possible, he would read a book."}},
+          "She": {"sentence": {"es": "Con más tiempo, ella leería un libro."}, "text": {"en": "With more time, she would read a book."}},
+          "YouFormal": {"sentence": {"es": "En ese caso, usted leería un libro."}, "text": {"en": "In that case, you would read a book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Si fuera posible, nosotros leeríamos un libro."}, "text": {"en": "If possible, we would read a book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Con más tiempo, vosotros leeríais un libro."}, "text": {"en": "With more time, you all would read a book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En ese caso, ellos leerían un libro."}, "text": {"en": "In that case, they would read a book."}},
+          "YouPluralFormal": {"sentence": {"es": "Si fuera posible, ustedes leerían un libro."}, "text": {"en": "If possible, you all would read a book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En ese caso, leería el periódico."}, "text": {"en": "In that case, I would read the newspaper."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Leerías el periódico si fuera posible?"}, "text": {"en": "Would you read the newspaper if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él leería el periódico con más tiempo?"}, "text": {"en": "Would he read the newspaper with more time?"}},
+          "She": {"sentence": {"es": "¿Ella leería el periódico en ese caso?"}, "text": {"en": "Would she read the newspaper in that case?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted leería el periódico si fuera posible?"}, "text": {"en": "Would you read the newspaper if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Leeríamos el periódico con más tiempo?"}, "text": {"en": "Would we read the newspaper with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Leeríais el periódico en ese caso?"}, "text": {"en": "Would you all read the newspaper in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Leerían el periódico si fuera posible?"}, "text": {"en": "Would they read the newspaper if possible?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes leerían el periódico con más tiempo?"}, "text": {"en": "Would you all read the newspaper with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Si fuera posible, no leería un mensaje."}, "text": {"en": "If possible, I would not read a message."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Con más tiempo, no leerías un mensaje."}, "text": {"en": "With more time, you would not read a message."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En ese caso, él no leería un mensaje."}, "text": {"en": "In that case, he would not read a message."}},
+          "She": {"sentence": {"es": "Si fuera posible, ella no leería un mensaje."}, "text": {"en": "If possible, she would not read a message."}},
+          "YouFormal": {"sentence": {"es": "Con más tiempo, usted no leería un mensaje."}, "text": {"en": "With more time, you would not read a message."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En ese caso, no leeríamos un mensaje."}, "text": {"en": "In that case, we would not read a message."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Si fuera posible, no leeríais un mensaje."}, "text": {"en": "If possible, you all would not read a message."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Con más tiempo, no leerían un mensaje."}, "text": {"en": "With more time, they would not read a message."}},
+          "YouPluralFormal": {"sentence": {"es": "En ese caso, ustedes no leerían un mensaje."}, "text": {"en": "In that case, you all would not read a message."}}
+        }
+      }
+    ],
+    "presentSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Es importante que yo lea un libro."}, "text": {"en": "It is important for me to read a book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Es importante que tú leas un libro."}, "text": {"en": "It is important for you to read a book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Es importante que él lea un libro."}, "text": {"en": "It is important for him to read a book."}},
+          "She": {"sentence": {"es": "Es importante que ella lea un libro."}, "text": {"en": "It is important for her to read a book."}},
+          "YouFormal": {"sentence": {"es": "Es importante que usted lea un libro."}, "text": {"en": "It is important for you to read a book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Es importante que nosotros leamos un libro."}, "text": {"en": "It is important for us to read a book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Es importante que vosotros leáis un libro."}, "text": {"en": "It is important for you all to read a book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Es importante que ellos lean un libro."}, "text": {"en": "It is important for them to read a book."}},
+          "YouPluralFormal": {"sentence": {"es": "Es importante que ustedes lean un libro."}, "text": {"en": "It is important for you all to read a book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Es necesario que lea el periódico?"}, "text": {"en": "Is it necessary for me to read the newspaper?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Es necesario que leas el periódico?"}, "text": {"en": "Is it necessary for you to read the newspaper?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Es necesario que él lea el periódico?"}, "text": {"en": "Is it necessary for him to read the newspaper?"}},
+          "She": {"sentence": {"es": "¿Es necesario que ella lea el periódico?"}, "text": {"en": "Is it necessary for her to read the newspaper?"}},
+          "YouFormal": {"sentence": {"es": "¿Es necesario que usted lea el periódico?"}, "text": {"en": "Is it necessary for you to read the newspaper?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Es necesario que leamos el periódico?"}, "text": {"en": "Is it necessary for us to read the newspaper?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Es necesario que leáis el periódico?"}, "text": {"en": "Is it necessary for you all to read the newspaper?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Es necesario que lean el periódico?"}, "text": {"en": "Is it necessary for them to read the newspaper?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Es necesario que ustedes lean el periódico?"}, "text": {"en": "Is it necessary for you all to read the newspaper?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No es necesario que lea un mensaje."}, "text": {"en": "It is not necessary for me to read a message."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No es necesario que leas un mensaje."}, "text": {"en": "It is not necessary for you to read a message."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No es necesario que él lea un mensaje."}, "text": {"en": "It is not necessary for him to read a message."}},
+          "She": {"sentence": {"es": "No es necesario que ella lea un mensaje."}, "text": {"en": "It is not necessary for her to read a message."}},
+          "YouFormal": {"sentence": {"es": "No es necesario que usted lea un mensaje."}, "text": {"en": "It is not necessary for you to read a message."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No es necesario que leamos un mensaje."}, "text": {"en": "It is not necessary for us to read a message."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No es necesario que leáis un mensaje."}, "text": {"en": "It is not necessary for you all to read a message."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No es necesario que lean un mensaje."}, "text": {"en": "It is not necessary for them to read a message."}},
+          "YouPluralFormal": {"sentence": {"es": "No es necesario que ustedes lean un mensaje."}, "text": {"en": "It is not necessary for you all to read a message."}}
+        }
+      }
+    ],
+    "imperfectSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Era importante que yo leyera un libro."}, "text": {"en": "It was important for me to read a book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Era importante que tú leyeras un libro."}, "text": {"en": "It was important for you to read a book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Era importante que él leyera un libro."}, "text": {"en": "It was important for him to read a book."}},
+          "She": {"sentence": {"es": "Era importante que ella leyera un libro."}, "text": {"en": "It was important for her to read a book."}},
+          "YouFormal": {"sentence": {"es": "Era importante que usted leyera un libro."}, "text": {"en": "It was important for you to read a book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Era importante que nosotros leyéramos un libro."}, "text": {"en": "It was important for us to read a book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Era importante que vosotros leyerais un libro."}, "text": {"en": "It was important for you all to read a book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Era importante que ellos leyeran un libro."}, "text": {"en": "It was important for them to read a book."}},
+          "YouPluralFormal": {"sentence": {"es": "Era importante que ustedes leyeran un libro."}, "text": {"en": "It was important for you all to read a book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Era necesario que leyera el periódico?"}, "text": {"en": "Was it necessary for me to read the newspaper?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Era necesario que leyeras el periódico?"}, "text": {"en": "Was it necessary for you to read the newspaper?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Era necesario que él leyera el periódico?"}, "text": {"en": "Was it necessary for him to read the newspaper?"}},
+          "She": {"sentence": {"es": "¿Era necesario que ella leyera el periódico?"}, "text": {"en": "Was it necessary for her to read the newspaper?"}},
+          "YouFormal": {"sentence": {"es": "¿Era necesario que usted leyera el periódico?"}, "text": {"en": "Was it necessary for you to read the newspaper?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Era necesario que leyéramos el periódico?"}, "text": {"en": "Was it necessary for us to read the newspaper?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Era necesario que leyerais el periódico?"}, "text": {"en": "Was it necessary for you all to read the newspaper?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Era necesario que leyeran el periódico?"}, "text": {"en": "Was it necessary for them to read the newspaper?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Era necesario que ustedes leyeran el periódico?"}, "text": {"en": "Was it necessary for you all to read the newspaper?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No era necesario que leyera un mensaje."}, "text": {"en": "It was not necessary for me to read a message."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No era necesario que leyeras un mensaje."}, "text": {"en": "It was not necessary for you to read a message."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No era necesario que él leyera un mensaje."}, "text": {"en": "It was not necessary for him to read a message."}},
+          "She": {"sentence": {"es": "No era necesario que ella leyera un mensaje."}, "text": {"en": "It was not necessary for her to read a message."}},
+          "YouFormal": {"sentence": {"es": "No era necesario que usted leyera un mensaje."}, "text": {"en": "It was not necessary for you to read a message."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No era necesario que leyéramos un mensaje."}, "text": {"en": "It was not necessary for us to read a message."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No era necesario que leyerais un mensaje."}, "text": {"en": "It was not necessary for you all to read a message."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No era necesario que leyeran un mensaje."}, "text": {"en": "It was not necessary for them to read a message."}},
+          "YouPluralFormal": {"sentence": {"es": "No era necesario que ustedes leyeran un mensaje."}, "text": {"en": "It was not necessary for you all to read a message."}}
         }
       }
     ]

@@ -9,477 +9,1408 @@
     "meaning": {
       "en": {
         "short": "to notice a mistake",
-        "description": "Practice to notice a mistake in present, past, and future sentences."
+        "description": "Practice this meaning in varied everyday contexts and verb forms."
       },
       "es": {
         "short": "notar un error",
-        "description": "Practicar notar un error en frases de presente, pasado y futuro."
+        "description": "Practica este significado en situaciones cotidianas y distintas formas verbales."
       }
     }
-  },
+  }
+,
   "examples": {
     "presentIndicative": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo noto un error."
-            },
-            "text": {
-              "en": "I notice a mistake."
-            }
-          }
+          "I": {"sentence": {"es": "A veces, yo noto un error."}, "text": {"en": "Sometimes, I notice a mistake."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú notas un error."
-            },
-            "text": {
-              "en": "You notice a mistake."
-            }
-          }
+          "You": {"sentence": {"es": "Por lo general, tú notas un error."}, "text": {"en": "Usually, you notice a mistake."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él nota un error."
-            },
-            "text": {
-              "en": "He notices a mistake."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella nota un error."
-            },
-            "text": {
-              "en": "She notices a mistake."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted nota un error."
-            },
-            "text": {
-              "en": "You notice a mistake."
-            }
-          }
+          "He": {"sentence": {"es": "Normalmente, él nota un error."}, "text": {"en": "Normally, he notices a mistake."}},
+          "She": {"sentence": {"es": "A menudo, ella nota un error."}, "text": {"en": "Often, she notices a mistake."}},
+          "YouFormal": {"sentence": {"es": "A veces, usted nota un error."}, "text": {"en": "Sometimes, you notice a mistake."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros notamos un error."
-            },
-            "text": {
-              "en": "We notice a mistake."
-            }
-          }
+          "We": {"sentence": {"es": "Por lo general, nosotros notamos un error."}, "text": {"en": "Usually, we notice a mistake."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros notáis un error."
-            },
-            "text": {
-              "en": "You notice a mistake."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Normalmente, vosotros notáis un error."}, "text": {"en": "Normally, you all notice a mistake."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos notan un error."
-            },
-            "text": {
-              "en": "They notice a mistake."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes notan un error."
-            },
-            "text": {
-              "en": "You notice a mistake."
-            }
-          }
+          "They": {"sentence": {"es": "A menudo, ellos notan un error."}, "text": {"en": "Often, they notice a mistake."}},
+          "YouPluralFormal": {"sentence": {"es": "A veces, ustedes notan un error."}, "text": {"en": "Sometimes, you all notice a mistake."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Por lo general, noto una diferencia."}, "text": {"en": "Usually, I notice a difference."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Notas una diferencia?"}, "text": {"en": "Do you notice a difference?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él nota una diferencia?"}, "text": {"en": "Does he notice a difference?"}},
+          "She": {"sentence": {"es": "¿Ella nota una diferencia?"}, "text": {"en": "Does she notice a difference?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted nota una diferencia?"}, "text": {"en": "Do you notice a difference?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Notamos una diferencia?"}, "text": {"en": "Do we notice a difference?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Notáis una diferencia?"}, "text": {"en": "Do you all notice a difference?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Notan una diferencia?"}, "text": {"en": "Do they notice a difference?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes notan una diferencia?"}, "text": {"en": "Do you all notice a difference?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Normalmente, no noto un cambio."}, "text": {"en": "Normally, I do not notice a change."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "A menudo, no notas un cambio."}, "text": {"en": "Often, you do not notice a change."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "A veces, él no nota un cambio."}, "text": {"en": "Sometimes, he does not notice a change."}},
+          "She": {"sentence": {"es": "Por lo general, ella no nota un cambio."}, "text": {"en": "Usually, she does not notice a change."}},
+          "YouFormal": {"sentence": {"es": "Normalmente, usted no nota un cambio."}, "text": {"en": "Normally, you do not notice a change."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "A menudo, no notamos un cambio."}, "text": {"en": "Often, we do not notice a change."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "A veces, no notáis un cambio."}, "text": {"en": "Sometimes, you all do not notice a change."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Por lo general, no notan un cambio."}, "text": {"en": "Usually, they do not notice a change."}},
+          "YouPluralFormal": {"sentence": {"es": "Normalmente, ustedes no notan un cambio."}, "text": {"en": "Normally, you all do not notice a change."}}
+        }
+      }
+    ],
+    "presentPerfect": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta mañana, yo he notado un error."}, "text": {"en": "This morning, I have noticed a mistake."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Últimamente, tú has notado un error."}, "text": {"en": "Lately, you have noticed a mistake."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Hoy, él ha notado un error."}, "text": {"en": "Today, he has noticed a mistake."}},
+          "She": {"sentence": {"es": "Esta semana, ella ha notado un error."}, "text": {"en": "This week, she has noticed a mistake."}},
+          "YouFormal": {"sentence": {"es": "Esta mañana, usted ha notado un error."}, "text": {"en": "This morning, you have noticed a mistake."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Últimamente, nosotros hemos notado un error."}, "text": {"en": "Lately, we have noticed a mistake."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Hoy, vosotros habéis notado un error."}, "text": {"en": "Today, you all have noticed a mistake."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Esta semana, ellos han notado un error."}, "text": {"en": "This week, they have noticed a mistake."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta mañana, ustedes han notado un error."}, "text": {"en": "This morning, you all have noticed a mistake."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Últimamente, he notado una diferencia."}, "text": {"en": "Lately, I have noticed a difference."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Has notado una diferencia hoy?"}, "text": {"en": "Have you noticed a difference today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él ha notado una diferencia esta semana?"}, "text": {"en": "Has he noticed a difference this week?"}},
+          "She": {"sentence": {"es": "¿Ella ha notado una diferencia esta mañana?"}, "text": {"en": "Has she noticed a difference this morning?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted ha notado una diferencia últimamente?"}, "text": {"en": "Have you noticed a difference lately?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Hemos notado una diferencia hoy?"}, "text": {"en": "Have we noticed a difference today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Habéis notado una diferencia esta semana?"}, "text": {"en": "Have you all noticed a difference this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Han notado una diferencia esta mañana?"}, "text": {"en": "Have they noticed a difference this morning?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes han notado una diferencia últimamente?"}, "text": {"en": "Have you all noticed a difference lately?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todavía no he notado un cambio."}, "text": {"en": "I have not noticed a change yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todavía no has notado un cambio."}, "text": {"en": "You have not noticed a change yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él todavía no ha notado un cambio."}, "text": {"en": "He has not noticed a change yet."}},
+          "She": {"sentence": {"es": "Ella todavía no ha notado un cambio."}, "text": {"en": "She has not noticed a change yet."}},
+          "YouFormal": {"sentence": {"es": "Usted todavía no ha notado un cambio."}, "text": {"en": "You have not noticed a change yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todavía no hemos notado un cambio."}, "text": {"en": "We have not noticed a change yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todavía no habéis notado un cambio."}, "text": {"en": "You all have not noticed a change yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todavía no han notado un cambio."}, "text": {"en": "They have not noticed a change yet."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes todavía no han notado un cambio."}, "text": {"en": "You all have not noticed a change yet."}}
         }
       }
     ],
     "preterite": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo noté un error ayer."
-            },
-            "text": {
-              "en": "I noticed a mistake yesterday."
-            }
-          }
+          "I": {"sentence": {"es": "Ayer, yo noté un error."}, "text": {"en": "Yesterday, I noticed a mistake."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú notaste un error ayer."
-            },
-            "text": {
-              "en": "You noticed a mistake yesterday."
-            }
-          }
+          "You": {"sentence": {"es": "El lunes pasado, tú notaste un error."}, "text": {"en": "Last Monday, you noticed a mistake."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él notó un error ayer."
-            },
-            "text": {
-              "en": "He noticed a mistake yesterday."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella notó un error ayer."
-            },
-            "text": {
-              "en": "She noticed a mistake yesterday."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted notó un error ayer."
-            },
-            "text": {
-              "en": "You noticed a mistake yesterday."
-            }
-          }
+          "He": {"sentence": {"es": "La semana pasada, él notó un error."}, "text": {"en": "Last week, he noticed a mistake."}},
+          "She": {"sentence": {"es": "Hace dos días, ella notó un error."}, "text": {"en": "Two days ago, she noticed a mistake."}},
+          "YouFormal": {"sentence": {"es": "El otro día, usted notó un error."}, "text": {"en": "The other day, you noticed a mistake."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros notamos un error ayer."
-            },
-            "text": {
-              "en": "We noticed a mistake yesterday."
-            }
-          }
+          "We": {"sentence": {"es": "Anoche, nosotros notamos un error."}, "text": {"en": "Last night, we noticed a mistake."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros notasteis un error ayer."
-            },
-            "text": {
-              "en": "You noticed a mistake yesterday."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Ayer, vosotros notasteis un error."}, "text": {"en": "Yesterday, you all noticed a mistake."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos notaron un error ayer."
-            },
-            "text": {
-              "en": "They noticed a mistake yesterday."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes notaron un error ayer."
-            },
-            "text": {
-              "en": "You noticed a mistake yesterday."
-            }
-          }
+          "They": {"sentence": {"es": "El lunes pasado, ellos notaron un error."}, "text": {"en": "Last Monday, they noticed a mistake."}},
+          "YouPluralFormal": {"sentence": {"es": "La semana pasada, ustedes notaron un error."}, "text": {"en": "Last week, you all noticed a mistake."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "El lunes pasado, noté una diferencia."}, "text": {"en": "Last Monday, I noticed a difference."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Notaste una diferencia la semana pasada?"}, "text": {"en": "Did you notice a difference last week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él notó una diferencia hace dos días?"}, "text": {"en": "Did he notice a difference two days ago?"}},
+          "She": {"sentence": {"es": "¿Ella notó una diferencia el otro día?"}, "text": {"en": "Did she notice a difference the other day?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted notó una diferencia anoche?"}, "text": {"en": "Did you notice a difference last night?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Notamos una diferencia ayer?"}, "text": {"en": "Did we notice a difference yesterday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Notasteis una diferencia el lunes pasado?"}, "text": {"en": "Did you all notice a difference last Monday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Notaron una diferencia la semana pasada?"}, "text": {"en": "Did they notice a difference last week?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes notaron una diferencia hace dos días?"}, "text": {"en": "Did you all notice a difference two days ago?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "La semana pasada, no noté un cambio."}, "text": {"en": "Last week, I did not notice a change."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Hace dos días, no notaste un cambio."}, "text": {"en": "Two days ago, you did not notice a change."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "El otro día, él no notó un cambio."}, "text": {"en": "The other day, he did not notice a change."}},
+          "She": {"sentence": {"es": "Anoche, ella no notó un cambio."}, "text": {"en": "Last night, she did not notice a change."}},
+          "YouFormal": {"sentence": {"es": "Ayer, usted no notó un cambio."}, "text": {"en": "Yesterday, you did not notice a change."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "El lunes pasado, no notamos un cambio."}, "text": {"en": "Last Monday, we did not notice a change."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "La semana pasada, no notasteis un cambio."}, "text": {"en": "Last week, you all did not notice a change."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Hace dos días, no notaron un cambio."}, "text": {"en": "Two days ago, they did not notice a change."}},
+          "YouPluralFormal": {"sentence": {"es": "El otro día, ustedes no notaron un cambio."}, "text": {"en": "The other day, you all did not notice a change."}}
+        }
+      }
+    ],
+    "imperfectIndicative": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Por aquel entonces, yo notaba un error."}, "text": {"en": "At that time, I used to notice a mistake."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todos los días en aquella época, tú notabas un error."}, "text": {"en": "Every day back then, you used to notice a mistake."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Antes, él notaba un error."}, "text": {"en": "In the past, he used to notice a mistake."}},
+          "She": {"sentence": {"es": "En aquella época, ella notaba un error."}, "text": {"en": "Back then, she used to notice a mistake."}},
+          "YouFormal": {"sentence": {"es": "Por aquel entonces, usted notaba un error."}, "text": {"en": "At that time, you used to notice a mistake."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todos los días en aquella época, nosotros notábamos un error."}, "text": {"en": "Every day back then, we used to notice a mistake."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Antes, vosotros notabais un error."}, "text": {"en": "In the past, you all used to notice a mistake."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En aquella época, ellos notaban un error."}, "text": {"en": "Back then, they used to notice a mistake."}},
+          "YouPluralFormal": {"sentence": {"es": "Por aquel entonces, ustedes notaban un error."}, "text": {"en": "At that time, you all used to notice a mistake."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todos los días en aquella época, notaba una diferencia."}, "text": {"en": "Every day back then, I used to notice a difference."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Notabas una diferencia antes?"}, "text": {"en": "Did you use to notice a difference in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él notaba una diferencia en aquella época?"}, "text": {"en": "Did he use to notice a difference back then?"}},
+          "She": {"sentence": {"es": "¿Ella notaba una diferencia por aquel entonces?"}, "text": {"en": "Did she use to notice a difference at that time?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted notaba una diferencia todos los días en aquella época?"}, "text": {"en": "Did you use to notice a difference every day back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Notábamos una diferencia antes?"}, "text": {"en": "Did we use to notice a difference in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Notabais una diferencia en aquella época?"}, "text": {"en": "Did you all use to notice a difference back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Notaban una diferencia por aquel entonces?"}, "text": {"en": "Did they use to notice a difference at that time?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes notaban una diferencia todos los días en aquella época?"}, "text": {"en": "Did you all use to notice a difference every day back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Antes, no notaba un cambio."}, "text": {"en": "In the past, I did not use to notice a change."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En aquella época, no notabas un cambio."}, "text": {"en": "Back then, you did not use to notice a change."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Por aquel entonces, él no notaba un cambio."}, "text": {"en": "At that time, he did not use to notice a change."}},
+          "She": {"sentence": {"es": "Todos los días en aquella época, ella no notaba un cambio."}, "text": {"en": "Every day back then, she did not use to notice a change."}},
+          "YouFormal": {"sentence": {"es": "Antes, usted no notaba un cambio."}, "text": {"en": "In the past, you did not use to notice a change."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En aquella época, no notábamos un cambio."}, "text": {"en": "Back then, we did not use to notice a change."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Por aquel entonces, no notabais un cambio."}, "text": {"en": "At that time, you all did not use to notice a change."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todos los días en aquella época, no notaban un cambio."}, "text": {"en": "Every day back then, they did not use to notice a change."}},
+          "YouPluralFormal": {"sentence": {"es": "Antes, ustedes no notaban un cambio."}, "text": {"en": "In the past, you all did not use to notice a change."}}
+        }
+      }
+    ],
+    "nearFuture": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta tarde, yo voy a notar un error."}, "text": {"en": "This afternoon, I am going to notice a mistake."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Dentro de un rato, tú vas a notar un error."}, "text": {"en": "In a little while, you are going to notice a mistake."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Este fin de semana, él va a notar un error."}, "text": {"en": "This weekend, he is going to notice a mistake."}},
+          "She": {"sentence": {"es": "En unos minutos, ella va a notar un error."}, "text": {"en": "In a few minutes, she is going to notice a mistake."}},
+          "YouFormal": {"sentence": {"es": "Mañana, usted va a notar un error."}, "text": {"en": "Tomorrow, you are going to notice a mistake."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Esta tarde, nosotros vamos a notar un error."}, "text": {"en": "This afternoon, we are going to notice a mistake."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Dentro de un rato, vosotros vais a notar un error."}, "text": {"en": "In a little while, you all are going to notice a mistake."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Este fin de semana, ellos van a notar un error."}, "text": {"en": "This weekend, they are going to notice a mistake."}},
+          "YouPluralFormal": {"sentence": {"es": "En unos minutos, ustedes van a notar un error."}, "text": {"en": "In a few minutes, you all are going to notice a mistake."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Dentro de un rato, voy a notar una diferencia."}, "text": {"en": "In a little while, I am going to notice a difference."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Vas a notar una diferencia este fin de semana?"}, "text": {"en": "Are you going to notice a difference this weekend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él va a notar una diferencia en unos minutos?"}, "text": {"en": "Is he going to notice a difference in a few minutes?"}},
+          "She": {"sentence": {"es": "¿Ella va a notar una diferencia mañana?"}, "text": {"en": "Is she going to notice a difference tomorrow?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted va a notar una diferencia esta tarde?"}, "text": {"en": "Are you going to notice a difference this afternoon?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Vamos a notar una diferencia dentro de un rato?"}, "text": {"en": "Are we going to notice a difference in a little while?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Vais a notar una diferencia este fin de semana?"}, "text": {"en": "Are you all going to notice a difference this weekend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Van a notar una diferencia en unos minutos?"}, "text": {"en": "Are they going to notice a difference in a few minutes?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes van a notar una diferencia mañana?"}, "text": {"en": "Are you all going to notice a difference tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Este fin de semana, no voy a notar un cambio."}, "text": {"en": "This weekend, I am not going to notice a change."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En unos minutos, no vas a notar un cambio."}, "text": {"en": "In a few minutes, you are not going to notice a change."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Mañana, él no va a notar un cambio."}, "text": {"en": "Tomorrow, he is not going to notice a change."}},
+          "She": {"sentence": {"es": "Esta tarde, ella no va a notar un cambio."}, "text": {"en": "This afternoon, she is not going to notice a change."}},
+          "YouFormal": {"sentence": {"es": "Dentro de un rato, usted no va a notar un cambio."}, "text": {"en": "In a little while, you are not going to notice a change."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Este fin de semana, no vamos a notar un cambio."}, "text": {"en": "This weekend, we are not going to notice a change."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En unos minutos, no vais a notar un cambio."}, "text": {"en": "In a few minutes, you all are not going to notice a change."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Mañana, no van a notar un cambio."}, "text": {"en": "Tomorrow, they are not going to notice a change."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta tarde, ustedes no van a notar un cambio."}, "text": {"en": "This afternoon, you all are not going to notice a change."}}
         }
       }
     ],
     "futureSimple": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo notaré un error mañana."
-            },
-            "text": {
-              "en": "I will notice a mistake tomorrow."
-            }
-          }
+          "I": {"sentence": {"es": "Mañana, yo notaré un error."}, "text": {"en": "Tomorrow, I will notice a mistake."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú notarás un error mañana."
-            },
-            "text": {
-              "en": "You will notice a mistake tomorrow."
-            }
-          }
+          "You": {"sentence": {"es": "La semana que viene, tú notarás un error."}, "text": {"en": "Next week, you will notice a mistake."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él notará un error mañana."
-            },
-            "text": {
-              "en": "He will notice a mistake tomorrow."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella notará un error mañana."
-            },
-            "text": {
-              "en": "She will notice a mistake tomorrow."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted notará un error mañana."
-            },
-            "text": {
-              "en": "You will notice a mistake tomorrow."
-            }
-          }
+          "He": {"sentence": {"es": "Más tarde, él notará un error."}, "text": {"en": "Later, he will notice a mistake."}},
+          "She": {"sentence": {"es": "Dentro de dos días, ella notará un error."}, "text": {"en": "In two days, she will notice a mistake."}},
+          "YouFormal": {"sentence": {"es": "Esta noche, usted notará un error."}, "text": {"en": "Tonight, you will notice a mistake."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros notaremos un error mañana."
-            },
-            "text": {
-              "en": "We will notice a mistake tomorrow."
-            }
-          }
+          "We": {"sentence": {"es": "Mañana, nosotros notaremos un error."}, "text": {"en": "Tomorrow, we will notice a mistake."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros notaréis un error mañana."
-            },
-            "text": {
-              "en": "You will notice a mistake tomorrow."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "La semana que viene, vosotros notaréis un error."}, "text": {"en": "Next week, you all will notice a mistake."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos notarán un error mañana."
-            },
-            "text": {
-              "en": "They will notice a mistake tomorrow."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes notarán un error mañana."
-            },
-            "text": {
-              "en": "You will notice a mistake tomorrow."
-            }
-          }
+          "They": {"sentence": {"es": "Más tarde, ellos notarán un error."}, "text": {"en": "Later, they will notice a mistake."}},
+          "YouPluralFormal": {"sentence": {"es": "Dentro de dos días, ustedes notarán un error."}, "text": {"en": "In two days, you all will notice a mistake."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "La semana que viene, notaré una diferencia."}, "text": {"en": "Next week, I will notice a difference."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Notarás una diferencia más tarde?"}, "text": {"en": "Will you notice a difference later?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él notará una diferencia dentro de dos días?"}, "text": {"en": "Will he notice a difference in two days?"}},
+          "She": {"sentence": {"es": "¿Ella notará una diferencia esta noche?"}, "text": {"en": "Will she notice a difference tonight?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted notará una diferencia mañana?"}, "text": {"en": "Will you notice a difference tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Notaremos una diferencia la semana que viene?"}, "text": {"en": "Will we notice a difference next week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Notaréis una diferencia más tarde?"}, "text": {"en": "Will you all notice a difference later?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Notarán una diferencia dentro de dos días?"}, "text": {"en": "Will they notice a difference in two days?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes notarán una diferencia esta noche?"}, "text": {"en": "Will you all notice a difference tonight?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Más tarde, no notaré un cambio."}, "text": {"en": "Later, I will not notice a change."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Dentro de dos días, no notarás un cambio."}, "text": {"en": "In two days, you will not notice a change."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Esta noche, él no notará un cambio."}, "text": {"en": "Tonight, he will not notice a change."}},
+          "She": {"sentence": {"es": "Mañana, ella no notará un cambio."}, "text": {"en": "Tomorrow, she will not notice a change."}},
+          "YouFormal": {"sentence": {"es": "La semana que viene, usted no notará un cambio."}, "text": {"en": "Next week, you will not notice a change."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Más tarde, no notaremos un cambio."}, "text": {"en": "Later, we will not notice a change."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Dentro de dos días, no notaréis un cambio."}, "text": {"en": "In two days, you all will not notice a change."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Esta noche, no notarán un cambio."}, "text": {"en": "Tonight, they will not notice a change."}},
+          "YouPluralFormal": {"sentence": {"es": "Mañana, ustedes no notarán un cambio."}, "text": {"en": "Tomorrow, you all will not notice a change."}}
+        }
+      }
+    ],
+    "conditionalSimple": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En ese caso, yo notaría un error."}, "text": {"en": "In that case, I would notice a mistake."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Si fuera posible, tú notarías un error."}, "text": {"en": "If possible, you would notice a mistake."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Con más tiempo, él notaría un error."}, "text": {"en": "With more time, he would notice a mistake."}},
+          "She": {"sentence": {"es": "En ese caso, ella notaría un error."}, "text": {"en": "In that case, she would notice a mistake."}},
+          "YouFormal": {"sentence": {"es": "Si fuera posible, usted notaría un error."}, "text": {"en": "If possible, you would notice a mistake."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Con más tiempo, nosotros notaríamos un error."}, "text": {"en": "With more time, we would notice a mistake."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En ese caso, vosotros notaríais un error."}, "text": {"en": "In that case, you all would notice a mistake."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Si fuera posible, ellos notarían un error."}, "text": {"en": "If possible, they would notice a mistake."}},
+          "YouPluralFormal": {"sentence": {"es": "Con más tiempo, ustedes notarían un error."}, "text": {"en": "With more time, you all would notice a mistake."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Si fuera posible, notaría una diferencia."}, "text": {"en": "If possible, I would notice a difference."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Notarías una diferencia con más tiempo?"}, "text": {"en": "Would you notice a difference with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él notaría una diferencia en ese caso?"}, "text": {"en": "Would he notice a difference in that case?"}},
+          "She": {"sentence": {"es": "¿Ella notaría una diferencia si fuera posible?"}, "text": {"en": "Would she notice a difference if possible?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted notaría una diferencia con más tiempo?"}, "text": {"en": "Would you notice a difference with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Notaríamos una diferencia en ese caso?"}, "text": {"en": "Would we notice a difference in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Notaríais una diferencia si fuera posible?"}, "text": {"en": "Would you all notice a difference if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Notarían una diferencia con más tiempo?"}, "text": {"en": "Would they notice a difference with more time?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes notarían una diferencia en ese caso?"}, "text": {"en": "Would you all notice a difference in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Con más tiempo, no notaría un cambio."}, "text": {"en": "With more time, I would not notice a change."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En ese caso, no notarías un cambio."}, "text": {"en": "In that case, you would not notice a change."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Si fuera posible, él no notaría un cambio."}, "text": {"en": "If possible, he would not notice a change."}},
+          "She": {"sentence": {"es": "Con más tiempo, ella no notaría un cambio."}, "text": {"en": "With more time, she would not notice a change."}},
+          "YouFormal": {"sentence": {"es": "En ese caso, usted no notaría un cambio."}, "text": {"en": "In that case, you would not notice a change."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Si fuera posible, no notaríamos un cambio."}, "text": {"en": "If possible, we would not notice a change."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Con más tiempo, no notaríais un cambio."}, "text": {"en": "With more time, you all would not notice a change."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En ese caso, no notarían un cambio."}, "text": {"en": "In that case, they would not notice a change."}},
+          "YouPluralFormal": {"sentence": {"es": "Si fuera posible, ustedes no notarían un cambio."}, "text": {"en": "If possible, you all would not notice a change."}}
+        }
+      }
+    ],
+    "presentSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Es importante que yo note un error."}, "text": {"en": "It is important for me to notice a mistake."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Es importante que tú notes un error."}, "text": {"en": "It is important for you to notice a mistake."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Es importante que él note un error."}, "text": {"en": "It is important for him to notice a mistake."}},
+          "She": {"sentence": {"es": "Es importante que ella note un error."}, "text": {"en": "It is important for her to notice a mistake."}},
+          "YouFormal": {"sentence": {"es": "Es importante que usted note un error."}, "text": {"en": "It is important for you to notice a mistake."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Es importante que nosotros notemos un error."}, "text": {"en": "It is important for us to notice a mistake."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Es importante que vosotros notéis un error."}, "text": {"en": "It is important for you all to notice a mistake."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Es importante que ellos noten un error."}, "text": {"en": "It is important for them to notice a mistake."}},
+          "YouPluralFormal": {"sentence": {"es": "Es importante que ustedes noten un error."}, "text": {"en": "It is important for you all to notice a mistake."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Es necesario que note una diferencia?"}, "text": {"en": "Is it necessary for me to notice a difference?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Es necesario que notes una diferencia?"}, "text": {"en": "Is it necessary for you to notice a difference?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Es necesario que él note una diferencia?"}, "text": {"en": "Is it necessary for him to notice a difference?"}},
+          "She": {"sentence": {"es": "¿Es necesario que ella note una diferencia?"}, "text": {"en": "Is it necessary for her to notice a difference?"}},
+          "YouFormal": {"sentence": {"es": "¿Es necesario que usted note una diferencia?"}, "text": {"en": "Is it necessary for you to notice a difference?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Es necesario que notemos una diferencia?"}, "text": {"en": "Is it necessary for us to notice a difference?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Es necesario que notéis una diferencia?"}, "text": {"en": "Is it necessary for you all to notice a difference?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Es necesario que noten una diferencia?"}, "text": {"en": "Is it necessary for them to notice a difference?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Es necesario que ustedes noten una diferencia?"}, "text": {"en": "Is it necessary for you all to notice a difference?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No es necesario que note un cambio."}, "text": {"en": "It is not necessary for me to notice a change."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No es necesario que notes un cambio."}, "text": {"en": "It is not necessary for you to notice a change."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No es necesario que él note un cambio."}, "text": {"en": "It is not necessary for him to notice a change."}},
+          "She": {"sentence": {"es": "No es necesario que ella note un cambio."}, "text": {"en": "It is not necessary for her to notice a change."}},
+          "YouFormal": {"sentence": {"es": "No es necesario que usted note un cambio."}, "text": {"en": "It is not necessary for you to notice a change."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No es necesario que notemos un cambio."}, "text": {"en": "It is not necessary for us to notice a change."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No es necesario que notéis un cambio."}, "text": {"en": "It is not necessary for you all to notice a change."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No es necesario que noten un cambio."}, "text": {"en": "It is not necessary for them to notice a change."}},
+          "YouPluralFormal": {"sentence": {"es": "No es necesario que ustedes noten un cambio."}, "text": {"en": "It is not necessary for you all to notice a change."}}
+        }
+      }
+    ],
+    "imperfectSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Era importante que yo notara un error."}, "text": {"en": "It was important for me to notice a mistake."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Era importante que tú notaras un error."}, "text": {"en": "It was important for you to notice a mistake."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Era importante que él notara un error."}, "text": {"en": "It was important for him to notice a mistake."}},
+          "She": {"sentence": {"es": "Era importante que ella notara un error."}, "text": {"en": "It was important for her to notice a mistake."}},
+          "YouFormal": {"sentence": {"es": "Era importante que usted notara un error."}, "text": {"en": "It was important for you to notice a mistake."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Era importante que nosotros notáramos un error."}, "text": {"en": "It was important for us to notice a mistake."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Era importante que vosotros notarais un error."}, "text": {"en": "It was important for you all to notice a mistake."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Era importante que ellos notaran un error."}, "text": {"en": "It was important for them to notice a mistake."}},
+          "YouPluralFormal": {"sentence": {"es": "Era importante que ustedes notaran un error."}, "text": {"en": "It was important for you all to notice a mistake."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Era necesario que notara una diferencia?"}, "text": {"en": "Was it necessary for me to notice a difference?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Era necesario que notaras una diferencia?"}, "text": {"en": "Was it necessary for you to notice a difference?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Era necesario que él notara una diferencia?"}, "text": {"en": "Was it necessary for him to notice a difference?"}},
+          "She": {"sentence": {"es": "¿Era necesario que ella notara una diferencia?"}, "text": {"en": "Was it necessary for her to notice a difference?"}},
+          "YouFormal": {"sentence": {"es": "¿Era necesario que usted notara una diferencia?"}, "text": {"en": "Was it necessary for you to notice a difference?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Era necesario que notáramos una diferencia?"}, "text": {"en": "Was it necessary for us to notice a difference?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Era necesario que notarais una diferencia?"}, "text": {"en": "Was it necessary for you all to notice a difference?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Era necesario que notaran una diferencia?"}, "text": {"en": "Was it necessary for them to notice a difference?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Era necesario que ustedes notaran una diferencia?"}, "text": {"en": "Was it necessary for you all to notice a difference?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No era necesario que notara un cambio."}, "text": {"en": "It was not necessary for me to notice a change."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No era necesario que notaras un cambio."}, "text": {"en": "It was not necessary for you to notice a change."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No era necesario que él notara un cambio."}, "text": {"en": "It was not necessary for him to notice a change."}},
+          "She": {"sentence": {"es": "No era necesario que ella notara un cambio."}, "text": {"en": "It was not necessary for her to notice a change."}},
+          "YouFormal": {"sentence": {"es": "No era necesario que usted notara un cambio."}, "text": {"en": "It was not necessary for you to notice a change."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No era necesario que notáramos un cambio."}, "text": {"en": "It was not necessary for us to notice a change."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No era necesario que notarais un cambio."}, "text": {"en": "It was not necessary for you all to notice a change."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No era necesario que notaran un cambio."}, "text": {"en": "It was not necessary for them to notice a change."}},
+          "YouPluralFormal": {"sentence": {"es": "No era necesario que ustedes notaran un cambio."}, "text": {"en": "It was not necessary for you all to notice a change."}}
         }
       }
     ]

@@ -9,477 +9,1408 @@
     "meaning": {
       "en": {
         "short": "to need a doctor",
-        "description": "Practice to need a doctor in present, past, and future sentences."
+        "description": "Practice this meaning in varied everyday contexts and verb forms."
       },
       "es": {
         "short": "necesitar un médico",
-        "description": "Practicar necesitar un médico en frases de presente, pasado y futuro."
+        "description": "Practica este significado en situaciones cotidianas y distintas formas verbales."
       }
     }
-  },
+  }
+,
   "examples": {
     "presentIndicative": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo necesito un médico."
-            },
-            "text": {
-              "en": "I need a doctor."
-            }
-          }
+          "I": {"sentence": {"es": "Yo necesito un médico."}, "text": {"en": "I need a doctor."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú necesitas un médico."
-            },
-            "text": {
-              "en": "You need a doctor."
-            }
-          }
+          "You": {"sentence": {"es": "Tú necesitas un médico."}, "text": {"en": "You need a doctor."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él necesita un médico."
-            },
-            "text": {
-              "en": "He needs a doctor."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella necesita un médico."
-            },
-            "text": {
-              "en": "She needs a doctor."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted necesita un médico."
-            },
-            "text": {
-              "en": "You need a doctor."
-            }
-          }
+          "He": {"sentence": {"es": "Él necesita un médico."}, "text": {"en": "He needs a doctor."}},
+          "She": {"sentence": {"es": "Ella necesita un médico."}, "text": {"en": "She needs a doctor."}},
+          "YouFormal": {"sentence": {"es": "Usted necesita un médico."}, "text": {"en": "You need a doctor."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros necesitamos un médico."
-            },
-            "text": {
-              "en": "We need a doctor."
-            }
-          }
+          "We": {"sentence": {"es": "Nosotros necesitamos un médico."}, "text": {"en": "We need a doctor."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros necesitáis un médico."
-            },
-            "text": {
-              "en": "You need a doctor."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Vosotros necesitáis un médico."}, "text": {"en": "You all need a doctor."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos necesitan un médico."
-            },
-            "text": {
-              "en": "They need a doctor."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes necesitan un médico."
-            },
-            "text": {
-              "en": "You need a doctor."
-            }
-          }
+          "They": {"sentence": {"es": "Ellos necesitan un médico."}, "text": {"en": "They need a doctor."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes necesitan un médico."}, "text": {"en": "You all need a doctor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Necesito un dentista."}, "text": {"en": "I need a dentist."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Necesitas un dentista?"}, "text": {"en": "Do you need a dentist?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él necesita un dentista?"}, "text": {"en": "Does he need a dentist?"}},
+          "She": {"sentence": {"es": "¿Ella necesita un dentista?"}, "text": {"en": "Does she need a dentist?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted necesita un dentista?"}, "text": {"en": "Do you need a dentist?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Necesitamos un dentista?"}, "text": {"en": "Do we need a dentist?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Necesitáis un dentista?"}, "text": {"en": "Do you all need a dentist?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Necesitan un dentista?"}, "text": {"en": "Do they need a dentist?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes necesitan un dentista?"}, "text": {"en": "Do you all need a dentist?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No necesito una cita médica."}, "text": {"en": "I do not need a medical appointment."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No necesitas una cita médica."}, "text": {"en": "You do not need a medical appointment."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él no necesita una cita médica."}, "text": {"en": "He does not need a medical appointment."}},
+          "She": {"sentence": {"es": "Ella no necesita una cita médica."}, "text": {"en": "She does not need a medical appointment."}},
+          "YouFormal": {"sentence": {"es": "Usted no necesita una cita médica."}, "text": {"en": "You do not need a medical appointment."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No necesitamos una cita médica."}, "text": {"en": "We do not need a medical appointment."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No necesitáis una cita médica."}, "text": {"en": "You all do not need a medical appointment."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No necesitan una cita médica."}, "text": {"en": "They do not need a medical appointment."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes no necesitan una cita médica."}, "text": {"en": "You all do not need a medical appointment."}}
+        }
+      }
+    ],
+    "presentPerfect": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Últimamente, yo he necesitado un médico."}, "text": {"en": "Lately, I have needed a doctor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Hoy, tú has necesitado un médico."}, "text": {"en": "Today, you have needed a doctor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Esta semana, él ha necesitado un médico."}, "text": {"en": "This week, he has needed a doctor."}},
+          "She": {"sentence": {"es": "Esta mañana, ella ha necesitado un médico."}, "text": {"en": "This morning, she has needed a doctor."}},
+          "YouFormal": {"sentence": {"es": "Últimamente, usted ha necesitado un médico."}, "text": {"en": "Lately, you have needed a doctor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Hoy, nosotros hemos necesitado un médico."}, "text": {"en": "Today, we have needed a doctor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta semana, vosotros habéis necesitado un médico."}, "text": {"en": "This week, you all have needed a doctor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Esta mañana, ellos han necesitado un médico."}, "text": {"en": "This morning, they have needed a doctor."}},
+          "YouPluralFormal": {"sentence": {"es": "Últimamente, ustedes han necesitado un médico."}, "text": {"en": "Lately, you all have needed a doctor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Hoy, he necesitado un dentista."}, "text": {"en": "Today, I have needed a dentist."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Has necesitado un dentista esta semana?"}, "text": {"en": "Have you needed a dentist this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él ha necesitado un dentista esta mañana?"}, "text": {"en": "Has he needed a dentist this morning?"}},
+          "She": {"sentence": {"es": "¿Ella ha necesitado un dentista últimamente?"}, "text": {"en": "Has she needed a dentist lately?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted ha necesitado un dentista hoy?"}, "text": {"en": "Have you needed a dentist today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Hemos necesitado un dentista esta semana?"}, "text": {"en": "Have we needed a dentist this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Habéis necesitado un dentista esta mañana?"}, "text": {"en": "Have you all needed a dentist this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Han necesitado un dentista últimamente?"}, "text": {"en": "Have they needed a dentist lately?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes han necesitado un dentista hoy?"}, "text": {"en": "Have you all needed a dentist today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todavía no he necesitado una cita médica."}, "text": {"en": "I have not needed a medical appointment yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todavía no has necesitado una cita médica."}, "text": {"en": "You have not needed a medical appointment yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él todavía no ha necesitado una cita médica."}, "text": {"en": "He has not needed a medical appointment yet."}},
+          "She": {"sentence": {"es": "Ella todavía no ha necesitado una cita médica."}, "text": {"en": "She has not needed a medical appointment yet."}},
+          "YouFormal": {"sentence": {"es": "Usted todavía no ha necesitado una cita médica."}, "text": {"en": "You have not needed a medical appointment yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todavía no hemos necesitado una cita médica."}, "text": {"en": "We have not needed a medical appointment yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todavía no habéis necesitado una cita médica."}, "text": {"en": "You all have not needed a medical appointment yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todavía no han necesitado una cita médica."}, "text": {"en": "They have not needed a medical appointment yet."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes todavía no han necesitado una cita médica."}, "text": {"en": "You all have not needed a medical appointment yet."}}
         }
       }
     ],
     "preterite": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo necesité un médico ayer."
-            },
-            "text": {
-              "en": "I needed a doctor yesterday."
-            }
-          }
+          "I": {"sentence": {"es": "Hace dos días, yo necesité un médico."}, "text": {"en": "Two days ago, I needed a doctor."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú necesitaste un médico ayer."
-            },
-            "text": {
-              "en": "You needed a doctor yesterday."
-            }
-          }
+          "You": {"sentence": {"es": "El otro día, tú necesitaste un médico."}, "text": {"en": "The other day, you needed a doctor."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él necesitó un médico ayer."
-            },
-            "text": {
-              "en": "He needed a doctor yesterday."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella necesitó un médico ayer."
-            },
-            "text": {
-              "en": "She needed a doctor yesterday."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted necesitó un médico ayer."
-            },
-            "text": {
-              "en": "You needed a doctor yesterday."
-            }
-          }
+          "He": {"sentence": {"es": "Anoche, él necesitó un médico."}, "text": {"en": "Last night, he needed a doctor."}},
+          "She": {"sentence": {"es": "Ayer, ella necesitó un médico."}, "text": {"en": "Yesterday, she needed a doctor."}},
+          "YouFormal": {"sentence": {"es": "El lunes pasado, usted necesitó un médico."}, "text": {"en": "Last Monday, you needed a doctor."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros necesitamos un médico ayer."
-            },
-            "text": {
-              "en": "We needed a doctor yesterday."
-            }
-          }
+          "We": {"sentence": {"es": "La semana pasada, nosotros necesitamos un médico."}, "text": {"en": "Last week, we needed a doctor."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros necesitasteis un médico ayer."
-            },
-            "text": {
-              "en": "You needed a doctor yesterday."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Hace dos días, vosotros necesitasteis un médico."}, "text": {"en": "Two days ago, you all needed a doctor."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos necesitaron un médico ayer."
-            },
-            "text": {
-              "en": "They needed a doctor yesterday."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes necesitaron un médico ayer."
-            },
-            "text": {
-              "en": "You needed a doctor yesterday."
-            }
-          }
+          "They": {"sentence": {"es": "El otro día, ellos necesitaron un médico."}, "text": {"en": "The other day, they needed a doctor."}},
+          "YouPluralFormal": {"sentence": {"es": "Anoche, ustedes necesitaron un médico."}, "text": {"en": "Last night, you all needed a doctor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "El otro día, necesité un dentista."}, "text": {"en": "The other day, I needed a dentist."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Necesitaste un dentista anoche?"}, "text": {"en": "Did you need a dentist last night?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él necesitó un dentista ayer?"}, "text": {"en": "Did he need a dentist yesterday?"}},
+          "She": {"sentence": {"es": "¿Ella necesitó un dentista el lunes pasado?"}, "text": {"en": "Did she need a dentist last Monday?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted necesitó un dentista la semana pasada?"}, "text": {"en": "Did you need a dentist last week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Necesitamos un dentista hace dos días?"}, "text": {"en": "Did we need a dentist two days ago?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Necesitasteis un dentista el otro día?"}, "text": {"en": "Did you all need a dentist the other day?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Necesitaron un dentista anoche?"}, "text": {"en": "Did they need a dentist last night?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes necesitaron un dentista ayer?"}, "text": {"en": "Did you all need a dentist yesterday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Anoche, no necesité una cita médica."}, "text": {"en": "Last night, I did not need a medical appointment."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Ayer, no necesitaste una cita médica."}, "text": {"en": "Yesterday, you did not need a medical appointment."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "El lunes pasado, él no necesitó una cita médica."}, "text": {"en": "Last Monday, he did not need a medical appointment."}},
+          "She": {"sentence": {"es": "La semana pasada, ella no necesitó una cita médica."}, "text": {"en": "Last week, she did not need a medical appointment."}},
+          "YouFormal": {"sentence": {"es": "Hace dos días, usted no necesitó una cita médica."}, "text": {"en": "Two days ago, you did not need a medical appointment."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "El otro día, no necesitamos una cita médica."}, "text": {"en": "The other day, we did not need a medical appointment."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Anoche, no necesitasteis una cita médica."}, "text": {"en": "Last night, you all did not need a medical appointment."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Ayer, no necesitaron una cita médica."}, "text": {"en": "Yesterday, they did not need a medical appointment."}},
+          "YouPluralFormal": {"sentence": {"es": "El lunes pasado, ustedes no necesitaron una cita médica."}, "text": {"en": "Last Monday, you all did not need a medical appointment."}}
+        }
+      }
+    ],
+    "imperfectIndicative": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todos los días en aquella época, yo necesitaba un médico."}, "text": {"en": "Every day back then, I needed a doctor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Antes, tú necesitabas un médico."}, "text": {"en": "In the past, you needed a doctor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En aquella época, él necesitaba un médico."}, "text": {"en": "Back then, he needed a doctor."}},
+          "She": {"sentence": {"es": "Por aquel entonces, ella necesitaba un médico."}, "text": {"en": "At that time, she needed a doctor."}},
+          "YouFormal": {"sentence": {"es": "Todos los días en aquella época, usted necesitaba un médico."}, "text": {"en": "Every day back then, you needed a doctor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Antes, nosotros necesitábamos un médico."}, "text": {"en": "In the past, we needed a doctor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En aquella época, vosotros necesitabais un médico."}, "text": {"en": "Back then, you all needed a doctor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Por aquel entonces, ellos necesitaban un médico."}, "text": {"en": "At that time, they needed a doctor."}},
+          "YouPluralFormal": {"sentence": {"es": "Todos los días en aquella época, ustedes necesitaban un médico."}, "text": {"en": "Every day back then, you all needed a doctor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Antes, necesitaba un dentista."}, "text": {"en": "In the past, I needed a dentist."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Necesitabas un dentista en aquella época?"}, "text": {"en": "Did you need a dentist back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él necesitaba un dentista por aquel entonces?"}, "text": {"en": "Did he need a dentist at that time?"}},
+          "She": {"sentence": {"es": "¿Ella necesitaba un dentista todos los días en aquella época?"}, "text": {"en": "Did she need a dentist every day back then?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted necesitaba un dentista antes?"}, "text": {"en": "Did you need a dentist in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Necesitábamos un dentista en aquella época?"}, "text": {"en": "Did we need a dentist back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Necesitabais un dentista por aquel entonces?"}, "text": {"en": "Did you all need a dentist at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Necesitaban un dentista todos los días en aquella época?"}, "text": {"en": "Did they need a dentist every day back then?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes necesitaban un dentista antes?"}, "text": {"en": "Did you all need a dentist in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En aquella época, no necesitaba una cita médica."}, "text": {"en": "Back then, I did not need a medical appointment."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Por aquel entonces, no necesitabas una cita médica."}, "text": {"en": "At that time, you did not need a medical appointment."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Todos los días en aquella época, él no necesitaba una cita médica."}, "text": {"en": "Every day back then, he did not need a medical appointment."}},
+          "She": {"sentence": {"es": "Antes, ella no necesitaba una cita médica."}, "text": {"en": "In the past, she did not need a medical appointment."}},
+          "YouFormal": {"sentence": {"es": "En aquella época, usted no necesitaba una cita médica."}, "text": {"en": "Back then, you did not need a medical appointment."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Por aquel entonces, no necesitábamos una cita médica."}, "text": {"en": "At that time, we did not need a medical appointment."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todos los días en aquella época, no necesitabais una cita médica."}, "text": {"en": "Every day back then, you all did not need a medical appointment."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Antes, no necesitaban una cita médica."}, "text": {"en": "In the past, they did not need a medical appointment."}},
+          "YouPluralFormal": {"sentence": {"es": "En aquella época, ustedes no necesitaban una cita médica."}, "text": {"en": "Back then, you all did not need a medical appointment."}}
+        }
+      }
+    ],
+    "nearFuture": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Mañana, yo voy a necesitar un médico."}, "text": {"en": "Tomorrow, I am going to need a doctor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Esta tarde, tú vas a necesitar un médico."}, "text": {"en": "This afternoon, you are going to need a doctor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Dentro de un rato, él va a necesitar un médico."}, "text": {"en": "In a little while, he is going to need a doctor."}},
+          "She": {"sentence": {"es": "Este fin de semana, ella va a necesitar un médico."}, "text": {"en": "This weekend, she is going to need a doctor."}},
+          "YouFormal": {"sentence": {"es": "En unos minutos, usted va a necesitar un médico."}, "text": {"en": "In a few minutes, you are going to need a doctor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Mañana, nosotros vamos a necesitar un médico."}, "text": {"en": "Tomorrow, we are going to need a doctor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta tarde, vosotros vais a necesitar un médico."}, "text": {"en": "This afternoon, you all are going to need a doctor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Dentro de un rato, ellos van a necesitar un médico."}, "text": {"en": "In a little while, they are going to need a doctor."}},
+          "YouPluralFormal": {"sentence": {"es": "Este fin de semana, ustedes van a necesitar un médico."}, "text": {"en": "This weekend, you all are going to need a doctor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta tarde, voy a necesitar un dentista."}, "text": {"en": "This afternoon, I am going to need a dentist."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Vas a necesitar un dentista dentro de un rato?"}, "text": {"en": "Are you going to need a dentist in a little while?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él va a necesitar un dentista este fin de semana?"}, "text": {"en": "Is he going to need a dentist this weekend?"}},
+          "She": {"sentence": {"es": "¿Ella va a necesitar un dentista en unos minutos?"}, "text": {"en": "Is she going to need a dentist in a few minutes?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted va a necesitar un dentista mañana?"}, "text": {"en": "Are you going to need a dentist tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Vamos a necesitar un dentista esta tarde?"}, "text": {"en": "Are we going to need a dentist this afternoon?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Vais a necesitar un dentista dentro de un rato?"}, "text": {"en": "Are you all going to need a dentist in a little while?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Van a necesitar un dentista este fin de semana?"}, "text": {"en": "Are they going to need a dentist this weekend?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes van a necesitar un dentista en unos minutos?"}, "text": {"en": "Are you all going to need a dentist in a few minutes?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Dentro de un rato, no voy a necesitar una cita médica."}, "text": {"en": "In a little while, I am not going to need a medical appointment."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Este fin de semana, no vas a necesitar una cita médica."}, "text": {"en": "This weekend, you are not going to need a medical appointment."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En unos minutos, él no va a necesitar una cita médica."}, "text": {"en": "In a few minutes, he is not going to need a medical appointment."}},
+          "She": {"sentence": {"es": "Mañana, ella no va a necesitar una cita médica."}, "text": {"en": "Tomorrow, she is not going to need a medical appointment."}},
+          "YouFormal": {"sentence": {"es": "Esta tarde, usted no va a necesitar una cita médica."}, "text": {"en": "This afternoon, you are not going to need a medical appointment."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Dentro de un rato, no vamos a necesitar una cita médica."}, "text": {"en": "In a little while, we are not going to need a medical appointment."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Este fin de semana, no vais a necesitar una cita médica."}, "text": {"en": "This weekend, you all are not going to need a medical appointment."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En unos minutos, no van a necesitar una cita médica."}, "text": {"en": "In a few minutes, they are not going to need a medical appointment."}},
+          "YouPluralFormal": {"sentence": {"es": "Mañana, ustedes no van a necesitar una cita médica."}, "text": {"en": "Tomorrow, you all are not going to need a medical appointment."}}
         }
       }
     ],
     "futureSimple": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo necesitaré un médico mañana."
-            },
-            "text": {
-              "en": "I will need a doctor tomorrow."
-            }
-          }
+          "I": {"sentence": {"es": "Esta noche, yo necesitaré un médico."}, "text": {"en": "Tonight, I will need a doctor."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú necesitarás un médico mañana."
-            },
-            "text": {
-              "en": "You will need a doctor tomorrow."
-            }
-          }
+          "You": {"sentence": {"es": "Mañana, tú necesitarás un médico."}, "text": {"en": "Tomorrow, you will need a doctor."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él necesitará un médico mañana."
-            },
-            "text": {
-              "en": "He will need a doctor tomorrow."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella necesitará un médico mañana."
-            },
-            "text": {
-              "en": "She will need a doctor tomorrow."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted necesitará un médico mañana."
-            },
-            "text": {
-              "en": "You will need a doctor tomorrow."
-            }
-          }
+          "He": {"sentence": {"es": "La semana que viene, él necesitará un médico."}, "text": {"en": "Next week, he will need a doctor."}},
+          "She": {"sentence": {"es": "Más tarde, ella necesitará un médico."}, "text": {"en": "Later, she will need a doctor."}},
+          "YouFormal": {"sentence": {"es": "Dentro de dos días, usted necesitará un médico."}, "text": {"en": "In two days, you will need a doctor."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros necesitaremos un médico mañana."
-            },
-            "text": {
-              "en": "We will need a doctor tomorrow."
-            }
-          }
+          "We": {"sentence": {"es": "Esta noche, nosotros necesitaremos un médico."}, "text": {"en": "Tonight, we will need a doctor."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros necesitaréis un médico mañana."
-            },
-            "text": {
-              "en": "You will need a doctor tomorrow."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Mañana, vosotros necesitaréis un médico."}, "text": {"en": "Tomorrow, you all will need a doctor."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos necesitarán un médico mañana."
-            },
-            "text": {
-              "en": "They will need a doctor tomorrow."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes necesitarán un médico mañana."
-            },
-            "text": {
-              "en": "You will need a doctor tomorrow."
-            }
-          }
+          "They": {"sentence": {"es": "La semana que viene, ellos necesitarán un médico."}, "text": {"en": "Next week, they will need a doctor."}},
+          "YouPluralFormal": {"sentence": {"es": "Más tarde, ustedes necesitarán un médico."}, "text": {"en": "Later, you all will need a doctor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Mañana, necesitaré un dentista."}, "text": {"en": "Tomorrow, I will need a dentist."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Necesitarás un dentista la semana que viene?"}, "text": {"en": "Will you need a dentist next week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él necesitará un dentista más tarde?"}, "text": {"en": "Will he need a dentist later?"}},
+          "She": {"sentence": {"es": "¿Ella necesitará un dentista dentro de dos días?"}, "text": {"en": "Will she need a dentist in two days?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted necesitará un dentista esta noche?"}, "text": {"en": "Will you need a dentist tonight?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Necesitaremos un dentista mañana?"}, "text": {"en": "Will we need a dentist tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Necesitaréis un dentista la semana que viene?"}, "text": {"en": "Will you all need a dentist next week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Necesitarán un dentista más tarde?"}, "text": {"en": "Will they need a dentist later?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes necesitarán un dentista dentro de dos días?"}, "text": {"en": "Will you all need a dentist in two days?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "La semana que viene, no necesitaré una cita médica."}, "text": {"en": "Next week, I will not need a medical appointment."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Más tarde, no necesitarás una cita médica."}, "text": {"en": "Later, you will not need a medical appointment."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Dentro de dos días, él no necesitará una cita médica."}, "text": {"en": "In two days, he will not need a medical appointment."}},
+          "She": {"sentence": {"es": "Esta noche, ella no necesitará una cita médica."}, "text": {"en": "Tonight, she will not need a medical appointment."}},
+          "YouFormal": {"sentence": {"es": "Mañana, usted no necesitará una cita médica."}, "text": {"en": "Tomorrow, you will not need a medical appointment."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "La semana que viene, no necesitaremos una cita médica."}, "text": {"en": "Next week, we will not need a medical appointment."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Más tarde, no necesitaréis una cita médica."}, "text": {"en": "Later, you all will not need a medical appointment."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Dentro de dos días, no necesitarán una cita médica."}, "text": {"en": "In two days, they will not need a medical appointment."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta noche, ustedes no necesitarán una cita médica."}, "text": {"en": "Tonight, you all will not need a medical appointment."}}
+        }
+      }
+    ],
+    "conditionalSimple": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En ese caso, yo necesitaría un médico."}, "text": {"en": "In that case, I would need a doctor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Si fuera posible, tú necesitarías un médico."}, "text": {"en": "If possible, you would need a doctor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Con más tiempo, él necesitaría un médico."}, "text": {"en": "With more time, he would need a doctor."}},
+          "She": {"sentence": {"es": "En ese caso, ella necesitaría un médico."}, "text": {"en": "In that case, she would need a doctor."}},
+          "YouFormal": {"sentence": {"es": "Si fuera posible, usted necesitaría un médico."}, "text": {"en": "If possible, you would need a doctor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Con más tiempo, nosotros necesitaríamos un médico."}, "text": {"en": "With more time, we would need a doctor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En ese caso, vosotros necesitaríais un médico."}, "text": {"en": "In that case, you all would need a doctor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Si fuera posible, ellos necesitarían un médico."}, "text": {"en": "If possible, they would need a doctor."}},
+          "YouPluralFormal": {"sentence": {"es": "Con más tiempo, ustedes necesitarían un médico."}, "text": {"en": "With more time, you all would need a doctor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Si fuera posible, necesitaría un dentista."}, "text": {"en": "If possible, I would need a dentist."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Necesitarías un dentista con más tiempo?"}, "text": {"en": "Would you need a dentist with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él necesitaría un dentista en ese caso?"}, "text": {"en": "Would he need a dentist in that case?"}},
+          "She": {"sentence": {"es": "¿Ella necesitaría un dentista si fuera posible?"}, "text": {"en": "Would she need a dentist if possible?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted necesitaría un dentista con más tiempo?"}, "text": {"en": "Would you need a dentist with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Necesitaríamos un dentista en ese caso?"}, "text": {"en": "Would we need a dentist in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Necesitaríais un dentista si fuera posible?"}, "text": {"en": "Would you all need a dentist if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Necesitarían un dentista con más tiempo?"}, "text": {"en": "Would they need a dentist with more time?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes necesitarían un dentista en ese caso?"}, "text": {"en": "Would you all need a dentist in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Con más tiempo, no necesitaría una cita médica."}, "text": {"en": "With more time, I would not need a medical appointment."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En ese caso, no necesitarías una cita médica."}, "text": {"en": "In that case, you would not need a medical appointment."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Si fuera posible, él no necesitaría una cita médica."}, "text": {"en": "If possible, he would not need a medical appointment."}},
+          "She": {"sentence": {"es": "Con más tiempo, ella no necesitaría una cita médica."}, "text": {"en": "With more time, she would not need a medical appointment."}},
+          "YouFormal": {"sentence": {"es": "En ese caso, usted no necesitaría una cita médica."}, "text": {"en": "In that case, you would not need a medical appointment."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Si fuera posible, no necesitaríamos una cita médica."}, "text": {"en": "If possible, we would not need a medical appointment."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Con más tiempo, no necesitaríais una cita médica."}, "text": {"en": "With more time, you all would not need a medical appointment."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En ese caso, no necesitarían una cita médica."}, "text": {"en": "In that case, they would not need a medical appointment."}},
+          "YouPluralFormal": {"sentence": {"es": "Si fuera posible, ustedes no necesitarían una cita médica."}, "text": {"en": "If possible, you all would not need a medical appointment."}}
+        }
+      }
+    ],
+    "presentSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Es importante que yo necesite un médico."}, "text": {"en": "It is important for me to need a doctor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Es importante que tú necesites un médico."}, "text": {"en": "It is important for you to need a doctor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Es importante que él necesite un médico."}, "text": {"en": "It is important for him to need a doctor."}},
+          "She": {"sentence": {"es": "Es importante que ella necesite un médico."}, "text": {"en": "It is important for her to need a doctor."}},
+          "YouFormal": {"sentence": {"es": "Es importante que usted necesite un médico."}, "text": {"en": "It is important for you to need a doctor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Es importante que nosotros necesitemos un médico."}, "text": {"en": "It is important for us to need a doctor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Es importante que vosotros necesitéis un médico."}, "text": {"en": "It is important for you all to need a doctor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Es importante que ellos necesiten un médico."}, "text": {"en": "It is important for them to need a doctor."}},
+          "YouPluralFormal": {"sentence": {"es": "Es importante que ustedes necesiten un médico."}, "text": {"en": "It is important for you all to need a doctor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Es necesario que necesite un dentista?"}, "text": {"en": "Is it necessary for me to need a dentist?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Es necesario que necesites un dentista?"}, "text": {"en": "Is it necessary for you to need a dentist?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Es necesario que él necesite un dentista?"}, "text": {"en": "Is it necessary for him to need a dentist?"}},
+          "She": {"sentence": {"es": "¿Es necesario que ella necesite un dentista?"}, "text": {"en": "Is it necessary for her to need a dentist?"}},
+          "YouFormal": {"sentence": {"es": "¿Es necesario que usted necesite un dentista?"}, "text": {"en": "Is it necessary for you to need a dentist?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Es necesario que necesitemos un dentista?"}, "text": {"en": "Is it necessary for us to need a dentist?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Es necesario que necesitéis un dentista?"}, "text": {"en": "Is it necessary for you all to need a dentist?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Es necesario que necesiten un dentista?"}, "text": {"en": "Is it necessary for them to need a dentist?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Es necesario que ustedes necesiten un dentista?"}, "text": {"en": "Is it necessary for you all to need a dentist?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No es necesario que necesite una cita médica."}, "text": {"en": "It is not necessary for me to need a medical appointment."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No es necesario que necesites una cita médica."}, "text": {"en": "It is not necessary for you to need a medical appointment."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No es necesario que él necesite una cita médica."}, "text": {"en": "It is not necessary for him to need a medical appointment."}},
+          "She": {"sentence": {"es": "No es necesario que ella necesite una cita médica."}, "text": {"en": "It is not necessary for her to need a medical appointment."}},
+          "YouFormal": {"sentence": {"es": "No es necesario que usted necesite una cita médica."}, "text": {"en": "It is not necessary for you to need a medical appointment."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No es necesario que necesitemos una cita médica."}, "text": {"en": "It is not necessary for us to need a medical appointment."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No es necesario que necesitéis una cita médica."}, "text": {"en": "It is not necessary for you all to need a medical appointment."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No es necesario que necesiten una cita médica."}, "text": {"en": "It is not necessary for them to need a medical appointment."}},
+          "YouPluralFormal": {"sentence": {"es": "No es necesario que ustedes necesiten una cita médica."}, "text": {"en": "It is not necessary for you all to need a medical appointment."}}
+        }
+      }
+    ],
+    "imperfectSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Era importante que yo necesitara un médico."}, "text": {"en": "It was important for me to need a doctor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Era importante que tú necesitaras un médico."}, "text": {"en": "It was important for you to need a doctor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Era importante que él necesitara un médico."}, "text": {"en": "It was important for him to need a doctor."}},
+          "She": {"sentence": {"es": "Era importante que ella necesitara un médico."}, "text": {"en": "It was important for her to need a doctor."}},
+          "YouFormal": {"sentence": {"es": "Era importante que usted necesitara un médico."}, "text": {"en": "It was important for you to need a doctor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Era importante que nosotros necesitáramos un médico."}, "text": {"en": "It was important for us to need a doctor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Era importante que vosotros necesitarais un médico."}, "text": {"en": "It was important for you all to need a doctor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Era importante que ellos necesitaran un médico."}, "text": {"en": "It was important for them to need a doctor."}},
+          "YouPluralFormal": {"sentence": {"es": "Era importante que ustedes necesitaran un médico."}, "text": {"en": "It was important for you all to need a doctor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Era necesario que necesitara un dentista?"}, "text": {"en": "Was it necessary for me to need a dentist?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Era necesario que necesitaras un dentista?"}, "text": {"en": "Was it necessary for you to need a dentist?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Era necesario que él necesitara un dentista?"}, "text": {"en": "Was it necessary for him to need a dentist?"}},
+          "She": {"sentence": {"es": "¿Era necesario que ella necesitara un dentista?"}, "text": {"en": "Was it necessary for her to need a dentist?"}},
+          "YouFormal": {"sentence": {"es": "¿Era necesario que usted necesitara un dentista?"}, "text": {"en": "Was it necessary for you to need a dentist?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Era necesario que necesitáramos un dentista?"}, "text": {"en": "Was it necessary for us to need a dentist?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Era necesario que necesitarais un dentista?"}, "text": {"en": "Was it necessary for you all to need a dentist?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Era necesario que necesitaran un dentista?"}, "text": {"en": "Was it necessary for them to need a dentist?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Era necesario que ustedes necesitaran un dentista?"}, "text": {"en": "Was it necessary for you all to need a dentist?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No era necesario que necesitara una cita médica."}, "text": {"en": "It was not necessary for me to need a medical appointment."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No era necesario que necesitaras una cita médica."}, "text": {"en": "It was not necessary for you to need a medical appointment."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No era necesario que él necesitara una cita médica."}, "text": {"en": "It was not necessary for him to need a medical appointment."}},
+          "She": {"sentence": {"es": "No era necesario que ella necesitara una cita médica."}, "text": {"en": "It was not necessary for her to need a medical appointment."}},
+          "YouFormal": {"sentence": {"es": "No era necesario que usted necesitara una cita médica."}, "text": {"en": "It was not necessary for you to need a medical appointment."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No era necesario que necesitáramos una cita médica."}, "text": {"en": "It was not necessary for us to need a medical appointment."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No era necesario que necesitarais una cita médica."}, "text": {"en": "It was not necessary for you all to need a medical appointment."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No era necesario que necesitaran una cita médica."}, "text": {"en": "It was not necessary for them to need a medical appointment."}},
+          "YouPluralFormal": {"sentence": {"es": "No era necesario que ustedes necesitaran una cita médica."}, "text": {"en": "It was not necessary for you all to need a medical appointment."}}
         }
       }
     ]

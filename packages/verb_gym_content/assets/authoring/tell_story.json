@@ -9,477 +9,1459 @@
     "meaning": {
       "en": {
         "short": "to tell a story",
-        "description": "Practice to tell a story in present, past, and future sentences."
+        "description": "Practice this meaning in varied everyday contexts and verb forms."
       },
       "es": {
         "short": "contar una historia",
-        "description": "Practicar contar una historia en frases de presente, pasado y futuro."
+        "description": "Practica este significado en situaciones cotidianas y distintas formas verbales."
       }
     }
-  },
+  }
+,
   "examples": {
     "presentIndicative": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo cuento una historia."
-            },
-            "text": {
-              "en": "I tell a story."
-            }
-          }
+          "I": {"sentence": {"es": "Normalmente, yo cuento una historia."}, "text": {"en": "Normally, I tell a story."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú cuentas una historia."
-            },
-            "text": {
-              "en": "You tell a story."
-            }
-          }
+          "You": {"sentence": {"es": "A menudo, tú cuentas una historia."}, "text": {"en": "Often, you tell a story."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él cuenta una historia."
-            },
-            "text": {
-              "en": "He tells a story."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella cuenta una historia."
-            },
-            "text": {
-              "en": "She tells a story."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted cuenta una historia."
-            },
-            "text": {
-              "en": "You tell a story."
-            }
-          }
+          "He": {"sentence": {"es": "A veces, él cuenta una historia."}, "text": {"en": "Sometimes, he tells a story."}},
+          "She": {"sentence": {"es": "Por lo general, ella cuenta una historia."}, "text": {"en": "Usually, she tells a story."}},
+          "YouFormal": {"sentence": {"es": "Normalmente, usted cuenta una historia."}, "text": {"en": "Normally, you tell a story."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros contamos una historia."
-            },
-            "text": {
-              "en": "We tell a story."
-            }
-          }
+          "We": {"sentence": {"es": "A menudo, nosotros contamos una historia."}, "text": {"en": "Often, we tell a story."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros contáis una historia."
-            },
-            "text": {
-              "en": "You tell a story."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "A veces, vosotros contáis una historia."}, "text": {"en": "Sometimes, you all tell a story."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos cuentan una historia."
-            },
-            "text": {
-              "en": "They tell a story."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes cuentan una historia."
-            },
-            "text": {
-              "en": "You tell a story."
-            }
-          }
+          "They": {"sentence": {"es": "Por lo general, ellos cuentan una historia."}, "text": {"en": "Usually, they tell a story."}},
+          "YouPluralFormal": {"sentence": {"es": "Normalmente, ustedes cuentan una historia."}, "text": {"en": "Normally, you all tell a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "A menudo, cuento un cuento."}, "text": {"en": "Often, I tell a tale."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Cuentas un cuento?"}, "text": {"en": "Do you tell a tale?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él cuenta un cuento?"}, "text": {"en": "Does he tell a tale?"}},
+          "She": {"sentence": {"es": "¿Ella cuenta un cuento?"}, "text": {"en": "Does she tell a tale?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted cuenta un cuento?"}, "text": {"en": "Do you tell a tale?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Contamos un cuento?"}, "text": {"en": "Do we tell a tale?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Contáis un cuento?"}, "text": {"en": "Do you all tell a tale?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Cuentan un cuento?"}, "text": {"en": "Do they tell a tale?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes cuentan un cuento?"}, "text": {"en": "Do you all tell a tale?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "A veces, no cuento lo que pasó."}, "text": {"en": "Sometimes, I do not tell what happened."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Por lo general, no cuentas lo que pasó."}, "text": {"en": "Usually, you do not tell what happened."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Normalmente, él no cuenta lo que pasó."}, "text": {"en": "Normally, he does not tell what happened."}},
+          "She": {"sentence": {"es": "A menudo, ella no cuenta lo que pasó."}, "text": {"en": "Often, she does not tell what happened."}},
+          "YouFormal": {"sentence": {"es": "A veces, usted no cuenta lo que pasó."}, "text": {"en": "Sometimes, you do not tell what happened."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Por lo general, no contamos lo que pasó."}, "text": {"en": "Usually, we do not tell what happened."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Normalmente, no contáis lo que pasó."}, "text": {"en": "Normally, you all do not tell what happened."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "A menudo, no cuentan lo que pasó."}, "text": {"en": "Often, they do not tell what happened."}},
+          "YouPluralFormal": {"sentence": {"es": "A veces, ustedes no cuentan lo que pasó."}, "text": {"en": "Sometimes, you all do not tell what happened."}}
+        }
+      }
+    ],
+    "presentPerfect": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Hoy, yo he contado una historia."}, "text": {"en": "Today, I have told a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Esta semana, tú has contado una historia."}, "text": {"en": "This week, you have told a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Esta mañana, él ha contado una historia."}, "text": {"en": "This morning, he has told a story."}},
+          "She": {"sentence": {"es": "Últimamente, ella ha contado una historia."}, "text": {"en": "Lately, she has told a story."}},
+          "YouFormal": {"sentence": {"es": "Hoy, usted ha contado una historia."}, "text": {"en": "Today, you have told a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Esta semana, nosotros hemos contado una historia."}, "text": {"en": "This week, we have told a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta mañana, vosotros habéis contado una historia."}, "text": {"en": "This morning, you all have told a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Últimamente, ellos han contado una historia."}, "text": {"en": "Lately, they have told a story."}},
+          "YouPluralFormal": {"sentence": {"es": "Hoy, ustedes han contado una historia."}, "text": {"en": "Today, you all have told a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta semana, he contado un cuento."}, "text": {"en": "This week, I have told a tale."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Has contado un cuento esta mañana?"}, "text": {"en": "Have you told a tale this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él ha contado un cuento últimamente?"}, "text": {"en": "Has he told a tale lately?"}},
+          "She": {"sentence": {"es": "¿Ella ha contado un cuento hoy?"}, "text": {"en": "Has she told a tale today?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted ha contado un cuento esta semana?"}, "text": {"en": "Have you told a tale this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Hemos contado un cuento esta mañana?"}, "text": {"en": "Have we told a tale this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Habéis contado un cuento últimamente?"}, "text": {"en": "Have you all told a tale lately?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Han contado un cuento hoy?"}, "text": {"en": "Have they told a tale today?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes han contado un cuento esta semana?"}, "text": {"en": "Have you all told a tale this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todavía no he contado lo que pasó."}, "text": {"en": "I have not told what happened yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todavía no has contado lo que pasó."}, "text": {"en": "You have not told what happened yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él todavía no ha contado lo que pasó."}, "text": {"en": "He has not told what happened yet."}},
+          "She": {"sentence": {"es": "Ella todavía no ha contado lo que pasó."}, "text": {"en": "She has not told what happened yet."}},
+          "YouFormal": {"sentence": {"es": "Usted todavía no ha contado lo que pasó."}, "text": {"en": "You have not told what happened yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todavía no hemos contado lo que pasó."}, "text": {"en": "We have not told what happened yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todavía no habéis contado lo que pasó."}, "text": {"en": "You all have not told what happened yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todavía no han contado lo que pasó."}, "text": {"en": "They have not told what happened yet."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes todavía no han contado lo que pasó."}, "text": {"en": "You all have not told what happened yet."}}
         }
       }
     ],
     "preterite": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo conté una historia ayer."
-            },
-            "text": {
-              "en": "I told a story yesterday."
-            }
-          }
+          "I": {"sentence": {"es": "El otro día, yo conté una historia."}, "text": {"en": "The other day, I told a story."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú contaste una historia ayer."
-            },
-            "text": {
-              "en": "You told a story yesterday."
-            }
-          }
+          "You": {"sentence": {"es": "Anoche, tú contaste una historia."}, "text": {"en": "Last night, you told a story."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él contó una historia ayer."
-            },
-            "text": {
-              "en": "He told a story yesterday."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella contó una historia ayer."
-            },
-            "text": {
-              "en": "She told a story yesterday."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted contó una historia ayer."
-            },
-            "text": {
-              "en": "You told a story yesterday."
-            }
-          }
+          "He": {"sentence": {"es": "Ayer, él contó una historia."}, "text": {"en": "Yesterday, he told a story."}},
+          "She": {"sentence": {"es": "El lunes pasado, ella contó una historia."}, "text": {"en": "Last Monday, she told a story."}},
+          "YouFormal": {"sentence": {"es": "La semana pasada, usted contó una historia."}, "text": {"en": "Last week, you told a story."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros contamos una historia ayer."
-            },
-            "text": {
-              "en": "We told a story yesterday."
-            }
-          }
+          "We": {"sentence": {"es": "Hace dos días, nosotros contamos una historia."}, "text": {"en": "Two days ago, we told a story."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros contasteis una historia ayer."
-            },
-            "text": {
-              "en": "You told a story yesterday."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "El otro día, vosotros contasteis una historia."}, "text": {"en": "The other day, you all told a story."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos contaron una historia ayer."
-            },
-            "text": {
-              "en": "They told a story yesterday."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes contaron una historia ayer."
-            },
-            "text": {
-              "en": "You told a story yesterday."
-            }
-          }
+          "They": {"sentence": {"es": "Anoche, ellos contaron una historia."}, "text": {"en": "Last night, they told a story."}},
+          "YouPluralFormal": {"sentence": {"es": "Ayer, ustedes contaron una historia."}, "text": {"en": "Yesterday, you all told a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Anoche, conté un cuento."}, "text": {"en": "Last night, I told a tale."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Contaste un cuento ayer?"}, "text": {"en": "Did you tell a tale yesterday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él contó un cuento el lunes pasado?"}, "text": {"en": "Did he tell a tale last Monday?"}},
+          "She": {"sentence": {"es": "¿Ella contó un cuento la semana pasada?"}, "text": {"en": "Did she tell a tale last week?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted contó un cuento hace dos días?"}, "text": {"en": "Did you tell a tale two days ago?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Contamos un cuento el otro día?"}, "text": {"en": "Did we tell a tale the other day?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Contasteis un cuento anoche?"}, "text": {"en": "Did you all tell a tale last night?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Contaron un cuento ayer?"}, "text": {"en": "Did they tell a tale yesterday?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes contaron un cuento el lunes pasado?"}, "text": {"en": "Did you all tell a tale last Monday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Ayer, no conté lo que pasó."}, "text": {"en": "Yesterday, I did not tell what happened."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "El lunes pasado, no contaste lo que pasó."}, "text": {"en": "Last Monday, you did not tell what happened."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "La semana pasada, él no contó lo que pasó."}, "text": {"en": "Last week, he did not tell what happened."}},
+          "She": {"sentence": {"es": "Hace dos días, ella no contó lo que pasó."}, "text": {"en": "Two days ago, she did not tell what happened."}},
+          "YouFormal": {"sentence": {"es": "El otro día, usted no contó lo que pasó."}, "text": {"en": "The other day, you did not tell what happened."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Anoche, no contamos lo que pasó."}, "text": {"en": "Last night, we did not tell what happened."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Ayer, no contasteis lo que pasó."}, "text": {"en": "Yesterday, you all did not tell what happened."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "El lunes pasado, no contaron lo que pasó."}, "text": {"en": "Last Monday, they did not tell what happened."}},
+          "YouPluralFormal": {"sentence": {"es": "La semana pasada, ustedes no contaron lo que pasó."}, "text": {"en": "Last week, you all did not tell what happened."}}
+        }
+      }
+    ],
+    "imperfectIndicative": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Antes, yo contaba una historia."}, "text": {"en": "In the past, I used to tell a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En aquella época, tú contabas una historia."}, "text": {"en": "Back then, you used to tell a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Por aquel entonces, él contaba una historia."}, "text": {"en": "At that time, he used to tell a story."}},
+          "She": {"sentence": {"es": "Todos los días en aquella época, ella contaba una historia."}, "text": {"en": "Every day back then, she used to tell a story."}},
+          "YouFormal": {"sentence": {"es": "Antes, usted contaba una historia."}, "text": {"en": "In the past, you used to tell a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En aquella época, nosotros contábamos una historia."}, "text": {"en": "Back then, we used to tell a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Por aquel entonces, vosotros contabais una historia."}, "text": {"en": "At that time, you all used to tell a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todos los días en aquella época, ellos contaban una historia."}, "text": {"en": "Every day back then, they used to tell a story."}},
+          "YouPluralFormal": {"sentence": {"es": "Antes, ustedes contaban una historia."}, "text": {"en": "In the past, you all used to tell a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En aquella época, contaba un cuento."}, "text": {"en": "Back then, I used to tell a tale."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Contabas un cuento por aquel entonces?"}, "text": {"en": "Did you use to tell a tale at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él contaba un cuento todos los días en aquella época?"}, "text": {"en": "Did he use to tell a tale every day back then?"}},
+          "She": {"sentence": {"es": "¿Ella contaba un cuento antes?"}, "text": {"en": "Did she use to tell a tale in the past?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted contaba un cuento en aquella época?"}, "text": {"en": "Did you use to tell a tale back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Contábamos un cuento por aquel entonces?"}, "text": {"en": "Did we use to tell a tale at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Contabais un cuento todos los días en aquella época?"}, "text": {"en": "Did you all use to tell a tale every day back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Contaban un cuento antes?"}, "text": {"en": "Did they use to tell a tale in the past?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes contaban un cuento en aquella época?"}, "text": {"en": "Did you all use to tell a tale back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Por aquel entonces, no contaba lo que pasó."}, "text": {"en": "At that time, I did not use to tell what happened."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todos los días en aquella época, no contabas lo que pasó."}, "text": {"en": "Every day back then, you did not use to tell what happened."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Antes, él no contaba lo que pasó."}, "text": {"en": "In the past, he did not use to tell what happened."}},
+          "She": {"sentence": {"es": "En aquella época, ella no contaba lo que pasó."}, "text": {"en": "Back then, she did not use to tell what happened."}},
+          "YouFormal": {"sentence": {"es": "Por aquel entonces, usted no contaba lo que pasó."}, "text": {"en": "At that time, you did not use to tell what happened."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todos los días en aquella época, no contábamos lo que pasó."}, "text": {"en": "Every day back then, we did not use to tell what happened."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Antes, no contabais lo que pasó."}, "text": {"en": "In the past, you all did not use to tell what happened."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En aquella época, no contaban lo que pasó."}, "text": {"en": "Back then, they did not use to tell what happened."}},
+          "YouPluralFormal": {"sentence": {"es": "Por aquel entonces, ustedes no contaban lo que pasó."}, "text": {"en": "At that time, you all did not use to tell what happened."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Cuando sonó el teléfono, yo contaba una historia."}, "text": {"en": "When the phone rang, I was telling a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Cuando sonó el teléfono, tú contabas una historia."}, "text": {"en": "When the phone rang, you were telling a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Cuando sonó el teléfono, él contaba una historia."}, "text": {"en": "When the phone rang, he was telling a story."}},
+          "She": {"sentence": {"es": "Cuando sonó el teléfono, ella contaba una historia."}, "text": {"en": "When the phone rang, she was telling a story."}},
+          "YouFormal": {"sentence": {"es": "Cuando sonó el teléfono, usted contaba una historia."}, "text": {"en": "When the phone rang, you were telling a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Cuando sonó el teléfono, nosotros contábamos una historia."}, "text": {"en": "When the phone rang, we were telling a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Cuando sonó el teléfono, vosotros contabais una historia."}, "text": {"en": "When the phone rang, you all were telling a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Cuando sonó el teléfono, ellos contaban una historia."}, "text": {"en": "When the phone rang, they were telling a story."}},
+          "YouPluralFormal": {"sentence": {"es": "Cuando sonó el teléfono, ustedes contaban una historia."}, "text": {"en": "When the phone rang, you all were telling a story."}}
+        }
+      }
+    ],
+    "nearFuture": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Este fin de semana, yo voy a contar una historia."}, "text": {"en": "This weekend, I am going to tell a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En unos minutos, tú vas a contar una historia."}, "text": {"en": "In a few minutes, you are going to tell a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Mañana, él va a contar una historia."}, "text": {"en": "Tomorrow, he is going to tell a story."}},
+          "She": {"sentence": {"es": "Esta tarde, ella va a contar una historia."}, "text": {"en": "This afternoon, she is going to tell a story."}},
+          "YouFormal": {"sentence": {"es": "Dentro de un rato, usted va a contar una historia."}, "text": {"en": "In a little while, you are going to tell a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Este fin de semana, nosotros vamos a contar una historia."}, "text": {"en": "This weekend, we are going to tell a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En unos minutos, vosotros vais a contar una historia."}, "text": {"en": "In a few minutes, you all are going to tell a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Mañana, ellos van a contar una historia."}, "text": {"en": "Tomorrow, they are going to tell a story."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta tarde, ustedes van a contar una historia."}, "text": {"en": "This afternoon, you all are going to tell a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En unos minutos, voy a contar un cuento."}, "text": {"en": "In a few minutes, I am going to tell a tale."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Vas a contar un cuento mañana?"}, "text": {"en": "Are you going to tell a tale tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él va a contar un cuento esta tarde?"}, "text": {"en": "Is he going to tell a tale this afternoon?"}},
+          "She": {"sentence": {"es": "¿Ella va a contar un cuento dentro de un rato?"}, "text": {"en": "Is she going to tell a tale in a little while?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted va a contar un cuento este fin de semana?"}, "text": {"en": "Are you going to tell a tale this weekend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Vamos a contar un cuento en unos minutos?"}, "text": {"en": "Are we going to tell a tale in a few minutes?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Vais a contar un cuento mañana?"}, "text": {"en": "Are you all going to tell a tale tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Van a contar un cuento esta tarde?"}, "text": {"en": "Are they going to tell a tale this afternoon?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes van a contar un cuento dentro de un rato?"}, "text": {"en": "Are you all going to tell a tale in a little while?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Mañana, no voy a contar lo que pasó."}, "text": {"en": "Tomorrow, I am not going to tell what happened."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Esta tarde, no vas a contar lo que pasó."}, "text": {"en": "This afternoon, you are not going to tell what happened."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Dentro de un rato, él no va a contar lo que pasó."}, "text": {"en": "In a little while, he is not going to tell what happened."}},
+          "She": {"sentence": {"es": "Este fin de semana, ella no va a contar lo que pasó."}, "text": {"en": "This weekend, she is not going to tell what happened."}},
+          "YouFormal": {"sentence": {"es": "En unos minutos, usted no va a contar lo que pasó."}, "text": {"en": "In a few minutes, you are not going to tell what happened."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Mañana, no vamos a contar lo que pasó."}, "text": {"en": "Tomorrow, we are not going to tell what happened."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta tarde, no vais a contar lo que pasó."}, "text": {"en": "This afternoon, you all are not going to tell what happened."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Dentro de un rato, no van a contar lo que pasó."}, "text": {"en": "In a little while, they are not going to tell what happened."}},
+          "YouPluralFormal": {"sentence": {"es": "Este fin de semana, ustedes no van a contar lo que pasó."}, "text": {"en": "This weekend, you all are not going to tell what happened."}}
         }
       }
     ],
     "futureSimple": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo contaré una historia mañana."
-            },
-            "text": {
-              "en": "I will tell a story tomorrow."
-            }
-          }
+          "I": {"sentence": {"es": "Más tarde, yo contaré una historia."}, "text": {"en": "Later, I will tell a story."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú contarás una historia mañana."
-            },
-            "text": {
-              "en": "You will tell a story tomorrow."
-            }
-          }
+          "You": {"sentence": {"es": "Dentro de dos días, tú contarás una historia."}, "text": {"en": "In two days, you will tell a story."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él contará una historia mañana."
-            },
-            "text": {
-              "en": "He will tell a story tomorrow."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella contará una historia mañana."
-            },
-            "text": {
-              "en": "She will tell a story tomorrow."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted contará una historia mañana."
-            },
-            "text": {
-              "en": "You will tell a story tomorrow."
-            }
-          }
+          "He": {"sentence": {"es": "Esta noche, él contará una historia."}, "text": {"en": "Tonight, he will tell a story."}},
+          "She": {"sentence": {"es": "Mañana, ella contará una historia."}, "text": {"en": "Tomorrow, she will tell a story."}},
+          "YouFormal": {"sentence": {"es": "La semana que viene, usted contará una historia."}, "text": {"en": "Next week, you will tell a story."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros contaremos una historia mañana."
-            },
-            "text": {
-              "en": "We will tell a story tomorrow."
-            }
-          }
+          "We": {"sentence": {"es": "Más tarde, nosotros contaremos una historia."}, "text": {"en": "Later, we will tell a story."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros contaréis una historia mañana."
-            },
-            "text": {
-              "en": "You will tell a story tomorrow."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Dentro de dos días, vosotros contaréis una historia."}, "text": {"en": "In two days, you all will tell a story."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos contarán una historia mañana."
-            },
-            "text": {
-              "en": "They will tell a story tomorrow."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes contarán una historia mañana."
-            },
-            "text": {
-              "en": "You will tell a story tomorrow."
-            }
-          }
+          "They": {"sentence": {"es": "Esta noche, ellos contarán una historia."}, "text": {"en": "Tonight, they will tell a story."}},
+          "YouPluralFormal": {"sentence": {"es": "Mañana, ustedes contarán una historia."}, "text": {"en": "Tomorrow, you all will tell a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Dentro de dos días, contaré un cuento."}, "text": {"en": "In two days, I will tell a tale."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Contarás un cuento esta noche?"}, "text": {"en": "Will you tell a tale tonight?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él contará un cuento mañana?"}, "text": {"en": "Will he tell a tale tomorrow?"}},
+          "She": {"sentence": {"es": "¿Ella contará un cuento la semana que viene?"}, "text": {"en": "Will she tell a tale next week?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted contará un cuento más tarde?"}, "text": {"en": "Will you tell a tale later?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Contaremos un cuento dentro de dos días?"}, "text": {"en": "Will we tell a tale in two days?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Contaréis un cuento esta noche?"}, "text": {"en": "Will you all tell a tale tonight?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Contarán un cuento mañana?"}, "text": {"en": "Will they tell a tale tomorrow?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes contarán un cuento la semana que viene?"}, "text": {"en": "Will you all tell a tale next week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta noche, no contaré lo que pasó."}, "text": {"en": "Tonight, I will not tell what happened."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Mañana, no contarás lo que pasó."}, "text": {"en": "Tomorrow, you will not tell what happened."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "La semana que viene, él no contará lo que pasó."}, "text": {"en": "Next week, he will not tell what happened."}},
+          "She": {"sentence": {"es": "Más tarde, ella no contará lo que pasó."}, "text": {"en": "Later, she will not tell what happened."}},
+          "YouFormal": {"sentence": {"es": "Dentro de dos días, usted no contará lo que pasó."}, "text": {"en": "In two days, you will not tell what happened."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Esta noche, no contaremos lo que pasó."}, "text": {"en": "Tonight, we will not tell what happened."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Mañana, no contaréis lo que pasó."}, "text": {"en": "Tomorrow, you all will not tell what happened."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "La semana que viene, no contarán lo que pasó."}, "text": {"en": "Next week, they will not tell what happened."}},
+          "YouPluralFormal": {"sentence": {"es": "Más tarde, ustedes no contarán lo que pasó."}, "text": {"en": "Later, you all will not tell what happened."}}
+        }
+      }
+    ],
+    "conditionalSimple": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Si fuera posible, yo contaría una historia."}, "text": {"en": "If possible, I would tell a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Con más tiempo, tú contarías una historia."}, "text": {"en": "With more time, you would tell a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En ese caso, él contaría una historia."}, "text": {"en": "In that case, he would tell a story."}},
+          "She": {"sentence": {"es": "Si fuera posible, ella contaría una historia."}, "text": {"en": "If possible, she would tell a story."}},
+          "YouFormal": {"sentence": {"es": "Con más tiempo, usted contaría una historia."}, "text": {"en": "With more time, you would tell a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En ese caso, nosotros contaríamos una historia."}, "text": {"en": "In that case, we would tell a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Si fuera posible, vosotros contaríais una historia."}, "text": {"en": "If possible, you all would tell a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Con más tiempo, ellos contarían una historia."}, "text": {"en": "With more time, they would tell a story."}},
+          "YouPluralFormal": {"sentence": {"es": "En ese caso, ustedes contarían una historia."}, "text": {"en": "In that case, you all would tell a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Con más tiempo, contaría un cuento."}, "text": {"en": "With more time, I would tell a tale."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Contarías un cuento en ese caso?"}, "text": {"en": "Would you tell a tale in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él contaría un cuento si fuera posible?"}, "text": {"en": "Would he tell a tale if possible?"}},
+          "She": {"sentence": {"es": "¿Ella contaría un cuento con más tiempo?"}, "text": {"en": "Would she tell a tale with more time?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted contaría un cuento en ese caso?"}, "text": {"en": "Would you tell a tale in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Contaríamos un cuento si fuera posible?"}, "text": {"en": "Would we tell a tale if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Contaríais un cuento con más tiempo?"}, "text": {"en": "Would you all tell a tale with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Contarían un cuento en ese caso?"}, "text": {"en": "Would they tell a tale in that case?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes contarían un cuento si fuera posible?"}, "text": {"en": "Would you all tell a tale if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En ese caso, no contaría lo que pasó."}, "text": {"en": "In that case, I would not tell what happened."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Si fuera posible, no contarías lo que pasó."}, "text": {"en": "If possible, you would not tell what happened."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Con más tiempo, él no contaría lo que pasó."}, "text": {"en": "With more time, he would not tell what happened."}},
+          "She": {"sentence": {"es": "En ese caso, ella no contaría lo que pasó."}, "text": {"en": "In that case, she would not tell what happened."}},
+          "YouFormal": {"sentence": {"es": "Si fuera posible, usted no contaría lo que pasó."}, "text": {"en": "If possible, you would not tell what happened."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Con más tiempo, no contaríamos lo que pasó."}, "text": {"en": "With more time, we would not tell what happened."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En ese caso, no contaríais lo que pasó."}, "text": {"en": "In that case, you all would not tell what happened."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Si fuera posible, no contarían lo que pasó."}, "text": {"en": "If possible, they would not tell what happened."}},
+          "YouPluralFormal": {"sentence": {"es": "Con más tiempo, ustedes no contarían lo que pasó."}, "text": {"en": "With more time, you all would not tell what happened."}}
+        }
+      }
+    ],
+    "presentSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Es importante que yo cuente una historia."}, "text": {"en": "It is important for me to tell a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Es importante que tú cuentes una historia."}, "text": {"en": "It is important for you to tell a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Es importante que él cuente una historia."}, "text": {"en": "It is important for him to tell a story."}},
+          "She": {"sentence": {"es": "Es importante que ella cuente una historia."}, "text": {"en": "It is important for her to tell a story."}},
+          "YouFormal": {"sentence": {"es": "Es importante que usted cuente una historia."}, "text": {"en": "It is important for you to tell a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Es importante que nosotros contemos una historia."}, "text": {"en": "It is important for us to tell a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Es importante que vosotros contéis una historia."}, "text": {"en": "It is important for you all to tell a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Es importante que ellos cuenten una historia."}, "text": {"en": "It is important for them to tell a story."}},
+          "YouPluralFormal": {"sentence": {"es": "Es importante que ustedes cuenten una historia."}, "text": {"en": "It is important for you all to tell a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Es necesario que cuente un cuento?"}, "text": {"en": "Is it necessary for me to tell a tale?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Es necesario que cuentes un cuento?"}, "text": {"en": "Is it necessary for you to tell a tale?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Es necesario que él cuente un cuento?"}, "text": {"en": "Is it necessary for him to tell a tale?"}},
+          "She": {"sentence": {"es": "¿Es necesario que ella cuente un cuento?"}, "text": {"en": "Is it necessary for her to tell a tale?"}},
+          "YouFormal": {"sentence": {"es": "¿Es necesario que usted cuente un cuento?"}, "text": {"en": "Is it necessary for you to tell a tale?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Es necesario que contemos un cuento?"}, "text": {"en": "Is it necessary for us to tell a tale?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Es necesario que contéis un cuento?"}, "text": {"en": "Is it necessary for you all to tell a tale?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Es necesario que cuenten un cuento?"}, "text": {"en": "Is it necessary for them to tell a tale?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Es necesario que ustedes cuenten un cuento?"}, "text": {"en": "Is it necessary for you all to tell a tale?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No es necesario que cuente lo que pasó."}, "text": {"en": "It is not necessary for me to tell what happened."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No es necesario que cuentes lo que pasó."}, "text": {"en": "It is not necessary for you to tell what happened."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No es necesario que él cuente lo que pasó."}, "text": {"en": "It is not necessary for him to tell what happened."}},
+          "She": {"sentence": {"es": "No es necesario que ella cuente lo que pasó."}, "text": {"en": "It is not necessary for her to tell what happened."}},
+          "YouFormal": {"sentence": {"es": "No es necesario que usted cuente lo que pasó."}, "text": {"en": "It is not necessary for you to tell what happened."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No es necesario que contemos lo que pasó."}, "text": {"en": "It is not necessary for us to tell what happened."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No es necesario que contéis lo que pasó."}, "text": {"en": "It is not necessary for you all to tell what happened."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No es necesario que cuenten lo que pasó."}, "text": {"en": "It is not necessary for them to tell what happened."}},
+          "YouPluralFormal": {"sentence": {"es": "No es necesario que ustedes cuenten lo que pasó."}, "text": {"en": "It is not necessary for you all to tell what happened."}}
+        }
+      }
+    ],
+    "imperfectSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Era importante que yo contara una historia."}, "text": {"en": "It was important for me to tell a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Era importante que tú contaras una historia."}, "text": {"en": "It was important for you to tell a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Era importante que él contara una historia."}, "text": {"en": "It was important for him to tell a story."}},
+          "She": {"sentence": {"es": "Era importante que ella contara una historia."}, "text": {"en": "It was important for her to tell a story."}},
+          "YouFormal": {"sentence": {"es": "Era importante que usted contara una historia."}, "text": {"en": "It was important for you to tell a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Era importante que nosotros contáramos una historia."}, "text": {"en": "It was important for us to tell a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Era importante que vosotros contarais una historia."}, "text": {"en": "It was important for you all to tell a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Era importante que ellos contaran una historia."}, "text": {"en": "It was important for them to tell a story."}},
+          "YouPluralFormal": {"sentence": {"es": "Era importante que ustedes contaran una historia."}, "text": {"en": "It was important for you all to tell a story."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Era necesario que contara un cuento?"}, "text": {"en": "Was it necessary for me to tell a tale?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Era necesario que contaras un cuento?"}, "text": {"en": "Was it necessary for you to tell a tale?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Era necesario que él contara un cuento?"}, "text": {"en": "Was it necessary for him to tell a tale?"}},
+          "She": {"sentence": {"es": "¿Era necesario que ella contara un cuento?"}, "text": {"en": "Was it necessary for her to tell a tale?"}},
+          "YouFormal": {"sentence": {"es": "¿Era necesario que usted contara un cuento?"}, "text": {"en": "Was it necessary for you to tell a tale?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Era necesario que contáramos un cuento?"}, "text": {"en": "Was it necessary for us to tell a tale?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Era necesario que contarais un cuento?"}, "text": {"en": "Was it necessary for you all to tell a tale?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Era necesario que contaran un cuento?"}, "text": {"en": "Was it necessary for them to tell a tale?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Era necesario que ustedes contaran un cuento?"}, "text": {"en": "Was it necessary for you all to tell a tale?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No era necesario que contara lo que pasó."}, "text": {"en": "It was not necessary for me to tell what happened."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No era necesario que contaras lo que pasó."}, "text": {"en": "It was not necessary for you to tell what happened."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No era necesario que él contara lo que pasó."}, "text": {"en": "It was not necessary for him to tell what happened."}},
+          "She": {"sentence": {"es": "No era necesario que ella contara lo que pasó."}, "text": {"en": "It was not necessary for her to tell what happened."}},
+          "YouFormal": {"sentence": {"es": "No era necesario que usted contara lo que pasó."}, "text": {"en": "It was not necessary for you to tell what happened."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No era necesario que contáramos lo que pasó."}, "text": {"en": "It was not necessary for us to tell what happened."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No era necesario que contarais lo que pasó."}, "text": {"en": "It was not necessary for you all to tell what happened."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No era necesario que contaran lo que pasó."}, "text": {"en": "It was not necessary for them to tell what happened."}},
+          "YouPluralFormal": {"sentence": {"es": "No era necesario que ustedes contaran lo que pasó."}, "text": {"en": "It was not necessary for you all to tell what happened."}}
         }
       }
     ]

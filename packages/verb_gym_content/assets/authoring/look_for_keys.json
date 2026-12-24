@@ -9,477 +9,1459 @@
     "meaning": {
       "en": {
         "short": "to look for keys",
-        "description": "Practice to look for keys in present, past, and future sentences."
+        "description": "Practice this meaning in varied everyday contexts and verb forms."
       },
       "es": {
         "short": "buscar las llaves",
-        "description": "Practicar buscar las llaves en frases de presente, pasado y futuro."
+        "description": "Practica este significado en situaciones cotidianas y distintas formas verbales."
       }
     }
-  },
+  }
+,
   "examples": {
     "presentIndicative": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo busco las llaves."
-            },
-            "text": {
-              "en": "I look for keys."
-            }
-          }
+          "I": {"sentence": {"es": "Por lo general, yo busco las llaves."}, "text": {"en": "Usually, I look for keys."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú buscas las llaves."
-            },
-            "text": {
-              "en": "You look for keys."
-            }
-          }
+          "You": {"sentence": {"es": "Normalmente, tú buscas las llaves."}, "text": {"en": "Normally, you look for keys."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él busca las llaves."
-            },
-            "text": {
-              "en": "He looks for keys."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella busca las llaves."
-            },
-            "text": {
-              "en": "She looks for keys."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted busca las llaves."
-            },
-            "text": {
-              "en": "You look for keys."
-            }
-          }
+          "He": {"sentence": {"es": "A menudo, él busca las llaves."}, "text": {"en": "Often, he looks for keys."}},
+          "She": {"sentence": {"es": "A veces, ella busca las llaves."}, "text": {"en": "Sometimes, she looks for keys."}},
+          "YouFormal": {"sentence": {"es": "Por lo general, usted busca las llaves."}, "text": {"en": "Usually, you look for keys."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros buscamos las llaves."
-            },
-            "text": {
-              "en": "We look for keys."
-            }
-          }
+          "We": {"sentence": {"es": "Normalmente, nosotros buscamos las llaves."}, "text": {"en": "Normally, we look for keys."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros buscáis las llaves."
-            },
-            "text": {
-              "en": "You look for keys."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "A menudo, vosotros buscáis las llaves."}, "text": {"en": "Often, you all look for keys."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos buscan las llaves."
-            },
-            "text": {
-              "en": "They look for keys."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes buscan las llaves."
-            },
-            "text": {
-              "en": "You look for keys."
-            }
-          }
+          "They": {"sentence": {"es": "A veces, ellos buscan las llaves."}, "text": {"en": "Sometimes, they look for keys."}},
+          "YouPluralFormal": {"sentence": {"es": "Por lo general, ustedes buscan las llaves."}, "text": {"en": "Usually, you all look for keys."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Normalmente, busco el teléfono."}, "text": {"en": "Normally, I look for the phone."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Buscas el teléfono?"}, "text": {"en": "Do you look for the phone?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él busca el teléfono?"}, "text": {"en": "Does he look for the phone?"}},
+          "She": {"sentence": {"es": "¿Ella busca el teléfono?"}, "text": {"en": "Does she look for the phone?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted busca el teléfono?"}, "text": {"en": "Do you look for the phone?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Buscamos el teléfono?"}, "text": {"en": "Do we look for the phone?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Buscáis el teléfono?"}, "text": {"en": "Do you all look for the phone?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Buscan el teléfono?"}, "text": {"en": "Do they look for the phone?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes buscan el teléfono?"}, "text": {"en": "Do you all look for the phone?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "A menudo, no busco la cartera."}, "text": {"en": "Often, I do not look for the wallet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "A veces, no buscas la cartera."}, "text": {"en": "Sometimes, you do not look for the wallet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Por lo general, él no busca la cartera."}, "text": {"en": "Usually, he does not look for the wallet."}},
+          "She": {"sentence": {"es": "Normalmente, ella no busca la cartera."}, "text": {"en": "Normally, she does not look for the wallet."}},
+          "YouFormal": {"sentence": {"es": "A menudo, usted no busca la cartera."}, "text": {"en": "Often, you do not look for the wallet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "A veces, no buscamos la cartera."}, "text": {"en": "Sometimes, we do not look for the wallet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Por lo general, no buscáis la cartera."}, "text": {"en": "Usually, you all do not look for the wallet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Normalmente, no buscan la cartera."}, "text": {"en": "Normally, they do not look for the wallet."}},
+          "YouPluralFormal": {"sentence": {"es": "A menudo, ustedes no buscan la cartera."}, "text": {"en": "Often, you all do not look for the wallet."}}
+        }
+      }
+    ],
+    "presentPerfect": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Últimamente, yo he buscado las llaves."}, "text": {"en": "Lately, I have looked for keys."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Hoy, tú has buscado las llaves."}, "text": {"en": "Today, you have looked for keys."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Esta semana, él ha buscado las llaves."}, "text": {"en": "This week, he has looked for keys."}},
+          "She": {"sentence": {"es": "Esta mañana, ella ha buscado las llaves."}, "text": {"en": "This morning, she has looked for keys."}},
+          "YouFormal": {"sentence": {"es": "Últimamente, usted ha buscado las llaves."}, "text": {"en": "Lately, you have looked for keys."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Hoy, nosotros hemos buscado las llaves."}, "text": {"en": "Today, we have looked for keys."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta semana, vosotros habéis buscado las llaves."}, "text": {"en": "This week, you all have looked for keys."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Esta mañana, ellos han buscado las llaves."}, "text": {"en": "This morning, they have looked for keys."}},
+          "YouPluralFormal": {"sentence": {"es": "Últimamente, ustedes han buscado las llaves."}, "text": {"en": "Lately, you all have looked for keys."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Hoy, he buscado el teléfono."}, "text": {"en": "Today, I have looked for the phone."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Has buscado el teléfono esta semana?"}, "text": {"en": "Have you looked for the phone this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él ha buscado el teléfono esta mañana?"}, "text": {"en": "Has he looked for the phone this morning?"}},
+          "She": {"sentence": {"es": "¿Ella ha buscado el teléfono últimamente?"}, "text": {"en": "Has she looked for the phone lately?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted ha buscado el teléfono hoy?"}, "text": {"en": "Have you looked for the phone today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Hemos buscado el teléfono esta semana?"}, "text": {"en": "Have we looked for the phone this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Habéis buscado el teléfono esta mañana?"}, "text": {"en": "Have you all looked for the phone this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Han buscado el teléfono últimamente?"}, "text": {"en": "Have they looked for the phone lately?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes han buscado el teléfono hoy?"}, "text": {"en": "Have you all looked for the phone today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todavía no he buscado la cartera."}, "text": {"en": "I have not looked for the wallet yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todavía no has buscado la cartera."}, "text": {"en": "You have not looked for the wallet yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él todavía no ha buscado la cartera."}, "text": {"en": "He has not looked for the wallet yet."}},
+          "She": {"sentence": {"es": "Ella todavía no ha buscado la cartera."}, "text": {"en": "She has not looked for the wallet yet."}},
+          "YouFormal": {"sentence": {"es": "Usted todavía no ha buscado la cartera."}, "text": {"en": "You have not looked for the wallet yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todavía no hemos buscado la cartera."}, "text": {"en": "We have not looked for the wallet yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todavía no habéis buscado la cartera."}, "text": {"en": "You all have not looked for the wallet yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todavía no han buscado la cartera."}, "text": {"en": "They have not looked for the wallet yet."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes todavía no han buscado la cartera."}, "text": {"en": "You all have not looked for the wallet yet."}}
         }
       }
     ],
     "preterite": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo buscé las llaves ayer."
-            },
-            "text": {
-              "en": "I looked for keys yesterday."
-            }
-          }
+          "I": {"sentence": {"es": "El lunes pasado, yo busqué las llaves."}, "text": {"en": "Last Monday, I looked for keys."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú buscaste las llaves ayer."
-            },
-            "text": {
-              "en": "You looked for keys yesterday."
-            }
-          }
+          "You": {"sentence": {"es": "La semana pasada, tú buscaste las llaves."}, "text": {"en": "Last week, you looked for keys."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él buscó las llaves ayer."
-            },
-            "text": {
-              "en": "He looked for keys yesterday."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella buscó las llaves ayer."
-            },
-            "text": {
-              "en": "She looked for keys yesterday."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted buscó las llaves ayer."
-            },
-            "text": {
-              "en": "You looked for keys yesterday."
-            }
-          }
+          "He": {"sentence": {"es": "Hace dos días, él buscó las llaves."}, "text": {"en": "Two days ago, he looked for keys."}},
+          "She": {"sentence": {"es": "El otro día, ella buscó las llaves."}, "text": {"en": "The other day, she looked for keys."}},
+          "YouFormal": {"sentence": {"es": "Anoche, usted buscó las llaves."}, "text": {"en": "Last night, you looked for keys."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros buscamos las llaves ayer."
-            },
-            "text": {
-              "en": "We looked for keys yesterday."
-            }
-          }
+          "We": {"sentence": {"es": "Ayer, nosotros buscamos las llaves."}, "text": {"en": "Yesterday, we looked for keys."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros buscasteis las llaves ayer."
-            },
-            "text": {
-              "en": "You looked for keys yesterday."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "El lunes pasado, vosotros buscasteis las llaves."}, "text": {"en": "Last Monday, you all looked for keys."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos buscaron las llaves ayer."
-            },
-            "text": {
-              "en": "They looked for keys yesterday."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes buscaron las llaves ayer."
-            },
-            "text": {
-              "en": "You looked for keys yesterday."
-            }
-          }
+          "They": {"sentence": {"es": "La semana pasada, ellos buscaron las llaves."}, "text": {"en": "Last week, they looked for keys."}},
+          "YouPluralFormal": {"sentence": {"es": "Hace dos días, ustedes buscaron las llaves."}, "text": {"en": "Two days ago, you all looked for keys."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "La semana pasada, busqué el teléfono."}, "text": {"en": "Last week, I looked for the phone."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Buscaste el teléfono hace dos días?"}, "text": {"en": "Did you look for the phone two days ago?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él buscó el teléfono el otro día?"}, "text": {"en": "Did he look for the phone the other day?"}},
+          "She": {"sentence": {"es": "¿Ella buscó el teléfono anoche?"}, "text": {"en": "Did she look for the phone last night?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted buscó el teléfono ayer?"}, "text": {"en": "Did you look for the phone yesterday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Buscamos el teléfono el lunes pasado?"}, "text": {"en": "Did we look for the phone last Monday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Buscasteis el teléfono la semana pasada?"}, "text": {"en": "Did you all look for the phone last week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Buscaron el teléfono hace dos días?"}, "text": {"en": "Did they look for the phone two days ago?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes buscaron el teléfono el otro día?"}, "text": {"en": "Did you all look for the phone the other day?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Hace dos días, no busqué la cartera."}, "text": {"en": "Two days ago, I did not look for the wallet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "El otro día, no buscaste la cartera."}, "text": {"en": "The other day, you did not look for the wallet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Anoche, él no buscó la cartera."}, "text": {"en": "Last night, he did not look for the wallet."}},
+          "She": {"sentence": {"es": "Ayer, ella no buscó la cartera."}, "text": {"en": "Yesterday, she did not look for the wallet."}},
+          "YouFormal": {"sentence": {"es": "El lunes pasado, usted no buscó la cartera."}, "text": {"en": "Last Monday, you did not look for the wallet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "La semana pasada, no buscamos la cartera."}, "text": {"en": "Last week, we did not look for the wallet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Hace dos días, no buscasteis la cartera."}, "text": {"en": "Two days ago, you all did not look for the wallet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "El otro día, no buscaron la cartera."}, "text": {"en": "The other day, they did not look for the wallet."}},
+          "YouPluralFormal": {"sentence": {"es": "Anoche, ustedes no buscaron la cartera."}, "text": {"en": "Last night, you all did not look for the wallet."}}
+        }
+      }
+    ],
+    "imperfectIndicative": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todos los días en aquella época, yo buscaba las llaves."}, "text": {"en": "Every day back then, I used to look for keys."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Antes, tú buscabas las llaves."}, "text": {"en": "In the past, you used to look for keys."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En aquella época, él buscaba las llaves."}, "text": {"en": "Back then, he used to look for keys."}},
+          "She": {"sentence": {"es": "Por aquel entonces, ella buscaba las llaves."}, "text": {"en": "At that time, she used to look for keys."}},
+          "YouFormal": {"sentence": {"es": "Todos los días en aquella época, usted buscaba las llaves."}, "text": {"en": "Every day back then, you used to look for keys."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Antes, nosotros buscábamos las llaves."}, "text": {"en": "In the past, we used to look for keys."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En aquella época, vosotros buscabais las llaves."}, "text": {"en": "Back then, you all used to look for keys."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Por aquel entonces, ellos buscaban las llaves."}, "text": {"en": "At that time, they used to look for keys."}},
+          "YouPluralFormal": {"sentence": {"es": "Todos los días en aquella época, ustedes buscaban las llaves."}, "text": {"en": "Every day back then, you all used to look for keys."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Antes, buscaba el teléfono."}, "text": {"en": "In the past, I used to look for the phone."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Buscabas el teléfono en aquella época?"}, "text": {"en": "Did you use to look for the phone back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él buscaba el teléfono por aquel entonces?"}, "text": {"en": "Did he use to look for the phone at that time?"}},
+          "She": {"sentence": {"es": "¿Ella buscaba el teléfono todos los días en aquella época?"}, "text": {"en": "Did she use to look for the phone every day back then?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted buscaba el teléfono antes?"}, "text": {"en": "Did you use to look for the phone in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Buscábamos el teléfono en aquella época?"}, "text": {"en": "Did we use to look for the phone back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Buscabais el teléfono por aquel entonces?"}, "text": {"en": "Did you all use to look for the phone at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Buscaban el teléfono todos los días en aquella época?"}, "text": {"en": "Did they use to look for the phone every day back then?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes buscaban el teléfono antes?"}, "text": {"en": "Did you all use to look for the phone in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En aquella época, no buscaba la cartera."}, "text": {"en": "Back then, I did not use to look for the wallet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Por aquel entonces, no buscabas la cartera."}, "text": {"en": "At that time, you did not use to look for the wallet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Todos los días en aquella época, él no buscaba la cartera."}, "text": {"en": "Every day back then, he did not use to look for the wallet."}},
+          "She": {"sentence": {"es": "Antes, ella no buscaba la cartera."}, "text": {"en": "In the past, she did not use to look for the wallet."}},
+          "YouFormal": {"sentence": {"es": "En aquella época, usted no buscaba la cartera."}, "text": {"en": "Back then, you did not use to look for the wallet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Por aquel entonces, no buscábamos la cartera."}, "text": {"en": "At that time, we did not use to look for the wallet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todos los días en aquella época, no buscabais la cartera."}, "text": {"en": "Every day back then, you all did not use to look for the wallet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Antes, no buscaban la cartera."}, "text": {"en": "In the past, they did not use to look for the wallet."}},
+          "YouPluralFormal": {"sentence": {"es": "En aquella época, ustedes no buscaban la cartera."}, "text": {"en": "Back then, you all did not use to look for the wallet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Cuando sonó el teléfono, yo buscaba las llaves."}, "text": {"en": "When the phone rang, I was looking for keys."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Cuando sonó el teléfono, tú buscabas las llaves."}, "text": {"en": "When the phone rang, you were looking for keys."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Cuando sonó el teléfono, él buscaba las llaves."}, "text": {"en": "When the phone rang, he was looking for keys."}},
+          "She": {"sentence": {"es": "Cuando sonó el teléfono, ella buscaba las llaves."}, "text": {"en": "When the phone rang, she was looking for keys."}},
+          "YouFormal": {"sentence": {"es": "Cuando sonó el teléfono, usted buscaba las llaves."}, "text": {"en": "When the phone rang, you were looking for keys."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Cuando sonó el teléfono, nosotros buscábamos las llaves."}, "text": {"en": "When the phone rang, we were looking for keys."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Cuando sonó el teléfono, vosotros buscabais las llaves."}, "text": {"en": "When the phone rang, you all were looking for keys."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Cuando sonó el teléfono, ellos buscaban las llaves."}, "text": {"en": "When the phone rang, they were looking for keys."}},
+          "YouPluralFormal": {"sentence": {"es": "Cuando sonó el teléfono, ustedes buscaban las llaves."}, "text": {"en": "When the phone rang, you all were looking for keys."}}
+        }
+      }
+    ],
+    "nearFuture": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Mañana, yo voy a buscar las llaves."}, "text": {"en": "Tomorrow, I am going to look for keys."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Esta tarde, tú vas a buscar las llaves."}, "text": {"en": "This afternoon, you are going to look for keys."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Dentro de un rato, él va a buscar las llaves."}, "text": {"en": "In a little while, he is going to look for keys."}},
+          "She": {"sentence": {"es": "Este fin de semana, ella va a buscar las llaves."}, "text": {"en": "This weekend, she is going to look for keys."}},
+          "YouFormal": {"sentence": {"es": "En unos minutos, usted va a buscar las llaves."}, "text": {"en": "In a few minutes, you are going to look for keys."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Mañana, nosotros vamos a buscar las llaves."}, "text": {"en": "Tomorrow, we are going to look for keys."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta tarde, vosotros vais a buscar las llaves."}, "text": {"en": "This afternoon, you all are going to look for keys."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Dentro de un rato, ellos van a buscar las llaves."}, "text": {"en": "In a little while, they are going to look for keys."}},
+          "YouPluralFormal": {"sentence": {"es": "Este fin de semana, ustedes van a buscar las llaves."}, "text": {"en": "This weekend, you all are going to look for keys."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta tarde, voy a buscar el teléfono."}, "text": {"en": "This afternoon, I am going to look for the phone."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Vas a buscar el teléfono dentro de un rato?"}, "text": {"en": "Are you going to look for the phone in a little while?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él va a buscar el teléfono este fin de semana?"}, "text": {"en": "Is he going to look for the phone this weekend?"}},
+          "She": {"sentence": {"es": "¿Ella va a buscar el teléfono en unos minutos?"}, "text": {"en": "Is she going to look for the phone in a few minutes?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted va a buscar el teléfono mañana?"}, "text": {"en": "Are you going to look for the phone tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Vamos a buscar el teléfono esta tarde?"}, "text": {"en": "Are we going to look for the phone this afternoon?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Vais a buscar el teléfono dentro de un rato?"}, "text": {"en": "Are you all going to look for the phone in a little while?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Van a buscar el teléfono este fin de semana?"}, "text": {"en": "Are they going to look for the phone this weekend?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes van a buscar el teléfono en unos minutos?"}, "text": {"en": "Are you all going to look for the phone in a few minutes?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Dentro de un rato, no voy a buscar la cartera."}, "text": {"en": "In a little while, I am not going to look for the wallet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Este fin de semana, no vas a buscar la cartera."}, "text": {"en": "This weekend, you are not going to look for the wallet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En unos minutos, él no va a buscar la cartera."}, "text": {"en": "In a few minutes, he is not going to look for the wallet."}},
+          "She": {"sentence": {"es": "Mañana, ella no va a buscar la cartera."}, "text": {"en": "Tomorrow, she is not going to look for the wallet."}},
+          "YouFormal": {"sentence": {"es": "Esta tarde, usted no va a buscar la cartera."}, "text": {"en": "This afternoon, you are not going to look for the wallet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Dentro de un rato, no vamos a buscar la cartera."}, "text": {"en": "In a little while, we are not going to look for the wallet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Este fin de semana, no vais a buscar la cartera."}, "text": {"en": "This weekend, you all are not going to look for the wallet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En unos minutos, no van a buscar la cartera."}, "text": {"en": "In a few minutes, they are not going to look for the wallet."}},
+          "YouPluralFormal": {"sentence": {"es": "Mañana, ustedes no van a buscar la cartera."}, "text": {"en": "Tomorrow, you all are not going to look for the wallet."}}
         }
       }
     ],
     "futureSimple": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo buscaré las llaves mañana."
-            },
-            "text": {
-              "en": "I will look for keys tomorrow."
-            }
-          }
+          "I": {"sentence": {"es": "Esta noche, yo buscaré las llaves."}, "text": {"en": "Tonight, I will look for keys."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú buscarás las llaves mañana."
-            },
-            "text": {
-              "en": "You will look for keys tomorrow."
-            }
-          }
+          "You": {"sentence": {"es": "Mañana, tú buscarás las llaves."}, "text": {"en": "Tomorrow, you will look for keys."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él buscará las llaves mañana."
-            },
-            "text": {
-              "en": "He will look for keys tomorrow."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella buscará las llaves mañana."
-            },
-            "text": {
-              "en": "She will look for keys tomorrow."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted buscará las llaves mañana."
-            },
-            "text": {
-              "en": "You will look for keys tomorrow."
-            }
-          }
+          "He": {"sentence": {"es": "La semana que viene, él buscará las llaves."}, "text": {"en": "Next week, he will look for keys."}},
+          "She": {"sentence": {"es": "Más tarde, ella buscará las llaves."}, "text": {"en": "Later, she will look for keys."}},
+          "YouFormal": {"sentence": {"es": "Dentro de dos días, usted buscará las llaves."}, "text": {"en": "In two days, you will look for keys."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros buscaremos las llaves mañana."
-            },
-            "text": {
-              "en": "We will look for keys tomorrow."
-            }
-          }
+          "We": {"sentence": {"es": "Esta noche, nosotros buscaremos las llaves."}, "text": {"en": "Tonight, we will look for keys."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros buscaréis las llaves mañana."
-            },
-            "text": {
-              "en": "You will look for keys tomorrow."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Mañana, vosotros buscaréis las llaves."}, "text": {"en": "Tomorrow, you all will look for keys."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos buscarán las llaves mañana."
-            },
-            "text": {
-              "en": "They will look for keys tomorrow."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes buscarán las llaves mañana."
-            },
-            "text": {
-              "en": "You will look for keys tomorrow."
-            }
-          }
+          "They": {"sentence": {"es": "La semana que viene, ellos buscarán las llaves."}, "text": {"en": "Next week, they will look for keys."}},
+          "YouPluralFormal": {"sentence": {"es": "Más tarde, ustedes buscarán las llaves."}, "text": {"en": "Later, you all will look for keys."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Mañana, buscaré el teléfono."}, "text": {"en": "Tomorrow, I will look for the phone."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Buscarás el teléfono la semana que viene?"}, "text": {"en": "Will you look for the phone next week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él buscará el teléfono más tarde?"}, "text": {"en": "Will he look for the phone later?"}},
+          "She": {"sentence": {"es": "¿Ella buscará el teléfono dentro de dos días?"}, "text": {"en": "Will she look for the phone in two days?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted buscará el teléfono esta noche?"}, "text": {"en": "Will you look for the phone tonight?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Buscaremos el teléfono mañana?"}, "text": {"en": "Will we look for the phone tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Buscaréis el teléfono la semana que viene?"}, "text": {"en": "Will you all look for the phone next week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Buscarán el teléfono más tarde?"}, "text": {"en": "Will they look for the phone later?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes buscarán el teléfono dentro de dos días?"}, "text": {"en": "Will you all look for the phone in two days?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "La semana que viene, no buscaré la cartera."}, "text": {"en": "Next week, I will not look for the wallet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Más tarde, no buscarás la cartera."}, "text": {"en": "Later, you will not look for the wallet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Dentro de dos días, él no buscará la cartera."}, "text": {"en": "In two days, he will not look for the wallet."}},
+          "She": {"sentence": {"es": "Esta noche, ella no buscará la cartera."}, "text": {"en": "Tonight, she will not look for the wallet."}},
+          "YouFormal": {"sentence": {"es": "Mañana, usted no buscará la cartera."}, "text": {"en": "Tomorrow, you will not look for the wallet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "La semana que viene, no buscaremos la cartera."}, "text": {"en": "Next week, we will not look for the wallet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Más tarde, no buscaréis la cartera."}, "text": {"en": "Later, you all will not look for the wallet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Dentro de dos días, no buscarán la cartera."}, "text": {"en": "In two days, they will not look for the wallet."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta noche, ustedes no buscarán la cartera."}, "text": {"en": "Tonight, you all will not look for the wallet."}}
+        }
+      }
+    ],
+    "conditionalSimple": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Si fuera posible, yo buscaría las llaves."}, "text": {"en": "If possible, I would look for keys."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Con más tiempo, tú buscarías las llaves."}, "text": {"en": "With more time, you would look for keys."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En ese caso, él buscaría las llaves."}, "text": {"en": "In that case, he would look for keys."}},
+          "She": {"sentence": {"es": "Si fuera posible, ella buscaría las llaves."}, "text": {"en": "If possible, she would look for keys."}},
+          "YouFormal": {"sentence": {"es": "Con más tiempo, usted buscaría las llaves."}, "text": {"en": "With more time, you would look for keys."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En ese caso, nosotros buscaríamos las llaves."}, "text": {"en": "In that case, we would look for keys."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Si fuera posible, vosotros buscaríais las llaves."}, "text": {"en": "If possible, you all would look for keys."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Con más tiempo, ellos buscarían las llaves."}, "text": {"en": "With more time, they would look for keys."}},
+          "YouPluralFormal": {"sentence": {"es": "En ese caso, ustedes buscarían las llaves."}, "text": {"en": "In that case, you all would look for keys."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Con más tiempo, buscaría el teléfono."}, "text": {"en": "With more time, I would look for the phone."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Buscarías el teléfono en ese caso?"}, "text": {"en": "Would you look for the phone in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él buscaría el teléfono si fuera posible?"}, "text": {"en": "Would he look for the phone if possible?"}},
+          "She": {"sentence": {"es": "¿Ella buscaría el teléfono con más tiempo?"}, "text": {"en": "Would she look for the phone with more time?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted buscaría el teléfono en ese caso?"}, "text": {"en": "Would you look for the phone in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Buscaríamos el teléfono si fuera posible?"}, "text": {"en": "Would we look for the phone if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Buscaríais el teléfono con más tiempo?"}, "text": {"en": "Would you all look for the phone with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Buscarían el teléfono en ese caso?"}, "text": {"en": "Would they look for the phone in that case?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes buscarían el teléfono si fuera posible?"}, "text": {"en": "Would you all look for the phone if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En ese caso, no buscaría la cartera."}, "text": {"en": "In that case, I would not look for the wallet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Si fuera posible, no buscarías la cartera."}, "text": {"en": "If possible, you would not look for the wallet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Con más tiempo, él no buscaría la cartera."}, "text": {"en": "With more time, he would not look for the wallet."}},
+          "She": {"sentence": {"es": "En ese caso, ella no buscaría la cartera."}, "text": {"en": "In that case, she would not look for the wallet."}},
+          "YouFormal": {"sentence": {"es": "Si fuera posible, usted no buscaría la cartera."}, "text": {"en": "If possible, you would not look for the wallet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Con más tiempo, no buscaríamos la cartera."}, "text": {"en": "With more time, we would not look for the wallet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En ese caso, no buscaríais la cartera."}, "text": {"en": "In that case, you all would not look for the wallet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Si fuera posible, no buscarían la cartera."}, "text": {"en": "If possible, they would not look for the wallet."}},
+          "YouPluralFormal": {"sentence": {"es": "Con más tiempo, ustedes no buscarían la cartera."}, "text": {"en": "With more time, you all would not look for the wallet."}}
+        }
+      }
+    ],
+    "presentSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Es importante que yo busque las llaves."}, "text": {"en": "It is important for me to look for keys."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Es importante que tú busques las llaves."}, "text": {"en": "It is important for you to look for keys."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Es importante que él busque las llaves."}, "text": {"en": "It is important for him to look for keys."}},
+          "She": {"sentence": {"es": "Es importante que ella busque las llaves."}, "text": {"en": "It is important for her to look for keys."}},
+          "YouFormal": {"sentence": {"es": "Es importante que usted busque las llaves."}, "text": {"en": "It is important for you to look for keys."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Es importante que nosotros busquemos las llaves."}, "text": {"en": "It is important for us to look for keys."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Es importante que vosotros busquéis las llaves."}, "text": {"en": "It is important for you all to look for keys."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Es importante que ellos busquen las llaves."}, "text": {"en": "It is important for them to look for keys."}},
+          "YouPluralFormal": {"sentence": {"es": "Es importante que ustedes busquen las llaves."}, "text": {"en": "It is important for you all to look for keys."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Es necesario que busque el teléfono?"}, "text": {"en": "Is it necessary for me to look for the phone?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Es necesario que busques el teléfono?"}, "text": {"en": "Is it necessary for you to look for the phone?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Es necesario que él busque el teléfono?"}, "text": {"en": "Is it necessary for him to look for the phone?"}},
+          "She": {"sentence": {"es": "¿Es necesario que ella busque el teléfono?"}, "text": {"en": "Is it necessary for her to look for the phone?"}},
+          "YouFormal": {"sentence": {"es": "¿Es necesario que usted busque el teléfono?"}, "text": {"en": "Is it necessary for you to look for the phone?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Es necesario que busquemos el teléfono?"}, "text": {"en": "Is it necessary for us to look for the phone?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Es necesario que busquéis el teléfono?"}, "text": {"en": "Is it necessary for you all to look for the phone?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Es necesario que busquen el teléfono?"}, "text": {"en": "Is it necessary for them to look for the phone?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Es necesario que ustedes busquen el teléfono?"}, "text": {"en": "Is it necessary for you all to look for the phone?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No es necesario que busque la cartera."}, "text": {"en": "It is not necessary for me to look for the wallet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No es necesario que busques la cartera."}, "text": {"en": "It is not necessary for you to look for the wallet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No es necesario que él busque la cartera."}, "text": {"en": "It is not necessary for him to look for the wallet."}},
+          "She": {"sentence": {"es": "No es necesario que ella busque la cartera."}, "text": {"en": "It is not necessary for her to look for the wallet."}},
+          "YouFormal": {"sentence": {"es": "No es necesario que usted busque la cartera."}, "text": {"en": "It is not necessary for you to look for the wallet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No es necesario que busquemos la cartera."}, "text": {"en": "It is not necessary for us to look for the wallet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No es necesario que busquéis la cartera."}, "text": {"en": "It is not necessary for you all to look for the wallet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No es necesario que busquen la cartera."}, "text": {"en": "It is not necessary for them to look for the wallet."}},
+          "YouPluralFormal": {"sentence": {"es": "No es necesario que ustedes busquen la cartera."}, "text": {"en": "It is not necessary for you all to look for the wallet."}}
+        }
+      }
+    ],
+    "imperfectSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Era importante que yo buscara las llaves."}, "text": {"en": "It was important for me to look for keys."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Era importante que tú buscaras las llaves."}, "text": {"en": "It was important for you to look for keys."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Era importante que él buscara las llaves."}, "text": {"en": "It was important for him to look for keys."}},
+          "She": {"sentence": {"es": "Era importante que ella buscara las llaves."}, "text": {"en": "It was important for her to look for keys."}},
+          "YouFormal": {"sentence": {"es": "Era importante que usted buscara las llaves."}, "text": {"en": "It was important for you to look for keys."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Era importante que nosotros buscáramos las llaves."}, "text": {"en": "It was important for us to look for keys."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Era importante que vosotros buscarais las llaves."}, "text": {"en": "It was important for you all to look for keys."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Era importante que ellos buscaran las llaves."}, "text": {"en": "It was important for them to look for keys."}},
+          "YouPluralFormal": {"sentence": {"es": "Era importante que ustedes buscaran las llaves."}, "text": {"en": "It was important for you all to look for keys."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Era necesario que buscara el teléfono?"}, "text": {"en": "Was it necessary for me to look for the phone?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Era necesario que buscaras el teléfono?"}, "text": {"en": "Was it necessary for you to look for the phone?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Era necesario que él buscara el teléfono?"}, "text": {"en": "Was it necessary for him to look for the phone?"}},
+          "She": {"sentence": {"es": "¿Era necesario que ella buscara el teléfono?"}, "text": {"en": "Was it necessary for her to look for the phone?"}},
+          "YouFormal": {"sentence": {"es": "¿Era necesario que usted buscara el teléfono?"}, "text": {"en": "Was it necessary for you to look for the phone?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Era necesario que buscáramos el teléfono?"}, "text": {"en": "Was it necessary for us to look for the phone?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Era necesario que buscarais el teléfono?"}, "text": {"en": "Was it necessary for you all to look for the phone?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Era necesario que buscaran el teléfono?"}, "text": {"en": "Was it necessary for them to look for the phone?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Era necesario que ustedes buscaran el teléfono?"}, "text": {"en": "Was it necessary for you all to look for the phone?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No era necesario que buscara la cartera."}, "text": {"en": "It was not necessary for me to look for the wallet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No era necesario que buscaras la cartera."}, "text": {"en": "It was not necessary for you to look for the wallet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No era necesario que él buscara la cartera."}, "text": {"en": "It was not necessary for him to look for the wallet."}},
+          "She": {"sentence": {"es": "No era necesario que ella buscara la cartera."}, "text": {"en": "It was not necessary for her to look for the wallet."}},
+          "YouFormal": {"sentence": {"es": "No era necesario que usted buscara la cartera."}, "text": {"en": "It was not necessary for you to look for the wallet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No era necesario que buscáramos la cartera."}, "text": {"en": "It was not necessary for us to look for the wallet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No era necesario que buscarais la cartera."}, "text": {"en": "It was not necessary for you all to look for the wallet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No era necesario que buscaran la cartera."}, "text": {"en": "It was not necessary for them to look for the wallet."}},
+          "YouPluralFormal": {"sentence": {"es": "No era necesario que ustedes buscaran la cartera."}, "text": {"en": "It was not necessary for you all to look for the wallet."}}
         }
       }
     ]

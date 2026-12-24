@@ -9,477 +9,1459 @@
     "meaning": {
       "en": {
         "short": "to look at a photo",
-        "description": "Practice to look at a photo in present, past, and future sentences."
+        "description": "Practice this meaning in varied everyday contexts and verb forms."
       },
       "es": {
         "short": "mirar una foto",
-        "description": "Practicar mirar una foto en frases de presente, pasado y futuro."
+        "description": "Practica este significado en situaciones cotidianas y distintas formas verbales."
       }
     }
-  },
+  }
+,
   "examples": {
     "presentIndicative": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo miro una foto."
-            },
-            "text": {
-              "en": "I look at a photo."
-            }
-          }
+          "I": {"sentence": {"es": "Por lo general, yo miro una foto."}, "text": {"en": "Usually, I look at a photo."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú miras una foto."
-            },
-            "text": {
-              "en": "You look at a photo."
-            }
-          }
+          "You": {"sentence": {"es": "Normalmente, tú miras una foto."}, "text": {"en": "Normally, you look at a photo."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él mira una foto."
-            },
-            "text": {
-              "en": "He looks at a photo."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella mira una foto."
-            },
-            "text": {
-              "en": "She looks at a photo."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted mira una foto."
-            },
-            "text": {
-              "en": "You look at a photo."
-            }
-          }
+          "He": {"sentence": {"es": "A menudo, él mira una foto."}, "text": {"en": "Often, he looks at a photo."}},
+          "She": {"sentence": {"es": "A veces, ella mira una foto."}, "text": {"en": "Sometimes, she looks at a photo."}},
+          "YouFormal": {"sentence": {"es": "Por lo general, usted mira una foto."}, "text": {"en": "Usually, you look at a photo."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros miramos una foto."
-            },
-            "text": {
-              "en": "We look at a photo."
-            }
-          }
+          "We": {"sentence": {"es": "Normalmente, nosotros miramos una foto."}, "text": {"en": "Normally, we look at a photo."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros miráis una foto."
-            },
-            "text": {
-              "en": "You look at a photo."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "A menudo, vosotros miráis una foto."}, "text": {"en": "Often, you all look at a photo."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos miran una foto."
-            },
-            "text": {
-              "en": "They look at a photo."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes miran una foto."
-            },
-            "text": {
-              "en": "You look at a photo."
-            }
-          }
+          "They": {"sentence": {"es": "A veces, ellos miran una foto."}, "text": {"en": "Sometimes, they look at a photo."}},
+          "YouPluralFormal": {"sentence": {"es": "Por lo general, ustedes miran una foto."}, "text": {"en": "Usually, you all look at a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Normalmente, miro el mapa."}, "text": {"en": "Normally, I look at the map."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Miras el mapa?"}, "text": {"en": "Do you look at the map?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él mira el mapa?"}, "text": {"en": "Does he look at the map?"}},
+          "She": {"sentence": {"es": "¿Ella mira el mapa?"}, "text": {"en": "Does she look at the map?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted mira el mapa?"}, "text": {"en": "Do you look at the map?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Miramos el mapa?"}, "text": {"en": "Do we look at the map?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Miráis el mapa?"}, "text": {"en": "Do you all look at the map?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Miran el mapa?"}, "text": {"en": "Do they look at the map?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes miran el mapa?"}, "text": {"en": "Do you all look at the map?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "A menudo, no miro las fotos del viaje."}, "text": {"en": "Often, I do not look at the travel photos."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "A veces, no miras las fotos del viaje."}, "text": {"en": "Sometimes, you do not look at the travel photos."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Por lo general, él no mira las fotos del viaje."}, "text": {"en": "Usually, he does not look at the travel photos."}},
+          "She": {"sentence": {"es": "Normalmente, ella no mira las fotos del viaje."}, "text": {"en": "Normally, she does not look at the travel photos."}},
+          "YouFormal": {"sentence": {"es": "A menudo, usted no mira las fotos del viaje."}, "text": {"en": "Often, you do not look at the travel photos."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "A veces, no miramos las fotos del viaje."}, "text": {"en": "Sometimes, we do not look at the travel photos."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Por lo general, no miráis las fotos del viaje."}, "text": {"en": "Usually, you all do not look at the travel photos."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Normalmente, no miran las fotos del viaje."}, "text": {"en": "Normally, they do not look at the travel photos."}},
+          "YouPluralFormal": {"sentence": {"es": "A menudo, ustedes no miran las fotos del viaje."}, "text": {"en": "Often, you all do not look at the travel photos."}}
+        }
+      }
+    ],
+    "presentPerfect": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Últimamente, yo he mirado una foto."}, "text": {"en": "Lately, I have looked at a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Hoy, tú has mirado una foto."}, "text": {"en": "Today, you have looked at a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Esta semana, él ha mirado una foto."}, "text": {"en": "This week, he has looked at a photo."}},
+          "She": {"sentence": {"es": "Esta mañana, ella ha mirado una foto."}, "text": {"en": "This morning, she has looked at a photo."}},
+          "YouFormal": {"sentence": {"es": "Últimamente, usted ha mirado una foto."}, "text": {"en": "Lately, you have looked at a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Hoy, nosotros hemos mirado una foto."}, "text": {"en": "Today, we have looked at a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta semana, vosotros habéis mirado una foto."}, "text": {"en": "This week, you all have looked at a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Esta mañana, ellos han mirado una foto."}, "text": {"en": "This morning, they have looked at a photo."}},
+          "YouPluralFormal": {"sentence": {"es": "Últimamente, ustedes han mirado una foto."}, "text": {"en": "Lately, you all have looked at a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Hoy, he mirado el mapa."}, "text": {"en": "Today, I have looked at the map."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Has mirado el mapa esta semana?"}, "text": {"en": "Have you looked at the map this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él ha mirado el mapa esta mañana?"}, "text": {"en": "Has he looked at the map this morning?"}},
+          "She": {"sentence": {"es": "¿Ella ha mirado el mapa últimamente?"}, "text": {"en": "Has she looked at the map lately?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted ha mirado el mapa hoy?"}, "text": {"en": "Have you looked at the map today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Hemos mirado el mapa esta semana?"}, "text": {"en": "Have we looked at the map this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Habéis mirado el mapa esta mañana?"}, "text": {"en": "Have you all looked at the map this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Han mirado el mapa últimamente?"}, "text": {"en": "Have they looked at the map lately?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes han mirado el mapa hoy?"}, "text": {"en": "Have you all looked at the map today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todavía no he mirado las fotos del viaje."}, "text": {"en": "I have not looked at the travel photos yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todavía no has mirado las fotos del viaje."}, "text": {"en": "You have not looked at the travel photos yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él todavía no ha mirado las fotos del viaje."}, "text": {"en": "He has not looked at the travel photos yet."}},
+          "She": {"sentence": {"es": "Ella todavía no ha mirado las fotos del viaje."}, "text": {"en": "She has not looked at the travel photos yet."}},
+          "YouFormal": {"sentence": {"es": "Usted todavía no ha mirado las fotos del viaje."}, "text": {"en": "You have not looked at the travel photos yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todavía no hemos mirado las fotos del viaje."}, "text": {"en": "We have not looked at the travel photos yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todavía no habéis mirado las fotos del viaje."}, "text": {"en": "You all have not looked at the travel photos yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todavía no han mirado las fotos del viaje."}, "text": {"en": "They have not looked at the travel photos yet."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes todavía no han mirado las fotos del viaje."}, "text": {"en": "You all have not looked at the travel photos yet."}}
         }
       }
     ],
     "preterite": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo miré una foto ayer."
-            },
-            "text": {
-              "en": "I looked at a photo yesterday."
-            }
-          }
+          "I": {"sentence": {"es": "Anoche, yo miré una foto."}, "text": {"en": "Last night, I looked at a photo."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú miraste una foto ayer."
-            },
-            "text": {
-              "en": "You looked at a photo yesterday."
-            }
-          }
+          "You": {"sentence": {"es": "Ayer, tú miraste una foto."}, "text": {"en": "Yesterday, you looked at a photo."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él miró una foto ayer."
-            },
-            "text": {
-              "en": "He looked at a photo yesterday."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella miró una foto ayer."
-            },
-            "text": {
-              "en": "She looked at a photo yesterday."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted miró una foto ayer."
-            },
-            "text": {
-              "en": "You looked at a photo yesterday."
-            }
-          }
+          "He": {"sentence": {"es": "El lunes pasado, él miró una foto."}, "text": {"en": "Last Monday, he looked at a photo."}},
+          "She": {"sentence": {"es": "La semana pasada, ella miró una foto."}, "text": {"en": "Last week, she looked at a photo."}},
+          "YouFormal": {"sentence": {"es": "Hace dos días, usted miró una foto."}, "text": {"en": "Two days ago, you looked at a photo."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros miramos una foto ayer."
-            },
-            "text": {
-              "en": "We looked at a photo yesterday."
-            }
-          }
+          "We": {"sentence": {"es": "El otro día, nosotros miramos una foto."}, "text": {"en": "The other day, we looked at a photo."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros mirasteis una foto ayer."
-            },
-            "text": {
-              "en": "You looked at a photo yesterday."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Anoche, vosotros mirasteis una foto."}, "text": {"en": "Last night, you all looked at a photo."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos miraron una foto ayer."
-            },
-            "text": {
-              "en": "They looked at a photo yesterday."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes miraron una foto ayer."
-            },
-            "text": {
-              "en": "You looked at a photo yesterday."
-            }
-          }
+          "They": {"sentence": {"es": "Ayer, ellos miraron una foto."}, "text": {"en": "Yesterday, they looked at a photo."}},
+          "YouPluralFormal": {"sentence": {"es": "El lunes pasado, ustedes miraron una foto."}, "text": {"en": "Last Monday, you all looked at a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Ayer, miré el mapa."}, "text": {"en": "Yesterday, I looked at the map."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Miraste el mapa el lunes pasado?"}, "text": {"en": "Did you look at the map last Monday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él miró el mapa la semana pasada?"}, "text": {"en": "Did he look at the map last week?"}},
+          "She": {"sentence": {"es": "¿Ella miró el mapa hace dos días?"}, "text": {"en": "Did she look at the map two days ago?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted miró el mapa el otro día?"}, "text": {"en": "Did you look at the map the other day?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Miramos el mapa anoche?"}, "text": {"en": "Did we look at the map last night?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Mirasteis el mapa ayer?"}, "text": {"en": "Did you all look at the map yesterday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Miraron el mapa el lunes pasado?"}, "text": {"en": "Did they look at the map last Monday?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes miraron el mapa la semana pasada?"}, "text": {"en": "Did you all look at the map last week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "El lunes pasado, no miré las fotos del viaje."}, "text": {"en": "Last Monday, I did not look at the travel photos."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "La semana pasada, no miraste las fotos del viaje."}, "text": {"en": "Last week, you did not look at the travel photos."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Hace dos días, él no miró las fotos del viaje."}, "text": {"en": "Two days ago, he did not look at the travel photos."}},
+          "She": {"sentence": {"es": "El otro día, ella no miró las fotos del viaje."}, "text": {"en": "The other day, she did not look at the travel photos."}},
+          "YouFormal": {"sentence": {"es": "Anoche, usted no miró las fotos del viaje."}, "text": {"en": "Last night, you did not look at the travel photos."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Ayer, no miramos las fotos del viaje."}, "text": {"en": "Yesterday, we did not look at the travel photos."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "El lunes pasado, no mirasteis las fotos del viaje."}, "text": {"en": "Last Monday, you all did not look at the travel photos."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "La semana pasada, no miraron las fotos del viaje."}, "text": {"en": "Last week, they did not look at the travel photos."}},
+          "YouPluralFormal": {"sentence": {"es": "Hace dos días, ustedes no miraron las fotos del viaje."}, "text": {"en": "Two days ago, you all did not look at the travel photos."}}
+        }
+      }
+    ],
+    "imperfectIndicative": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todos los días en aquella época, yo miraba una foto."}, "text": {"en": "Every day back then, I used to look at a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Antes, tú mirabas una foto."}, "text": {"en": "In the past, you used to look at a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En aquella época, él miraba una foto."}, "text": {"en": "Back then, he used to look at a photo."}},
+          "She": {"sentence": {"es": "Por aquel entonces, ella miraba una foto."}, "text": {"en": "At that time, she used to look at a photo."}},
+          "YouFormal": {"sentence": {"es": "Todos los días en aquella época, usted miraba una foto."}, "text": {"en": "Every day back then, you used to look at a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Antes, nosotros mirábamos una foto."}, "text": {"en": "In the past, we used to look at a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En aquella época, vosotros mirabais una foto."}, "text": {"en": "Back then, you all used to look at a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Por aquel entonces, ellos miraban una foto."}, "text": {"en": "At that time, they used to look at a photo."}},
+          "YouPluralFormal": {"sentence": {"es": "Todos los días en aquella época, ustedes miraban una foto."}, "text": {"en": "Every day back then, you all used to look at a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Antes, miraba el mapa."}, "text": {"en": "In the past, I used to look at the map."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Mirabas el mapa en aquella época?"}, "text": {"en": "Did you use to look at the map back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él miraba el mapa por aquel entonces?"}, "text": {"en": "Did he use to look at the map at that time?"}},
+          "She": {"sentence": {"es": "¿Ella miraba el mapa todos los días en aquella época?"}, "text": {"en": "Did she use to look at the map every day back then?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted miraba el mapa antes?"}, "text": {"en": "Did you use to look at the map in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Mirábamos el mapa en aquella época?"}, "text": {"en": "Did we use to look at the map back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Mirabais el mapa por aquel entonces?"}, "text": {"en": "Did you all use to look at the map at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Miraban el mapa todos los días en aquella época?"}, "text": {"en": "Did they use to look at the map every day back then?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes miraban el mapa antes?"}, "text": {"en": "Did you all use to look at the map in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En aquella época, no miraba las fotos del viaje."}, "text": {"en": "Back then, I did not use to look at the travel photos."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Por aquel entonces, no mirabas las fotos del viaje."}, "text": {"en": "At that time, you did not use to look at the travel photos."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Todos los días en aquella época, él no miraba las fotos del viaje."}, "text": {"en": "Every day back then, he did not use to look at the travel photos."}},
+          "She": {"sentence": {"es": "Antes, ella no miraba las fotos del viaje."}, "text": {"en": "In the past, she did not use to look at the travel photos."}},
+          "YouFormal": {"sentence": {"es": "En aquella época, usted no miraba las fotos del viaje."}, "text": {"en": "Back then, you did not use to look at the travel photos."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Por aquel entonces, no mirábamos las fotos del viaje."}, "text": {"en": "At that time, we did not use to look at the travel photos."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todos los días en aquella época, no mirabais las fotos del viaje."}, "text": {"en": "Every day back then, you all did not use to look at the travel photos."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Antes, no miraban las fotos del viaje."}, "text": {"en": "In the past, they did not use to look at the travel photos."}},
+          "YouPluralFormal": {"sentence": {"es": "En aquella época, ustedes no miraban las fotos del viaje."}, "text": {"en": "Back then, you all did not use to look at the travel photos."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Cuando sonó el teléfono, yo miraba una foto."}, "text": {"en": "When the phone rang, I was looking at a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Cuando sonó el teléfono, tú mirabas una foto."}, "text": {"en": "When the phone rang, you were looking at a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Cuando sonó el teléfono, él miraba una foto."}, "text": {"en": "When the phone rang, he was looking at a photo."}},
+          "She": {"sentence": {"es": "Cuando sonó el teléfono, ella miraba una foto."}, "text": {"en": "When the phone rang, she was looking at a photo."}},
+          "YouFormal": {"sentence": {"es": "Cuando sonó el teléfono, usted miraba una foto."}, "text": {"en": "When the phone rang, you were looking at a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Cuando sonó el teléfono, nosotros mirábamos una foto."}, "text": {"en": "When the phone rang, we were looking at a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Cuando sonó el teléfono, vosotros mirabais una foto."}, "text": {"en": "When the phone rang, you all were looking at a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Cuando sonó el teléfono, ellos miraban una foto."}, "text": {"en": "When the phone rang, they were looking at a photo."}},
+          "YouPluralFormal": {"sentence": {"es": "Cuando sonó el teléfono, ustedes miraban una foto."}, "text": {"en": "When the phone rang, you all were looking at a photo."}}
+        }
+      }
+    ],
+    "nearFuture": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En unos minutos, yo voy a mirar una foto."}, "text": {"en": "In a few minutes, I am going to look at a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Mañana, tú vas a mirar una foto."}, "text": {"en": "Tomorrow, you are going to look at a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Esta tarde, él va a mirar una foto."}, "text": {"en": "This afternoon, he is going to look at a photo."}},
+          "She": {"sentence": {"es": "Dentro de un rato, ella va a mirar una foto."}, "text": {"en": "In a little while, she is going to look at a photo."}},
+          "YouFormal": {"sentence": {"es": "Este fin de semana, usted va a mirar una foto."}, "text": {"en": "This weekend, you are going to look at a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En unos minutos, nosotros vamos a mirar una foto."}, "text": {"en": "In a few minutes, we are going to look at a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Mañana, vosotros vais a mirar una foto."}, "text": {"en": "Tomorrow, you all are going to look at a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Esta tarde, ellos van a mirar una foto."}, "text": {"en": "This afternoon, they are going to look at a photo."}},
+          "YouPluralFormal": {"sentence": {"es": "Dentro de un rato, ustedes van a mirar una foto."}, "text": {"en": "In a little while, you all are going to look at a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Mañana, voy a mirar el mapa."}, "text": {"en": "Tomorrow, I am going to look at the map."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Vas a mirar el mapa esta tarde?"}, "text": {"en": "Are you going to look at the map this afternoon?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él va a mirar el mapa dentro de un rato?"}, "text": {"en": "Is he going to look at the map in a little while?"}},
+          "She": {"sentence": {"es": "¿Ella va a mirar el mapa este fin de semana?"}, "text": {"en": "Is she going to look at the map this weekend?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted va a mirar el mapa en unos minutos?"}, "text": {"en": "Are you going to look at the map in a few minutes?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Vamos a mirar el mapa mañana?"}, "text": {"en": "Are we going to look at the map tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Vais a mirar el mapa esta tarde?"}, "text": {"en": "Are you all going to look at the map this afternoon?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Van a mirar el mapa dentro de un rato?"}, "text": {"en": "Are they going to look at the map in a little while?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes van a mirar el mapa este fin de semana?"}, "text": {"en": "Are you all going to look at the map this weekend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta tarde, no voy a mirar las fotos del viaje."}, "text": {"en": "This afternoon, I am not going to look at the travel photos."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Dentro de un rato, no vas a mirar las fotos del viaje."}, "text": {"en": "In a little while, you are not going to look at the travel photos."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Este fin de semana, él no va a mirar las fotos del viaje."}, "text": {"en": "This weekend, he is not going to look at the travel photos."}},
+          "She": {"sentence": {"es": "En unos minutos, ella no va a mirar las fotos del viaje."}, "text": {"en": "In a few minutes, she is not going to look at the travel photos."}},
+          "YouFormal": {"sentence": {"es": "Mañana, usted no va a mirar las fotos del viaje."}, "text": {"en": "Tomorrow, you are not going to look at the travel photos."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Esta tarde, no vamos a mirar las fotos del viaje."}, "text": {"en": "This afternoon, we are not going to look at the travel photos."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Dentro de un rato, no vais a mirar las fotos del viaje."}, "text": {"en": "In a little while, you all are not going to look at the travel photos."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Este fin de semana, no van a mirar las fotos del viaje."}, "text": {"en": "This weekend, they are not going to look at the travel photos."}},
+          "YouPluralFormal": {"sentence": {"es": "En unos minutos, ustedes no van a mirar las fotos del viaje."}, "text": {"en": "In a few minutes, you all are not going to look at the travel photos."}}
         }
       }
     ],
     "futureSimple": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo miraré una foto mañana."
-            },
-            "text": {
-              "en": "I will look at a photo tomorrow."
-            }
-          }
+          "I": {"sentence": {"es": "Dentro de dos días, yo miraré una foto."}, "text": {"en": "In two days, I will look at a photo."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú mirarás una foto mañana."
-            },
-            "text": {
-              "en": "You will look at a photo tomorrow."
-            }
-          }
+          "You": {"sentence": {"es": "Esta noche, tú mirarás una foto."}, "text": {"en": "Tonight, you will look at a photo."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él mirará una foto mañana."
-            },
-            "text": {
-              "en": "He will look at a photo tomorrow."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella mirará una foto mañana."
-            },
-            "text": {
-              "en": "She will look at a photo tomorrow."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted mirará una foto mañana."
-            },
-            "text": {
-              "en": "You will look at a photo tomorrow."
-            }
-          }
+          "He": {"sentence": {"es": "Mañana, él mirará una foto."}, "text": {"en": "Tomorrow, he will look at a photo."}},
+          "She": {"sentence": {"es": "La semana que viene, ella mirará una foto."}, "text": {"en": "Next week, she will look at a photo."}},
+          "YouFormal": {"sentence": {"es": "Más tarde, usted mirará una foto."}, "text": {"en": "Later, you will look at a photo."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros miraremos una foto mañana."
-            },
-            "text": {
-              "en": "We will look at a photo tomorrow."
-            }
-          }
+          "We": {"sentence": {"es": "Dentro de dos días, nosotros miraremos una foto."}, "text": {"en": "In two days, we will look at a photo."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros miraréis una foto mañana."
-            },
-            "text": {
-              "en": "You will look at a photo tomorrow."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Esta noche, vosotros miraréis una foto."}, "text": {"en": "Tonight, you all will look at a photo."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos mirarán una foto mañana."
-            },
-            "text": {
-              "en": "They will look at a photo tomorrow."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes mirarán una foto mañana."
-            },
-            "text": {
-              "en": "You will look at a photo tomorrow."
-            }
-          }
+          "They": {"sentence": {"es": "Mañana, ellos mirarán una foto."}, "text": {"en": "Tomorrow, they will look at a photo."}},
+          "YouPluralFormal": {"sentence": {"es": "La semana que viene, ustedes mirarán una foto."}, "text": {"en": "Next week, you all will look at a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta noche, miraré el mapa."}, "text": {"en": "Tonight, I will look at the map."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Mirarás el mapa mañana?"}, "text": {"en": "Will you look at the map tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él mirará el mapa la semana que viene?"}, "text": {"en": "Will he look at the map next week?"}},
+          "She": {"sentence": {"es": "¿Ella mirará el mapa más tarde?"}, "text": {"en": "Will she look at the map later?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted mirará el mapa dentro de dos días?"}, "text": {"en": "Will you look at the map in two days?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Miraremos el mapa esta noche?"}, "text": {"en": "Will we look at the map tonight?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Miraréis el mapa mañana?"}, "text": {"en": "Will you all look at the map tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Mirarán el mapa la semana que viene?"}, "text": {"en": "Will they look at the map next week?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes mirarán el mapa más tarde?"}, "text": {"en": "Will you all look at the map later?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Mañana, no miraré las fotos del viaje."}, "text": {"en": "Tomorrow, I will not look at the travel photos."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "La semana que viene, no mirarás las fotos del viaje."}, "text": {"en": "Next week, you will not look at the travel photos."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Más tarde, él no mirará las fotos del viaje."}, "text": {"en": "Later, he will not look at the travel photos."}},
+          "She": {"sentence": {"es": "Dentro de dos días, ella no mirará las fotos del viaje."}, "text": {"en": "In two days, she will not look at the travel photos."}},
+          "YouFormal": {"sentence": {"es": "Esta noche, usted no mirará las fotos del viaje."}, "text": {"en": "Tonight, you will not look at the travel photos."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Mañana, no miraremos las fotos del viaje."}, "text": {"en": "Tomorrow, we will not look at the travel photos."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "La semana que viene, no miraréis las fotos del viaje."}, "text": {"en": "Next week, you all will not look at the travel photos."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Más tarde, no mirarán las fotos del viaje."}, "text": {"en": "Later, they will not look at the travel photos."}},
+          "YouPluralFormal": {"sentence": {"es": "Dentro de dos días, ustedes no mirarán las fotos del viaje."}, "text": {"en": "In two days, you all will not look at the travel photos."}}
+        }
+      }
+    ],
+    "conditionalSimple": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Con más tiempo, yo miraría una foto."}, "text": {"en": "With more time, I would look at a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En ese caso, tú mirarías una foto."}, "text": {"en": "In that case, you would look at a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Si fuera posible, él miraría una foto."}, "text": {"en": "If possible, he would look at a photo."}},
+          "She": {"sentence": {"es": "Con más tiempo, ella miraría una foto."}, "text": {"en": "With more time, she would look at a photo."}},
+          "YouFormal": {"sentence": {"es": "En ese caso, usted miraría una foto."}, "text": {"en": "In that case, you would look at a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Si fuera posible, nosotros miraríamos una foto."}, "text": {"en": "If possible, we would look at a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Con más tiempo, vosotros miraríais una foto."}, "text": {"en": "With more time, you all would look at a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En ese caso, ellos mirarían una foto."}, "text": {"en": "In that case, they would look at a photo."}},
+          "YouPluralFormal": {"sentence": {"es": "Si fuera posible, ustedes mirarían una foto."}, "text": {"en": "If possible, you all would look at a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En ese caso, miraría el mapa."}, "text": {"en": "In that case, I would look at the map."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Mirarías el mapa si fuera posible?"}, "text": {"en": "Would you look at the map if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él miraría el mapa con más tiempo?"}, "text": {"en": "Would he look at the map with more time?"}},
+          "She": {"sentence": {"es": "¿Ella miraría el mapa en ese caso?"}, "text": {"en": "Would she look at the map in that case?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted miraría el mapa si fuera posible?"}, "text": {"en": "Would you look at the map if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Miraríamos el mapa con más tiempo?"}, "text": {"en": "Would we look at the map with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Miraríais el mapa en ese caso?"}, "text": {"en": "Would you all look at the map in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Mirarían el mapa si fuera posible?"}, "text": {"en": "Would they look at the map if possible?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes mirarían el mapa con más tiempo?"}, "text": {"en": "Would you all look at the map with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Si fuera posible, no miraría las fotos del viaje."}, "text": {"en": "If possible, I would not look at the travel photos."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Con más tiempo, no mirarías las fotos del viaje."}, "text": {"en": "With more time, you would not look at the travel photos."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En ese caso, él no miraría las fotos del viaje."}, "text": {"en": "In that case, he would not look at the travel photos."}},
+          "She": {"sentence": {"es": "Si fuera posible, ella no miraría las fotos del viaje."}, "text": {"en": "If possible, she would not look at the travel photos."}},
+          "YouFormal": {"sentence": {"es": "Con más tiempo, usted no miraría las fotos del viaje."}, "text": {"en": "With more time, you would not look at the travel photos."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En ese caso, no miraríamos las fotos del viaje."}, "text": {"en": "In that case, we would not look at the travel photos."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Si fuera posible, no miraríais las fotos del viaje."}, "text": {"en": "If possible, you all would not look at the travel photos."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Con más tiempo, no mirarían las fotos del viaje."}, "text": {"en": "With more time, they would not look at the travel photos."}},
+          "YouPluralFormal": {"sentence": {"es": "En ese caso, ustedes no mirarían las fotos del viaje."}, "text": {"en": "In that case, you all would not look at the travel photos."}}
+        }
+      }
+    ],
+    "presentSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Es importante que yo mire una foto."}, "text": {"en": "It is important for me to look at a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Es importante que tú mires una foto."}, "text": {"en": "It is important for you to look at a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Es importante que él mire una foto."}, "text": {"en": "It is important for him to look at a photo."}},
+          "She": {"sentence": {"es": "Es importante que ella mire una foto."}, "text": {"en": "It is important for her to look at a photo."}},
+          "YouFormal": {"sentence": {"es": "Es importante que usted mire una foto."}, "text": {"en": "It is important for you to look at a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Es importante que nosotros miremos una foto."}, "text": {"en": "It is important for us to look at a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Es importante que vosotros miréis una foto."}, "text": {"en": "It is important for you all to look at a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Es importante que ellos miren una foto."}, "text": {"en": "It is important for them to look at a photo."}},
+          "YouPluralFormal": {"sentence": {"es": "Es importante que ustedes miren una foto."}, "text": {"en": "It is important for you all to look at a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Es necesario que mire el mapa?"}, "text": {"en": "Is it necessary for me to look at the map?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Es necesario que mires el mapa?"}, "text": {"en": "Is it necessary for you to look at the map?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Es necesario que él mire el mapa?"}, "text": {"en": "Is it necessary for him to look at the map?"}},
+          "She": {"sentence": {"es": "¿Es necesario que ella mire el mapa?"}, "text": {"en": "Is it necessary for her to look at the map?"}},
+          "YouFormal": {"sentence": {"es": "¿Es necesario que usted mire el mapa?"}, "text": {"en": "Is it necessary for you to look at the map?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Es necesario que miremos el mapa?"}, "text": {"en": "Is it necessary for us to look at the map?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Es necesario que miréis el mapa?"}, "text": {"en": "Is it necessary for you all to look at the map?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Es necesario que miren el mapa?"}, "text": {"en": "Is it necessary for them to look at the map?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Es necesario que ustedes miren el mapa?"}, "text": {"en": "Is it necessary for you all to look at the map?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No es necesario que mire las fotos del viaje."}, "text": {"en": "It is not necessary for me to look at the travel photos."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No es necesario que mires las fotos del viaje."}, "text": {"en": "It is not necessary for you to look at the travel photos."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No es necesario que él mire las fotos del viaje."}, "text": {"en": "It is not necessary for him to look at the travel photos."}},
+          "She": {"sentence": {"es": "No es necesario que ella mire las fotos del viaje."}, "text": {"en": "It is not necessary for her to look at the travel photos."}},
+          "YouFormal": {"sentence": {"es": "No es necesario que usted mire las fotos del viaje."}, "text": {"en": "It is not necessary for you to look at the travel photos."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No es necesario que miremos las fotos del viaje."}, "text": {"en": "It is not necessary for us to look at the travel photos."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No es necesario que miréis las fotos del viaje."}, "text": {"en": "It is not necessary for you all to look at the travel photos."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No es necesario que miren las fotos del viaje."}, "text": {"en": "It is not necessary for them to look at the travel photos."}},
+          "YouPluralFormal": {"sentence": {"es": "No es necesario que ustedes miren las fotos del viaje."}, "text": {"en": "It is not necessary for you all to look at the travel photos."}}
+        }
+      }
+    ],
+    "imperfectSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Era importante que yo mirara una foto."}, "text": {"en": "It was important for me to look at a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Era importante que tú miraras una foto."}, "text": {"en": "It was important for you to look at a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Era importante que él mirara una foto."}, "text": {"en": "It was important for him to look at a photo."}},
+          "She": {"sentence": {"es": "Era importante que ella mirara una foto."}, "text": {"en": "It was important for her to look at a photo."}},
+          "YouFormal": {"sentence": {"es": "Era importante que usted mirara una foto."}, "text": {"en": "It was important for you to look at a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Era importante que nosotros miráramos una foto."}, "text": {"en": "It was important for us to look at a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Era importante que vosotros mirarais una foto."}, "text": {"en": "It was important for you all to look at a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Era importante que ellos miraran una foto."}, "text": {"en": "It was important for them to look at a photo."}},
+          "YouPluralFormal": {"sentence": {"es": "Era importante que ustedes miraran una foto."}, "text": {"en": "It was important for you all to look at a photo."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Era necesario que mirara el mapa?"}, "text": {"en": "Was it necessary for me to look at the map?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Era necesario que miraras el mapa?"}, "text": {"en": "Was it necessary for you to look at the map?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Era necesario que él mirara el mapa?"}, "text": {"en": "Was it necessary for him to look at the map?"}},
+          "She": {"sentence": {"es": "¿Era necesario que ella mirara el mapa?"}, "text": {"en": "Was it necessary for her to look at the map?"}},
+          "YouFormal": {"sentence": {"es": "¿Era necesario que usted mirara el mapa?"}, "text": {"en": "Was it necessary for you to look at the map?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Era necesario que miráramos el mapa?"}, "text": {"en": "Was it necessary for us to look at the map?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Era necesario que mirarais el mapa?"}, "text": {"en": "Was it necessary for you all to look at the map?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Era necesario que miraran el mapa?"}, "text": {"en": "Was it necessary for them to look at the map?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Era necesario que ustedes miraran el mapa?"}, "text": {"en": "Was it necessary for you all to look at the map?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No era necesario que mirara las fotos del viaje."}, "text": {"en": "It was not necessary for me to look at the travel photos."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No era necesario que miraras las fotos del viaje."}, "text": {"en": "It was not necessary for you to look at the travel photos."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No era necesario que él mirara las fotos del viaje."}, "text": {"en": "It was not necessary for him to look at the travel photos."}},
+          "She": {"sentence": {"es": "No era necesario que ella mirara las fotos del viaje."}, "text": {"en": "It was not necessary for her to look at the travel photos."}},
+          "YouFormal": {"sentence": {"es": "No era necesario que usted mirara las fotos del viaje."}, "text": {"en": "It was not necessary for you to look at the travel photos."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No era necesario que miráramos las fotos del viaje."}, "text": {"en": "It was not necessary for us to look at the travel photos."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No era necesario que mirarais las fotos del viaje."}, "text": {"en": "It was not necessary for you all to look at the travel photos."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No era necesario que miraran las fotos del viaje."}, "text": {"en": "It was not necessary for them to look at the travel photos."}},
+          "YouPluralFormal": {"sentence": {"es": "No era necesario que ustedes miraran las fotos del viaje."}, "text": {"en": "It was not necessary for you all to look at the travel photos."}}
         }
       }
     ]

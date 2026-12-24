@@ -9,477 +9,1459 @@
     "meaning": {
       "en": {
         "short": "to cook dinner",
-        "description": "Practice to cook dinner in present, past, and future sentences."
+        "description": "Practice this meaning in varied everyday contexts and verb forms."
       },
       "es": {
         "short": "cocinar la cena",
-        "description": "Practicar cocinar la cena en frases de presente, pasado y futuro."
+        "description": "Practica este significado en situaciones cotidianas y distintas formas verbales."
       }
     }
-  },
+  }
+,
   "examples": {
     "presentIndicative": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo cocino la cena."
-            },
-            "text": {
-              "en": "I cook dinner."
-            }
-          }
+          "I": {"sentence": {"es": "Por lo general, yo cocino la cena."}, "text": {"en": "Usually, I cook dinner."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú cocinas la cena."
-            },
-            "text": {
-              "en": "You cook dinner."
-            }
-          }
+          "You": {"sentence": {"es": "Normalmente, tú cocinas la cena."}, "text": {"en": "Normally, you cook dinner."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él cocina la cena."
-            },
-            "text": {
-              "en": "He cooks dinner."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella cocina la cena."
-            },
-            "text": {
-              "en": "She cooks dinner."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted cocina la cena."
-            },
-            "text": {
-              "en": "You cook dinner."
-            }
-          }
+          "He": {"sentence": {"es": "A menudo, él cocina la cena."}, "text": {"en": "Often, he cooks dinner."}},
+          "She": {"sentence": {"es": "A veces, ella cocina la cena."}, "text": {"en": "Sometimes, she cooks dinner."}},
+          "YouFormal": {"sentence": {"es": "Por lo general, usted cocina la cena."}, "text": {"en": "Usually, you cook dinner."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros cocinamos la cena."
-            },
-            "text": {
-              "en": "We cook dinner."
-            }
-          }
+          "We": {"sentence": {"es": "Normalmente, nosotros cocinamos la cena."}, "text": {"en": "Normally, we cook dinner."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros cocináis la cena."
-            },
-            "text": {
-              "en": "You cook dinner."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "A menudo, vosotros cocináis la cena."}, "text": {"en": "Often, you all cook dinner."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos cocinan la cena."
-            },
-            "text": {
-              "en": "They cook dinner."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes cocinan la cena."
-            },
-            "text": {
-              "en": "You cook dinner."
-            }
-          }
+          "They": {"sentence": {"es": "A veces, ellos cocinan la cena."}, "text": {"en": "Sometimes, they cook dinner."}},
+          "YouPluralFormal": {"sentence": {"es": "Por lo general, ustedes cocinan la cena."}, "text": {"en": "Usually, you all cook dinner."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Normalmente, cocino pasta."}, "text": {"en": "Normally, I cook pasta."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Cocinas pasta?"}, "text": {"en": "Do you cook pasta?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él cocina pasta?"}, "text": {"en": "Does he cook pasta?"}},
+          "She": {"sentence": {"es": "¿Ella cocina pasta?"}, "text": {"en": "Does she cook pasta?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted cocina pasta?"}, "text": {"en": "Do you cook pasta?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Cocinamos pasta?"}, "text": {"en": "Do we cook pasta?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Cocináis pasta?"}, "text": {"en": "Do you all cook pasta?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Cocinan pasta?"}, "text": {"en": "Do they cook pasta?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes cocinan pasta?"}, "text": {"en": "Do you all cook pasta?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "A menudo, no cocino para la familia."}, "text": {"en": "Often, I do not cook for the family."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "A veces, no cocinas para la familia."}, "text": {"en": "Sometimes, you do not cook for the family."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Por lo general, él no cocina para la familia."}, "text": {"en": "Usually, he does not cook for the family."}},
+          "She": {"sentence": {"es": "Normalmente, ella no cocina para la familia."}, "text": {"en": "Normally, she does not cook for the family."}},
+          "YouFormal": {"sentence": {"es": "A menudo, usted no cocina para la familia."}, "text": {"en": "Often, you do not cook for the family."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "A veces, no cocinamos para la familia."}, "text": {"en": "Sometimes, we do not cook for the family."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Por lo general, no cocináis para la familia."}, "text": {"en": "Usually, you all do not cook for the family."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Normalmente, no cocinan para la familia."}, "text": {"en": "Normally, they do not cook for the family."}},
+          "YouPluralFormal": {"sentence": {"es": "A menudo, ustedes no cocinan para la familia."}, "text": {"en": "Often, you all do not cook for the family."}}
+        }
+      }
+    ],
+    "presentPerfect": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Últimamente, yo he cocinado la cena."}, "text": {"en": "Lately, I have cooked dinner."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Hoy, tú has cocinado la cena."}, "text": {"en": "Today, you have cooked dinner."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Esta semana, él ha cocinado la cena."}, "text": {"en": "This week, he has cooked dinner."}},
+          "She": {"sentence": {"es": "Esta mañana, ella ha cocinado la cena."}, "text": {"en": "This morning, she has cooked dinner."}},
+          "YouFormal": {"sentence": {"es": "Últimamente, usted ha cocinado la cena."}, "text": {"en": "Lately, you have cooked dinner."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Hoy, nosotros hemos cocinado la cena."}, "text": {"en": "Today, we have cooked dinner."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta semana, vosotros habéis cocinado la cena."}, "text": {"en": "This week, you all have cooked dinner."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Esta mañana, ellos han cocinado la cena."}, "text": {"en": "This morning, they have cooked dinner."}},
+          "YouPluralFormal": {"sentence": {"es": "Últimamente, ustedes han cocinado la cena."}, "text": {"en": "Lately, you all have cooked dinner."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Hoy, he cocinado pasta."}, "text": {"en": "Today, I have cooked pasta."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Has cocinado pasta esta semana?"}, "text": {"en": "Have you cooked pasta this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él ha cocinado pasta esta mañana?"}, "text": {"en": "Has he cooked pasta this morning?"}},
+          "She": {"sentence": {"es": "¿Ella ha cocinado pasta últimamente?"}, "text": {"en": "Has she cooked pasta lately?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted ha cocinado pasta hoy?"}, "text": {"en": "Have you cooked pasta today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Hemos cocinado pasta esta semana?"}, "text": {"en": "Have we cooked pasta this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Habéis cocinado pasta esta mañana?"}, "text": {"en": "Have you all cooked pasta this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Han cocinado pasta últimamente?"}, "text": {"en": "Have they cooked pasta lately?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes han cocinado pasta hoy?"}, "text": {"en": "Have you all cooked pasta today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todavía no he cocinado para la familia."}, "text": {"en": "I have not cooked for the family yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todavía no has cocinado para la familia."}, "text": {"en": "You have not cooked for the family yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él todavía no ha cocinado para la familia."}, "text": {"en": "He has not cooked for the family yet."}},
+          "She": {"sentence": {"es": "Ella todavía no ha cocinado para la familia."}, "text": {"en": "She has not cooked for the family yet."}},
+          "YouFormal": {"sentence": {"es": "Usted todavía no ha cocinado para la familia."}, "text": {"en": "You have not cooked for the family yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todavía no hemos cocinado para la familia."}, "text": {"en": "We have not cooked for the family yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todavía no habéis cocinado para la familia."}, "text": {"en": "You all have not cooked for the family yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todavía no han cocinado para la familia."}, "text": {"en": "They have not cooked for the family yet."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes todavía no han cocinado para la familia."}, "text": {"en": "You all have not cooked for the family yet."}}
         }
       }
     ],
     "preterite": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo cociné la cena ayer."
-            },
-            "text": {
-              "en": "I cooked dinner yesterday."
-            }
-          }
+          "I": {"sentence": {"es": "Anoche, yo cociné la cena."}, "text": {"en": "Last night, I cooked dinner."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú cocinaste la cena ayer."
-            },
-            "text": {
-              "en": "You cooked dinner yesterday."
-            }
-          }
+          "You": {"sentence": {"es": "Ayer, tú cocinaste la cena."}, "text": {"en": "Yesterday, you cooked dinner."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él cocinó la cena ayer."
-            },
-            "text": {
-              "en": "He cooked dinner yesterday."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella cocinó la cena ayer."
-            },
-            "text": {
-              "en": "She cooked dinner yesterday."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted cocinó la cena ayer."
-            },
-            "text": {
-              "en": "You cooked dinner yesterday."
-            }
-          }
+          "He": {"sentence": {"es": "El lunes pasado, él cocinó la cena."}, "text": {"en": "Last Monday, he cooked dinner."}},
+          "She": {"sentence": {"es": "La semana pasada, ella cocinó la cena."}, "text": {"en": "Last week, she cooked dinner."}},
+          "YouFormal": {"sentence": {"es": "Hace dos días, usted cocinó la cena."}, "text": {"en": "Two days ago, you cooked dinner."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros cocinamos la cena ayer."
-            },
-            "text": {
-              "en": "We cooked dinner yesterday."
-            }
-          }
+          "We": {"sentence": {"es": "El otro día, nosotros cocinamos la cena."}, "text": {"en": "The other day, we cooked dinner."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros cocinasteis la cena ayer."
-            },
-            "text": {
-              "en": "You cooked dinner yesterday."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Anoche, vosotros cocinasteis la cena."}, "text": {"en": "Last night, you all cooked dinner."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos cocinaron la cena ayer."
-            },
-            "text": {
-              "en": "They cooked dinner yesterday."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes cocinaron la cena ayer."
-            },
-            "text": {
-              "en": "You cooked dinner yesterday."
-            }
-          }
+          "They": {"sentence": {"es": "Ayer, ellos cocinaron la cena."}, "text": {"en": "Yesterday, they cooked dinner."}},
+          "YouPluralFormal": {"sentence": {"es": "El lunes pasado, ustedes cocinaron la cena."}, "text": {"en": "Last Monday, you all cooked dinner."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Ayer, cociné pasta."}, "text": {"en": "Yesterday, I cooked pasta."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Cocinaste pasta el lunes pasado?"}, "text": {"en": "Did you cook pasta last Monday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él cocinó pasta la semana pasada?"}, "text": {"en": "Did he cook pasta last week?"}},
+          "She": {"sentence": {"es": "¿Ella cocinó pasta hace dos días?"}, "text": {"en": "Did she cook pasta two days ago?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted cocinó pasta el otro día?"}, "text": {"en": "Did you cook pasta the other day?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Cocinamos pasta anoche?"}, "text": {"en": "Did we cook pasta last night?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Cocinasteis pasta ayer?"}, "text": {"en": "Did you all cook pasta yesterday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Cocinaron pasta el lunes pasado?"}, "text": {"en": "Did they cook pasta last Monday?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes cocinaron pasta la semana pasada?"}, "text": {"en": "Did you all cook pasta last week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "El lunes pasado, no cociné para la familia."}, "text": {"en": "Last Monday, I did not cook for the family."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "La semana pasada, no cocinaste para la familia."}, "text": {"en": "Last week, you did not cook for the family."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Hace dos días, él no cocinó para la familia."}, "text": {"en": "Two days ago, he did not cook for the family."}},
+          "She": {"sentence": {"es": "El otro día, ella no cocinó para la familia."}, "text": {"en": "The other day, she did not cook for the family."}},
+          "YouFormal": {"sentence": {"es": "Anoche, usted no cocinó para la familia."}, "text": {"en": "Last night, you did not cook for the family."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Ayer, no cocinamos para la familia."}, "text": {"en": "Yesterday, we did not cook for the family."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "El lunes pasado, no cocinasteis para la familia."}, "text": {"en": "Last Monday, you all did not cook for the family."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "La semana pasada, no cocinaron para la familia."}, "text": {"en": "Last week, they did not cook for the family."}},
+          "YouPluralFormal": {"sentence": {"es": "Hace dos días, ustedes no cocinaron para la familia."}, "text": {"en": "Two days ago, you all did not cook for the family."}}
+        }
+      }
+    ],
+    "imperfectIndicative": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todos los días en aquella época, yo cocinaba la cena."}, "text": {"en": "Every day back then, I used to cook dinner."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Antes, tú cocinabas la cena."}, "text": {"en": "In the past, you used to cook dinner."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En aquella época, él cocinaba la cena."}, "text": {"en": "Back then, he used to cook dinner."}},
+          "She": {"sentence": {"es": "Por aquel entonces, ella cocinaba la cena."}, "text": {"en": "At that time, she used to cook dinner."}},
+          "YouFormal": {"sentence": {"es": "Todos los días en aquella época, usted cocinaba la cena."}, "text": {"en": "Every day back then, you used to cook dinner."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Antes, nosotros cocinábamos la cena."}, "text": {"en": "In the past, we used to cook dinner."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En aquella época, vosotros cocinabais la cena."}, "text": {"en": "Back then, you all used to cook dinner."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Por aquel entonces, ellos cocinaban la cena."}, "text": {"en": "At that time, they used to cook dinner."}},
+          "YouPluralFormal": {"sentence": {"es": "Todos los días en aquella época, ustedes cocinaban la cena."}, "text": {"en": "Every day back then, you all used to cook dinner."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Antes, cocinaba pasta."}, "text": {"en": "In the past, I used to cook pasta."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Cocinabas pasta en aquella época?"}, "text": {"en": "Did you use to cook pasta back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él cocinaba pasta por aquel entonces?"}, "text": {"en": "Did he use to cook pasta at that time?"}},
+          "She": {"sentence": {"es": "¿Ella cocinaba pasta todos los días en aquella época?"}, "text": {"en": "Did she use to cook pasta every day back then?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted cocinaba pasta antes?"}, "text": {"en": "Did you use to cook pasta in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Cocinábamos pasta en aquella época?"}, "text": {"en": "Did we use to cook pasta back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Cocinabais pasta por aquel entonces?"}, "text": {"en": "Did you all use to cook pasta at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Cocinaban pasta todos los días en aquella época?"}, "text": {"en": "Did they use to cook pasta every day back then?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes cocinaban pasta antes?"}, "text": {"en": "Did you all use to cook pasta in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En aquella época, no cocinaba para la familia."}, "text": {"en": "Back then, I did not use to cook for the family."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Por aquel entonces, no cocinabas para la familia."}, "text": {"en": "At that time, you did not use to cook for the family."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Todos los días en aquella época, él no cocinaba para la familia."}, "text": {"en": "Every day back then, he did not use to cook for the family."}},
+          "She": {"sentence": {"es": "Antes, ella no cocinaba para la familia."}, "text": {"en": "In the past, she did not use to cook for the family."}},
+          "YouFormal": {"sentence": {"es": "En aquella época, usted no cocinaba para la familia."}, "text": {"en": "Back then, you did not use to cook for the family."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Por aquel entonces, no cocinábamos para la familia."}, "text": {"en": "At that time, we did not use to cook for the family."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todos los días en aquella época, no cocinabais para la familia."}, "text": {"en": "Every day back then, you all did not use to cook for the family."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Antes, no cocinaban para la familia."}, "text": {"en": "In the past, they did not use to cook for the family."}},
+          "YouPluralFormal": {"sentence": {"es": "En aquella época, ustedes no cocinaban para la familia."}, "text": {"en": "Back then, you all did not use to cook for the family."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Cuando sonó el teléfono, yo cocinaba la cena."}, "text": {"en": "When the phone rang, I was cooking dinner."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Cuando sonó el teléfono, tú cocinabas la cena."}, "text": {"en": "When the phone rang, you were cooking dinner."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Cuando sonó el teléfono, él cocinaba la cena."}, "text": {"en": "When the phone rang, he was cooking dinner."}},
+          "She": {"sentence": {"es": "Cuando sonó el teléfono, ella cocinaba la cena."}, "text": {"en": "When the phone rang, she was cooking dinner."}},
+          "YouFormal": {"sentence": {"es": "Cuando sonó el teléfono, usted cocinaba la cena."}, "text": {"en": "When the phone rang, you were cooking dinner."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Cuando sonó el teléfono, nosotros cocinábamos la cena."}, "text": {"en": "When the phone rang, we were cooking dinner."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Cuando sonó el teléfono, vosotros cocinabais la cena."}, "text": {"en": "When the phone rang, you all were cooking dinner."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Cuando sonó el teléfono, ellos cocinaban la cena."}, "text": {"en": "When the phone rang, they were cooking dinner."}},
+          "YouPluralFormal": {"sentence": {"es": "Cuando sonó el teléfono, ustedes cocinaban la cena."}, "text": {"en": "When the phone rang, you all were cooking dinner."}}
+        }
+      }
+    ],
+    "nearFuture": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Mañana, yo voy a cocinar la cena."}, "text": {"en": "Tomorrow, I am going to cook dinner."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Mañana, tú vas a cocinar la cena."}, "text": {"en": "Tomorrow, you are going to cook dinner."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Mañana, él va a cocinar la cena."}, "text": {"en": "Tomorrow, he is going to cook dinner."}},
+          "She": {"sentence": {"es": "Mañana, ella va a cocinar la cena."}, "text": {"en": "Tomorrow, she is going to cook dinner."}},
+          "YouFormal": {"sentence": {"es": "Mañana, usted va a cocinar la cena."}, "text": {"en": "Tomorrow, you are going to cook dinner."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Mañana, nosotros vamos a cocinar la cena."}, "text": {"en": "Tomorrow, we are going to cook dinner."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Mañana, vosotros vais a cocinar la cena."}, "text": {"en": "Tomorrow, you all are going to cook dinner."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Mañana, ellos van a cocinar la cena."}, "text": {"en": "Tomorrow, they are going to cook dinner."}},
+          "YouPluralFormal": {"sentence": {"es": "Mañana, ustedes van a cocinar la cena."}, "text": {"en": "Tomorrow, you all are going to cook dinner."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Este fin de semana, voy a cocinar pasta."}, "text": {"en": "This weekend, I am going to cook pasta."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Vas a cocinar pasta en unos minutos?"}, "text": {"en": "Are you going to cook pasta in a few minutes?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él va a cocinar pasta mañana?"}, "text": {"en": "Is he going to cook pasta tomorrow?"}},
+          "She": {"sentence": {"es": "¿Ella va a cocinar pasta esta tarde?"}, "text": {"en": "Is she going to cook pasta this afternoon?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted va a cocinar pasta dentro de un rato?"}, "text": {"en": "Are you going to cook pasta in a little while?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Vamos a cocinar pasta este fin de semana?"}, "text": {"en": "Are we going to cook pasta this weekend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Vais a cocinar pasta en unos minutos?"}, "text": {"en": "Are you all going to cook pasta in a few minutes?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Van a cocinar pasta mañana?"}, "text": {"en": "Are they going to cook pasta tomorrow?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes van a cocinar pasta esta tarde?"}, "text": {"en": "Are you all going to cook pasta this afternoon?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En unos minutos, no voy a cocinar para la familia."}, "text": {"en": "In a few minutes, I am not going to cook for the family."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Mañana, no vas a cocinar para la familia."}, "text": {"en": "Tomorrow, you are not going to cook for the family."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Esta tarde, él no va a cocinar para la familia."}, "text": {"en": "This afternoon, he is not going to cook for the family."}},
+          "She": {"sentence": {"es": "Dentro de un rato, ella no va a cocinar para la familia."}, "text": {"en": "In a little while, she is not going to cook for the family."}},
+          "YouFormal": {"sentence": {"es": "Este fin de semana, usted no va a cocinar para la familia."}, "text": {"en": "This weekend, you are not going to cook for the family."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En unos minutos, no vamos a cocinar para la familia."}, "text": {"en": "In a few minutes, we are not going to cook for the family."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Mañana, no vais a cocinar para la familia."}, "text": {"en": "Tomorrow, you all are not going to cook for the family."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Esta tarde, no van a cocinar para la familia."}, "text": {"en": "This afternoon, they are not going to cook for the family."}},
+          "YouPluralFormal": {"sentence": {"es": "Dentro de un rato, ustedes no van a cocinar para la familia."}, "text": {"en": "In a little while, you all are not going to cook for the family."}}
         }
       }
     ],
     "futureSimple": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo cocinaré la cena mañana."
-            },
-            "text": {
-              "en": "I will cook dinner tomorrow."
-            }
-          }
+          "I": {"sentence": {"es": "Mañana, yo cocinaré la cena."}, "text": {"en": "Tomorrow, I will cook dinner."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú cocinarás la cena mañana."
-            },
-            "text": {
-              "en": "You will cook dinner tomorrow."
-            }
-          }
+          "You": {"sentence": {"es": "Mañana, tú cocinarás la cena."}, "text": {"en": "Tomorrow, you will cook dinner."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él cocinará la cena mañana."
-            },
-            "text": {
-              "en": "He will cook dinner tomorrow."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella cocinará la cena mañana."
-            },
-            "text": {
-              "en": "She will cook dinner tomorrow."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted cocinará la cena mañana."
-            },
-            "text": {
-              "en": "You will cook dinner tomorrow."
-            }
-          }
+          "He": {"sentence": {"es": "Mañana, él cocinará la cena."}, "text": {"en": "Tomorrow, he will cook dinner."}},
+          "She": {"sentence": {"es": "Mañana, ella cocinará la cena."}, "text": {"en": "Tomorrow, she will cook dinner."}},
+          "YouFormal": {"sentence": {"es": "Mañana, usted cocinará la cena."}, "text": {"en": "Tomorrow, you will cook dinner."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros cocinaremos la cena mañana."
-            },
-            "text": {
-              "en": "We will cook dinner tomorrow."
-            }
-          }
+          "We": {"sentence": {"es": "Mañana, nosotros cocinaremos la cena."}, "text": {"en": "Tomorrow, we will cook dinner."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros cocinaréis la cena mañana."
-            },
-            "text": {
-              "en": "You will cook dinner tomorrow."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Mañana, vosotros cocinaréis la cena."}, "text": {"en": "Tomorrow, you all will cook dinner."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos cocinarán la cena mañana."
-            },
-            "text": {
-              "en": "They will cook dinner tomorrow."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes cocinarán la cena mañana."
-            },
-            "text": {
-              "en": "You will cook dinner tomorrow."
-            }
-          }
+          "They": {"sentence": {"es": "Mañana, ellos cocinarán la cena."}, "text": {"en": "Tomorrow, they will cook dinner."}},
+          "YouPluralFormal": {"sentence": {"es": "Mañana, ustedes cocinarán la cena."}, "text": {"en": "Tomorrow, you all will cook dinner."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Más tarde, cocinaré pasta."}, "text": {"en": "Later, I will cook pasta."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Cocinarás pasta dentro de dos días?"}, "text": {"en": "Will you cook pasta in two days?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él cocinará pasta esta noche?"}, "text": {"en": "Will he cook pasta tonight?"}},
+          "She": {"sentence": {"es": "¿Ella cocinará pasta mañana?"}, "text": {"en": "Will she cook pasta tomorrow?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted cocinará pasta la semana que viene?"}, "text": {"en": "Will you cook pasta next week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Cocinaremos pasta más tarde?"}, "text": {"en": "Will we cook pasta later?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Cocinaréis pasta dentro de dos días?"}, "text": {"en": "Will you all cook pasta in two days?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Cocinarán pasta esta noche?"}, "text": {"en": "Will they cook pasta tonight?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes cocinarán pasta mañana?"}, "text": {"en": "Will you all cook pasta tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Dentro de dos días, no cocinaré para la familia."}, "text": {"en": "In two days, I will not cook for the family."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Esta noche, no cocinarás para la familia."}, "text": {"en": "Tonight, you will not cook for the family."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Mañana, él no cocinará para la familia."}, "text": {"en": "Tomorrow, he will not cook for the family."}},
+          "She": {"sentence": {"es": "La semana que viene, ella no cocinará para la familia."}, "text": {"en": "Next week, she will not cook for the family."}},
+          "YouFormal": {"sentence": {"es": "Más tarde, usted no cocinará para la familia."}, "text": {"en": "Later, you will not cook for the family."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Dentro de dos días, no cocinaremos para la familia."}, "text": {"en": "In two days, we will not cook for the family."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta noche, no cocinaréis para la familia."}, "text": {"en": "Tonight, you all will not cook for the family."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Mañana, no cocinarán para la familia."}, "text": {"en": "Tomorrow, they will not cook for the family."}},
+          "YouPluralFormal": {"sentence": {"es": "La semana que viene, ustedes no cocinarán para la familia."}, "text": {"en": "Next week, you all will not cook for the family."}}
+        }
+      }
+    ],
+    "conditionalSimple": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Con más tiempo, yo cocinaría la cena."}, "text": {"en": "With more time, I would cook dinner."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En ese caso, tú cocinarías la cena."}, "text": {"en": "In that case, you would cook dinner."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Si fuera posible, él cocinaría la cena."}, "text": {"en": "If possible, he would cook dinner."}},
+          "She": {"sentence": {"es": "Con más tiempo, ella cocinaría la cena."}, "text": {"en": "With more time, she would cook dinner."}},
+          "YouFormal": {"sentence": {"es": "En ese caso, usted cocinaría la cena."}, "text": {"en": "In that case, you would cook dinner."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Si fuera posible, nosotros cocinaríamos la cena."}, "text": {"en": "If possible, we would cook dinner."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Con más tiempo, vosotros cocinaríais la cena."}, "text": {"en": "With more time, you all would cook dinner."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En ese caso, ellos cocinarían la cena."}, "text": {"en": "In that case, they would cook dinner."}},
+          "YouPluralFormal": {"sentence": {"es": "Si fuera posible, ustedes cocinarían la cena."}, "text": {"en": "If possible, you all would cook dinner."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En ese caso, cocinaría pasta."}, "text": {"en": "In that case, I would cook pasta."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Cocinarías pasta si fuera posible?"}, "text": {"en": "Would you cook pasta if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él cocinaría pasta con más tiempo?"}, "text": {"en": "Would he cook pasta with more time?"}},
+          "She": {"sentence": {"es": "¿Ella cocinaría pasta en ese caso?"}, "text": {"en": "Would she cook pasta in that case?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted cocinaría pasta si fuera posible?"}, "text": {"en": "Would you cook pasta if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Cocinaríamos pasta con más tiempo?"}, "text": {"en": "Would we cook pasta with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Cocinaríais pasta en ese caso?"}, "text": {"en": "Would you all cook pasta in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Cocinarían pasta si fuera posible?"}, "text": {"en": "Would they cook pasta if possible?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes cocinarían pasta con más tiempo?"}, "text": {"en": "Would you all cook pasta with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Si fuera posible, no cocinaría para la familia."}, "text": {"en": "If possible, I would not cook for the family."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Con más tiempo, no cocinarías para la familia."}, "text": {"en": "With more time, you would not cook for the family."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En ese caso, él no cocinaría para la familia."}, "text": {"en": "In that case, he would not cook for the family."}},
+          "She": {"sentence": {"es": "Si fuera posible, ella no cocinaría para la familia."}, "text": {"en": "If possible, she would not cook for the family."}},
+          "YouFormal": {"sentence": {"es": "Con más tiempo, usted no cocinaría para la familia."}, "text": {"en": "With more time, you would not cook for the family."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En ese caso, no cocinaríamos para la familia."}, "text": {"en": "In that case, we would not cook for the family."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Si fuera posible, no cocinaríais para la familia."}, "text": {"en": "If possible, you all would not cook for the family."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Con más tiempo, no cocinarían para la familia."}, "text": {"en": "With more time, they would not cook for the family."}},
+          "YouPluralFormal": {"sentence": {"es": "En ese caso, ustedes no cocinarían para la familia."}, "text": {"en": "In that case, you all would not cook for the family."}}
+        }
+      }
+    ],
+    "presentSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Es importante que yo cocine la cena."}, "text": {"en": "It is important for me to cook dinner."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Es importante que tú cocines la cena."}, "text": {"en": "It is important for you to cook dinner."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Es importante que él cocine la cena."}, "text": {"en": "It is important for him to cook dinner."}},
+          "She": {"sentence": {"es": "Es importante que ella cocine la cena."}, "text": {"en": "It is important for her to cook dinner."}},
+          "YouFormal": {"sentence": {"es": "Es importante que usted cocine la cena."}, "text": {"en": "It is important for you to cook dinner."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Es importante que nosotros cocinemos la cena."}, "text": {"en": "It is important for us to cook dinner."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Es importante que vosotros cocinéis la cena."}, "text": {"en": "It is important for you all to cook dinner."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Es importante que ellos cocinen la cena."}, "text": {"en": "It is important for them to cook dinner."}},
+          "YouPluralFormal": {"sentence": {"es": "Es importante que ustedes cocinen la cena."}, "text": {"en": "It is important for you all to cook dinner."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Es necesario que cocine pasta?"}, "text": {"en": "Is it necessary for me to cook pasta?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Es necesario que cocines pasta?"}, "text": {"en": "Is it necessary for you to cook pasta?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Es necesario que él cocine pasta?"}, "text": {"en": "Is it necessary for him to cook pasta?"}},
+          "She": {"sentence": {"es": "¿Es necesario que ella cocine pasta?"}, "text": {"en": "Is it necessary for her to cook pasta?"}},
+          "YouFormal": {"sentence": {"es": "¿Es necesario que usted cocine pasta?"}, "text": {"en": "Is it necessary for you to cook pasta?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Es necesario que cocinemos pasta?"}, "text": {"en": "Is it necessary for us to cook pasta?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Es necesario que cocinéis pasta?"}, "text": {"en": "Is it necessary for you all to cook pasta?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Es necesario que cocinen pasta?"}, "text": {"en": "Is it necessary for them to cook pasta?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Es necesario que ustedes cocinen pasta?"}, "text": {"en": "Is it necessary for you all to cook pasta?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No es necesario que cocine para la familia."}, "text": {"en": "It is not necessary for me to cook for the family."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No es necesario que cocines para la familia."}, "text": {"en": "It is not necessary for you to cook for the family."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No es necesario que él cocine para la familia."}, "text": {"en": "It is not necessary for him to cook for the family."}},
+          "She": {"sentence": {"es": "No es necesario que ella cocine para la familia."}, "text": {"en": "It is not necessary for her to cook for the family."}},
+          "YouFormal": {"sentence": {"es": "No es necesario que usted cocine para la familia."}, "text": {"en": "It is not necessary for you to cook for the family."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No es necesario que cocinemos para la familia."}, "text": {"en": "It is not necessary for us to cook for the family."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No es necesario que cocinéis para la familia."}, "text": {"en": "It is not necessary for you all to cook for the family."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No es necesario que cocinen para la familia."}, "text": {"en": "It is not necessary for them to cook for the family."}},
+          "YouPluralFormal": {"sentence": {"es": "No es necesario que ustedes cocinen para la familia."}, "text": {"en": "It is not necessary for you all to cook for the family."}}
+        }
+      }
+    ],
+    "imperfectSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Era importante que yo cocinara la cena."}, "text": {"en": "It was important for me to cook dinner."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Era importante que tú cocinaras la cena."}, "text": {"en": "It was important for you to cook dinner."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Era importante que él cocinara la cena."}, "text": {"en": "It was important for him to cook dinner."}},
+          "She": {"sentence": {"es": "Era importante que ella cocinara la cena."}, "text": {"en": "It was important for her to cook dinner."}},
+          "YouFormal": {"sentence": {"es": "Era importante que usted cocinara la cena."}, "text": {"en": "It was important for you to cook dinner."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Era importante que nosotros cocináramos la cena."}, "text": {"en": "It was important for us to cook dinner."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Era importante que vosotros cocinarais la cena."}, "text": {"en": "It was important for you all to cook dinner."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Era importante que ellos cocinaran la cena."}, "text": {"en": "It was important for them to cook dinner."}},
+          "YouPluralFormal": {"sentence": {"es": "Era importante que ustedes cocinaran la cena."}, "text": {"en": "It was important for you all to cook dinner."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Era necesario que cocinara pasta?"}, "text": {"en": "Was it necessary for me to cook pasta?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Era necesario que cocinaras pasta?"}, "text": {"en": "Was it necessary for you to cook pasta?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Era necesario que él cocinara pasta?"}, "text": {"en": "Was it necessary for him to cook pasta?"}},
+          "She": {"sentence": {"es": "¿Era necesario que ella cocinara pasta?"}, "text": {"en": "Was it necessary for her to cook pasta?"}},
+          "YouFormal": {"sentence": {"es": "¿Era necesario que usted cocinara pasta?"}, "text": {"en": "Was it necessary for you to cook pasta?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Era necesario que cocináramos pasta?"}, "text": {"en": "Was it necessary for us to cook pasta?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Era necesario que cocinarais pasta?"}, "text": {"en": "Was it necessary for you all to cook pasta?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Era necesario que cocinaran pasta?"}, "text": {"en": "Was it necessary for them to cook pasta?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Era necesario que ustedes cocinaran pasta?"}, "text": {"en": "Was it necessary for you all to cook pasta?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No era necesario que cocinara para la familia."}, "text": {"en": "It was not necessary for me to cook for the family."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No era necesario que cocinaras para la familia."}, "text": {"en": "It was not necessary for you to cook for the family."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No era necesario que él cocinara para la familia."}, "text": {"en": "It was not necessary for him to cook for the family."}},
+          "She": {"sentence": {"es": "No era necesario que ella cocinara para la familia."}, "text": {"en": "It was not necessary for her to cook for the family."}},
+          "YouFormal": {"sentence": {"es": "No era necesario que usted cocinara para la familia."}, "text": {"en": "It was not necessary for you to cook for the family."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No era necesario que cocináramos para la familia."}, "text": {"en": "It was not necessary for us to cook for the family."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No era necesario que cocinarais para la familia."}, "text": {"en": "It was not necessary for you all to cook for the family."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No era necesario que cocinaran para la familia."}, "text": {"en": "It was not necessary for them to cook for the family."}},
+          "YouPluralFormal": {"sentence": {"es": "No era necesario que ustedes cocinaran para la familia."}, "text": {"en": "It was not necessary for you all to cook for the family."}}
         }
       }
     ]

@@ -9,477 +9,1408 @@
     "meaning": {
       "en": {
         "short": "to get up",
-        "description": "Practice to get up in present, past, and future sentences."
+        "description": "Practice this meaning in varied everyday contexts and verb forms."
       },
       "es": {
         "short": "levantarse",
-        "description": "Practicar levantarse en frases de presente, pasado y futuro."
+        "description": "Practica este significado en situaciones cotidianas y distintas formas verbales."
       }
     }
-  },
+  }
+,
   "examples": {
     "presentIndicative": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo me levanto."
-            },
-            "text": {
-              "en": "I get up."
-            }
-          }
+          "I": {"sentence": {"es": "Normalmente, yo me levanto."}, "text": {"en": "Normally, I get up."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú te levantas."
-            },
-            "text": {
-              "en": "You get up."
-            }
-          }
+          "You": {"sentence": {"es": "A menudo, tú te levantas."}, "text": {"en": "Often, you get up."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él se levanta."
-            },
-            "text": {
-              "en": "He gets up."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella se levanta."
-            },
-            "text": {
-              "en": "She gets up."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted se levanta."
-            },
-            "text": {
-              "en": "You get up."
-            }
-          }
+          "He": {"sentence": {"es": "A veces, él se levanta."}, "text": {"en": "Sometimes, he gets up."}},
+          "She": {"sentence": {"es": "Por lo general, ella se levanta."}, "text": {"en": "Usually, she gets up."}},
+          "YouFormal": {"sentence": {"es": "Normalmente, usted se levanta."}, "text": {"en": "Normally, you get up."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros nos levantamos."
-            },
-            "text": {
-              "en": "We get up."
-            }
-          }
+          "We": {"sentence": {"es": "A menudo, nosotros nos levantamos."}, "text": {"en": "Often, we get up."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros os levantáis."
-            },
-            "text": {
-              "en": "You get up."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "A veces, vosotros os levantáis."}, "text": {"en": "Sometimes, you all get up."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos se levantan."
-            },
-            "text": {
-              "en": "They get up."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes se levantan."
-            },
-            "text": {
-              "en": "You get up."
-            }
-          }
+          "They": {"sentence": {"es": "Por lo general, ellos se levantan."}, "text": {"en": "Usually, they get up."}},
+          "YouPluralFormal": {"sentence": {"es": "Normalmente, ustedes se levantan."}, "text": {"en": "Normally, you all get up."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "A menudo, me levanto a las siete."}, "text": {"en": "Often, I get up at seven."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Te levantas a las siete?"}, "text": {"en": "Do you get up at seven?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él se levanta a las siete?"}, "text": {"en": "Does he get up at seven?"}},
+          "She": {"sentence": {"es": "¿Ella se levanta a las siete?"}, "text": {"en": "Does she get up at seven?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted se levanta a las siete?"}, "text": {"en": "Do you get up at seven?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Nos levantamos a las siete?"}, "text": {"en": "Do we get up at seven?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Os levantáis a las siete?"}, "text": {"en": "Do you all get up at seven?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Se levantan a las siete?"}, "text": {"en": "Do they get up at seven?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes se levantan a las siete?"}, "text": {"en": "Do you all get up at seven?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "A veces, no me levanto sin prisa."}, "text": {"en": "Sometimes, I do not get up without rushing."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Por lo general, no te levantas sin prisa."}, "text": {"en": "Usually, you do not get up without rushing."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Normalmente, él no se levanta sin prisa."}, "text": {"en": "Normally, he does not get up without rushing."}},
+          "She": {"sentence": {"es": "A menudo, ella no se levanta sin prisa."}, "text": {"en": "Often, she does not get up without rushing."}},
+          "YouFormal": {"sentence": {"es": "A veces, usted no se levanta sin prisa."}, "text": {"en": "Sometimes, you do not get up without rushing."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Por lo general, no nos levantamos sin prisa."}, "text": {"en": "Usually, we do not get up without rushing."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Normalmente, no os levantáis sin prisa."}, "text": {"en": "Normally, you all do not get up without rushing."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "A menudo, no se levantan sin prisa."}, "text": {"en": "Often, they do not get up without rushing."}},
+          "YouPluralFormal": {"sentence": {"es": "A veces, ustedes no se levantan sin prisa."}, "text": {"en": "Sometimes, you all do not get up without rushing."}}
+        }
+      }
+    ],
+    "presentPerfect": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Hoy, yo me he levantado."}, "text": {"en": "Today, I have gotten up."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Esta semana, tú te has levantado."}, "text": {"en": "This week, you have gotten up."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Esta mañana, él se ha levantado."}, "text": {"en": "This morning, he has gotten up."}},
+          "She": {"sentence": {"es": "Últimamente, ella se ha levantado."}, "text": {"en": "Lately, she has gotten up."}},
+          "YouFormal": {"sentence": {"es": "Hoy, usted se ha levantado."}, "text": {"en": "Today, you have gotten up."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Esta semana, nosotros nos hemos levantado."}, "text": {"en": "This week, we have gotten up."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta mañana, vosotros os habéis levantado."}, "text": {"en": "This morning, you all have gotten up."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Últimamente, ellos se han levantado."}, "text": {"en": "Lately, they have gotten up."}},
+          "YouPluralFormal": {"sentence": {"es": "Hoy, ustedes se han levantado."}, "text": {"en": "Today, you all have gotten up."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta semana, me he levantado a las siete."}, "text": {"en": "This week, I have gotten up at seven."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Te has levantado a las siete esta mañana?"}, "text": {"en": "Have you gotten up at seven this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él se ha levantado a las siete últimamente?"}, "text": {"en": "Has he gotten up at seven lately?"}},
+          "She": {"sentence": {"es": "¿Ella se ha levantado a las siete hoy?"}, "text": {"en": "Has she gotten up at seven today?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted se ha levantado a las siete esta semana?"}, "text": {"en": "Have you gotten up at seven this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Nos hemos levantado a las siete esta mañana?"}, "text": {"en": "Have we gotten up at seven this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Os habéis levantado a las siete últimamente?"}, "text": {"en": "Have you all gotten up at seven lately?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Se han levantado a las siete hoy?"}, "text": {"en": "Have they gotten up at seven today?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes se han levantado a las siete esta semana?"}, "text": {"en": "Have you all gotten up at seven this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todavía no me he levantado sin prisa."}, "text": {"en": "I have not gotten up without rushing yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todavía no te has levantado sin prisa."}, "text": {"en": "You have not gotten up without rushing yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él todavía no se ha levantado sin prisa."}, "text": {"en": "He has not gotten up without rushing yet."}},
+          "She": {"sentence": {"es": "Ella todavía no se ha levantado sin prisa."}, "text": {"en": "She has not gotten up without rushing yet."}},
+          "YouFormal": {"sentence": {"es": "Usted todavía no se ha levantado sin prisa."}, "text": {"en": "You have not gotten up without rushing yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todavía no nos hemos levantado sin prisa."}, "text": {"en": "We have not gotten up without rushing yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todavía no os habéis levantado sin prisa."}, "text": {"en": "You all have not gotten up without rushing yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todavía no se han levantado sin prisa."}, "text": {"en": "They have not gotten up without rushing yet."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes todavía no se han levantado sin prisa."}, "text": {"en": "You all have not gotten up without rushing yet."}}
         }
       }
     ],
     "preterite": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo me levanté ayer."
-            },
-            "text": {
-              "en": "I got up yesterday."
-            }
-          }
+          "I": {"sentence": {"es": "El otro día, yo me levanté."}, "text": {"en": "The other day, I got up."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú te levantaste ayer."
-            },
-            "text": {
-              "en": "You got up yesterday."
-            }
-          }
+          "You": {"sentence": {"es": "Anoche, tú te levantaste."}, "text": {"en": "Last night, you got up."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él se levantó ayer."
-            },
-            "text": {
-              "en": "He got up yesterday."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella se levantó ayer."
-            },
-            "text": {
-              "en": "She got up yesterday."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted se levantó ayer."
-            },
-            "text": {
-              "en": "You got up yesterday."
-            }
-          }
+          "He": {"sentence": {"es": "Ayer, él se levantó."}, "text": {"en": "Yesterday, he got up."}},
+          "She": {"sentence": {"es": "El lunes pasado, ella se levantó."}, "text": {"en": "Last Monday, she got up."}},
+          "YouFormal": {"sentence": {"es": "La semana pasada, usted se levantó."}, "text": {"en": "Last week, you got up."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros nos levantamos ayer."
-            },
-            "text": {
-              "en": "We got up yesterday."
-            }
-          }
+          "We": {"sentence": {"es": "Hace dos días, nosotros nos levantamos."}, "text": {"en": "Two days ago, we got up."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros os levantasteis ayer."
-            },
-            "text": {
-              "en": "You got up yesterday."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "El otro día, vosotros os levantasteis."}, "text": {"en": "The other day, you all got up."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos se levantaron ayer."
-            },
-            "text": {
-              "en": "They got up yesterday."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes se levantaron ayer."
-            },
-            "text": {
-              "en": "You got up yesterday."
-            }
-          }
+          "They": {"sentence": {"es": "Anoche, ellos se levantaron."}, "text": {"en": "Last night, they got up."}},
+          "YouPluralFormal": {"sentence": {"es": "Ayer, ustedes se levantaron."}, "text": {"en": "Yesterday, you all got up."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Anoche, me levanté a las siete."}, "text": {"en": "Last night, I got up at seven."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Te levantaste a las siete ayer?"}, "text": {"en": "Did you get up at seven yesterday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él se levantó a las siete el lunes pasado?"}, "text": {"en": "Did he get up at seven last Monday?"}},
+          "She": {"sentence": {"es": "¿Ella se levantó a las siete la semana pasada?"}, "text": {"en": "Did she get up at seven last week?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted se levantó a las siete hace dos días?"}, "text": {"en": "Did you get up at seven two days ago?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Nos levantamos a las siete el otro día?"}, "text": {"en": "Did we get up at seven the other day?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Os levantasteis a las siete anoche?"}, "text": {"en": "Did you all get up at seven last night?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Se levantaron a las siete ayer?"}, "text": {"en": "Did they get up at seven yesterday?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes se levantaron a las siete el lunes pasado?"}, "text": {"en": "Did you all get up at seven last Monday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Ayer, no me levanté sin prisa."}, "text": {"en": "Yesterday, I did not get up without rushing."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "El lunes pasado, no te levantaste sin prisa."}, "text": {"en": "Last Monday, you did not get up without rushing."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "La semana pasada, él no se levantó sin prisa."}, "text": {"en": "Last week, he did not get up without rushing."}},
+          "She": {"sentence": {"es": "Hace dos días, ella no se levantó sin prisa."}, "text": {"en": "Two days ago, she did not get up without rushing."}},
+          "YouFormal": {"sentence": {"es": "El otro día, usted no se levantó sin prisa."}, "text": {"en": "The other day, you did not get up without rushing."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Anoche, no nos levantamos sin prisa."}, "text": {"en": "Last night, we did not get up without rushing."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Ayer, no os levantasteis sin prisa."}, "text": {"en": "Yesterday, you all did not get up without rushing."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "El lunes pasado, no se levantaron sin prisa."}, "text": {"en": "Last Monday, they did not get up without rushing."}},
+          "YouPluralFormal": {"sentence": {"es": "La semana pasada, ustedes no se levantaron sin prisa."}, "text": {"en": "Last week, you all did not get up without rushing."}}
+        }
+      }
+    ],
+    "imperfectIndicative": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Antes, yo me levantaba."}, "text": {"en": "In the past, I used to get up."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En aquella época, tú te levantabas."}, "text": {"en": "Back then, you used to get up."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Por aquel entonces, él se levantaba."}, "text": {"en": "At that time, he used to get up."}},
+          "She": {"sentence": {"es": "Todos los días en aquella época, ella se levantaba."}, "text": {"en": "Every day back then, she used to get up."}},
+          "YouFormal": {"sentence": {"es": "Antes, usted se levantaba."}, "text": {"en": "In the past, you used to get up."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En aquella época, nosotros nos levantábamos."}, "text": {"en": "Back then, we used to get up."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Por aquel entonces, vosotros os levantabais."}, "text": {"en": "At that time, you all used to get up."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todos los días en aquella época, ellos se levantaban."}, "text": {"en": "Every day back then, they used to get up."}},
+          "YouPluralFormal": {"sentence": {"es": "Antes, ustedes se levantaban."}, "text": {"en": "In the past, you all used to get up."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En aquella época, me levantaba a las siete."}, "text": {"en": "Back then, I used to get up at seven."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Te levantabas a las siete por aquel entonces?"}, "text": {"en": "Did you use to get up at seven at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él se levantaba a las siete todos los días en aquella época?"}, "text": {"en": "Did he use to get up at seven every day back then?"}},
+          "She": {"sentence": {"es": "¿Ella se levantaba a las siete antes?"}, "text": {"en": "Did she use to get up at seven in the past?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted se levantaba a las siete en aquella época?"}, "text": {"en": "Did you use to get up at seven back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Nos levantábamos a las siete por aquel entonces?"}, "text": {"en": "Did we use to get up at seven at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Os levantabais a las siete todos los días en aquella época?"}, "text": {"en": "Did you all use to get up at seven every day back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Se levantaban a las siete antes?"}, "text": {"en": "Did they use to get up at seven in the past?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes se levantaban a las siete en aquella época?"}, "text": {"en": "Did you all use to get up at seven back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Por aquel entonces, no me levantaba sin prisa."}, "text": {"en": "At that time, I did not use to get up without rushing."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todos los días en aquella época, no te levantabas sin prisa."}, "text": {"en": "Every day back then, you did not use to get up without rushing."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Antes, él no se levantaba sin prisa."}, "text": {"en": "In the past, he did not use to get up without rushing."}},
+          "She": {"sentence": {"es": "En aquella época, ella no se levantaba sin prisa."}, "text": {"en": "Back then, she did not use to get up without rushing."}},
+          "YouFormal": {"sentence": {"es": "Por aquel entonces, usted no se levantaba sin prisa."}, "text": {"en": "At that time, you did not use to get up without rushing."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todos los días en aquella época, no nos levantábamos sin prisa."}, "text": {"en": "Every day back then, we did not use to get up without rushing."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Antes, no os levantabais sin prisa."}, "text": {"en": "In the past, you all did not use to get up without rushing."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En aquella época, no se levantaban sin prisa."}, "text": {"en": "Back then, they did not use to get up without rushing."}},
+          "YouPluralFormal": {"sentence": {"es": "Por aquel entonces, ustedes no se levantaban sin prisa."}, "text": {"en": "At that time, you all did not use to get up without rushing."}}
+        }
+      }
+    ],
+    "nearFuture": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Mañana, yo me voy a levantar."}, "text": {"en": "Tomorrow, I am going to get up."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Esta tarde, tú te vas a levantar."}, "text": {"en": "This afternoon, you are going to get up."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Dentro de un rato, él se va a levantar."}, "text": {"en": "In a little while, he is going to get up."}},
+          "She": {"sentence": {"es": "Este fin de semana, ella se va a levantar."}, "text": {"en": "This weekend, she is going to get up."}},
+          "YouFormal": {"sentence": {"es": "En unos minutos, usted se va a levantar."}, "text": {"en": "In a few minutes, you are going to get up."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Mañana, nosotros nos vamos a levantar."}, "text": {"en": "Tomorrow, we are going to get up."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta tarde, vosotros os vais a levantar."}, "text": {"en": "This afternoon, you all are going to get up."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Dentro de un rato, ellos se van a levantar."}, "text": {"en": "In a little while, they are going to get up."}},
+          "YouPluralFormal": {"sentence": {"es": "Este fin de semana, ustedes se van a levantar."}, "text": {"en": "This weekend, you all are going to get up."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta tarde, me voy a levantar a las siete."}, "text": {"en": "This afternoon, I am going to get up at seven."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Te vas a levantar a las siete dentro de un rato?"}, "text": {"en": "Are you going to get up at seven in a little while?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él se va a levantar a las siete este fin de semana?"}, "text": {"en": "Is he going to get up at seven this weekend?"}},
+          "She": {"sentence": {"es": "¿Ella se va a levantar a las siete en unos minutos?"}, "text": {"en": "Is she going to get up at seven in a few minutes?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted se va a levantar a las siete mañana?"}, "text": {"en": "Are you going to get up at seven tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Nos vamos a levantar a las siete esta tarde?"}, "text": {"en": "Are we going to get up at seven this afternoon?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Os vais a levantar a las siete dentro de un rato?"}, "text": {"en": "Are you all going to get up at seven in a little while?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Se van a levantar a las siete este fin de semana?"}, "text": {"en": "Are they going to get up at seven this weekend?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes se van a levantar a las siete en unos minutos?"}, "text": {"en": "Are you all going to get up at seven in a few minutes?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Dentro de un rato, no me voy a levantar sin prisa."}, "text": {"en": "In a little while, I am not going to get up without rushing."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Este fin de semana, no te vas a levantar sin prisa."}, "text": {"en": "This weekend, you are not going to get up without rushing."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En unos minutos, él no se va a levantar sin prisa."}, "text": {"en": "In a few minutes, he is not going to get up without rushing."}},
+          "She": {"sentence": {"es": "Mañana, ella no se va a levantar sin prisa."}, "text": {"en": "Tomorrow, she is not going to get up without rushing."}},
+          "YouFormal": {"sentence": {"es": "Esta tarde, usted no se va a levantar sin prisa."}, "text": {"en": "This afternoon, you are not going to get up without rushing."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Dentro de un rato, no nos vamos a levantar sin prisa."}, "text": {"en": "In a little while, we are not going to get up without rushing."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Este fin de semana, no os vais a levantar sin prisa."}, "text": {"en": "This weekend, you all are not going to get up without rushing."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En unos minutos, no se van a levantar sin prisa."}, "text": {"en": "In a few minutes, they are not going to get up without rushing."}},
+          "YouPluralFormal": {"sentence": {"es": "Mañana, ustedes no se van a levantar sin prisa."}, "text": {"en": "Tomorrow, you all are not going to get up without rushing."}}
         }
       }
     ],
     "futureSimple": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo me levantaré mañana."
-            },
-            "text": {
-              "en": "I will get up tomorrow."
-            }
-          }
+          "I": {"sentence": {"es": "Esta noche, yo me levantaré."}, "text": {"en": "Tonight, I will get up."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú te levantarás mañana."
-            },
-            "text": {
-              "en": "You will get up tomorrow."
-            }
-          }
+          "You": {"sentence": {"es": "Mañana, tú te levantarás."}, "text": {"en": "Tomorrow, you will get up."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él se levantará mañana."
-            },
-            "text": {
-              "en": "He will get up tomorrow."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella se levantará mañana."
-            },
-            "text": {
-              "en": "She will get up tomorrow."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted se levantará mañana."
-            },
-            "text": {
-              "en": "You will get up tomorrow."
-            }
-          }
+          "He": {"sentence": {"es": "La semana que viene, él se levantará."}, "text": {"en": "Next week, he will get up."}},
+          "She": {"sentence": {"es": "Más tarde, ella se levantará."}, "text": {"en": "Later, she will get up."}},
+          "YouFormal": {"sentence": {"es": "Dentro de dos días, usted se levantará."}, "text": {"en": "In two days, you will get up."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros nos levantaremos mañana."
-            },
-            "text": {
-              "en": "We will get up tomorrow."
-            }
-          }
+          "We": {"sentence": {"es": "Esta noche, nosotros nos levantaremos."}, "text": {"en": "Tonight, we will get up."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros os levantaréis mañana."
-            },
-            "text": {
-              "en": "You will get up tomorrow."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Mañana, vosotros os levantaréis."}, "text": {"en": "Tomorrow, you all will get up."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos se levantarán mañana."
-            },
-            "text": {
-              "en": "They will get up tomorrow."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes se levantarán mañana."
-            },
-            "text": {
-              "en": "You will get up tomorrow."
-            }
-          }
+          "They": {"sentence": {"es": "La semana que viene, ellos se levantarán."}, "text": {"en": "Next week, they will get up."}},
+          "YouPluralFormal": {"sentence": {"es": "Más tarde, ustedes se levantarán."}, "text": {"en": "Later, you all will get up."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Mañana, me levantaré a las siete."}, "text": {"en": "Tomorrow, I will get up at seven."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Te levantarás a las siete la semana que viene?"}, "text": {"en": "Will you get up at seven next week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él se levantará a las siete más tarde?"}, "text": {"en": "Will he get up at seven later?"}},
+          "She": {"sentence": {"es": "¿Ella se levantará a las siete dentro de dos días?"}, "text": {"en": "Will she get up at seven in two days?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted se levantará a las siete esta noche?"}, "text": {"en": "Will you get up at seven tonight?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Nos levantaremos a las siete mañana?"}, "text": {"en": "Will we get up at seven tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Os levantaréis a las siete la semana que viene?"}, "text": {"en": "Will you all get up at seven next week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Se levantarán a las siete más tarde?"}, "text": {"en": "Will they get up at seven later?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes se levantarán a las siete dentro de dos días?"}, "text": {"en": "Will you all get up at seven in two days?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "La semana que viene, no me levantaré sin prisa."}, "text": {"en": "Next week, I will not get up without rushing."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Más tarde, no te levantarás sin prisa."}, "text": {"en": "Later, you will not get up without rushing."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Dentro de dos días, él no se levantará sin prisa."}, "text": {"en": "In two days, he will not get up without rushing."}},
+          "She": {"sentence": {"es": "Esta noche, ella no se levantará sin prisa."}, "text": {"en": "Tonight, she will not get up without rushing."}},
+          "YouFormal": {"sentence": {"es": "Mañana, usted no se levantará sin prisa."}, "text": {"en": "Tomorrow, you will not get up without rushing."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "La semana que viene, no nos levantaremos sin prisa."}, "text": {"en": "Next week, we will not get up without rushing."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Más tarde, no os levantaréis sin prisa."}, "text": {"en": "Later, you all will not get up without rushing."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Dentro de dos días, no se levantarán sin prisa."}, "text": {"en": "In two days, they will not get up without rushing."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta noche, ustedes no se levantarán sin prisa."}, "text": {"en": "Tonight, you all will not get up without rushing."}}
+        }
+      }
+    ],
+    "conditionalSimple": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Si fuera posible, yo me levantaría."}, "text": {"en": "If possible, I would get up."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Con más tiempo, tú te levantarías."}, "text": {"en": "With more time, you would get up."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En ese caso, él se levantaría."}, "text": {"en": "In that case, he would get up."}},
+          "She": {"sentence": {"es": "Si fuera posible, ella se levantaría."}, "text": {"en": "If possible, she would get up."}},
+          "YouFormal": {"sentence": {"es": "Con más tiempo, usted se levantaría."}, "text": {"en": "With more time, you would get up."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En ese caso, nosotros nos levantaríamos."}, "text": {"en": "In that case, we would get up."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Si fuera posible, vosotros os levantaríais."}, "text": {"en": "If possible, you all would get up."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Con más tiempo, ellos se levantarían."}, "text": {"en": "With more time, they would get up."}},
+          "YouPluralFormal": {"sentence": {"es": "En ese caso, ustedes se levantarían."}, "text": {"en": "In that case, you all would get up."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Con más tiempo, me levantaría a las siete."}, "text": {"en": "With more time, I would get up at seven."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Te levantarías a las siete en ese caso?"}, "text": {"en": "Would you get up at seven in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él se levantaría a las siete si fuera posible?"}, "text": {"en": "Would he get up at seven if possible?"}},
+          "She": {"sentence": {"es": "¿Ella se levantaría a las siete con más tiempo?"}, "text": {"en": "Would she get up at seven with more time?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted se levantaría a las siete en ese caso?"}, "text": {"en": "Would you get up at seven in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Nos levantaríamos a las siete si fuera posible?"}, "text": {"en": "Would we get up at seven if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Os levantaríais a las siete con más tiempo?"}, "text": {"en": "Would you all get up at seven with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Se levantarían a las siete en ese caso?"}, "text": {"en": "Would they get up at seven in that case?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes se levantarían a las siete si fuera posible?"}, "text": {"en": "Would you all get up at seven if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En ese caso, no me levantaría sin prisa."}, "text": {"en": "In that case, I would not get up without rushing."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Si fuera posible, no te levantarías sin prisa."}, "text": {"en": "If possible, you would not get up without rushing."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Con más tiempo, él no se levantaría sin prisa."}, "text": {"en": "With more time, he would not get up without rushing."}},
+          "She": {"sentence": {"es": "En ese caso, ella no se levantaría sin prisa."}, "text": {"en": "In that case, she would not get up without rushing."}},
+          "YouFormal": {"sentence": {"es": "Si fuera posible, usted no se levantaría sin prisa."}, "text": {"en": "If possible, you would not get up without rushing."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Con más tiempo, no nos levantaríamos sin prisa."}, "text": {"en": "With more time, we would not get up without rushing."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En ese caso, no os levantaríais sin prisa."}, "text": {"en": "In that case, you all would not get up without rushing."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Si fuera posible, no se levantarían sin prisa."}, "text": {"en": "If possible, they would not get up without rushing."}},
+          "YouPluralFormal": {"sentence": {"es": "Con más tiempo, ustedes no se levantarían sin prisa."}, "text": {"en": "With more time, you all would not get up without rushing."}}
+        }
+      }
+    ],
+    "presentSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Es importante que yo me levante."}, "text": {"en": "It is important for me to get up."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Es importante que tú te levantes."}, "text": {"en": "It is important for you to get up."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Es importante que él se levante."}, "text": {"en": "It is important for him to get up."}},
+          "She": {"sentence": {"es": "Es importante que ella se levante."}, "text": {"en": "It is important for her to get up."}},
+          "YouFormal": {"sentence": {"es": "Es importante que usted se levante."}, "text": {"en": "It is important for you to get up."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Es importante que nosotros nos levantemos."}, "text": {"en": "It is important for us to get up."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Es importante que vosotros os levantéis."}, "text": {"en": "It is important for you all to get up."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Es importante que ellos se levanten."}, "text": {"en": "It is important for them to get up."}},
+          "YouPluralFormal": {"sentence": {"es": "Es importante que ustedes se levanten."}, "text": {"en": "It is important for you all to get up."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Es necesario que me levante a las siete?"}, "text": {"en": "Is it necessary for me to get up at seven?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Es necesario que te levantes a las siete?"}, "text": {"en": "Is it necessary for you to get up at seven?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Es necesario que él se levante a las siete?"}, "text": {"en": "Is it necessary for him to get up at seven?"}},
+          "She": {"sentence": {"es": "¿Es necesario que ella se levante a las siete?"}, "text": {"en": "Is it necessary for her to get up at seven?"}},
+          "YouFormal": {"sentence": {"es": "¿Es necesario que usted se levante a las siete?"}, "text": {"en": "Is it necessary for you to get up at seven?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Es necesario que nos levantemos a las siete?"}, "text": {"en": "Is it necessary for us to get up at seven?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Es necesario que os levantéis a las siete?"}, "text": {"en": "Is it necessary for you all to get up at seven?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Es necesario que se levanten a las siete?"}, "text": {"en": "Is it necessary for them to get up at seven?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Es necesario que ustedes se levanten a las siete?"}, "text": {"en": "Is it necessary for you all to get up at seven?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No es necesario que me levante sin prisa."}, "text": {"en": "It is not necessary for me to get up without rushing."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No es necesario que te levantes sin prisa."}, "text": {"en": "It is not necessary for you to get up without rushing."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No es necesario que él se levante sin prisa."}, "text": {"en": "It is not necessary for him to get up without rushing."}},
+          "She": {"sentence": {"es": "No es necesario que ella se levante sin prisa."}, "text": {"en": "It is not necessary for her to get up without rushing."}},
+          "YouFormal": {"sentence": {"es": "No es necesario que usted se levante sin prisa."}, "text": {"en": "It is not necessary for you to get up without rushing."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No es necesario que nos levantemos sin prisa."}, "text": {"en": "It is not necessary for us to get up without rushing."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No es necesario que os levantéis sin prisa."}, "text": {"en": "It is not necessary for you all to get up without rushing."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No es necesario que se levanten sin prisa."}, "text": {"en": "It is not necessary for them to get up without rushing."}},
+          "YouPluralFormal": {"sentence": {"es": "No es necesario que ustedes se levanten sin prisa."}, "text": {"en": "It is not necessary for you all to get up without rushing."}}
+        }
+      }
+    ],
+    "imperfectSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Era importante que yo me levantara."}, "text": {"en": "It was important for me to get up."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Era importante que tú te levantaras."}, "text": {"en": "It was important for you to get up."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Era importante que él se levantara."}, "text": {"en": "It was important for him to get up."}},
+          "She": {"sentence": {"es": "Era importante que ella se levantara."}, "text": {"en": "It was important for her to get up."}},
+          "YouFormal": {"sentence": {"es": "Era importante que usted se levantara."}, "text": {"en": "It was important for you to get up."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Era importante que nosotros nos levantáramos."}, "text": {"en": "It was important for us to get up."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Era importante que vosotros os levantarais."}, "text": {"en": "It was important for you all to get up."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Era importante que ellos se levantaran."}, "text": {"en": "It was important for them to get up."}},
+          "YouPluralFormal": {"sentence": {"es": "Era importante que ustedes se levantaran."}, "text": {"en": "It was important for you all to get up."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Era necesario que me levantara a las siete?"}, "text": {"en": "Was it necessary for me to get up at seven?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Era necesario que te levantaras a las siete?"}, "text": {"en": "Was it necessary for you to get up at seven?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Era necesario que él se levantara a las siete?"}, "text": {"en": "Was it necessary for him to get up at seven?"}},
+          "She": {"sentence": {"es": "¿Era necesario que ella se levantara a las siete?"}, "text": {"en": "Was it necessary for her to get up at seven?"}},
+          "YouFormal": {"sentence": {"es": "¿Era necesario que usted se levantara a las siete?"}, "text": {"en": "Was it necessary for you to get up at seven?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Era necesario que nos levantáramos a las siete?"}, "text": {"en": "Was it necessary for us to get up at seven?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Era necesario que os levantarais a las siete?"}, "text": {"en": "Was it necessary for you all to get up at seven?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Era necesario que se levantaran a las siete?"}, "text": {"en": "Was it necessary for them to get up at seven?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Era necesario que ustedes se levantaran a las siete?"}, "text": {"en": "Was it necessary for you all to get up at seven?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No era necesario que me levantara sin prisa."}, "text": {"en": "It was not necessary for me to get up without rushing."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No era necesario que te levantaras sin prisa."}, "text": {"en": "It was not necessary for you to get up without rushing."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No era necesario que él se levantara sin prisa."}, "text": {"en": "It was not necessary for him to get up without rushing."}},
+          "She": {"sentence": {"es": "No era necesario que ella se levantara sin prisa."}, "text": {"en": "It was not necessary for her to get up without rushing."}},
+          "YouFormal": {"sentence": {"es": "No era necesario que usted se levantara sin prisa."}, "text": {"en": "It was not necessary for you to get up without rushing."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No era necesario que nos levantáramos sin prisa."}, "text": {"en": "It was not necessary for us to get up without rushing."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No era necesario que os levantarais sin prisa."}, "text": {"en": "It was not necessary for you all to get up without rushing."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No era necesario que se levantaran sin prisa."}, "text": {"en": "It was not necessary for them to get up without rushing."}},
+          "YouPluralFormal": {"sentence": {"es": "No era necesario que ustedes se levantaran sin prisa."}, "text": {"en": "It was not necessary for you all to get up without rushing."}}
         }
       }
     ]

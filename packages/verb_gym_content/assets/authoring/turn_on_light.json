@@ -9,477 +9,1408 @@
     "meaning": {
       "en": {
         "short": "to turn on the light",
-        "description": "Practice to turn on the light in present, past, and future sentences."
+        "description": "Practice this meaning in varied everyday contexts and verb forms."
       },
       "es": {
         "short": "encender la luz",
-        "description": "Practicar encender la luz en frases de presente, pasado y futuro."
+        "description": "Practica este significado en situaciones cotidianas y distintas formas verbales."
       }
     }
-  },
+  }
+,
   "examples": {
     "presentIndicative": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo enciendo la luz."
-            },
-            "text": {
-              "en": "I turn on the light."
-            }
-          }
+          "I": {"sentence": {"es": "Normalmente, yo enciendo la luz."}, "text": {"en": "Normally, I turn on the light."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú enciendes la luz."
-            },
-            "text": {
-              "en": "You turn on the light."
-            }
-          }
+          "You": {"sentence": {"es": "A menudo, tú enciendes la luz."}, "text": {"en": "Often, you turn on the light."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él enciende la luz."
-            },
-            "text": {
-              "en": "He turns on the light."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella enciende la luz."
-            },
-            "text": {
-              "en": "She turns on the light."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted enciende la luz."
-            },
-            "text": {
-              "en": "You turn on the light."
-            }
-          }
+          "He": {"sentence": {"es": "A veces, él enciende la luz."}, "text": {"en": "Sometimes, he turns on the light."}},
+          "She": {"sentence": {"es": "Por lo general, ella enciende la luz."}, "text": {"en": "Usually, she turns on the light."}},
+          "YouFormal": {"sentence": {"es": "Normalmente, usted enciende la luz."}, "text": {"en": "Normally, you turn on the light."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros encendemos la luz."
-            },
-            "text": {
-              "en": "We turn on the light."
-            }
-          }
+          "We": {"sentence": {"es": "A menudo, nosotros encendemos la luz."}, "text": {"en": "Often, we turn on the light."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros encendéis la luz."
-            },
-            "text": {
-              "en": "You turn on the light."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "A veces, vosotros encendéis la luz."}, "text": {"en": "Sometimes, you all turn on the light."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos encienden la luz."
-            },
-            "text": {
-              "en": "They turn on the light."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes encienden la luz."
-            },
-            "text": {
-              "en": "You turn on the light."
-            }
-          }
+          "They": {"sentence": {"es": "Por lo general, ellos encienden la luz."}, "text": {"en": "Usually, they turn on the light."}},
+          "YouPluralFormal": {"sentence": {"es": "Normalmente, ustedes encienden la luz."}, "text": {"en": "Normally, you all turn on the light."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "A menudo, enciendo la lámpara."}, "text": {"en": "Often, I turn on the lamp."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Enciendes la lámpara?"}, "text": {"en": "Do you turn on the lamp?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él enciende la lámpara?"}, "text": {"en": "Does he turn on the lamp?"}},
+          "She": {"sentence": {"es": "¿Ella enciende la lámpara?"}, "text": {"en": "Does she turn on the lamp?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted enciende la lámpara?"}, "text": {"en": "Do you turn on the lamp?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Encendemos la lámpara?"}, "text": {"en": "Do we turn on the lamp?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Encendéis la lámpara?"}, "text": {"en": "Do you all turn on the lamp?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Encienden la lámpara?"}, "text": {"en": "Do they turn on the lamp?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes encienden la lámpara?"}, "text": {"en": "Do you all turn on the lamp?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "A veces, no enciendo el ordenador."}, "text": {"en": "Sometimes, I do not turn on the computer."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Por lo general, no enciendes el ordenador."}, "text": {"en": "Usually, you do not turn on the computer."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Normalmente, él no enciende el ordenador."}, "text": {"en": "Normally, he does not turn on the computer."}},
+          "She": {"sentence": {"es": "A menudo, ella no enciende el ordenador."}, "text": {"en": "Often, she does not turn on the computer."}},
+          "YouFormal": {"sentence": {"es": "A veces, usted no enciende el ordenador."}, "text": {"en": "Sometimes, you do not turn on the computer."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Por lo general, no encendemos el ordenador."}, "text": {"en": "Usually, we do not turn on the computer."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Normalmente, no encendéis el ordenador."}, "text": {"en": "Normally, you all do not turn on the computer."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "A menudo, no encienden el ordenador."}, "text": {"en": "Often, they do not turn on the computer."}},
+          "YouPluralFormal": {"sentence": {"es": "A veces, ustedes no encienden el ordenador."}, "text": {"en": "Sometimes, you all do not turn on the computer."}}
+        }
+      }
+    ],
+    "presentPerfect": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Hoy, yo he encendido la luz."}, "text": {"en": "Today, I have turned on the light."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Esta semana, tú has encendido la luz."}, "text": {"en": "This week, you have turned on the light."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Esta mañana, él ha encendido la luz."}, "text": {"en": "This morning, he has turned on the light."}},
+          "She": {"sentence": {"es": "Últimamente, ella ha encendido la luz."}, "text": {"en": "Lately, she has turned on the light."}},
+          "YouFormal": {"sentence": {"es": "Hoy, usted ha encendido la luz."}, "text": {"en": "Today, you have turned on the light."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Esta semana, nosotros hemos encendido la luz."}, "text": {"en": "This week, we have turned on the light."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta mañana, vosotros habéis encendido la luz."}, "text": {"en": "This morning, you all have turned on the light."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Últimamente, ellos han encendido la luz."}, "text": {"en": "Lately, they have turned on the light."}},
+          "YouPluralFormal": {"sentence": {"es": "Hoy, ustedes han encendido la luz."}, "text": {"en": "Today, you all have turned on the light."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta semana, he encendido la lámpara."}, "text": {"en": "This week, I have turned on the lamp."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Has encendido la lámpara esta mañana?"}, "text": {"en": "Have you turned on the lamp this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él ha encendido la lámpara últimamente?"}, "text": {"en": "Has he turned on the lamp lately?"}},
+          "She": {"sentence": {"es": "¿Ella ha encendido la lámpara hoy?"}, "text": {"en": "Has she turned on the lamp today?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted ha encendido la lámpara esta semana?"}, "text": {"en": "Have you turned on the lamp this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Hemos encendido la lámpara esta mañana?"}, "text": {"en": "Have we turned on the lamp this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Habéis encendido la lámpara últimamente?"}, "text": {"en": "Have you all turned on the lamp lately?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Han encendido la lámpara hoy?"}, "text": {"en": "Have they turned on the lamp today?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes han encendido la lámpara esta semana?"}, "text": {"en": "Have you all turned on the lamp this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todavía no he encendido el ordenador."}, "text": {"en": "I have not turned on the computer yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todavía no has encendido el ordenador."}, "text": {"en": "You have not turned on the computer yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él todavía no ha encendido el ordenador."}, "text": {"en": "He has not turned on the computer yet."}},
+          "She": {"sentence": {"es": "Ella todavía no ha encendido el ordenador."}, "text": {"en": "She has not turned on the computer yet."}},
+          "YouFormal": {"sentence": {"es": "Usted todavía no ha encendido el ordenador."}, "text": {"en": "You have not turned on the computer yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todavía no hemos encendido el ordenador."}, "text": {"en": "We have not turned on the computer yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todavía no habéis encendido el ordenador."}, "text": {"en": "You all have not turned on the computer yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todavía no han encendido el ordenador."}, "text": {"en": "They have not turned on the computer yet."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes todavía no han encendido el ordenador."}, "text": {"en": "You all have not turned on the computer yet."}}
         }
       }
     ],
     "preterite": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo encendí la luz ayer."
-            },
-            "text": {
-              "en": "I turned on the light yesterday."
-            }
-          }
+          "I": {"sentence": {"es": "Ayer, yo encendí la luz."}, "text": {"en": "Yesterday, I turned on the light."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú encendiste la luz ayer."
-            },
-            "text": {
-              "en": "You turned on the light yesterday."
-            }
-          }
+          "You": {"sentence": {"es": "El lunes pasado, tú encendiste la luz."}, "text": {"en": "Last Monday, you turned on the light."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él encendió la luz ayer."
-            },
-            "text": {
-              "en": "He turned on the light yesterday."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella encendió la luz ayer."
-            },
-            "text": {
-              "en": "She turned on the light yesterday."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted encendió la luz ayer."
-            },
-            "text": {
-              "en": "You turned on the light yesterday."
-            }
-          }
+          "He": {"sentence": {"es": "La semana pasada, él encendió la luz."}, "text": {"en": "Last week, he turned on the light."}},
+          "She": {"sentence": {"es": "Hace dos días, ella encendió la luz."}, "text": {"en": "Two days ago, she turned on the light."}},
+          "YouFormal": {"sentence": {"es": "El otro día, usted encendió la luz."}, "text": {"en": "The other day, you turned on the light."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros encendimos la luz ayer."
-            },
-            "text": {
-              "en": "We turned on the light yesterday."
-            }
-          }
+          "We": {"sentence": {"es": "Anoche, nosotros encendimos la luz."}, "text": {"en": "Last night, we turned on the light."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros encendisteis la luz ayer."
-            },
-            "text": {
-              "en": "You turned on the light yesterday."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Ayer, vosotros encendisteis la luz."}, "text": {"en": "Yesterday, you all turned on the light."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos encendieron la luz ayer."
-            },
-            "text": {
-              "en": "They turned on the light yesterday."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes encendieron la luz ayer."
-            },
-            "text": {
-              "en": "You turned on the light yesterday."
-            }
-          }
+          "They": {"sentence": {"es": "El lunes pasado, ellos encendieron la luz."}, "text": {"en": "Last Monday, they turned on the light."}},
+          "YouPluralFormal": {"sentence": {"es": "La semana pasada, ustedes encendieron la luz."}, "text": {"en": "Last week, you all turned on the light."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "El lunes pasado, encendí la lámpara."}, "text": {"en": "Last Monday, I turned on the lamp."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Encendiste la lámpara la semana pasada?"}, "text": {"en": "Did you turn on the lamp last week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él encendió la lámpara hace dos días?"}, "text": {"en": "Did he turn on the lamp two days ago?"}},
+          "She": {"sentence": {"es": "¿Ella encendió la lámpara el otro día?"}, "text": {"en": "Did she turn on the lamp the other day?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted encendió la lámpara anoche?"}, "text": {"en": "Did you turn on the lamp last night?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Encendimos la lámpara ayer?"}, "text": {"en": "Did we turn on the lamp yesterday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Encendisteis la lámpara el lunes pasado?"}, "text": {"en": "Did you all turn on the lamp last Monday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Encendieron la lámpara la semana pasada?"}, "text": {"en": "Did they turn on the lamp last week?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes encendieron la lámpara hace dos días?"}, "text": {"en": "Did you all turn on the lamp two days ago?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "La semana pasada, no encendí el ordenador."}, "text": {"en": "Last week, I did not turn on the computer."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Hace dos días, no encendiste el ordenador."}, "text": {"en": "Two days ago, you did not turn on the computer."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "El otro día, él no encendió el ordenador."}, "text": {"en": "The other day, he did not turn on the computer."}},
+          "She": {"sentence": {"es": "Anoche, ella no encendió el ordenador."}, "text": {"en": "Last night, she did not turn on the computer."}},
+          "YouFormal": {"sentence": {"es": "Ayer, usted no encendió el ordenador."}, "text": {"en": "Yesterday, you did not turn on the computer."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "El lunes pasado, no encendimos el ordenador."}, "text": {"en": "Last Monday, we did not turn on the computer."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "La semana pasada, no encendisteis el ordenador."}, "text": {"en": "Last week, you all did not turn on the computer."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Hace dos días, no encendieron el ordenador."}, "text": {"en": "Two days ago, they did not turn on the computer."}},
+          "YouPluralFormal": {"sentence": {"es": "El otro día, ustedes no encendieron el ordenador."}, "text": {"en": "The other day, you all did not turn on the computer."}}
+        }
+      }
+    ],
+    "imperfectIndicative": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Antes, yo encendía la luz."}, "text": {"en": "In the past, I used to turn on the light."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En aquella época, tú encendías la luz."}, "text": {"en": "Back then, you used to turn on the light."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Por aquel entonces, él encendía la luz."}, "text": {"en": "At that time, he used to turn on the light."}},
+          "She": {"sentence": {"es": "Todos los días en aquella época, ella encendía la luz."}, "text": {"en": "Every day back then, she used to turn on the light."}},
+          "YouFormal": {"sentence": {"es": "Antes, usted encendía la luz."}, "text": {"en": "In the past, you used to turn on the light."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En aquella época, nosotros encendíamos la luz."}, "text": {"en": "Back then, we used to turn on the light."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Por aquel entonces, vosotros encendíais la luz."}, "text": {"en": "At that time, you all used to turn on the light."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todos los días en aquella época, ellos encendían la luz."}, "text": {"en": "Every day back then, they used to turn on the light."}},
+          "YouPluralFormal": {"sentence": {"es": "Antes, ustedes encendían la luz."}, "text": {"en": "In the past, you all used to turn on the light."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En aquella época, encendía la lámpara."}, "text": {"en": "Back then, I used to turn on the lamp."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Encendías la lámpara por aquel entonces?"}, "text": {"en": "Did you use to turn on the lamp at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él encendía la lámpara todos los días en aquella época?"}, "text": {"en": "Did he use to turn on the lamp every day back then?"}},
+          "She": {"sentence": {"es": "¿Ella encendía la lámpara antes?"}, "text": {"en": "Did she use to turn on the lamp in the past?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted encendía la lámpara en aquella época?"}, "text": {"en": "Did you use to turn on the lamp back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Encendíamos la lámpara por aquel entonces?"}, "text": {"en": "Did we use to turn on the lamp at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Encendíais la lámpara todos los días en aquella época?"}, "text": {"en": "Did you all use to turn on the lamp every day back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Encendían la lámpara antes?"}, "text": {"en": "Did they use to turn on the lamp in the past?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes encendían la lámpara en aquella época?"}, "text": {"en": "Did you all use to turn on the lamp back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Por aquel entonces, no encendía el ordenador."}, "text": {"en": "At that time, I did not use to turn on the computer."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todos los días en aquella época, no encendías el ordenador."}, "text": {"en": "Every day back then, you did not use to turn on the computer."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Antes, él no encendía el ordenador."}, "text": {"en": "In the past, he did not use to turn on the computer."}},
+          "She": {"sentence": {"es": "En aquella época, ella no encendía el ordenador."}, "text": {"en": "Back then, she did not use to turn on the computer."}},
+          "YouFormal": {"sentence": {"es": "Por aquel entonces, usted no encendía el ordenador."}, "text": {"en": "At that time, you did not use to turn on the computer."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todos los días en aquella época, no encendíamos el ordenador."}, "text": {"en": "Every day back then, we did not use to turn on the computer."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Antes, no encendíais el ordenador."}, "text": {"en": "In the past, you all did not use to turn on the computer."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En aquella época, no encendían el ordenador."}, "text": {"en": "Back then, they did not use to turn on the computer."}},
+          "YouPluralFormal": {"sentence": {"es": "Por aquel entonces, ustedes no encendían el ordenador."}, "text": {"en": "At that time, you all did not use to turn on the computer."}}
+        }
+      }
+    ],
+    "nearFuture": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Dentro de un rato, yo voy a encender la luz."}, "text": {"en": "In a little while, I am going to turn on the light."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Este fin de semana, tú vas a encender la luz."}, "text": {"en": "This weekend, you are going to turn on the light."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En unos minutos, él va a encender la luz."}, "text": {"en": "In a few minutes, he is going to turn on the light."}},
+          "She": {"sentence": {"es": "Mañana, ella va a encender la luz."}, "text": {"en": "Tomorrow, she is going to turn on the light."}},
+          "YouFormal": {"sentence": {"es": "Esta tarde, usted va a encender la luz."}, "text": {"en": "This afternoon, you are going to turn on the light."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Dentro de un rato, nosotros vamos a encender la luz."}, "text": {"en": "In a little while, we are going to turn on the light."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Este fin de semana, vosotros vais a encender la luz."}, "text": {"en": "This weekend, you all are going to turn on the light."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En unos minutos, ellos van a encender la luz."}, "text": {"en": "In a few minutes, they are going to turn on the light."}},
+          "YouPluralFormal": {"sentence": {"es": "Mañana, ustedes van a encender la luz."}, "text": {"en": "Tomorrow, you all are going to turn on the light."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Este fin de semana, voy a encender la lámpara."}, "text": {"en": "This weekend, I am going to turn on the lamp."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Vas a encender la lámpara en unos minutos?"}, "text": {"en": "Are you going to turn on the lamp in a few minutes?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él va a encender la lámpara mañana?"}, "text": {"en": "Is he going to turn on the lamp tomorrow?"}},
+          "She": {"sentence": {"es": "¿Ella va a encender la lámpara esta tarde?"}, "text": {"en": "Is she going to turn on the lamp this afternoon?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted va a encender la lámpara dentro de un rato?"}, "text": {"en": "Are you going to turn on the lamp in a little while?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Vamos a encender la lámpara este fin de semana?"}, "text": {"en": "Are we going to turn on the lamp this weekend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Vais a encender la lámpara en unos minutos?"}, "text": {"en": "Are you all going to turn on the lamp in a few minutes?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Van a encender la lámpara mañana?"}, "text": {"en": "Are they going to turn on the lamp tomorrow?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes van a encender la lámpara esta tarde?"}, "text": {"en": "Are you all going to turn on the lamp this afternoon?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En unos minutos, no voy a encender el ordenador."}, "text": {"en": "In a few minutes, I am not going to turn on the computer."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Mañana, no vas a encender el ordenador."}, "text": {"en": "Tomorrow, you are not going to turn on the computer."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Esta tarde, él no va a encender el ordenador."}, "text": {"en": "This afternoon, he is not going to turn on the computer."}},
+          "She": {"sentence": {"es": "Dentro de un rato, ella no va a encender el ordenador."}, "text": {"en": "In a little while, she is not going to turn on the computer."}},
+          "YouFormal": {"sentence": {"es": "Este fin de semana, usted no va a encender el ordenador."}, "text": {"en": "This weekend, you are not going to turn on the computer."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En unos minutos, no vamos a encender el ordenador."}, "text": {"en": "In a few minutes, we are not going to turn on the computer."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Mañana, no vais a encender el ordenador."}, "text": {"en": "Tomorrow, you all are not going to turn on the computer."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Esta tarde, no van a encender el ordenador."}, "text": {"en": "This afternoon, they are not going to turn on the computer."}},
+          "YouPluralFormal": {"sentence": {"es": "Dentro de un rato, ustedes no van a encender el ordenador."}, "text": {"en": "In a little while, you all are not going to turn on the computer."}}
         }
       }
     ],
     "futureSimple": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo encenderé la luz mañana."
-            },
-            "text": {
-              "en": "I will turn on the light tomorrow."
-            }
-          }
+          "I": {"sentence": {"es": "La semana que viene, yo encenderé la luz."}, "text": {"en": "Next week, I will turn on the light."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú encenderás la luz mañana."
-            },
-            "text": {
-              "en": "You will turn on the light tomorrow."
-            }
-          }
+          "You": {"sentence": {"es": "Más tarde, tú encenderás la luz."}, "text": {"en": "Later, you will turn on the light."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él encenderá la luz mañana."
-            },
-            "text": {
-              "en": "He will turn on the light tomorrow."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella encenderá la luz mañana."
-            },
-            "text": {
-              "en": "She will turn on the light tomorrow."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted encenderá la luz mañana."
-            },
-            "text": {
-              "en": "You will turn on the light tomorrow."
-            }
-          }
+          "He": {"sentence": {"es": "Dentro de dos días, él encenderá la luz."}, "text": {"en": "In two days, he will turn on the light."}},
+          "She": {"sentence": {"es": "Esta noche, ella encenderá la luz."}, "text": {"en": "Tonight, she will turn on the light."}},
+          "YouFormal": {"sentence": {"es": "Mañana, usted encenderá la luz."}, "text": {"en": "Tomorrow, you will turn on the light."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros encenderemos la luz mañana."
-            },
-            "text": {
-              "en": "We will turn on the light tomorrow."
-            }
-          }
+          "We": {"sentence": {"es": "La semana que viene, nosotros encenderemos la luz."}, "text": {"en": "Next week, we will turn on the light."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros encenderéis la luz mañana."
-            },
-            "text": {
-              "en": "You will turn on the light tomorrow."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Más tarde, vosotros encenderéis la luz."}, "text": {"en": "Later, you all will turn on the light."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos encenderán la luz mañana."
-            },
-            "text": {
-              "en": "They will turn on the light tomorrow."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes encenderán la luz mañana."
-            },
-            "text": {
-              "en": "You will turn on the light tomorrow."
-            }
-          }
+          "They": {"sentence": {"es": "Dentro de dos días, ellos encenderán la luz."}, "text": {"en": "In two days, they will turn on the light."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta noche, ustedes encenderán la luz."}, "text": {"en": "Tonight, you all will turn on the light."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Más tarde, encenderé la lámpara."}, "text": {"en": "Later, I will turn on the lamp."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Encenderás la lámpara dentro de dos días?"}, "text": {"en": "Will you turn on the lamp in two days?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él encenderá la lámpara esta noche?"}, "text": {"en": "Will he turn on the lamp tonight?"}},
+          "She": {"sentence": {"es": "¿Ella encenderá la lámpara mañana?"}, "text": {"en": "Will she turn on the lamp tomorrow?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted encenderá la lámpara la semana que viene?"}, "text": {"en": "Will you turn on the lamp next week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Encenderemos la lámpara más tarde?"}, "text": {"en": "Will we turn on the lamp later?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Encenderéis la lámpara dentro de dos días?"}, "text": {"en": "Will you all turn on the lamp in two days?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Encenderán la lámpara esta noche?"}, "text": {"en": "Will they turn on the lamp tonight?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes encenderán la lámpara mañana?"}, "text": {"en": "Will you all turn on the lamp tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Dentro de dos días, no encenderé el ordenador."}, "text": {"en": "In two days, I will not turn on the computer."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Esta noche, no encenderás el ordenador."}, "text": {"en": "Tonight, you will not turn on the computer."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Mañana, él no encenderá el ordenador."}, "text": {"en": "Tomorrow, he will not turn on the computer."}},
+          "She": {"sentence": {"es": "La semana que viene, ella no encenderá el ordenador."}, "text": {"en": "Next week, she will not turn on the computer."}},
+          "YouFormal": {"sentence": {"es": "Más tarde, usted no encenderá el ordenador."}, "text": {"en": "Later, you will not turn on the computer."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Dentro de dos días, no encenderemos el ordenador."}, "text": {"en": "In two days, we will not turn on the computer."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta noche, no encenderéis el ordenador."}, "text": {"en": "Tonight, you all will not turn on the computer."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Mañana, no encenderán el ordenador."}, "text": {"en": "Tomorrow, they will not turn on the computer."}},
+          "YouPluralFormal": {"sentence": {"es": "La semana que viene, ustedes no encenderán el ordenador."}, "text": {"en": "Next week, you all will not turn on the computer."}}
+        }
+      }
+    ],
+    "conditionalSimple": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En ese caso, yo encendería la luz."}, "text": {"en": "In that case, I would turn on the light."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Si fuera posible, tú encenderías la luz."}, "text": {"en": "If possible, you would turn on the light."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Con más tiempo, él encendería la luz."}, "text": {"en": "With more time, he would turn on the light."}},
+          "She": {"sentence": {"es": "En ese caso, ella encendería la luz."}, "text": {"en": "In that case, she would turn on the light."}},
+          "YouFormal": {"sentence": {"es": "Si fuera posible, usted encendería la luz."}, "text": {"en": "If possible, you would turn on the light."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Con más tiempo, nosotros encenderíamos la luz."}, "text": {"en": "With more time, we would turn on the light."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En ese caso, vosotros encenderíais la luz."}, "text": {"en": "In that case, you all would turn on the light."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Si fuera posible, ellos encenderían la luz."}, "text": {"en": "If possible, they would turn on the light."}},
+          "YouPluralFormal": {"sentence": {"es": "Con más tiempo, ustedes encenderían la luz."}, "text": {"en": "With more time, you all would turn on the light."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Si fuera posible, encendería la lámpara."}, "text": {"en": "If possible, I would turn on the lamp."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Encenderías la lámpara con más tiempo?"}, "text": {"en": "Would you turn on the lamp with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él encendería la lámpara en ese caso?"}, "text": {"en": "Would he turn on the lamp in that case?"}},
+          "She": {"sentence": {"es": "¿Ella encendería la lámpara si fuera posible?"}, "text": {"en": "Would she turn on the lamp if possible?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted encendería la lámpara con más tiempo?"}, "text": {"en": "Would you turn on the lamp with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Encenderíamos la lámpara en ese caso?"}, "text": {"en": "Would we turn on the lamp in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Encenderíais la lámpara si fuera posible?"}, "text": {"en": "Would you all turn on the lamp if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Encenderían la lámpara con más tiempo?"}, "text": {"en": "Would they turn on the lamp with more time?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes encenderían la lámpara en ese caso?"}, "text": {"en": "Would you all turn on the lamp in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Con más tiempo, no encendería el ordenador."}, "text": {"en": "With more time, I would not turn on the computer."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En ese caso, no encenderías el ordenador."}, "text": {"en": "In that case, you would not turn on the computer."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Si fuera posible, él no encendería el ordenador."}, "text": {"en": "If possible, he would not turn on the computer."}},
+          "She": {"sentence": {"es": "Con más tiempo, ella no encendería el ordenador."}, "text": {"en": "With more time, she would not turn on the computer."}},
+          "YouFormal": {"sentence": {"es": "En ese caso, usted no encendería el ordenador."}, "text": {"en": "In that case, you would not turn on the computer."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Si fuera posible, no encenderíamos el ordenador."}, "text": {"en": "If possible, we would not turn on the computer."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Con más tiempo, no encenderíais el ordenador."}, "text": {"en": "With more time, you all would not turn on the computer."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En ese caso, no encenderían el ordenador."}, "text": {"en": "In that case, they would not turn on the computer."}},
+          "YouPluralFormal": {"sentence": {"es": "Si fuera posible, ustedes no encenderían el ordenador."}, "text": {"en": "If possible, you all would not turn on the computer."}}
+        }
+      }
+    ],
+    "presentSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Es importante que yo encienda la luz."}, "text": {"en": "It is important for me to turn on the light."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Es importante que tú enciendas la luz."}, "text": {"en": "It is important for you to turn on the light."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Es importante que él encienda la luz."}, "text": {"en": "It is important for him to turn on the light."}},
+          "She": {"sentence": {"es": "Es importante que ella encienda la luz."}, "text": {"en": "It is important for her to turn on the light."}},
+          "YouFormal": {"sentence": {"es": "Es importante que usted encienda la luz."}, "text": {"en": "It is important for you to turn on the light."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Es importante que nosotros encendamos la luz."}, "text": {"en": "It is important for us to turn on the light."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Es importante que vosotros encendáis la luz."}, "text": {"en": "It is important for you all to turn on the light."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Es importante que ellos enciendan la luz."}, "text": {"en": "It is important for them to turn on the light."}},
+          "YouPluralFormal": {"sentence": {"es": "Es importante que ustedes enciendan la luz."}, "text": {"en": "It is important for you all to turn on the light."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Es necesario que encienda la lámpara?"}, "text": {"en": "Is it necessary for me to turn on the lamp?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Es necesario que enciendas la lámpara?"}, "text": {"en": "Is it necessary for you to turn on the lamp?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Es necesario que él encienda la lámpara?"}, "text": {"en": "Is it necessary for him to turn on the lamp?"}},
+          "She": {"sentence": {"es": "¿Es necesario que ella encienda la lámpara?"}, "text": {"en": "Is it necessary for her to turn on the lamp?"}},
+          "YouFormal": {"sentence": {"es": "¿Es necesario que usted encienda la lámpara?"}, "text": {"en": "Is it necessary for you to turn on the lamp?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Es necesario que encendamos la lámpara?"}, "text": {"en": "Is it necessary for us to turn on the lamp?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Es necesario que encendáis la lámpara?"}, "text": {"en": "Is it necessary for you all to turn on the lamp?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Es necesario que enciendan la lámpara?"}, "text": {"en": "Is it necessary for them to turn on the lamp?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Es necesario que ustedes enciendan la lámpara?"}, "text": {"en": "Is it necessary for you all to turn on the lamp?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No es necesario que encienda el ordenador."}, "text": {"en": "It is not necessary for me to turn on the computer."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No es necesario que enciendas el ordenador."}, "text": {"en": "It is not necessary for you to turn on the computer."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No es necesario que él encienda el ordenador."}, "text": {"en": "It is not necessary for him to turn on the computer."}},
+          "She": {"sentence": {"es": "No es necesario que ella encienda el ordenador."}, "text": {"en": "It is not necessary for her to turn on the computer."}},
+          "YouFormal": {"sentence": {"es": "No es necesario que usted encienda el ordenador."}, "text": {"en": "It is not necessary for you to turn on the computer."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No es necesario que encendamos el ordenador."}, "text": {"en": "It is not necessary for us to turn on the computer."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No es necesario que encendáis el ordenador."}, "text": {"en": "It is not necessary for you all to turn on the computer."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No es necesario que enciendan el ordenador."}, "text": {"en": "It is not necessary for them to turn on the computer."}},
+          "YouPluralFormal": {"sentence": {"es": "No es necesario que ustedes enciendan el ordenador."}, "text": {"en": "It is not necessary for you all to turn on the computer."}}
+        }
+      }
+    ],
+    "imperfectSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Era importante que yo encendiera la luz."}, "text": {"en": "It was important for me to turn on the light."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Era importante que tú encendieras la luz."}, "text": {"en": "It was important for you to turn on the light."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Era importante que él encendiera la luz."}, "text": {"en": "It was important for him to turn on the light."}},
+          "She": {"sentence": {"es": "Era importante que ella encendiera la luz."}, "text": {"en": "It was important for her to turn on the light."}},
+          "YouFormal": {"sentence": {"es": "Era importante que usted encendiera la luz."}, "text": {"en": "It was important for you to turn on the light."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Era importante que nosotros encendiéramos la luz."}, "text": {"en": "It was important for us to turn on the light."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Era importante que vosotros encendierais la luz."}, "text": {"en": "It was important for you all to turn on the light."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Era importante que ellos encendieran la luz."}, "text": {"en": "It was important for them to turn on the light."}},
+          "YouPluralFormal": {"sentence": {"es": "Era importante que ustedes encendieran la luz."}, "text": {"en": "It was important for you all to turn on the light."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Era necesario que encendiera la lámpara?"}, "text": {"en": "Was it necessary for me to turn on the lamp?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Era necesario que encendieras la lámpara?"}, "text": {"en": "Was it necessary for you to turn on the lamp?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Era necesario que él encendiera la lámpara?"}, "text": {"en": "Was it necessary for him to turn on the lamp?"}},
+          "She": {"sentence": {"es": "¿Era necesario que ella encendiera la lámpara?"}, "text": {"en": "Was it necessary for her to turn on the lamp?"}},
+          "YouFormal": {"sentence": {"es": "¿Era necesario que usted encendiera la lámpara?"}, "text": {"en": "Was it necessary for you to turn on the lamp?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Era necesario que encendiéramos la lámpara?"}, "text": {"en": "Was it necessary for us to turn on the lamp?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Era necesario que encendierais la lámpara?"}, "text": {"en": "Was it necessary for you all to turn on the lamp?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Era necesario que encendieran la lámpara?"}, "text": {"en": "Was it necessary for them to turn on the lamp?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Era necesario que ustedes encendieran la lámpara?"}, "text": {"en": "Was it necessary for you all to turn on the lamp?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No era necesario que encendiera el ordenador."}, "text": {"en": "It was not necessary for me to turn on the computer."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No era necesario que encendieras el ordenador."}, "text": {"en": "It was not necessary for you to turn on the computer."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No era necesario que él encendiera el ordenador."}, "text": {"en": "It was not necessary for him to turn on the computer."}},
+          "She": {"sentence": {"es": "No era necesario que ella encendiera el ordenador."}, "text": {"en": "It was not necessary for her to turn on the computer."}},
+          "YouFormal": {"sentence": {"es": "No era necesario que usted encendiera el ordenador."}, "text": {"en": "It was not necessary for you to turn on the computer."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No era necesario que encendiéramos el ordenador."}, "text": {"en": "It was not necessary for us to turn on the computer."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No era necesario que encendierais el ordenador."}, "text": {"en": "It was not necessary for you all to turn on the computer."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No era necesario que encendieran el ordenador."}, "text": {"en": "It was not necessary for them to turn on the computer."}},
+          "YouPluralFormal": {"sentence": {"es": "No era necesario que ustedes encendieran el ordenador."}, "text": {"en": "It was not necessary for you all to turn on the computer."}}
         }
       }
     ]

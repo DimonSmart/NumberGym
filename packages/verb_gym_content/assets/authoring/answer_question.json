@@ -9,477 +9,1408 @@
     "meaning": {
       "en": {
         "short": "to answer a question",
-        "description": "Practice to answer a question in present, past, and future sentences."
+        "description": "Practice this meaning in varied everyday contexts and verb forms."
       },
       "es": {
         "short": "responder a una pregunta",
-        "description": "Practicar responder a una pregunta en frases de presente, pasado y futuro."
+        "description": "Practica este significado en situaciones cotidianas y distintas formas verbales."
       }
     }
-  },
+  }
+,
   "examples": {
     "presentIndicative": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo respondo a una pregunta."
-            },
-            "text": {
-              "en": "I answer a question."
-            }
-          }
+          "I": {"sentence": {"es": "Por lo general, yo respondo a una pregunta."}, "text": {"en": "Usually, I answer a question."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú respondes a una pregunta."
-            },
-            "text": {
-              "en": "You answer a question."
-            }
-          }
+          "You": {"sentence": {"es": "Normalmente, tú respondes a una pregunta."}, "text": {"en": "Normally, you answer a question."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él responde a una pregunta."
-            },
-            "text": {
-              "en": "He answers a question."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella responde a una pregunta."
-            },
-            "text": {
-              "en": "She answers a question."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted responde a una pregunta."
-            },
-            "text": {
-              "en": "You answer a question."
-            }
-          }
+          "He": {"sentence": {"es": "A menudo, él responde a una pregunta."}, "text": {"en": "Often, he answers a question."}},
+          "She": {"sentence": {"es": "A veces, ella responde a una pregunta."}, "text": {"en": "Sometimes, she answers a question."}},
+          "YouFormal": {"sentence": {"es": "Por lo general, usted responde a una pregunta."}, "text": {"en": "Usually, you answer a question."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros respondemos a una pregunta."
-            },
-            "text": {
-              "en": "We answer a question."
-            }
-          }
+          "We": {"sentence": {"es": "Normalmente, nosotros respondemos a una pregunta."}, "text": {"en": "Normally, we answer a question."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros respondéis a una pregunta."
-            },
-            "text": {
-              "en": "You answer a question."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "A menudo, vosotros respondéis a una pregunta."}, "text": {"en": "Often, you all answer a question."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos responden a una pregunta."
-            },
-            "text": {
-              "en": "They answer a question."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes responden a una pregunta."
-            },
-            "text": {
-              "en": "You answer a question."
-            }
-          }
+          "They": {"sentence": {"es": "A veces, ellos responden a una pregunta."}, "text": {"en": "Sometimes, they answer a question."}},
+          "YouPluralFormal": {"sentence": {"es": "Por lo general, ustedes responden a una pregunta."}, "text": {"en": "Usually, you all answer a question."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Normalmente, respondo al correo."}, "text": {"en": "Normally, I answer the email."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Respondes al correo?"}, "text": {"en": "Do you answer the email?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él responde al correo?"}, "text": {"en": "Does he answer the email?"}},
+          "She": {"sentence": {"es": "¿Ella responde al correo?"}, "text": {"en": "Does she answer the email?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted responde al correo?"}, "text": {"en": "Do you answer the email?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Respondemos al correo?"}, "text": {"en": "Do we answer the email?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Respondéis al correo?"}, "text": {"en": "Do you all answer the email?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Responden al correo?"}, "text": {"en": "Do they answer the email?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes responden al correo?"}, "text": {"en": "Do you all answer the email?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "A menudo, no respondo al mensaje."}, "text": {"en": "Often, I do not answer the message."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "A veces, no respondes al mensaje."}, "text": {"en": "Sometimes, you do not answer the message."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Por lo general, él no responde al mensaje."}, "text": {"en": "Usually, he does not answer the message."}},
+          "She": {"sentence": {"es": "Normalmente, ella no responde al mensaje."}, "text": {"en": "Normally, she does not answer the message."}},
+          "YouFormal": {"sentence": {"es": "A menudo, usted no responde al mensaje."}, "text": {"en": "Often, you do not answer the message."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "A veces, no respondemos al mensaje."}, "text": {"en": "Sometimes, we do not answer the message."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Por lo general, no respondéis al mensaje."}, "text": {"en": "Usually, you all do not answer the message."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Normalmente, no responden al mensaje."}, "text": {"en": "Normally, they do not answer the message."}},
+          "YouPluralFormal": {"sentence": {"es": "A menudo, ustedes no responden al mensaje."}, "text": {"en": "Often, you all do not answer the message."}}
+        }
+      }
+    ],
+    "presentPerfect": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Últimamente, yo he respondido a una pregunta."}, "text": {"en": "Lately, I have answered a question."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Hoy, tú has respondido a una pregunta."}, "text": {"en": "Today, you have answered a question."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Esta semana, él ha respondido a una pregunta."}, "text": {"en": "This week, he has answered a question."}},
+          "She": {"sentence": {"es": "Esta mañana, ella ha respondido a una pregunta."}, "text": {"en": "This morning, she has answered a question."}},
+          "YouFormal": {"sentence": {"es": "Últimamente, usted ha respondido a una pregunta."}, "text": {"en": "Lately, you have answered a question."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Hoy, nosotros hemos respondido a una pregunta."}, "text": {"en": "Today, we have answered a question."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta semana, vosotros habéis respondido a una pregunta."}, "text": {"en": "This week, you all have answered a question."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Esta mañana, ellos han respondido a una pregunta."}, "text": {"en": "This morning, they have answered a question."}},
+          "YouPluralFormal": {"sentence": {"es": "Últimamente, ustedes han respondido a una pregunta."}, "text": {"en": "Lately, you all have answered a question."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Hoy, he respondido al correo."}, "text": {"en": "Today, I have answered the email."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Has respondido al correo esta semana?"}, "text": {"en": "Have you answered the email this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él ha respondido al correo esta mañana?"}, "text": {"en": "Has he answered the email this morning?"}},
+          "She": {"sentence": {"es": "¿Ella ha respondido al correo últimamente?"}, "text": {"en": "Has she answered the email lately?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted ha respondido al correo hoy?"}, "text": {"en": "Have you answered the email today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Hemos respondido al correo esta semana?"}, "text": {"en": "Have we answered the email this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Habéis respondido al correo esta mañana?"}, "text": {"en": "Have you all answered the email this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Han respondido al correo últimamente?"}, "text": {"en": "Have they answered the email lately?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes han respondido al correo hoy?"}, "text": {"en": "Have you all answered the email today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todavía no he respondido al mensaje."}, "text": {"en": "I have not answered the message yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todavía no has respondido al mensaje."}, "text": {"en": "You have not answered the message yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él todavía no ha respondido al mensaje."}, "text": {"en": "He has not answered the message yet."}},
+          "She": {"sentence": {"es": "Ella todavía no ha respondido al mensaje."}, "text": {"en": "She has not answered the message yet."}},
+          "YouFormal": {"sentence": {"es": "Usted todavía no ha respondido al mensaje."}, "text": {"en": "You have not answered the message yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todavía no hemos respondido al mensaje."}, "text": {"en": "We have not answered the message yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todavía no habéis respondido al mensaje."}, "text": {"en": "You all have not answered the message yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todavía no han respondido al mensaje."}, "text": {"en": "They have not answered the message yet."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes todavía no han respondido al mensaje."}, "text": {"en": "You all have not answered the message yet."}}
         }
       }
     ],
     "preterite": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo respondí a una pregunta ayer."
-            },
-            "text": {
-              "en": "I answered a question yesterday."
-            }
-          }
+          "I": {"sentence": {"es": "Anoche, yo respondí a una pregunta."}, "text": {"en": "Last night, I answered a question."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú respondiste a una pregunta ayer."
-            },
-            "text": {
-              "en": "You answered a question yesterday."
-            }
-          }
+          "You": {"sentence": {"es": "Ayer, tú respondiste a una pregunta."}, "text": {"en": "Yesterday, you answered a question."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él respondió a una pregunta ayer."
-            },
-            "text": {
-              "en": "He answered a question yesterday."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella respondió a una pregunta ayer."
-            },
-            "text": {
-              "en": "She answered a question yesterday."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted respondió a una pregunta ayer."
-            },
-            "text": {
-              "en": "You answered a question yesterday."
-            }
-          }
+          "He": {"sentence": {"es": "El lunes pasado, él respondió a una pregunta."}, "text": {"en": "Last Monday, he answered a question."}},
+          "She": {"sentence": {"es": "La semana pasada, ella respondió a una pregunta."}, "text": {"en": "Last week, she answered a question."}},
+          "YouFormal": {"sentence": {"es": "Hace dos días, usted respondió a una pregunta."}, "text": {"en": "Two days ago, you answered a question."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros respondimos a una pregunta ayer."
-            },
-            "text": {
-              "en": "We answered a question yesterday."
-            }
-          }
+          "We": {"sentence": {"es": "El otro día, nosotros respondimos a una pregunta."}, "text": {"en": "The other day, we answered a question."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros respondisteis a una pregunta ayer."
-            },
-            "text": {
-              "en": "You answered a question yesterday."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Anoche, vosotros respondisteis a una pregunta."}, "text": {"en": "Last night, you all answered a question."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos respondieron a una pregunta ayer."
-            },
-            "text": {
-              "en": "They answered a question yesterday."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes respondieron a una pregunta ayer."
-            },
-            "text": {
-              "en": "You answered a question yesterday."
-            }
-          }
+          "They": {"sentence": {"es": "Ayer, ellos respondieron a una pregunta."}, "text": {"en": "Yesterday, they answered a question."}},
+          "YouPluralFormal": {"sentence": {"es": "El lunes pasado, ustedes respondieron a una pregunta."}, "text": {"en": "Last Monday, you all answered a question."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Ayer, respondí al correo."}, "text": {"en": "Yesterday, I answered the email."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Respondiste al correo el lunes pasado?"}, "text": {"en": "Did you answer the email last Monday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él respondió al correo la semana pasada?"}, "text": {"en": "Did he answer the email last week?"}},
+          "She": {"sentence": {"es": "¿Ella respondió al correo hace dos días?"}, "text": {"en": "Did she answer the email two days ago?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted respondió al correo el otro día?"}, "text": {"en": "Did you answer the email the other day?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Respondimos al correo anoche?"}, "text": {"en": "Did we answer the email last night?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Respondisteis al correo ayer?"}, "text": {"en": "Did you all answer the email yesterday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Respondieron al correo el lunes pasado?"}, "text": {"en": "Did they answer the email last Monday?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes respondieron al correo la semana pasada?"}, "text": {"en": "Did you all answer the email last week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "El lunes pasado, no respondí al mensaje."}, "text": {"en": "Last Monday, I did not answer the message."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "La semana pasada, no respondiste al mensaje."}, "text": {"en": "Last week, you did not answer the message."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Hace dos días, él no respondió al mensaje."}, "text": {"en": "Two days ago, he did not answer the message."}},
+          "She": {"sentence": {"es": "El otro día, ella no respondió al mensaje."}, "text": {"en": "The other day, she did not answer the message."}},
+          "YouFormal": {"sentence": {"es": "Anoche, usted no respondió al mensaje."}, "text": {"en": "Last night, you did not answer the message."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Ayer, no respondimos al mensaje."}, "text": {"en": "Yesterday, we did not answer the message."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "El lunes pasado, no respondisteis al mensaje."}, "text": {"en": "Last Monday, you all did not answer the message."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "La semana pasada, no respondieron al mensaje."}, "text": {"en": "Last week, they did not answer the message."}},
+          "YouPluralFormal": {"sentence": {"es": "Hace dos días, ustedes no respondieron al mensaje."}, "text": {"en": "Two days ago, you all did not answer the message."}}
+        }
+      }
+    ],
+    "imperfectIndicative": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todos los días en aquella época, yo respondía a una pregunta."}, "text": {"en": "Every day back then, I used to answer a question."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Antes, tú respondías a una pregunta."}, "text": {"en": "In the past, you used to answer a question."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En aquella época, él respondía a una pregunta."}, "text": {"en": "Back then, he used to answer a question."}},
+          "She": {"sentence": {"es": "Por aquel entonces, ella respondía a una pregunta."}, "text": {"en": "At that time, she used to answer a question."}},
+          "YouFormal": {"sentence": {"es": "Todos los días en aquella época, usted respondía a una pregunta."}, "text": {"en": "Every day back then, you used to answer a question."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Antes, nosotros respondíamos a una pregunta."}, "text": {"en": "In the past, we used to answer a question."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En aquella época, vosotros respondíais a una pregunta."}, "text": {"en": "Back then, you all used to answer a question."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Por aquel entonces, ellos respondían a una pregunta."}, "text": {"en": "At that time, they used to answer a question."}},
+          "YouPluralFormal": {"sentence": {"es": "Todos los días en aquella época, ustedes respondían a una pregunta."}, "text": {"en": "Every day back then, you all used to answer a question."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Antes, respondía al correo."}, "text": {"en": "In the past, I used to answer the email."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Respondías al correo en aquella época?"}, "text": {"en": "Did you use to answer the email back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él respondía al correo por aquel entonces?"}, "text": {"en": "Did he use to answer the email at that time?"}},
+          "She": {"sentence": {"es": "¿Ella respondía al correo todos los días en aquella época?"}, "text": {"en": "Did she use to answer the email every day back then?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted respondía al correo antes?"}, "text": {"en": "Did you use to answer the email in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Respondíamos al correo en aquella época?"}, "text": {"en": "Did we use to answer the email back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Respondíais al correo por aquel entonces?"}, "text": {"en": "Did you all use to answer the email at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Respondían al correo todos los días en aquella época?"}, "text": {"en": "Did they use to answer the email every day back then?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes respondían al correo antes?"}, "text": {"en": "Did you all use to answer the email in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En aquella época, no respondía al mensaje."}, "text": {"en": "Back then, I did not use to answer the message."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Por aquel entonces, no respondías al mensaje."}, "text": {"en": "At that time, you did not use to answer the message."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Todos los días en aquella época, él no respondía al mensaje."}, "text": {"en": "Every day back then, he did not use to answer the message."}},
+          "She": {"sentence": {"es": "Antes, ella no respondía al mensaje."}, "text": {"en": "In the past, she did not use to answer the message."}},
+          "YouFormal": {"sentence": {"es": "En aquella época, usted no respondía al mensaje."}, "text": {"en": "Back then, you did not use to answer the message."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Por aquel entonces, no respondíamos al mensaje."}, "text": {"en": "At that time, we did not use to answer the message."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todos los días en aquella época, no respondíais al mensaje."}, "text": {"en": "Every day back then, you all did not use to answer the message."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Antes, no respondían al mensaje."}, "text": {"en": "In the past, they did not use to answer the message."}},
+          "YouPluralFormal": {"sentence": {"es": "En aquella época, ustedes no respondían al mensaje."}, "text": {"en": "Back then, you all did not use to answer the message."}}
+        }
+      }
+    ],
+    "nearFuture": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Este fin de semana, yo voy a responder a una pregunta."}, "text": {"en": "This weekend, I am going to answer a question."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En unos minutos, tú vas a responder a una pregunta."}, "text": {"en": "In a few minutes, you are going to answer a question."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Mañana, él va a responder a una pregunta."}, "text": {"en": "Tomorrow, he is going to answer a question."}},
+          "She": {"sentence": {"es": "Esta tarde, ella va a responder a una pregunta."}, "text": {"en": "This afternoon, she is going to answer a question."}},
+          "YouFormal": {"sentence": {"es": "Dentro de un rato, usted va a responder a una pregunta."}, "text": {"en": "In a little while, you are going to answer a question."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Este fin de semana, nosotros vamos a responder a una pregunta."}, "text": {"en": "This weekend, we are going to answer a question."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En unos minutos, vosotros vais a responder a una pregunta."}, "text": {"en": "In a few minutes, you all are going to answer a question."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Mañana, ellos van a responder a una pregunta."}, "text": {"en": "Tomorrow, they are going to answer a question."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta tarde, ustedes van a responder a una pregunta."}, "text": {"en": "This afternoon, you all are going to answer a question."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En unos minutos, voy a responder al correo."}, "text": {"en": "In a few minutes, I am going to answer the email."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Vas a responder al correo mañana?"}, "text": {"en": "Are you going to answer the email tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él va a responder al correo esta tarde?"}, "text": {"en": "Is he going to answer the email this afternoon?"}},
+          "She": {"sentence": {"es": "¿Ella va a responder al correo dentro de un rato?"}, "text": {"en": "Is she going to answer the email in a little while?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted va a responder al correo este fin de semana?"}, "text": {"en": "Are you going to answer the email this weekend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Vamos a responder al correo en unos minutos?"}, "text": {"en": "Are we going to answer the email in a few minutes?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Vais a responder al correo mañana?"}, "text": {"en": "Are you all going to answer the email tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Van a responder al correo esta tarde?"}, "text": {"en": "Are they going to answer the email this afternoon?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes van a responder al correo dentro de un rato?"}, "text": {"en": "Are you all going to answer the email in a little while?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Mañana, no voy a responder al mensaje."}, "text": {"en": "Tomorrow, I am not going to answer the message."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Esta tarde, no vas a responder al mensaje."}, "text": {"en": "This afternoon, you are not going to answer the message."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Dentro de un rato, él no va a responder al mensaje."}, "text": {"en": "In a little while, he is not going to answer the message."}},
+          "She": {"sentence": {"es": "Este fin de semana, ella no va a responder al mensaje."}, "text": {"en": "This weekend, she is not going to answer the message."}},
+          "YouFormal": {"sentence": {"es": "En unos minutos, usted no va a responder al mensaje."}, "text": {"en": "In a few minutes, you are not going to answer the message."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Mañana, no vamos a responder al mensaje."}, "text": {"en": "Tomorrow, we are not going to answer the message."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta tarde, no vais a responder al mensaje."}, "text": {"en": "This afternoon, you all are not going to answer the message."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Dentro de un rato, no van a responder al mensaje."}, "text": {"en": "In a little while, they are not going to answer the message."}},
+          "YouPluralFormal": {"sentence": {"es": "Este fin de semana, ustedes no van a responder al mensaje."}, "text": {"en": "This weekend, you all are not going to answer the message."}}
         }
       }
     ],
     "futureSimple": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo responderé a una pregunta mañana."
-            },
-            "text": {
-              "en": "I will answer a question tomorrow."
-            }
-          }
+          "I": {"sentence": {"es": "Más tarde, yo responderé a una pregunta."}, "text": {"en": "Later, I will answer a question."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú responderás a una pregunta mañana."
-            },
-            "text": {
-              "en": "You will answer a question tomorrow."
-            }
-          }
+          "You": {"sentence": {"es": "Dentro de dos días, tú responderás a una pregunta."}, "text": {"en": "In two days, you will answer a question."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él responderá a una pregunta mañana."
-            },
-            "text": {
-              "en": "He will answer a question tomorrow."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella responderá a una pregunta mañana."
-            },
-            "text": {
-              "en": "She will answer a question tomorrow."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted responderá a una pregunta mañana."
-            },
-            "text": {
-              "en": "You will answer a question tomorrow."
-            }
-          }
+          "He": {"sentence": {"es": "Esta noche, él responderá a una pregunta."}, "text": {"en": "Tonight, he will answer a question."}},
+          "She": {"sentence": {"es": "Mañana, ella responderá a una pregunta."}, "text": {"en": "Tomorrow, she will answer a question."}},
+          "YouFormal": {"sentence": {"es": "La semana que viene, usted responderá a una pregunta."}, "text": {"en": "Next week, you will answer a question."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros responderemos a una pregunta mañana."
-            },
-            "text": {
-              "en": "We will answer a question tomorrow."
-            }
-          }
+          "We": {"sentence": {"es": "Más tarde, nosotros responderemos a una pregunta."}, "text": {"en": "Later, we will answer a question."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros responderéis a una pregunta mañana."
-            },
-            "text": {
-              "en": "You will answer a question tomorrow."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Dentro de dos días, vosotros responderéis a una pregunta."}, "text": {"en": "In two days, you all will answer a question."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos responderán a una pregunta mañana."
-            },
-            "text": {
-              "en": "They will answer a question tomorrow."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes responderán a una pregunta mañana."
-            },
-            "text": {
-              "en": "You will answer a question tomorrow."
-            }
-          }
+          "They": {"sentence": {"es": "Esta noche, ellos responderán a una pregunta."}, "text": {"en": "Tonight, they will answer a question."}},
+          "YouPluralFormal": {"sentence": {"es": "Mañana, ustedes responderán a una pregunta."}, "text": {"en": "Tomorrow, you all will answer a question."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Dentro de dos días, responderé al correo."}, "text": {"en": "In two days, I will answer the email."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Responderás al correo esta noche?"}, "text": {"en": "Will you answer the email tonight?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él responderá al correo mañana?"}, "text": {"en": "Will he answer the email tomorrow?"}},
+          "She": {"sentence": {"es": "¿Ella responderá al correo la semana que viene?"}, "text": {"en": "Will she answer the email next week?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted responderá al correo más tarde?"}, "text": {"en": "Will you answer the email later?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Responderemos al correo dentro de dos días?"}, "text": {"en": "Will we answer the email in two days?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Responderéis al correo esta noche?"}, "text": {"en": "Will you all answer the email tonight?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Responderán al correo mañana?"}, "text": {"en": "Will they answer the email tomorrow?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes responderán al correo la semana que viene?"}, "text": {"en": "Will you all answer the email next week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta noche, no responderé al mensaje."}, "text": {"en": "Tonight, I will not answer the message."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Mañana, no responderás al mensaje."}, "text": {"en": "Tomorrow, you will not answer the message."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "La semana que viene, él no responderá al mensaje."}, "text": {"en": "Next week, he will not answer the message."}},
+          "She": {"sentence": {"es": "Más tarde, ella no responderá al mensaje."}, "text": {"en": "Later, she will not answer the message."}},
+          "YouFormal": {"sentence": {"es": "Dentro de dos días, usted no responderá al mensaje."}, "text": {"en": "In two days, you will not answer the message."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Esta noche, no responderemos al mensaje."}, "text": {"en": "Tonight, we will not answer the message."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Mañana, no responderéis al mensaje."}, "text": {"en": "Tomorrow, you all will not answer the message."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "La semana que viene, no responderán al mensaje."}, "text": {"en": "Next week, they will not answer the message."}},
+          "YouPluralFormal": {"sentence": {"es": "Más tarde, ustedes no responderán al mensaje."}, "text": {"en": "Later, you all will not answer the message."}}
+        }
+      }
+    ],
+    "conditionalSimple": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Con más tiempo, yo respondería a una pregunta."}, "text": {"en": "With more time, I would answer a question."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En ese caso, tú responderías a una pregunta."}, "text": {"en": "In that case, you would answer a question."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Si fuera posible, él respondería a una pregunta."}, "text": {"en": "If possible, he would answer a question."}},
+          "She": {"sentence": {"es": "Con más tiempo, ella respondería a una pregunta."}, "text": {"en": "With more time, she would answer a question."}},
+          "YouFormal": {"sentence": {"es": "En ese caso, usted respondería a una pregunta."}, "text": {"en": "In that case, you would answer a question."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Si fuera posible, nosotros responderíamos a una pregunta."}, "text": {"en": "If possible, we would answer a question."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Con más tiempo, vosotros responderíais a una pregunta."}, "text": {"en": "With more time, you all would answer a question."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En ese caso, ellos responderían a una pregunta."}, "text": {"en": "In that case, they would answer a question."}},
+          "YouPluralFormal": {"sentence": {"es": "Si fuera posible, ustedes responderían a una pregunta."}, "text": {"en": "If possible, you all would answer a question."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En ese caso, respondería al correo."}, "text": {"en": "In that case, I would answer the email."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Responderías al correo si fuera posible?"}, "text": {"en": "Would you answer the email if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él respondería al correo con más tiempo?"}, "text": {"en": "Would he answer the email with more time?"}},
+          "She": {"sentence": {"es": "¿Ella respondería al correo en ese caso?"}, "text": {"en": "Would she answer the email in that case?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted respondería al correo si fuera posible?"}, "text": {"en": "Would you answer the email if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Responderíamos al correo con más tiempo?"}, "text": {"en": "Would we answer the email with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Responderíais al correo en ese caso?"}, "text": {"en": "Would you all answer the email in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Responderían al correo si fuera posible?"}, "text": {"en": "Would they answer the email if possible?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes responderían al correo con más tiempo?"}, "text": {"en": "Would you all answer the email with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Si fuera posible, no respondería al mensaje."}, "text": {"en": "If possible, I would not answer the message."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Con más tiempo, no responderías al mensaje."}, "text": {"en": "With more time, you would not answer the message."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En ese caso, él no respondería al mensaje."}, "text": {"en": "In that case, he would not answer the message."}},
+          "She": {"sentence": {"es": "Si fuera posible, ella no respondería al mensaje."}, "text": {"en": "If possible, she would not answer the message."}},
+          "YouFormal": {"sentence": {"es": "Con más tiempo, usted no respondería al mensaje."}, "text": {"en": "With more time, you would not answer the message."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En ese caso, no responderíamos al mensaje."}, "text": {"en": "In that case, we would not answer the message."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Si fuera posible, no responderíais al mensaje."}, "text": {"en": "If possible, you all would not answer the message."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Con más tiempo, no responderían al mensaje."}, "text": {"en": "With more time, they would not answer the message."}},
+          "YouPluralFormal": {"sentence": {"es": "En ese caso, ustedes no responderían al mensaje."}, "text": {"en": "In that case, you all would not answer the message."}}
+        }
+      }
+    ],
+    "presentSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Es importante que yo responda a una pregunta."}, "text": {"en": "It is important for me to answer a question."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Es importante que tú respondas a una pregunta."}, "text": {"en": "It is important for you to answer a question."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Es importante que él responda a una pregunta."}, "text": {"en": "It is important for him to answer a question."}},
+          "She": {"sentence": {"es": "Es importante que ella responda a una pregunta."}, "text": {"en": "It is important for her to answer a question."}},
+          "YouFormal": {"sentence": {"es": "Es importante que usted responda a una pregunta."}, "text": {"en": "It is important for you to answer a question."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Es importante que nosotros respondamos a una pregunta."}, "text": {"en": "It is important for us to answer a question."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Es importante que vosotros respondáis a una pregunta."}, "text": {"en": "It is important for you all to answer a question."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Es importante que ellos respondan a una pregunta."}, "text": {"en": "It is important for them to answer a question."}},
+          "YouPluralFormal": {"sentence": {"es": "Es importante que ustedes respondan a una pregunta."}, "text": {"en": "It is important for you all to answer a question."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Es necesario que responda al correo?"}, "text": {"en": "Is it necessary for me to answer the email?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Es necesario que respondas al correo?"}, "text": {"en": "Is it necessary for you to answer the email?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Es necesario que él responda al correo?"}, "text": {"en": "Is it necessary for him to answer the email?"}},
+          "She": {"sentence": {"es": "¿Es necesario que ella responda al correo?"}, "text": {"en": "Is it necessary for her to answer the email?"}},
+          "YouFormal": {"sentence": {"es": "¿Es necesario que usted responda al correo?"}, "text": {"en": "Is it necessary for you to answer the email?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Es necesario que respondamos al correo?"}, "text": {"en": "Is it necessary for us to answer the email?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Es necesario que respondáis al correo?"}, "text": {"en": "Is it necessary for you all to answer the email?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Es necesario que respondan al correo?"}, "text": {"en": "Is it necessary for them to answer the email?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Es necesario que ustedes respondan al correo?"}, "text": {"en": "Is it necessary for you all to answer the email?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No es necesario que responda al mensaje."}, "text": {"en": "It is not necessary for me to answer the message."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No es necesario que respondas al mensaje."}, "text": {"en": "It is not necessary for you to answer the message."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No es necesario que él responda al mensaje."}, "text": {"en": "It is not necessary for him to answer the message."}},
+          "She": {"sentence": {"es": "No es necesario que ella responda al mensaje."}, "text": {"en": "It is not necessary for her to answer the message."}},
+          "YouFormal": {"sentence": {"es": "No es necesario que usted responda al mensaje."}, "text": {"en": "It is not necessary for you to answer the message."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No es necesario que respondamos al mensaje."}, "text": {"en": "It is not necessary for us to answer the message."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No es necesario que respondáis al mensaje."}, "text": {"en": "It is not necessary for you all to answer the message."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No es necesario que respondan al mensaje."}, "text": {"en": "It is not necessary for them to answer the message."}},
+          "YouPluralFormal": {"sentence": {"es": "No es necesario que ustedes respondan al mensaje."}, "text": {"en": "It is not necessary for you all to answer the message."}}
+        }
+      }
+    ],
+    "imperfectSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Era importante que yo respondiera a una pregunta."}, "text": {"en": "It was important for me to answer a question."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Era importante que tú respondieras a una pregunta."}, "text": {"en": "It was important for you to answer a question."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Era importante que él respondiera a una pregunta."}, "text": {"en": "It was important for him to answer a question."}},
+          "She": {"sentence": {"es": "Era importante que ella respondiera a una pregunta."}, "text": {"en": "It was important for her to answer a question."}},
+          "YouFormal": {"sentence": {"es": "Era importante que usted respondiera a una pregunta."}, "text": {"en": "It was important for you to answer a question."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Era importante que nosotros respondiéramos a una pregunta."}, "text": {"en": "It was important for us to answer a question."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Era importante que vosotros respondierais a una pregunta."}, "text": {"en": "It was important for you all to answer a question."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Era importante que ellos respondieran a una pregunta."}, "text": {"en": "It was important for them to answer a question."}},
+          "YouPluralFormal": {"sentence": {"es": "Era importante que ustedes respondieran a una pregunta."}, "text": {"en": "It was important for you all to answer a question."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Era necesario que respondiera al correo?"}, "text": {"en": "Was it necessary for me to answer the email?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Era necesario que respondieras al correo?"}, "text": {"en": "Was it necessary for you to answer the email?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Era necesario que él respondiera al correo?"}, "text": {"en": "Was it necessary for him to answer the email?"}},
+          "She": {"sentence": {"es": "¿Era necesario que ella respondiera al correo?"}, "text": {"en": "Was it necessary for her to answer the email?"}},
+          "YouFormal": {"sentence": {"es": "¿Era necesario que usted respondiera al correo?"}, "text": {"en": "Was it necessary for you to answer the email?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Era necesario que respondiéramos al correo?"}, "text": {"en": "Was it necessary for us to answer the email?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Era necesario que respondierais al correo?"}, "text": {"en": "Was it necessary for you all to answer the email?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Era necesario que respondieran al correo?"}, "text": {"en": "Was it necessary for them to answer the email?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Era necesario que ustedes respondieran al correo?"}, "text": {"en": "Was it necessary for you all to answer the email?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No era necesario que respondiera al mensaje."}, "text": {"en": "It was not necessary for me to answer the message."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No era necesario que respondieras al mensaje."}, "text": {"en": "It was not necessary for you to answer the message."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No era necesario que él respondiera al mensaje."}, "text": {"en": "It was not necessary for him to answer the message."}},
+          "She": {"sentence": {"es": "No era necesario que ella respondiera al mensaje."}, "text": {"en": "It was not necessary for her to answer the message."}},
+          "YouFormal": {"sentence": {"es": "No era necesario que usted respondiera al mensaje."}, "text": {"en": "It was not necessary for you to answer the message."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No era necesario que respondiéramos al mensaje."}, "text": {"en": "It was not necessary for us to answer the message."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No era necesario que respondierais al mensaje."}, "text": {"en": "It was not necessary for you all to answer the message."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No era necesario que respondieran al mensaje."}, "text": {"en": "It was not necessary for them to answer the message."}},
+          "YouPluralFormal": {"sentence": {"es": "No era necesario que ustedes respondieran al mensaje."}, "text": {"en": "It was not necessary for you all to answer the message."}}
         }
       }
     ]

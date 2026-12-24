@@ -8,478 +8,1409 @@
     "id": "decide_now",
     "meaning": {
       "en": {
-        "short": "to decide now",
-        "description": "Practice to decide now in present, past, and future sentences."
+        "short": "to decide what to do",
+        "description": "Practice this meaning in varied everyday contexts and verb forms."
       },
       "es": {
-        "short": "decidir ahora",
-        "description": "Practicar decidir ahora en frases de presente, pasado y futuro."
+        "short": "decidir qué hacer",
+        "description": "Practica este significado en situaciones cotidianas y distintas formas verbales."
       }
     }
-  },
+  }
+,
   "examples": {
     "presentIndicative": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo decido ahora."
-            },
-            "text": {
-              "en": "I decide now."
-            }
-          }
+          "I": {"sentence": {"es": "Normalmente, yo decido qué hacer."}, "text": {"en": "Normally, I decide what to do."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú decides ahora."
-            },
-            "text": {
-              "en": "You decide now."
-            }
-          }
+          "You": {"sentence": {"es": "A menudo, tú decides qué hacer."}, "text": {"en": "Often, you decide what to do."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él decide ahora."
-            },
-            "text": {
-              "en": "He decides now."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella decide ahora."
-            },
-            "text": {
-              "en": "She decides now."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted decide ahora."
-            },
-            "text": {
-              "en": "You decide now."
-            }
-          }
+          "He": {"sentence": {"es": "A veces, él decide qué hacer."}, "text": {"en": "Sometimes, he decides what to do."}},
+          "She": {"sentence": {"es": "Por lo general, ella decide qué hacer."}, "text": {"en": "Usually, she decides what to do."}},
+          "YouFormal": {"sentence": {"es": "Normalmente, usted decide qué hacer."}, "text": {"en": "Normally, you decide what to do."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros decidimos ahora."
-            },
-            "text": {
-              "en": "We decide now."
-            }
-          }
+          "We": {"sentence": {"es": "A menudo, nosotros decidimos qué hacer."}, "text": {"en": "Often, we decide what to do."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros decidís ahora."
-            },
-            "text": {
-              "en": "You decide now."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "A veces, vosotros decidís qué hacer."}, "text": {"en": "Sometimes, you all decide what to do."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos deciden ahora."
-            },
-            "text": {
-              "en": "They decide now."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes deciden ahora."
-            },
-            "text": {
-              "en": "You decide now."
-            }
-          }
+          "They": {"sentence": {"es": "Por lo general, ellos deciden qué hacer."}, "text": {"en": "Usually, they decide what to do."}},
+          "YouPluralFormal": {"sentence": {"es": "Normalmente, ustedes deciden qué hacer."}, "text": {"en": "Normally, you all decide what to do."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "A menudo, decido dónde ir."}, "text": {"en": "Often, I decide where to go."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Decides dónde ir?"}, "text": {"en": "Do you decide where to go?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él decide dónde ir?"}, "text": {"en": "Does he decide where to go?"}},
+          "She": {"sentence": {"es": "¿Ella decide dónde ir?"}, "text": {"en": "Does she decide where to go?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted decide dónde ir?"}, "text": {"en": "Do you decide where to go?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Decidimos dónde ir?"}, "text": {"en": "Do we decide where to go?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Decidís dónde ir?"}, "text": {"en": "Do you all decide where to go?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Deciden dónde ir?"}, "text": {"en": "Do they decide where to go?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes deciden dónde ir?"}, "text": {"en": "Do you all decide where to go?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "A veces, no decido qué comprar."}, "text": {"en": "Sometimes, I do not decide what to buy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Por lo general, no decides qué comprar."}, "text": {"en": "Usually, you do not decide what to buy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Normalmente, él no decide qué comprar."}, "text": {"en": "Normally, he does not decide what to buy."}},
+          "She": {"sentence": {"es": "A menudo, ella no decide qué comprar."}, "text": {"en": "Often, she does not decide what to buy."}},
+          "YouFormal": {"sentence": {"es": "A veces, usted no decide qué comprar."}, "text": {"en": "Sometimes, you do not decide what to buy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Por lo general, no decidimos qué comprar."}, "text": {"en": "Usually, we do not decide what to buy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Normalmente, no decidís qué comprar."}, "text": {"en": "Normally, you all do not decide what to buy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "A menudo, no deciden qué comprar."}, "text": {"en": "Often, they do not decide what to buy."}},
+          "YouPluralFormal": {"sentence": {"es": "A veces, ustedes no deciden qué comprar."}, "text": {"en": "Sometimes, you all do not decide what to buy."}}
+        }
+      }
+    ],
+    "presentPerfect": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Hoy, yo he decidido qué hacer."}, "text": {"en": "Today, I have decided what to do."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Esta semana, tú has decidido qué hacer."}, "text": {"en": "This week, you have decided what to do."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Esta mañana, él ha decidido qué hacer."}, "text": {"en": "This morning, he has decided what to do."}},
+          "She": {"sentence": {"es": "Últimamente, ella ha decidido qué hacer."}, "text": {"en": "Lately, she has decided what to do."}},
+          "YouFormal": {"sentence": {"es": "Hoy, usted ha decidido qué hacer."}, "text": {"en": "Today, you have decided what to do."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Esta semana, nosotros hemos decidido qué hacer."}, "text": {"en": "This week, we have decided what to do."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta mañana, vosotros habéis decidido qué hacer."}, "text": {"en": "This morning, you all have decided what to do."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Últimamente, ellos han decidido qué hacer."}, "text": {"en": "Lately, they have decided what to do."}},
+          "YouPluralFormal": {"sentence": {"es": "Hoy, ustedes han decidido qué hacer."}, "text": {"en": "Today, you all have decided what to do."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta semana, he decidido dónde ir."}, "text": {"en": "This week, I have decided where to go."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Has decidido dónde ir esta mañana?"}, "text": {"en": "Have you decided where to go this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él ha decidido dónde ir últimamente?"}, "text": {"en": "Has he decided where to go lately?"}},
+          "She": {"sentence": {"es": "¿Ella ha decidido dónde ir hoy?"}, "text": {"en": "Has she decided where to go today?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted ha decidido dónde ir esta semana?"}, "text": {"en": "Have you decided where to go this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Hemos decidido dónde ir esta mañana?"}, "text": {"en": "Have we decided where to go this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Habéis decidido dónde ir últimamente?"}, "text": {"en": "Have you all decided where to go lately?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Han decidido dónde ir hoy?"}, "text": {"en": "Have they decided where to go today?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes han decidido dónde ir esta semana?"}, "text": {"en": "Have you all decided where to go this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todavía no he decidido qué comprar."}, "text": {"en": "I have not decided what to buy yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todavía no has decidido qué comprar."}, "text": {"en": "You have not decided what to buy yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él todavía no ha decidido qué comprar."}, "text": {"en": "He has not decided what to buy yet."}},
+          "She": {"sentence": {"es": "Ella todavía no ha decidido qué comprar."}, "text": {"en": "She has not decided what to buy yet."}},
+          "YouFormal": {"sentence": {"es": "Usted todavía no ha decidido qué comprar."}, "text": {"en": "You have not decided what to buy yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todavía no hemos decidido qué comprar."}, "text": {"en": "We have not decided what to buy yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todavía no habéis decidido qué comprar."}, "text": {"en": "You all have not decided what to buy yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todavía no han decidido qué comprar."}, "text": {"en": "They have not decided what to buy yet."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes todavía no han decidido qué comprar."}, "text": {"en": "You all have not decided what to buy yet."}}
         }
       }
     ],
     "preterite": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo decidí ahora ayer."
-            },
-            "text": {
-              "en": "I decided now yesterday."
-            }
-          }
+          "I": {"sentence": {"es": "El otro día, yo decidí qué hacer."}, "text": {"en": "The other day, I decided what to do."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú decidiste ahora ayer."
-            },
-            "text": {
-              "en": "You decided now yesterday."
-            }
-          }
+          "You": {"sentence": {"es": "Anoche, tú decidiste qué hacer."}, "text": {"en": "Last night, you decided what to do."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él decidió ahora ayer."
-            },
-            "text": {
-              "en": "He decided now yesterday."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella decidió ahora ayer."
-            },
-            "text": {
-              "en": "She decided now yesterday."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted decidió ahora ayer."
-            },
-            "text": {
-              "en": "You decided now yesterday."
-            }
-          }
+          "He": {"sentence": {"es": "Ayer, él decidió qué hacer."}, "text": {"en": "Yesterday, he decided what to do."}},
+          "She": {"sentence": {"es": "El lunes pasado, ella decidió qué hacer."}, "text": {"en": "Last Monday, she decided what to do."}},
+          "YouFormal": {"sentence": {"es": "La semana pasada, usted decidió qué hacer."}, "text": {"en": "Last week, you decided what to do."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros decidimos ahora ayer."
-            },
-            "text": {
-              "en": "We decided now yesterday."
-            }
-          }
+          "We": {"sentence": {"es": "Hace dos días, nosotros decidimos qué hacer."}, "text": {"en": "Two days ago, we decided what to do."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros decidisteis ahora ayer."
-            },
-            "text": {
-              "en": "You decided now yesterday."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "El otro día, vosotros decidisteis qué hacer."}, "text": {"en": "The other day, you all decided what to do."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos decidieron ahora ayer."
-            },
-            "text": {
-              "en": "They decided now yesterday."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes decidieron ahora ayer."
-            },
-            "text": {
-              "en": "You decided now yesterday."
-            }
-          }
+          "They": {"sentence": {"es": "Anoche, ellos decidieron qué hacer."}, "text": {"en": "Last night, they decided what to do."}},
+          "YouPluralFormal": {"sentence": {"es": "Ayer, ustedes decidieron qué hacer."}, "text": {"en": "Yesterday, you all decided what to do."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Anoche, decidí dónde ir."}, "text": {"en": "Last night, I decided where to go."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Decidiste dónde ir ayer?"}, "text": {"en": "Did you decide where to go yesterday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él decidió dónde ir el lunes pasado?"}, "text": {"en": "Did he decide where to go last Monday?"}},
+          "She": {"sentence": {"es": "¿Ella decidió dónde ir la semana pasada?"}, "text": {"en": "Did she decide where to go last week?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted decidió dónde ir hace dos días?"}, "text": {"en": "Did you decide where to go two days ago?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Decidimos dónde ir el otro día?"}, "text": {"en": "Did we decide where to go the other day?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Decidisteis dónde ir anoche?"}, "text": {"en": "Did you all decide where to go last night?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Decidieron dónde ir ayer?"}, "text": {"en": "Did they decide where to go yesterday?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes decidieron dónde ir el lunes pasado?"}, "text": {"en": "Did you all decide where to go last Monday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Ayer, no decidí qué comprar."}, "text": {"en": "Yesterday, I did not decide what to buy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "El lunes pasado, no decidiste qué comprar."}, "text": {"en": "Last Monday, you did not decide what to buy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "La semana pasada, él no decidió qué comprar."}, "text": {"en": "Last week, he did not decide what to buy."}},
+          "She": {"sentence": {"es": "Hace dos días, ella no decidió qué comprar."}, "text": {"en": "Two days ago, she did not decide what to buy."}},
+          "YouFormal": {"sentence": {"es": "El otro día, usted no decidió qué comprar."}, "text": {"en": "The other day, you did not decide what to buy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Anoche, no decidimos qué comprar."}, "text": {"en": "Last night, we did not decide what to buy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Ayer, no decidisteis qué comprar."}, "text": {"en": "Yesterday, you all did not decide what to buy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "El lunes pasado, no decidieron qué comprar."}, "text": {"en": "Last Monday, they did not decide what to buy."}},
+          "YouPluralFormal": {"sentence": {"es": "La semana pasada, ustedes no decidieron qué comprar."}, "text": {"en": "Last week, you all did not decide what to buy."}}
+        }
+      }
+    ],
+    "imperfectIndicative": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Antes, yo decidía qué hacer."}, "text": {"en": "In the past, I used to decide what to do."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En aquella época, tú decidías qué hacer."}, "text": {"en": "Back then, you used to decide what to do."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Por aquel entonces, él decidía qué hacer."}, "text": {"en": "At that time, he used to decide what to do."}},
+          "She": {"sentence": {"es": "Todos los días en aquella época, ella decidía qué hacer."}, "text": {"en": "Every day back then, she used to decide what to do."}},
+          "YouFormal": {"sentence": {"es": "Antes, usted decidía qué hacer."}, "text": {"en": "In the past, you used to decide what to do."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En aquella época, nosotros decidíamos qué hacer."}, "text": {"en": "Back then, we used to decide what to do."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Por aquel entonces, vosotros decidíais qué hacer."}, "text": {"en": "At that time, you all used to decide what to do."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todos los días en aquella época, ellos decidían qué hacer."}, "text": {"en": "Every day back then, they used to decide what to do."}},
+          "YouPluralFormal": {"sentence": {"es": "Antes, ustedes decidían qué hacer."}, "text": {"en": "In the past, you all used to decide what to do."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En aquella época, decidía dónde ir."}, "text": {"en": "Back then, I used to decide where to go."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Decidías dónde ir por aquel entonces?"}, "text": {"en": "Did you use to decide where to go at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él decidía dónde ir todos los días en aquella época?"}, "text": {"en": "Did he use to decide where to go every day back then?"}},
+          "She": {"sentence": {"es": "¿Ella decidía dónde ir antes?"}, "text": {"en": "Did she use to decide where to go in the past?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted decidía dónde ir en aquella época?"}, "text": {"en": "Did you use to decide where to go back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Decidíamos dónde ir por aquel entonces?"}, "text": {"en": "Did we use to decide where to go at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Decidíais dónde ir todos los días en aquella época?"}, "text": {"en": "Did you all use to decide where to go every day back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Decidían dónde ir antes?"}, "text": {"en": "Did they use to decide where to go in the past?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes decidían dónde ir en aquella época?"}, "text": {"en": "Did you all use to decide where to go back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Por aquel entonces, no decidía qué comprar."}, "text": {"en": "At that time, I did not use to decide what to buy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todos los días en aquella época, no decidías qué comprar."}, "text": {"en": "Every day back then, you did not use to decide what to buy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Antes, él no decidía qué comprar."}, "text": {"en": "In the past, he did not use to decide what to buy."}},
+          "She": {"sentence": {"es": "En aquella época, ella no decidía qué comprar."}, "text": {"en": "Back then, she did not use to decide what to buy."}},
+          "YouFormal": {"sentence": {"es": "Por aquel entonces, usted no decidía qué comprar."}, "text": {"en": "At that time, you did not use to decide what to buy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todos los días en aquella época, no decidíamos qué comprar."}, "text": {"en": "Every day back then, we did not use to decide what to buy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Antes, no decidíais qué comprar."}, "text": {"en": "In the past, you all did not use to decide what to buy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En aquella época, no decidían qué comprar."}, "text": {"en": "Back then, they did not use to decide what to buy."}},
+          "YouPluralFormal": {"sentence": {"es": "Por aquel entonces, ustedes no decidían qué comprar."}, "text": {"en": "At that time, you all did not use to decide what to buy."}}
+        }
+      }
+    ],
+    "nearFuture": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Dentro de un rato, yo voy a decidir qué hacer."}, "text": {"en": "In a little while, I am going to decide what to do."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Este fin de semana, tú vas a decidir qué hacer."}, "text": {"en": "This weekend, you are going to decide what to do."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En unos minutos, él va a decidir qué hacer."}, "text": {"en": "In a few minutes, he is going to decide what to do."}},
+          "She": {"sentence": {"es": "Mañana, ella va a decidir qué hacer."}, "text": {"en": "Tomorrow, she is going to decide what to do."}},
+          "YouFormal": {"sentence": {"es": "Esta tarde, usted va a decidir qué hacer."}, "text": {"en": "This afternoon, you are going to decide what to do."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Dentro de un rato, nosotros vamos a decidir qué hacer."}, "text": {"en": "In a little while, we are going to decide what to do."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Este fin de semana, vosotros vais a decidir qué hacer."}, "text": {"en": "This weekend, you all are going to decide what to do."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En unos minutos, ellos van a decidir qué hacer."}, "text": {"en": "In a few minutes, they are going to decide what to do."}},
+          "YouPluralFormal": {"sentence": {"es": "Mañana, ustedes van a decidir qué hacer."}, "text": {"en": "Tomorrow, you all are going to decide what to do."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Este fin de semana, voy a decidir dónde ir."}, "text": {"en": "This weekend, I am going to decide where to go."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Vas a decidir dónde ir en unos minutos?"}, "text": {"en": "Are you going to decide where to go in a few minutes?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él va a decidir dónde ir mañana?"}, "text": {"en": "Is he going to decide where to go tomorrow?"}},
+          "She": {"sentence": {"es": "¿Ella va a decidir dónde ir esta tarde?"}, "text": {"en": "Is she going to decide where to go this afternoon?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted va a decidir dónde ir dentro de un rato?"}, "text": {"en": "Are you going to decide where to go in a little while?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Vamos a decidir dónde ir este fin de semana?"}, "text": {"en": "Are we going to decide where to go this weekend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Vais a decidir dónde ir en unos minutos?"}, "text": {"en": "Are you all going to decide where to go in a few minutes?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Van a decidir dónde ir mañana?"}, "text": {"en": "Are they going to decide where to go tomorrow?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes van a decidir dónde ir esta tarde?"}, "text": {"en": "Are you all going to decide where to go this afternoon?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En unos minutos, no voy a decidir qué comprar."}, "text": {"en": "In a few minutes, I am not going to decide what to buy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Mañana, no vas a decidir qué comprar."}, "text": {"en": "Tomorrow, you are not going to decide what to buy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Esta tarde, él no va a decidir qué comprar."}, "text": {"en": "This afternoon, he is not going to decide what to buy."}},
+          "She": {"sentence": {"es": "Dentro de un rato, ella no va a decidir qué comprar."}, "text": {"en": "In a little while, she is not going to decide what to buy."}},
+          "YouFormal": {"sentence": {"es": "Este fin de semana, usted no va a decidir qué comprar."}, "text": {"en": "This weekend, you are not going to decide what to buy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En unos minutos, no vamos a decidir qué comprar."}, "text": {"en": "In a few minutes, we are not going to decide what to buy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Mañana, no vais a decidir qué comprar."}, "text": {"en": "Tomorrow, you all are not going to decide what to buy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Esta tarde, no van a decidir qué comprar."}, "text": {"en": "This afternoon, they are not going to decide what to buy."}},
+          "YouPluralFormal": {"sentence": {"es": "Dentro de un rato, ustedes no van a decidir qué comprar."}, "text": {"en": "In a little while, you all are not going to decide what to buy."}}
         }
       }
     ],
     "futureSimple": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo decidiré ahora mañana."
-            },
-            "text": {
-              "en": "I will decide now tomorrow."
-            }
-          }
+          "I": {"sentence": {"es": "La semana que viene, yo decidiré qué hacer."}, "text": {"en": "Next week, I will decide what to do."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú decidirás ahora mañana."
-            },
-            "text": {
-              "en": "You will decide now tomorrow."
-            }
-          }
+          "You": {"sentence": {"es": "Más tarde, tú decidirás qué hacer."}, "text": {"en": "Later, you will decide what to do."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él decidirá ahora mañana."
-            },
-            "text": {
-              "en": "He will decide now tomorrow."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella decidirá ahora mañana."
-            },
-            "text": {
-              "en": "She will decide now tomorrow."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted decidirá ahora mañana."
-            },
-            "text": {
-              "en": "You will decide now tomorrow."
-            }
-          }
+          "He": {"sentence": {"es": "Dentro de dos días, él decidirá qué hacer."}, "text": {"en": "In two days, he will decide what to do."}},
+          "She": {"sentence": {"es": "Esta noche, ella decidirá qué hacer."}, "text": {"en": "Tonight, she will decide what to do."}},
+          "YouFormal": {"sentence": {"es": "Mañana, usted decidirá qué hacer."}, "text": {"en": "Tomorrow, you will decide what to do."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros decidiremos ahora mañana."
-            },
-            "text": {
-              "en": "We will decide now tomorrow."
-            }
-          }
+          "We": {"sentence": {"es": "La semana que viene, nosotros decidiremos qué hacer."}, "text": {"en": "Next week, we will decide what to do."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros decidiréis ahora mañana."
-            },
-            "text": {
-              "en": "You will decide now tomorrow."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Más tarde, vosotros decidiréis qué hacer."}, "text": {"en": "Later, you all will decide what to do."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos decidirán ahora mañana."
-            },
-            "text": {
-              "en": "They will decide now tomorrow."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes decidirán ahora mañana."
-            },
-            "text": {
-              "en": "You will decide now tomorrow."
-            }
-          }
+          "They": {"sentence": {"es": "Dentro de dos días, ellos decidirán qué hacer."}, "text": {"en": "In two days, they will decide what to do."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta noche, ustedes decidirán qué hacer."}, "text": {"en": "Tonight, you all will decide what to do."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Más tarde, decidiré dónde ir."}, "text": {"en": "Later, I will decide where to go."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Decidirás dónde ir dentro de dos días?"}, "text": {"en": "Will you decide where to go in two days?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él decidirá dónde ir esta noche?"}, "text": {"en": "Will he decide where to go tonight?"}},
+          "She": {"sentence": {"es": "¿Ella decidirá dónde ir mañana?"}, "text": {"en": "Will she decide where to go tomorrow?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted decidirá dónde ir la semana que viene?"}, "text": {"en": "Will you decide where to go next week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Decidiremos dónde ir más tarde?"}, "text": {"en": "Will we decide where to go later?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Decidiréis dónde ir dentro de dos días?"}, "text": {"en": "Will you all decide where to go in two days?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Decidirán dónde ir esta noche?"}, "text": {"en": "Will they decide where to go tonight?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes decidirán dónde ir mañana?"}, "text": {"en": "Will you all decide where to go tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Dentro de dos días, no decidiré qué comprar."}, "text": {"en": "In two days, I will not decide what to buy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Esta noche, no decidirás qué comprar."}, "text": {"en": "Tonight, you will not decide what to buy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Mañana, él no decidirá qué comprar."}, "text": {"en": "Tomorrow, he will not decide what to buy."}},
+          "She": {"sentence": {"es": "La semana que viene, ella no decidirá qué comprar."}, "text": {"en": "Next week, she will not decide what to buy."}},
+          "YouFormal": {"sentence": {"es": "Más tarde, usted no decidirá qué comprar."}, "text": {"en": "Later, you will not decide what to buy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Dentro de dos días, no decidiremos qué comprar."}, "text": {"en": "In two days, we will not decide what to buy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta noche, no decidiréis qué comprar."}, "text": {"en": "Tonight, you all will not decide what to buy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Mañana, no decidirán qué comprar."}, "text": {"en": "Tomorrow, they will not decide what to buy."}},
+          "YouPluralFormal": {"sentence": {"es": "La semana que viene, ustedes no decidirán qué comprar."}, "text": {"en": "Next week, you all will not decide what to buy."}}
+        }
+      }
+    ],
+    "conditionalSimple": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Si fuera posible, yo decidiría qué hacer."}, "text": {"en": "If possible, I would decide what to do."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Con más tiempo, tú decidirías qué hacer."}, "text": {"en": "With more time, you would decide what to do."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En ese caso, él decidiría qué hacer."}, "text": {"en": "In that case, he would decide what to do."}},
+          "She": {"sentence": {"es": "Si fuera posible, ella decidiría qué hacer."}, "text": {"en": "If possible, she would decide what to do."}},
+          "YouFormal": {"sentence": {"es": "Con más tiempo, usted decidiría qué hacer."}, "text": {"en": "With more time, you would decide what to do."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En ese caso, nosotros decidiríamos qué hacer."}, "text": {"en": "In that case, we would decide what to do."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Si fuera posible, vosotros decidiríais qué hacer."}, "text": {"en": "If possible, you all would decide what to do."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Con más tiempo, ellos decidirían qué hacer."}, "text": {"en": "With more time, they would decide what to do."}},
+          "YouPluralFormal": {"sentence": {"es": "En ese caso, ustedes decidirían qué hacer."}, "text": {"en": "In that case, you all would decide what to do."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Con más tiempo, decidiría dónde ir."}, "text": {"en": "With more time, I would decide where to go."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Decidirías dónde ir en ese caso?"}, "text": {"en": "Would you decide where to go in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él decidiría dónde ir si fuera posible?"}, "text": {"en": "Would he decide where to go if possible?"}},
+          "She": {"sentence": {"es": "¿Ella decidiría dónde ir con más tiempo?"}, "text": {"en": "Would she decide where to go with more time?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted decidiría dónde ir en ese caso?"}, "text": {"en": "Would you decide where to go in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Decidiríamos dónde ir si fuera posible?"}, "text": {"en": "Would we decide where to go if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Decidiríais dónde ir con más tiempo?"}, "text": {"en": "Would you all decide where to go with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Decidirían dónde ir en ese caso?"}, "text": {"en": "Would they decide where to go in that case?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes decidirían dónde ir si fuera posible?"}, "text": {"en": "Would you all decide where to go if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En ese caso, no decidiría qué comprar."}, "text": {"en": "In that case, I would not decide what to buy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Si fuera posible, no decidirías qué comprar."}, "text": {"en": "If possible, you would not decide what to buy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Con más tiempo, él no decidiría qué comprar."}, "text": {"en": "With more time, he would not decide what to buy."}},
+          "She": {"sentence": {"es": "En ese caso, ella no decidiría qué comprar."}, "text": {"en": "In that case, she would not decide what to buy."}},
+          "YouFormal": {"sentence": {"es": "Si fuera posible, usted no decidiría qué comprar."}, "text": {"en": "If possible, you would not decide what to buy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Con más tiempo, no decidiríamos qué comprar."}, "text": {"en": "With more time, we would not decide what to buy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En ese caso, no decidiríais qué comprar."}, "text": {"en": "In that case, you all would not decide what to buy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Si fuera posible, no decidirían qué comprar."}, "text": {"en": "If possible, they would not decide what to buy."}},
+          "YouPluralFormal": {"sentence": {"es": "Con más tiempo, ustedes no decidirían qué comprar."}, "text": {"en": "With more time, you all would not decide what to buy."}}
+        }
+      }
+    ],
+    "presentSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Es importante que yo decida qué hacer."}, "text": {"en": "It is important for me to decide what to do."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Es importante que tú decidas qué hacer."}, "text": {"en": "It is important for you to decide what to do."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Es importante que él decida qué hacer."}, "text": {"en": "It is important for him to decide what to do."}},
+          "She": {"sentence": {"es": "Es importante que ella decida qué hacer."}, "text": {"en": "It is important for her to decide what to do."}},
+          "YouFormal": {"sentence": {"es": "Es importante que usted decida qué hacer."}, "text": {"en": "It is important for you to decide what to do."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Es importante que nosotros decidamos qué hacer."}, "text": {"en": "It is important for us to decide what to do."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Es importante que vosotros decidáis qué hacer."}, "text": {"en": "It is important for you all to decide what to do."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Es importante que ellos decidan qué hacer."}, "text": {"en": "It is important for them to decide what to do."}},
+          "YouPluralFormal": {"sentence": {"es": "Es importante que ustedes decidan qué hacer."}, "text": {"en": "It is important for you all to decide what to do."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Es necesario que decida dónde ir?"}, "text": {"en": "Is it necessary for me to decide where to go?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Es necesario que decidas dónde ir?"}, "text": {"en": "Is it necessary for you to decide where to go?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Es necesario que él decida dónde ir?"}, "text": {"en": "Is it necessary for him to decide where to go?"}},
+          "She": {"sentence": {"es": "¿Es necesario que ella decida dónde ir?"}, "text": {"en": "Is it necessary for her to decide where to go?"}},
+          "YouFormal": {"sentence": {"es": "¿Es necesario que usted decida dónde ir?"}, "text": {"en": "Is it necessary for you to decide where to go?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Es necesario que decidamos dónde ir?"}, "text": {"en": "Is it necessary for us to decide where to go?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Es necesario que decidáis dónde ir?"}, "text": {"en": "Is it necessary for you all to decide where to go?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Es necesario que decidan dónde ir?"}, "text": {"en": "Is it necessary for them to decide where to go?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Es necesario que ustedes decidan dónde ir?"}, "text": {"en": "Is it necessary for you all to decide where to go?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No es necesario que decida qué comprar."}, "text": {"en": "It is not necessary for me to decide what to buy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No es necesario que decidas qué comprar."}, "text": {"en": "It is not necessary for you to decide what to buy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No es necesario que él decida qué comprar."}, "text": {"en": "It is not necessary for him to decide what to buy."}},
+          "She": {"sentence": {"es": "No es necesario que ella decida qué comprar."}, "text": {"en": "It is not necessary for her to decide what to buy."}},
+          "YouFormal": {"sentence": {"es": "No es necesario que usted decida qué comprar."}, "text": {"en": "It is not necessary for you to decide what to buy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No es necesario que decidamos qué comprar."}, "text": {"en": "It is not necessary for us to decide what to buy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No es necesario que decidáis qué comprar."}, "text": {"en": "It is not necessary for you all to decide what to buy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No es necesario que decidan qué comprar."}, "text": {"en": "It is not necessary for them to decide what to buy."}},
+          "YouPluralFormal": {"sentence": {"es": "No es necesario que ustedes decidan qué comprar."}, "text": {"en": "It is not necessary for you all to decide what to buy."}}
+        }
+      }
+    ],
+    "imperfectSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Era importante que yo decidiera qué hacer."}, "text": {"en": "It was important for me to decide what to do."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Era importante que tú decidieras qué hacer."}, "text": {"en": "It was important for you to decide what to do."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Era importante que él decidiera qué hacer."}, "text": {"en": "It was important for him to decide what to do."}},
+          "She": {"sentence": {"es": "Era importante que ella decidiera qué hacer."}, "text": {"en": "It was important for her to decide what to do."}},
+          "YouFormal": {"sentence": {"es": "Era importante que usted decidiera qué hacer."}, "text": {"en": "It was important for you to decide what to do."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Era importante que nosotros decidiéramos qué hacer."}, "text": {"en": "It was important for us to decide what to do."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Era importante que vosotros decidierais qué hacer."}, "text": {"en": "It was important for you all to decide what to do."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Era importante que ellos decidieran qué hacer."}, "text": {"en": "It was important for them to decide what to do."}},
+          "YouPluralFormal": {"sentence": {"es": "Era importante que ustedes decidieran qué hacer."}, "text": {"en": "It was important for you all to decide what to do."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Era necesario que decidiera dónde ir?"}, "text": {"en": "Was it necessary for me to decide where to go?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Era necesario que decidieras dónde ir?"}, "text": {"en": "Was it necessary for you to decide where to go?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Era necesario que él decidiera dónde ir?"}, "text": {"en": "Was it necessary for him to decide where to go?"}},
+          "She": {"sentence": {"es": "¿Era necesario que ella decidiera dónde ir?"}, "text": {"en": "Was it necessary for her to decide where to go?"}},
+          "YouFormal": {"sentence": {"es": "¿Era necesario que usted decidiera dónde ir?"}, "text": {"en": "Was it necessary for you to decide where to go?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Era necesario que decidiéramos dónde ir?"}, "text": {"en": "Was it necessary for us to decide where to go?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Era necesario que decidierais dónde ir?"}, "text": {"en": "Was it necessary for you all to decide where to go?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Era necesario que decidieran dónde ir?"}, "text": {"en": "Was it necessary for them to decide where to go?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Era necesario que ustedes decidieran dónde ir?"}, "text": {"en": "Was it necessary for you all to decide where to go?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No era necesario que decidiera qué comprar."}, "text": {"en": "It was not necessary for me to decide what to buy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No era necesario que decidieras qué comprar."}, "text": {"en": "It was not necessary for you to decide what to buy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No era necesario que él decidiera qué comprar."}, "text": {"en": "It was not necessary for him to decide what to buy."}},
+          "She": {"sentence": {"es": "No era necesario que ella decidiera qué comprar."}, "text": {"en": "It was not necessary for her to decide what to buy."}},
+          "YouFormal": {"sentence": {"es": "No era necesario que usted decidiera qué comprar."}, "text": {"en": "It was not necessary for you to decide what to buy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No era necesario que decidiéramos qué comprar."}, "text": {"en": "It was not necessary for us to decide what to buy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No era necesario que decidierais qué comprar."}, "text": {"en": "It was not necessary for you all to decide what to buy."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No era necesario que decidieran qué comprar."}, "text": {"en": "It was not necessary for them to decide what to buy."}},
+          "YouPluralFormal": {"sentence": {"es": "No era necesario que ustedes decidieran qué comprar."}, "text": {"en": "It was not necessary for you all to decide what to buy."}}
         }
       }
     ]

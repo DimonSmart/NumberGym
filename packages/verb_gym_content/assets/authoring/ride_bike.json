@@ -9,477 +9,1459 @@
     "meaning": {
       "en": {
         "short": "to ride a bike",
-        "description": "Practice to ride a bike in present, past, and future sentences."
+        "description": "Practice this meaning in varied everyday contexts and verb forms."
       },
       "es": {
         "short": "montar en bicicleta",
-        "description": "Practicar montar en bicicleta en frases de presente, pasado y futuro."
+        "description": "Practica este significado en situaciones cotidianas y distintas formas verbales."
       }
     }
-  },
+  }
+,
   "examples": {
     "presentIndicative": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo monto en bicicleta."
-            },
-            "text": {
-              "en": "I ride a bike."
-            }
-          }
+          "I": {"sentence": {"es": "Normalmente, yo monto en bicicleta."}, "text": {"en": "Normally, I ride a bike."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú montas en bicicleta."
-            },
-            "text": {
-              "en": "You ride a bike."
-            }
-          }
+          "You": {"sentence": {"es": "A menudo, tú montas en bicicleta."}, "text": {"en": "Often, you ride a bike."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él monta en bicicleta."
-            },
-            "text": {
-              "en": "He rides a bike."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella monta en bicicleta."
-            },
-            "text": {
-              "en": "She rides a bike."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted monta en bicicleta."
-            },
-            "text": {
-              "en": "You ride a bike."
-            }
-          }
+          "He": {"sentence": {"es": "A veces, él monta en bicicleta."}, "text": {"en": "Sometimes, he rides a bike."}},
+          "She": {"sentence": {"es": "Por lo general, ella monta en bicicleta."}, "text": {"en": "Usually, she rides a bike."}},
+          "YouFormal": {"sentence": {"es": "Normalmente, usted monta en bicicleta."}, "text": {"en": "Normally, you ride a bike."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros montamos en bicicleta."
-            },
-            "text": {
-              "en": "We ride a bike."
-            }
-          }
+          "We": {"sentence": {"es": "A menudo, nosotros montamos en bicicleta."}, "text": {"en": "Often, we ride a bike."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros montáis en bicicleta."
-            },
-            "text": {
-              "en": "You ride a bike."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "A veces, vosotros montáis en bicicleta."}, "text": {"en": "Sometimes, you all ride a bike."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos montan en bicicleta."
-            },
-            "text": {
-              "en": "They ride a bike."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes montan en bicicleta."
-            },
-            "text": {
-              "en": "You ride a bike."
-            }
-          }
+          "They": {"sentence": {"es": "Por lo general, ellos montan en bicicleta."}, "text": {"en": "Usually, they ride a bike."}},
+          "YouPluralFormal": {"sentence": {"es": "Normalmente, ustedes montan en bicicleta."}, "text": {"en": "Normally, you all ride a bike."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "A menudo, monto en bicicleta por el carril bici."}, "text": {"en": "Often, I ride a bike along the bike lane."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Montas en bicicleta por el carril bici?"}, "text": {"en": "Do you ride a bike along the bike lane?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él monta en bicicleta por el carril bici?"}, "text": {"en": "Does he ride a bike along the bike lane?"}},
+          "She": {"sentence": {"es": "¿Ella monta en bicicleta por el carril bici?"}, "text": {"en": "Does she ride a bike along the bike lane?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted monta en bicicleta por el carril bici?"}, "text": {"en": "Do you ride a bike along the bike lane?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Montamos en bicicleta por el carril bici?"}, "text": {"en": "Do we ride a bike along the bike lane?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Montáis en bicicleta por el carril bici?"}, "text": {"en": "Do you all ride a bike along the bike lane?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Montan en bicicleta por el carril bici?"}, "text": {"en": "Do they ride a bike along the bike lane?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes montan en bicicleta por el carril bici?"}, "text": {"en": "Do you all ride a bike along the bike lane?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "A veces, no monto en bicicleta hasta el parque."}, "text": {"en": "Sometimes, I do not ride a bike to the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Por lo general, no montas en bicicleta hasta el parque."}, "text": {"en": "Usually, you do not ride a bike to the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Normalmente, él no monta en bicicleta hasta el parque."}, "text": {"en": "Normally, he does not ride a bike to the park."}},
+          "She": {"sentence": {"es": "A menudo, ella no monta en bicicleta hasta el parque."}, "text": {"en": "Often, she does not ride a bike to the park."}},
+          "YouFormal": {"sentence": {"es": "A veces, usted no monta en bicicleta hasta el parque."}, "text": {"en": "Sometimes, you do not ride a bike to the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Por lo general, no montamos en bicicleta hasta el parque."}, "text": {"en": "Usually, we do not ride a bike to the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Normalmente, no montáis en bicicleta hasta el parque."}, "text": {"en": "Normally, you all do not ride a bike to the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "A menudo, no montan en bicicleta hasta el parque."}, "text": {"en": "Often, they do not ride a bike to the park."}},
+          "YouPluralFormal": {"sentence": {"es": "A veces, ustedes no montan en bicicleta hasta el parque."}, "text": {"en": "Sometimes, you all do not ride a bike to the park."}}
+        }
+      }
+    ],
+    "presentPerfect": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Hoy, yo he montado en bicicleta."}, "text": {"en": "Today, I have ridden a bike."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Esta semana, tú has montado en bicicleta."}, "text": {"en": "This week, you have ridden a bike."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Esta mañana, él ha montado en bicicleta."}, "text": {"en": "This morning, he has ridden a bike."}},
+          "She": {"sentence": {"es": "Últimamente, ella ha montado en bicicleta."}, "text": {"en": "Lately, she has ridden a bike."}},
+          "YouFormal": {"sentence": {"es": "Hoy, usted ha montado en bicicleta."}, "text": {"en": "Today, you have ridden a bike."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Esta semana, nosotros hemos montado en bicicleta."}, "text": {"en": "This week, we have ridden a bike."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta mañana, vosotros habéis montado en bicicleta."}, "text": {"en": "This morning, you all have ridden a bike."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Últimamente, ellos han montado en bicicleta."}, "text": {"en": "Lately, they have ridden a bike."}},
+          "YouPluralFormal": {"sentence": {"es": "Hoy, ustedes han montado en bicicleta."}, "text": {"en": "Today, you all have ridden a bike."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta semana, he montado en bicicleta por el carril bici."}, "text": {"en": "This week, I have ridden a bike along the bike lane."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Has montado en bicicleta por el carril bici esta mañana?"}, "text": {"en": "Have you ridden a bike along the bike lane this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él ha montado en bicicleta por el carril bici últimamente?"}, "text": {"en": "Has he ridden a bike along the bike lane lately?"}},
+          "She": {"sentence": {"es": "¿Ella ha montado en bicicleta por el carril bici hoy?"}, "text": {"en": "Has she ridden a bike along the bike lane today?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted ha montado en bicicleta por el carril bici esta semana?"}, "text": {"en": "Have you ridden a bike along the bike lane this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Hemos montado en bicicleta por el carril bici esta mañana?"}, "text": {"en": "Have we ridden a bike along the bike lane this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Habéis montado en bicicleta por el carril bici últimamente?"}, "text": {"en": "Have you all ridden a bike along the bike lane lately?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Han montado en bicicleta por el carril bici hoy?"}, "text": {"en": "Have they ridden a bike along the bike lane today?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes han montado en bicicleta por el carril bici esta semana?"}, "text": {"en": "Have you all ridden a bike along the bike lane this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todavía no he montado en bicicleta hasta el parque."}, "text": {"en": "I have not ridden a bike to the park yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todavía no has montado en bicicleta hasta el parque."}, "text": {"en": "You have not ridden a bike to the park yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él todavía no ha montado en bicicleta hasta el parque."}, "text": {"en": "He has not ridden a bike to the park yet."}},
+          "She": {"sentence": {"es": "Ella todavía no ha montado en bicicleta hasta el parque."}, "text": {"en": "She has not ridden a bike to the park yet."}},
+          "YouFormal": {"sentence": {"es": "Usted todavía no ha montado en bicicleta hasta el parque."}, "text": {"en": "You have not ridden a bike to the park yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todavía no hemos montado en bicicleta hasta el parque."}, "text": {"en": "We have not ridden a bike to the park yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todavía no habéis montado en bicicleta hasta el parque."}, "text": {"en": "You all have not ridden a bike to the park yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todavía no han montado en bicicleta hasta el parque."}, "text": {"en": "They have not ridden a bike to the park yet."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes todavía no han montado en bicicleta hasta el parque."}, "text": {"en": "You all have not ridden a bike to the park yet."}}
         }
       }
     ],
     "preterite": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo monté en bicicleta ayer."
-            },
-            "text": {
-              "en": "I rode a bike yesterday."
-            }
-          }
+          "I": {"sentence": {"es": "El otro día, yo monté en bicicleta."}, "text": {"en": "The other day, I rode a bike."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú montaste en bicicleta ayer."
-            },
-            "text": {
-              "en": "You rode a bike yesterday."
-            }
-          }
+          "You": {"sentence": {"es": "Anoche, tú montaste en bicicleta."}, "text": {"en": "Last night, you rode a bike."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él montó en bicicleta ayer."
-            },
-            "text": {
-              "en": "He rode a bike yesterday."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella montó en bicicleta ayer."
-            },
-            "text": {
-              "en": "She rode a bike yesterday."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted montó en bicicleta ayer."
-            },
-            "text": {
-              "en": "You rode a bike yesterday."
-            }
-          }
+          "He": {"sentence": {"es": "Ayer, él montó en bicicleta."}, "text": {"en": "Yesterday, he rode a bike."}},
+          "She": {"sentence": {"es": "El lunes pasado, ella montó en bicicleta."}, "text": {"en": "Last Monday, she rode a bike."}},
+          "YouFormal": {"sentence": {"es": "La semana pasada, usted montó en bicicleta."}, "text": {"en": "Last week, you rode a bike."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros montamos en bicicleta ayer."
-            },
-            "text": {
-              "en": "We rode a bike yesterday."
-            }
-          }
+          "We": {"sentence": {"es": "Hace dos días, nosotros montamos en bicicleta."}, "text": {"en": "Two days ago, we rode a bike."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros montasteis en bicicleta ayer."
-            },
-            "text": {
-              "en": "You rode a bike yesterday."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "El otro día, vosotros montasteis en bicicleta."}, "text": {"en": "The other day, you all rode a bike."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos montaron en bicicleta ayer."
-            },
-            "text": {
-              "en": "They rode a bike yesterday."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes montaron en bicicleta ayer."
-            },
-            "text": {
-              "en": "You rode a bike yesterday."
-            }
-          }
+          "They": {"sentence": {"es": "Anoche, ellos montaron en bicicleta."}, "text": {"en": "Last night, they rode a bike."}},
+          "YouPluralFormal": {"sentence": {"es": "Ayer, ustedes montaron en bicicleta."}, "text": {"en": "Yesterday, you all rode a bike."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Anoche, monté en bicicleta por el carril bici."}, "text": {"en": "Last night, I rode a bike along the bike lane."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Montaste en bicicleta por el carril bici ayer?"}, "text": {"en": "Did you ride a bike along the bike lane yesterday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él montó en bicicleta por el carril bici el lunes pasado?"}, "text": {"en": "Did he ride a bike along the bike lane last Monday?"}},
+          "She": {"sentence": {"es": "¿Ella montó en bicicleta por el carril bici la semana pasada?"}, "text": {"en": "Did she ride a bike along the bike lane last week?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted montó en bicicleta por el carril bici hace dos días?"}, "text": {"en": "Did you ride a bike along the bike lane two days ago?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Montamos en bicicleta por el carril bici el otro día?"}, "text": {"en": "Did we ride a bike along the bike lane the other day?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Montasteis en bicicleta por el carril bici anoche?"}, "text": {"en": "Did you all ride a bike along the bike lane last night?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Montaron en bicicleta por el carril bici ayer?"}, "text": {"en": "Did they ride a bike along the bike lane yesterday?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes montaron en bicicleta por el carril bici el lunes pasado?"}, "text": {"en": "Did you all ride a bike along the bike lane last Monday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Ayer, no monté en bicicleta hasta el parque."}, "text": {"en": "Yesterday, I did not ride a bike to the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "El lunes pasado, no montaste en bicicleta hasta el parque."}, "text": {"en": "Last Monday, you did not ride a bike to the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "La semana pasada, él no montó en bicicleta hasta el parque."}, "text": {"en": "Last week, he did not ride a bike to the park."}},
+          "She": {"sentence": {"es": "Hace dos días, ella no montó en bicicleta hasta el parque."}, "text": {"en": "Two days ago, she did not ride a bike to the park."}},
+          "YouFormal": {"sentence": {"es": "El otro día, usted no montó en bicicleta hasta el parque."}, "text": {"en": "The other day, you did not ride a bike to the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Anoche, no montamos en bicicleta hasta el parque."}, "text": {"en": "Last night, we did not ride a bike to the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Ayer, no montasteis en bicicleta hasta el parque."}, "text": {"en": "Yesterday, you all did not ride a bike to the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "El lunes pasado, no montaron en bicicleta hasta el parque."}, "text": {"en": "Last Monday, they did not ride a bike to the park."}},
+          "YouPluralFormal": {"sentence": {"es": "La semana pasada, ustedes no montaron en bicicleta hasta el parque."}, "text": {"en": "Last week, you all did not ride a bike to the park."}}
+        }
+      }
+    ],
+    "imperfectIndicative": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Antes, yo montaba en bicicleta."}, "text": {"en": "In the past, I used to ride a bike."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En aquella época, tú montabas en bicicleta."}, "text": {"en": "Back then, you used to ride a bike."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Por aquel entonces, él montaba en bicicleta."}, "text": {"en": "At that time, he used to ride a bike."}},
+          "She": {"sentence": {"es": "Todos los días en aquella época, ella montaba en bicicleta."}, "text": {"en": "Every day back then, she used to ride a bike."}},
+          "YouFormal": {"sentence": {"es": "Antes, usted montaba en bicicleta."}, "text": {"en": "In the past, you used to ride a bike."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En aquella época, nosotros montábamos en bicicleta."}, "text": {"en": "Back then, we used to ride a bike."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Por aquel entonces, vosotros montabais en bicicleta."}, "text": {"en": "At that time, you all used to ride a bike."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todos los días en aquella época, ellos montaban en bicicleta."}, "text": {"en": "Every day back then, they used to ride a bike."}},
+          "YouPluralFormal": {"sentence": {"es": "Antes, ustedes montaban en bicicleta."}, "text": {"en": "In the past, you all used to ride a bike."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En aquella época, montaba en bicicleta por el carril bici."}, "text": {"en": "Back then, I used to ride a bike along the bike lane."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Montabas en bicicleta por el carril bici por aquel entonces?"}, "text": {"en": "Did you use to ride a bike along the bike lane at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él montaba en bicicleta por el carril bici todos los días en aquella época?"}, "text": {"en": "Did he use to ride a bike along the bike lane every day back then?"}},
+          "She": {"sentence": {"es": "¿Ella montaba en bicicleta por el carril bici antes?"}, "text": {"en": "Did she use to ride a bike along the bike lane in the past?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted montaba en bicicleta por el carril bici en aquella época?"}, "text": {"en": "Did you use to ride a bike along the bike lane back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Montábamos en bicicleta por el carril bici por aquel entonces?"}, "text": {"en": "Did we use to ride a bike along the bike lane at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Montabais en bicicleta por el carril bici todos los días en aquella época?"}, "text": {"en": "Did you all use to ride a bike along the bike lane every day back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Montaban en bicicleta por el carril bici antes?"}, "text": {"en": "Did they use to ride a bike along the bike lane in the past?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes montaban en bicicleta por el carril bici en aquella época?"}, "text": {"en": "Did you all use to ride a bike along the bike lane back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Por aquel entonces, no montaba en bicicleta hasta el parque."}, "text": {"en": "At that time, I did not use to ride a bike to the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todos los días en aquella época, no montabas en bicicleta hasta el parque."}, "text": {"en": "Every day back then, you did not use to ride a bike to the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Antes, él no montaba en bicicleta hasta el parque."}, "text": {"en": "In the past, he did not use to ride a bike to the park."}},
+          "She": {"sentence": {"es": "En aquella época, ella no montaba en bicicleta hasta el parque."}, "text": {"en": "Back then, she did not use to ride a bike to the park."}},
+          "YouFormal": {"sentence": {"es": "Por aquel entonces, usted no montaba en bicicleta hasta el parque."}, "text": {"en": "At that time, you did not use to ride a bike to the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todos los días en aquella época, no montábamos en bicicleta hasta el parque."}, "text": {"en": "Every day back then, we did not use to ride a bike to the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Antes, no montabais en bicicleta hasta el parque."}, "text": {"en": "In the past, you all did not use to ride a bike to the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En aquella época, no montaban en bicicleta hasta el parque."}, "text": {"en": "Back then, they did not use to ride a bike to the park."}},
+          "YouPluralFormal": {"sentence": {"es": "Por aquel entonces, ustedes no montaban en bicicleta hasta el parque."}, "text": {"en": "At that time, you all did not use to ride a bike to the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Cuando sonó el teléfono, yo montaba en bicicleta."}, "text": {"en": "When the phone rang, I was riding a bike."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Cuando sonó el teléfono, tú montabas en bicicleta."}, "text": {"en": "When the phone rang, you were riding a bike."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Cuando sonó el teléfono, él montaba en bicicleta."}, "text": {"en": "When the phone rang, he was riding a bike."}},
+          "She": {"sentence": {"es": "Cuando sonó el teléfono, ella montaba en bicicleta."}, "text": {"en": "When the phone rang, she was riding a bike."}},
+          "YouFormal": {"sentence": {"es": "Cuando sonó el teléfono, usted montaba en bicicleta."}, "text": {"en": "When the phone rang, you were riding a bike."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Cuando sonó el teléfono, nosotros montábamos en bicicleta."}, "text": {"en": "When the phone rang, we were riding a bike."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Cuando sonó el teléfono, vosotros montabais en bicicleta."}, "text": {"en": "When the phone rang, you all were riding a bike."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Cuando sonó el teléfono, ellos montaban en bicicleta."}, "text": {"en": "When the phone rang, they were riding a bike."}},
+          "YouPluralFormal": {"sentence": {"es": "Cuando sonó el teléfono, ustedes montaban en bicicleta."}, "text": {"en": "When the phone rang, you all were riding a bike."}}
+        }
+      }
+    ],
+    "nearFuture": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En unos minutos, yo voy a montar en bicicleta."}, "text": {"en": "In a few minutes, I am going to ride a bike."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Mañana, tú vas a montar en bicicleta."}, "text": {"en": "Tomorrow, you are going to ride a bike."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Esta tarde, él va a montar en bicicleta."}, "text": {"en": "This afternoon, he is going to ride a bike."}},
+          "She": {"sentence": {"es": "Dentro de un rato, ella va a montar en bicicleta."}, "text": {"en": "In a little while, she is going to ride a bike."}},
+          "YouFormal": {"sentence": {"es": "Este fin de semana, usted va a montar en bicicleta."}, "text": {"en": "This weekend, you are going to ride a bike."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En unos minutos, nosotros vamos a montar en bicicleta."}, "text": {"en": "In a few minutes, we are going to ride a bike."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Mañana, vosotros vais a montar en bicicleta."}, "text": {"en": "Tomorrow, you all are going to ride a bike."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Esta tarde, ellos van a montar en bicicleta."}, "text": {"en": "This afternoon, they are going to ride a bike."}},
+          "YouPluralFormal": {"sentence": {"es": "Dentro de un rato, ustedes van a montar en bicicleta."}, "text": {"en": "In a little while, you all are going to ride a bike."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Mañana, voy a montar en bicicleta por el carril bici."}, "text": {"en": "Tomorrow, I am going to ride a bike along the bike lane."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Vas a montar en bicicleta por el carril bici esta tarde?"}, "text": {"en": "Are you going to ride a bike along the bike lane this afternoon?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él va a montar en bicicleta por el carril bici dentro de un rato?"}, "text": {"en": "Is he going to ride a bike along the bike lane in a little while?"}},
+          "She": {"sentence": {"es": "¿Ella va a montar en bicicleta por el carril bici este fin de semana?"}, "text": {"en": "Is she going to ride a bike along the bike lane this weekend?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted va a montar en bicicleta por el carril bici en unos minutos?"}, "text": {"en": "Are you going to ride a bike along the bike lane in a few minutes?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Vamos a montar en bicicleta por el carril bici mañana?"}, "text": {"en": "Are we going to ride a bike along the bike lane tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Vais a montar en bicicleta por el carril bici esta tarde?"}, "text": {"en": "Are you all going to ride a bike along the bike lane this afternoon?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Van a montar en bicicleta por el carril bici dentro de un rato?"}, "text": {"en": "Are they going to ride a bike along the bike lane in a little while?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes van a montar en bicicleta por el carril bici este fin de semana?"}, "text": {"en": "Are you all going to ride a bike along the bike lane this weekend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta tarde, no voy a montar en bicicleta hasta el parque."}, "text": {"en": "This afternoon, I am not going to ride a bike to the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Dentro de un rato, no vas a montar en bicicleta hasta el parque."}, "text": {"en": "In a little while, you are not going to ride a bike to the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Este fin de semana, él no va a montar en bicicleta hasta el parque."}, "text": {"en": "This weekend, he is not going to ride a bike to the park."}},
+          "She": {"sentence": {"es": "En unos minutos, ella no va a montar en bicicleta hasta el parque."}, "text": {"en": "In a few minutes, she is not going to ride a bike to the park."}},
+          "YouFormal": {"sentence": {"es": "Mañana, usted no va a montar en bicicleta hasta el parque."}, "text": {"en": "Tomorrow, you are not going to ride a bike to the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Esta tarde, no vamos a montar en bicicleta hasta el parque."}, "text": {"en": "This afternoon, we are not going to ride a bike to the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Dentro de un rato, no vais a montar en bicicleta hasta el parque."}, "text": {"en": "In a little while, you all are not going to ride a bike to the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Este fin de semana, no van a montar en bicicleta hasta el parque."}, "text": {"en": "This weekend, they are not going to ride a bike to the park."}},
+          "YouPluralFormal": {"sentence": {"es": "En unos minutos, ustedes no van a montar en bicicleta hasta el parque."}, "text": {"en": "In a few minutes, you all are not going to ride a bike to the park."}}
         }
       }
     ],
     "futureSimple": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo montaré en bicicleta mañana."
-            },
-            "text": {
-              "en": "I will ride a bike tomorrow."
-            }
-          }
+          "I": {"sentence": {"es": "Dentro de dos días, yo montaré en bicicleta."}, "text": {"en": "In two days, I will ride a bike."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú montarás en bicicleta mañana."
-            },
-            "text": {
-              "en": "You will ride a bike tomorrow."
-            }
-          }
+          "You": {"sentence": {"es": "Esta noche, tú montarás en bicicleta."}, "text": {"en": "Tonight, you will ride a bike."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él montará en bicicleta mañana."
-            },
-            "text": {
-              "en": "He will ride a bike tomorrow."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella montará en bicicleta mañana."
-            },
-            "text": {
-              "en": "She will ride a bike tomorrow."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted montará en bicicleta mañana."
-            },
-            "text": {
-              "en": "You will ride a bike tomorrow."
-            }
-          }
+          "He": {"sentence": {"es": "Mañana, él montará en bicicleta."}, "text": {"en": "Tomorrow, he will ride a bike."}},
+          "She": {"sentence": {"es": "La semana que viene, ella montará en bicicleta."}, "text": {"en": "Next week, she will ride a bike."}},
+          "YouFormal": {"sentence": {"es": "Más tarde, usted montará en bicicleta."}, "text": {"en": "Later, you will ride a bike."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros montaremos en bicicleta mañana."
-            },
-            "text": {
-              "en": "We will ride a bike tomorrow."
-            }
-          }
+          "We": {"sentence": {"es": "Dentro de dos días, nosotros montaremos en bicicleta."}, "text": {"en": "In two days, we will ride a bike."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros montaréis en bicicleta mañana."
-            },
-            "text": {
-              "en": "You will ride a bike tomorrow."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Esta noche, vosotros montaréis en bicicleta."}, "text": {"en": "Tonight, you all will ride a bike."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos montarán en bicicleta mañana."
-            },
-            "text": {
-              "en": "They will ride a bike tomorrow."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes montarán en bicicleta mañana."
-            },
-            "text": {
-              "en": "You will ride a bike tomorrow."
-            }
-          }
+          "They": {"sentence": {"es": "Mañana, ellos montarán en bicicleta."}, "text": {"en": "Tomorrow, they will ride a bike."}},
+          "YouPluralFormal": {"sentence": {"es": "La semana que viene, ustedes montarán en bicicleta."}, "text": {"en": "Next week, you all will ride a bike."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta noche, montaré en bicicleta por el carril bici."}, "text": {"en": "Tonight, I will ride a bike along the bike lane."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Montarás en bicicleta por el carril bici mañana?"}, "text": {"en": "Will you ride a bike along the bike lane tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él montará en bicicleta por el carril bici la semana que viene?"}, "text": {"en": "Will he ride a bike along the bike lane next week?"}},
+          "She": {"sentence": {"es": "¿Ella montará en bicicleta por el carril bici más tarde?"}, "text": {"en": "Will she ride a bike along the bike lane later?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted montará en bicicleta por el carril bici dentro de dos días?"}, "text": {"en": "Will you ride a bike along the bike lane in two days?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Montaremos en bicicleta por el carril bici esta noche?"}, "text": {"en": "Will we ride a bike along the bike lane tonight?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Montaréis en bicicleta por el carril bici mañana?"}, "text": {"en": "Will you all ride a bike along the bike lane tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Montarán en bicicleta por el carril bici la semana que viene?"}, "text": {"en": "Will they ride a bike along the bike lane next week?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes montarán en bicicleta por el carril bici más tarde?"}, "text": {"en": "Will you all ride a bike along the bike lane later?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Mañana, no montaré en bicicleta hasta el parque."}, "text": {"en": "Tomorrow, I will not ride a bike to the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "La semana que viene, no montarás en bicicleta hasta el parque."}, "text": {"en": "Next week, you will not ride a bike to the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Más tarde, él no montará en bicicleta hasta el parque."}, "text": {"en": "Later, he will not ride a bike to the park."}},
+          "She": {"sentence": {"es": "Dentro de dos días, ella no montará en bicicleta hasta el parque."}, "text": {"en": "In two days, she will not ride a bike to the park."}},
+          "YouFormal": {"sentence": {"es": "Esta noche, usted no montará en bicicleta hasta el parque."}, "text": {"en": "Tonight, you will not ride a bike to the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Mañana, no montaremos en bicicleta hasta el parque."}, "text": {"en": "Tomorrow, we will not ride a bike to the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "La semana que viene, no montaréis en bicicleta hasta el parque."}, "text": {"en": "Next week, you all will not ride a bike to the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Más tarde, no montarán en bicicleta hasta el parque."}, "text": {"en": "Later, they will not ride a bike to the park."}},
+          "YouPluralFormal": {"sentence": {"es": "Dentro de dos días, ustedes no montarán en bicicleta hasta el parque."}, "text": {"en": "In two days, you all will not ride a bike to the park."}}
+        }
+      }
+    ],
+    "conditionalSimple": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Si fuera posible, yo montaría en bicicleta."}, "text": {"en": "If possible, I would ride a bike."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Con más tiempo, tú montarías en bicicleta."}, "text": {"en": "With more time, you would ride a bike."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En ese caso, él montaría en bicicleta."}, "text": {"en": "In that case, he would ride a bike."}},
+          "She": {"sentence": {"es": "Si fuera posible, ella montaría en bicicleta."}, "text": {"en": "If possible, she would ride a bike."}},
+          "YouFormal": {"sentence": {"es": "Con más tiempo, usted montaría en bicicleta."}, "text": {"en": "With more time, you would ride a bike."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En ese caso, nosotros montaríamos en bicicleta."}, "text": {"en": "In that case, we would ride a bike."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Si fuera posible, vosotros montaríais en bicicleta."}, "text": {"en": "If possible, you all would ride a bike."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Con más tiempo, ellos montarían en bicicleta."}, "text": {"en": "With more time, they would ride a bike."}},
+          "YouPluralFormal": {"sentence": {"es": "En ese caso, ustedes montarían en bicicleta."}, "text": {"en": "In that case, you all would ride a bike."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Con más tiempo, montaría en bicicleta por el carril bici."}, "text": {"en": "With more time, I would ride a bike along the bike lane."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Montarías en bicicleta por el carril bici en ese caso?"}, "text": {"en": "Would you ride a bike along the bike lane in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él montaría en bicicleta por el carril bici si fuera posible?"}, "text": {"en": "Would he ride a bike along the bike lane if possible?"}},
+          "She": {"sentence": {"es": "¿Ella montaría en bicicleta por el carril bici con más tiempo?"}, "text": {"en": "Would she ride a bike along the bike lane with more time?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted montaría en bicicleta por el carril bici en ese caso?"}, "text": {"en": "Would you ride a bike along the bike lane in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Montaríamos en bicicleta por el carril bici si fuera posible?"}, "text": {"en": "Would we ride a bike along the bike lane if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Montaríais en bicicleta por el carril bici con más tiempo?"}, "text": {"en": "Would you all ride a bike along the bike lane with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Montarían en bicicleta por el carril bici en ese caso?"}, "text": {"en": "Would they ride a bike along the bike lane in that case?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes montarían en bicicleta por el carril bici si fuera posible?"}, "text": {"en": "Would you all ride a bike along the bike lane if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En ese caso, no montaría en bicicleta hasta el parque."}, "text": {"en": "In that case, I would not ride a bike to the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Si fuera posible, no montarías en bicicleta hasta el parque."}, "text": {"en": "If possible, you would not ride a bike to the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Con más tiempo, él no montaría en bicicleta hasta el parque."}, "text": {"en": "With more time, he would not ride a bike to the park."}},
+          "She": {"sentence": {"es": "En ese caso, ella no montaría en bicicleta hasta el parque."}, "text": {"en": "In that case, she would not ride a bike to the park."}},
+          "YouFormal": {"sentence": {"es": "Si fuera posible, usted no montaría en bicicleta hasta el parque."}, "text": {"en": "If possible, you would not ride a bike to the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Con más tiempo, no montaríamos en bicicleta hasta el parque."}, "text": {"en": "With more time, we would not ride a bike to the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En ese caso, no montaríais en bicicleta hasta el parque."}, "text": {"en": "In that case, you all would not ride a bike to the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Si fuera posible, no montarían en bicicleta hasta el parque."}, "text": {"en": "If possible, they would not ride a bike to the park."}},
+          "YouPluralFormal": {"sentence": {"es": "Con más tiempo, ustedes no montarían en bicicleta hasta el parque."}, "text": {"en": "With more time, you all would not ride a bike to the park."}}
+        }
+      }
+    ],
+    "presentSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Es importante que yo monte en bicicleta."}, "text": {"en": "It is important for me to ride a bike."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Es importante que tú montes en bicicleta."}, "text": {"en": "It is important for you to ride a bike."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Es importante que él monte en bicicleta."}, "text": {"en": "It is important for him to ride a bike."}},
+          "She": {"sentence": {"es": "Es importante que ella monte en bicicleta."}, "text": {"en": "It is important for her to ride a bike."}},
+          "YouFormal": {"sentence": {"es": "Es importante que usted monte en bicicleta."}, "text": {"en": "It is important for you to ride a bike."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Es importante que nosotros montemos en bicicleta."}, "text": {"en": "It is important for us to ride a bike."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Es importante que vosotros montéis en bicicleta."}, "text": {"en": "It is important for you all to ride a bike."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Es importante que ellos monten en bicicleta."}, "text": {"en": "It is important for them to ride a bike."}},
+          "YouPluralFormal": {"sentence": {"es": "Es importante que ustedes monten en bicicleta."}, "text": {"en": "It is important for you all to ride a bike."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Es necesario que monte en bicicleta por el carril bici?"}, "text": {"en": "Is it necessary for me to ride a bike along the bike lane?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Es necesario que montes en bicicleta por el carril bici?"}, "text": {"en": "Is it necessary for you to ride a bike along the bike lane?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Es necesario que él monte en bicicleta por el carril bici?"}, "text": {"en": "Is it necessary for him to ride a bike along the bike lane?"}},
+          "She": {"sentence": {"es": "¿Es necesario que ella monte en bicicleta por el carril bici?"}, "text": {"en": "Is it necessary for her to ride a bike along the bike lane?"}},
+          "YouFormal": {"sentence": {"es": "¿Es necesario que usted monte en bicicleta por el carril bici?"}, "text": {"en": "Is it necessary for you to ride a bike along the bike lane?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Es necesario que montemos en bicicleta por el carril bici?"}, "text": {"en": "Is it necessary for us to ride a bike along the bike lane?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Es necesario que montéis en bicicleta por el carril bici?"}, "text": {"en": "Is it necessary for you all to ride a bike along the bike lane?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Es necesario que monten en bicicleta por el carril bici?"}, "text": {"en": "Is it necessary for them to ride a bike along the bike lane?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Es necesario que ustedes monten en bicicleta por el carril bici?"}, "text": {"en": "Is it necessary for you all to ride a bike along the bike lane?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No es necesario que monte en bicicleta hasta el parque."}, "text": {"en": "It is not necessary for me to ride a bike to the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No es necesario que montes en bicicleta hasta el parque."}, "text": {"en": "It is not necessary for you to ride a bike to the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No es necesario que él monte en bicicleta hasta el parque."}, "text": {"en": "It is not necessary for him to ride a bike to the park."}},
+          "She": {"sentence": {"es": "No es necesario que ella monte en bicicleta hasta el parque."}, "text": {"en": "It is not necessary for her to ride a bike to the park."}},
+          "YouFormal": {"sentence": {"es": "No es necesario que usted monte en bicicleta hasta el parque."}, "text": {"en": "It is not necessary for you to ride a bike to the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No es necesario que montemos en bicicleta hasta el parque."}, "text": {"en": "It is not necessary for us to ride a bike to the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No es necesario que montéis en bicicleta hasta el parque."}, "text": {"en": "It is not necessary for you all to ride a bike to the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No es necesario que monten en bicicleta hasta el parque."}, "text": {"en": "It is not necessary for them to ride a bike to the park."}},
+          "YouPluralFormal": {"sentence": {"es": "No es necesario que ustedes monten en bicicleta hasta el parque."}, "text": {"en": "It is not necessary for you all to ride a bike to the park."}}
+        }
+      }
+    ],
+    "imperfectSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Era importante que yo montara en bicicleta."}, "text": {"en": "It was important for me to ride a bike."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Era importante que tú montaras en bicicleta."}, "text": {"en": "It was important for you to ride a bike."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Era importante que él montara en bicicleta."}, "text": {"en": "It was important for him to ride a bike."}},
+          "She": {"sentence": {"es": "Era importante que ella montara en bicicleta."}, "text": {"en": "It was important for her to ride a bike."}},
+          "YouFormal": {"sentence": {"es": "Era importante que usted montara en bicicleta."}, "text": {"en": "It was important for you to ride a bike."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Era importante que nosotros montáramos en bicicleta."}, "text": {"en": "It was important for us to ride a bike."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Era importante que vosotros montarais en bicicleta."}, "text": {"en": "It was important for you all to ride a bike."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Era importante que ellos montaran en bicicleta."}, "text": {"en": "It was important for them to ride a bike."}},
+          "YouPluralFormal": {"sentence": {"es": "Era importante que ustedes montaran en bicicleta."}, "text": {"en": "It was important for you all to ride a bike."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Era necesario que montara en bicicleta por el carril bici?"}, "text": {"en": "Was it necessary for me to ride a bike along the bike lane?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Era necesario que montaras en bicicleta por el carril bici?"}, "text": {"en": "Was it necessary for you to ride a bike along the bike lane?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Era necesario que él montara en bicicleta por el carril bici?"}, "text": {"en": "Was it necessary for him to ride a bike along the bike lane?"}},
+          "She": {"sentence": {"es": "¿Era necesario que ella montara en bicicleta por el carril bici?"}, "text": {"en": "Was it necessary for her to ride a bike along the bike lane?"}},
+          "YouFormal": {"sentence": {"es": "¿Era necesario que usted montara en bicicleta por el carril bici?"}, "text": {"en": "Was it necessary for you to ride a bike along the bike lane?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Era necesario que montáramos en bicicleta por el carril bici?"}, "text": {"en": "Was it necessary for us to ride a bike along the bike lane?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Era necesario que montarais en bicicleta por el carril bici?"}, "text": {"en": "Was it necessary for you all to ride a bike along the bike lane?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Era necesario que montaran en bicicleta por el carril bici?"}, "text": {"en": "Was it necessary for them to ride a bike along the bike lane?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Era necesario que ustedes montaran en bicicleta por el carril bici?"}, "text": {"en": "Was it necessary for you all to ride a bike along the bike lane?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No era necesario que montara en bicicleta hasta el parque."}, "text": {"en": "It was not necessary for me to ride a bike to the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No era necesario que montaras en bicicleta hasta el parque."}, "text": {"en": "It was not necessary for you to ride a bike to the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No era necesario que él montara en bicicleta hasta el parque."}, "text": {"en": "It was not necessary for him to ride a bike to the park."}},
+          "She": {"sentence": {"es": "No era necesario que ella montara en bicicleta hasta el parque."}, "text": {"en": "It was not necessary for her to ride a bike to the park."}},
+          "YouFormal": {"sentence": {"es": "No era necesario que usted montara en bicicleta hasta el parque."}, "text": {"en": "It was not necessary for you to ride a bike to the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No era necesario que montáramos en bicicleta hasta el parque."}, "text": {"en": "It was not necessary for us to ride a bike to the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No era necesario que montarais en bicicleta hasta el parque."}, "text": {"en": "It was not necessary for you all to ride a bike to the park."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No era necesario que montaran en bicicleta hasta el parque."}, "text": {"en": "It was not necessary for them to ride a bike to the park."}},
+          "YouPluralFormal": {"sentence": {"es": "No era necesario que ustedes montaran en bicicleta hasta el parque."}, "text": {"en": "It was not necessary for you all to ride a bike to the park."}}
         }
       }
     ]

@@ -9,477 +9,1408 @@
     "meaning": {
       "en": {
         "short": "to choose an option",
-        "description": "Practice to choose an option in present, past, and future sentences."
+        "description": "Practice this meaning in varied everyday contexts and verb forms."
       },
       "es": {
         "short": "elegir una opción",
-        "description": "Practicar elegir una opción en frases de presente, pasado y futuro."
+        "description": "Practica este significado en situaciones cotidianas y distintas formas verbales."
       }
     }
-  },
+  }
+,
   "examples": {
     "presentIndicative": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo elijo una opción."
-            },
-            "text": {
-              "en": "I choose an option."
-            }
-          }
+          "I": {"sentence": {"es": "A veces, yo elijo una opción."}, "text": {"en": "Sometimes, I choose an option."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú eliges una opción."
-            },
-            "text": {
-              "en": "You choose an option."
-            }
-          }
+          "You": {"sentence": {"es": "Por lo general, tú eliges una opción."}, "text": {"en": "Usually, you choose an option."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él elige una opción."
-            },
-            "text": {
-              "en": "He chooses an option."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella elige una opción."
-            },
-            "text": {
-              "en": "She chooses an option."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted elige una opción."
-            },
-            "text": {
-              "en": "You choose an option."
-            }
-          }
+          "He": {"sentence": {"es": "Normalmente, él elige una opción."}, "text": {"en": "Normally, he chooses an option."}},
+          "She": {"sentence": {"es": "A menudo, ella elige una opción."}, "text": {"en": "Often, she chooses an option."}},
+          "YouFormal": {"sentence": {"es": "A veces, usted elige una opción."}, "text": {"en": "Sometimes, you choose an option."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros elegimos una opción."
-            },
-            "text": {
-              "en": "We choose an option."
-            }
-          }
+          "We": {"sentence": {"es": "Por lo general, nosotros elegimos una opción."}, "text": {"en": "Usually, we choose an option."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros elegís una opción."
-            },
-            "text": {
-              "en": "You choose an option."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Normalmente, vosotros elegís una opción."}, "text": {"en": "Normally, you all choose an option."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos eligen una opción."
-            },
-            "text": {
-              "en": "They choose an option."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes eligen una opción."
-            },
-            "text": {
-              "en": "You choose an option."
-            }
-          }
+          "They": {"sentence": {"es": "A menudo, ellos eligen una opción."}, "text": {"en": "Often, they choose an option."}},
+          "YouPluralFormal": {"sentence": {"es": "A veces, ustedes eligen una opción."}, "text": {"en": "Sometimes, you all choose an option."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Por lo general, elijo un color."}, "text": {"en": "Usually, I choose a color."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Eliges un color?"}, "text": {"en": "Do you choose a color?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él elige un color?"}, "text": {"en": "Does he choose a color?"}},
+          "She": {"sentence": {"es": "¿Ella elige un color?"}, "text": {"en": "Does she choose a color?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted elige un color?"}, "text": {"en": "Do you choose a color?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Elegimos un color?"}, "text": {"en": "Do we choose a color?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Elegís un color?"}, "text": {"en": "Do you all choose a color?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Eligen un color?"}, "text": {"en": "Do they choose a color?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes eligen un color?"}, "text": {"en": "Do you all choose a color?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Normalmente, no elijo un asiento."}, "text": {"en": "Normally, I do not choose a seat."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "A menudo, no eliges un asiento."}, "text": {"en": "Often, you do not choose a seat."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "A veces, él no elige un asiento."}, "text": {"en": "Sometimes, he does not choose a seat."}},
+          "She": {"sentence": {"es": "Por lo general, ella no elige un asiento."}, "text": {"en": "Usually, she does not choose a seat."}},
+          "YouFormal": {"sentence": {"es": "Normalmente, usted no elige un asiento."}, "text": {"en": "Normally, you do not choose a seat."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "A menudo, no elegimos un asiento."}, "text": {"en": "Often, we do not choose a seat."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "A veces, no elegís un asiento."}, "text": {"en": "Sometimes, you all do not choose a seat."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Por lo general, no eligen un asiento."}, "text": {"en": "Usually, they do not choose a seat."}},
+          "YouPluralFormal": {"sentence": {"es": "Normalmente, ustedes no eligen un asiento."}, "text": {"en": "Normally, you all do not choose a seat."}}
+        }
+      }
+    ],
+    "presentPerfect": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta mañana, yo he elegido una opción."}, "text": {"en": "This morning, I have chosen an option."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Últimamente, tú has elegido una opción."}, "text": {"en": "Lately, you have chosen an option."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Hoy, él ha elegido una opción."}, "text": {"en": "Today, he has chosen an option."}},
+          "She": {"sentence": {"es": "Esta semana, ella ha elegido una opción."}, "text": {"en": "This week, she has chosen an option."}},
+          "YouFormal": {"sentence": {"es": "Esta mañana, usted ha elegido una opción."}, "text": {"en": "This morning, you have chosen an option."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Últimamente, nosotros hemos elegido una opción."}, "text": {"en": "Lately, we have chosen an option."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Hoy, vosotros habéis elegido una opción."}, "text": {"en": "Today, you all have chosen an option."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Esta semana, ellos han elegido una opción."}, "text": {"en": "This week, they have chosen an option."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta mañana, ustedes han elegido una opción."}, "text": {"en": "This morning, you all have chosen an option."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Últimamente, he elegido un color."}, "text": {"en": "Lately, I have chosen a color."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Has elegido un color hoy?"}, "text": {"en": "Have you chosen a color today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él ha elegido un color esta semana?"}, "text": {"en": "Has he chosen a color this week?"}},
+          "She": {"sentence": {"es": "¿Ella ha elegido un color esta mañana?"}, "text": {"en": "Has she chosen a color this morning?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted ha elegido un color últimamente?"}, "text": {"en": "Have you chosen a color lately?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Hemos elegido un color hoy?"}, "text": {"en": "Have we chosen a color today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Habéis elegido un color esta semana?"}, "text": {"en": "Have you all chosen a color this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Han elegido un color esta mañana?"}, "text": {"en": "Have they chosen a color this morning?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes han elegido un color últimamente?"}, "text": {"en": "Have you all chosen a color lately?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todavía no he elegido un asiento."}, "text": {"en": "I have not chosen a seat yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todavía no has elegido un asiento."}, "text": {"en": "You have not chosen a seat yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él todavía no ha elegido un asiento."}, "text": {"en": "He has not chosen a seat yet."}},
+          "She": {"sentence": {"es": "Ella todavía no ha elegido un asiento."}, "text": {"en": "She has not chosen a seat yet."}},
+          "YouFormal": {"sentence": {"es": "Usted todavía no ha elegido un asiento."}, "text": {"en": "You have not chosen a seat yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todavía no hemos elegido un asiento."}, "text": {"en": "We have not chosen a seat yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todavía no habéis elegido un asiento."}, "text": {"en": "You all have not chosen a seat yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todavía no han elegido un asiento."}, "text": {"en": "They have not chosen a seat yet."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes todavía no han elegido un asiento."}, "text": {"en": "You all have not chosen a seat yet."}}
         }
       }
     ],
     "preterite": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo elegí una opción ayer."
-            },
-            "text": {
-              "en": "I chose an option yesterday."
-            }
-          }
+          "I": {"sentence": {"es": "La semana pasada, yo elegí una opción."}, "text": {"en": "Last week, I chose an option."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú elegiste una opción ayer."
-            },
-            "text": {
-              "en": "You chose an option yesterday."
-            }
-          }
+          "You": {"sentence": {"es": "Hace dos días, tú elegiste una opción."}, "text": {"en": "Two days ago, you chose an option."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él eligió una opción ayer."
-            },
-            "text": {
-              "en": "He chose an option yesterday."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella eligió una opción ayer."
-            },
-            "text": {
-              "en": "She chose an option yesterday."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted eligió una opción ayer."
-            },
-            "text": {
-              "en": "You chose an option yesterday."
-            }
-          }
+          "He": {"sentence": {"es": "El otro día, él eligió una opción."}, "text": {"en": "The other day, he chose an option."}},
+          "She": {"sentence": {"es": "Anoche, ella eligió una opción."}, "text": {"en": "Last night, she chose an option."}},
+          "YouFormal": {"sentence": {"es": "Ayer, usted eligió una opción."}, "text": {"en": "Yesterday, you chose an option."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros elegimos una opción ayer."
-            },
-            "text": {
-              "en": "We chose an option yesterday."
-            }
-          }
+          "We": {"sentence": {"es": "El lunes pasado, nosotros elegimos una opción."}, "text": {"en": "Last Monday, we chose an option."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros elegisteis una opción ayer."
-            },
-            "text": {
-              "en": "You chose an option yesterday."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "La semana pasada, vosotros elegisteis una opción."}, "text": {"en": "Last week, you all chose an option."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos eligieron una opción ayer."
-            },
-            "text": {
-              "en": "They chose an option yesterday."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes eligieron una opción ayer."
-            },
-            "text": {
-              "en": "You chose an option yesterday."
-            }
-          }
+          "They": {"sentence": {"es": "Hace dos días, ellos eligieron una opción."}, "text": {"en": "Two days ago, they chose an option."}},
+          "YouPluralFormal": {"sentence": {"es": "El otro día, ustedes eligieron una opción."}, "text": {"en": "The other day, you all chose an option."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Hace dos días, elegí un color."}, "text": {"en": "Two days ago, I chose a color."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Elegiste un color el otro día?"}, "text": {"en": "Did you choose a color the other day?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él eligió un color anoche?"}, "text": {"en": "Did he choose a color last night?"}},
+          "She": {"sentence": {"es": "¿Ella eligió un color ayer?"}, "text": {"en": "Did she choose a color yesterday?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted eligió un color el lunes pasado?"}, "text": {"en": "Did you choose a color last Monday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Elegimos un color la semana pasada?"}, "text": {"en": "Did we choose a color last week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Elegisteis un color hace dos días?"}, "text": {"en": "Did you all choose a color two days ago?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Eligieron un color el otro día?"}, "text": {"en": "Did they choose a color the other day?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes eligieron un color anoche?"}, "text": {"en": "Did you all choose a color last night?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "El otro día, no elegí un asiento."}, "text": {"en": "The other day, I did not choose a seat."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Anoche, no elegiste un asiento."}, "text": {"en": "Last night, you did not choose a seat."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Ayer, él no eligió un asiento."}, "text": {"en": "Yesterday, he did not choose a seat."}},
+          "She": {"sentence": {"es": "El lunes pasado, ella no eligió un asiento."}, "text": {"en": "Last Monday, she did not choose a seat."}},
+          "YouFormal": {"sentence": {"es": "La semana pasada, usted no eligió un asiento."}, "text": {"en": "Last week, you did not choose a seat."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Hace dos días, no elegimos un asiento."}, "text": {"en": "Two days ago, we did not choose a seat."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "El otro día, no elegisteis un asiento."}, "text": {"en": "The other day, you all did not choose a seat."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Anoche, no eligieron un asiento."}, "text": {"en": "Last night, they did not choose a seat."}},
+          "YouPluralFormal": {"sentence": {"es": "Ayer, ustedes no eligieron un asiento."}, "text": {"en": "Yesterday, you all did not choose a seat."}}
+        }
+      }
+    ],
+    "imperfectIndicative": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Por aquel entonces, yo elegía una opción."}, "text": {"en": "At that time, I used to choose an option."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todos los días en aquella época, tú elegías una opción."}, "text": {"en": "Every day back then, you used to choose an option."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Antes, él elegía una opción."}, "text": {"en": "In the past, he used to choose an option."}},
+          "She": {"sentence": {"es": "En aquella época, ella elegía una opción."}, "text": {"en": "Back then, she used to choose an option."}},
+          "YouFormal": {"sentence": {"es": "Por aquel entonces, usted elegía una opción."}, "text": {"en": "At that time, you used to choose an option."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todos los días en aquella época, nosotros elegíamos una opción."}, "text": {"en": "Every day back then, we used to choose an option."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Antes, vosotros elegíais una opción."}, "text": {"en": "In the past, you all used to choose an option."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En aquella época, ellos elegían una opción."}, "text": {"en": "Back then, they used to choose an option."}},
+          "YouPluralFormal": {"sentence": {"es": "Por aquel entonces, ustedes elegían una opción."}, "text": {"en": "At that time, you all used to choose an option."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todos los días en aquella época, elegía un color."}, "text": {"en": "Every day back then, I used to choose a color."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Elegías un color antes?"}, "text": {"en": "Did you use to choose a color in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él elegía un color en aquella época?"}, "text": {"en": "Did he use to choose a color back then?"}},
+          "She": {"sentence": {"es": "¿Ella elegía un color por aquel entonces?"}, "text": {"en": "Did she use to choose a color at that time?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted elegía un color todos los días en aquella época?"}, "text": {"en": "Did you use to choose a color every day back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Elegíamos un color antes?"}, "text": {"en": "Did we use to choose a color in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Elegíais un color en aquella época?"}, "text": {"en": "Did you all use to choose a color back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Elegían un color por aquel entonces?"}, "text": {"en": "Did they use to choose a color at that time?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes elegían un color todos los días en aquella época?"}, "text": {"en": "Did you all use to choose a color every day back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Antes, no elegía un asiento."}, "text": {"en": "In the past, I did not use to choose a seat."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En aquella época, no elegías un asiento."}, "text": {"en": "Back then, you did not use to choose a seat."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Por aquel entonces, él no elegía un asiento."}, "text": {"en": "At that time, he did not use to choose a seat."}},
+          "She": {"sentence": {"es": "Todos los días en aquella época, ella no elegía un asiento."}, "text": {"en": "Every day back then, she did not use to choose a seat."}},
+          "YouFormal": {"sentence": {"es": "Antes, usted no elegía un asiento."}, "text": {"en": "In the past, you did not use to choose a seat."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En aquella época, no elegíamos un asiento."}, "text": {"en": "Back then, we did not use to choose a seat."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Por aquel entonces, no elegíais un asiento."}, "text": {"en": "At that time, you all did not use to choose a seat."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todos los días en aquella época, no elegían un asiento."}, "text": {"en": "Every day back then, they did not use to choose a seat."}},
+          "YouPluralFormal": {"sentence": {"es": "Antes, ustedes no elegían un asiento."}, "text": {"en": "In the past, you all did not use to choose a seat."}}
+        }
+      }
+    ],
+    "nearFuture": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Mañana, yo voy a elegir una opción."}, "text": {"en": "Tomorrow, I am going to choose an option."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Esta tarde, tú vas a elegir una opción."}, "text": {"en": "This afternoon, you are going to choose an option."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Dentro de un rato, él va a elegir una opción."}, "text": {"en": "In a little while, he is going to choose an option."}},
+          "She": {"sentence": {"es": "Este fin de semana, ella va a elegir una opción."}, "text": {"en": "This weekend, she is going to choose an option."}},
+          "YouFormal": {"sentence": {"es": "En unos minutos, usted va a elegir una opción."}, "text": {"en": "In a few minutes, you are going to choose an option."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Mañana, nosotros vamos a elegir una opción."}, "text": {"en": "Tomorrow, we are going to choose an option."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta tarde, vosotros vais a elegir una opción."}, "text": {"en": "This afternoon, you all are going to choose an option."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Dentro de un rato, ellos van a elegir una opción."}, "text": {"en": "In a little while, they are going to choose an option."}},
+          "YouPluralFormal": {"sentence": {"es": "Este fin de semana, ustedes van a elegir una opción."}, "text": {"en": "This weekend, you all are going to choose an option."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta tarde, voy a elegir un color."}, "text": {"en": "This afternoon, I am going to choose a color."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Vas a elegir un color dentro de un rato?"}, "text": {"en": "Are you going to choose a color in a little while?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él va a elegir un color este fin de semana?"}, "text": {"en": "Is he going to choose a color this weekend?"}},
+          "She": {"sentence": {"es": "¿Ella va a elegir un color en unos minutos?"}, "text": {"en": "Is she going to choose a color in a few minutes?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted va a elegir un color mañana?"}, "text": {"en": "Are you going to choose a color tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Vamos a elegir un color esta tarde?"}, "text": {"en": "Are we going to choose a color this afternoon?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Vais a elegir un color dentro de un rato?"}, "text": {"en": "Are you all going to choose a color in a little while?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Van a elegir un color este fin de semana?"}, "text": {"en": "Are they going to choose a color this weekend?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes van a elegir un color en unos minutos?"}, "text": {"en": "Are you all going to choose a color in a few minutes?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Dentro de un rato, no voy a elegir un asiento."}, "text": {"en": "In a little while, I am not going to choose a seat."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Este fin de semana, no vas a elegir un asiento."}, "text": {"en": "This weekend, you are not going to choose a seat."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En unos minutos, él no va a elegir un asiento."}, "text": {"en": "In a few minutes, he is not going to choose a seat."}},
+          "She": {"sentence": {"es": "Mañana, ella no va a elegir un asiento."}, "text": {"en": "Tomorrow, she is not going to choose a seat."}},
+          "YouFormal": {"sentence": {"es": "Esta tarde, usted no va a elegir un asiento."}, "text": {"en": "This afternoon, you are not going to choose a seat."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Dentro de un rato, no vamos a elegir un asiento."}, "text": {"en": "In a little while, we are not going to choose a seat."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Este fin de semana, no vais a elegir un asiento."}, "text": {"en": "This weekend, you all are not going to choose a seat."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En unos minutos, no van a elegir un asiento."}, "text": {"en": "In a few minutes, they are not going to choose a seat."}},
+          "YouPluralFormal": {"sentence": {"es": "Mañana, ustedes no van a elegir un asiento."}, "text": {"en": "Tomorrow, you all are not going to choose a seat."}}
         }
       }
     ],
     "futureSimple": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo elegiré una opción mañana."
-            },
-            "text": {
-              "en": "I will choose an option tomorrow."
-            }
-          }
+          "I": {"sentence": {"es": "Esta noche, yo elegiré una opción."}, "text": {"en": "Tonight, I will choose an option."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú elegirás una opción mañana."
-            },
-            "text": {
-              "en": "You will choose an option tomorrow."
-            }
-          }
+          "You": {"sentence": {"es": "Mañana, tú elegirás una opción."}, "text": {"en": "Tomorrow, you will choose an option."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él elegirá una opción mañana."
-            },
-            "text": {
-              "en": "He will choose an option tomorrow."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella elegirá una opción mañana."
-            },
-            "text": {
-              "en": "She will choose an option tomorrow."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted elegirá una opción mañana."
-            },
-            "text": {
-              "en": "You will choose an option tomorrow."
-            }
-          }
+          "He": {"sentence": {"es": "La semana que viene, él elegirá una opción."}, "text": {"en": "Next week, he will choose an option."}},
+          "She": {"sentence": {"es": "Más tarde, ella elegirá una opción."}, "text": {"en": "Later, she will choose an option."}},
+          "YouFormal": {"sentence": {"es": "Dentro de dos días, usted elegirá una opción."}, "text": {"en": "In two days, you will choose an option."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros elegiremos una opción mañana."
-            },
-            "text": {
-              "en": "We will choose an option tomorrow."
-            }
-          }
+          "We": {"sentence": {"es": "Esta noche, nosotros elegiremos una opción."}, "text": {"en": "Tonight, we will choose an option."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros elegiréis una opción mañana."
-            },
-            "text": {
-              "en": "You will choose an option tomorrow."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Mañana, vosotros elegiréis una opción."}, "text": {"en": "Tomorrow, you all will choose an option."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos elegirán una opción mañana."
-            },
-            "text": {
-              "en": "They will choose an option tomorrow."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes elegirán una opción mañana."
-            },
-            "text": {
-              "en": "You will choose an option tomorrow."
-            }
-          }
+          "They": {"sentence": {"es": "La semana que viene, ellos elegirán una opción."}, "text": {"en": "Next week, they will choose an option."}},
+          "YouPluralFormal": {"sentence": {"es": "Más tarde, ustedes elegirán una opción."}, "text": {"en": "Later, you all will choose an option."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Mañana, elegiré un color."}, "text": {"en": "Tomorrow, I will choose a color."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Elegirás un color la semana que viene?"}, "text": {"en": "Will you choose a color next week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él elegirá un color más tarde?"}, "text": {"en": "Will he choose a color later?"}},
+          "She": {"sentence": {"es": "¿Ella elegirá un color dentro de dos días?"}, "text": {"en": "Will she choose a color in two days?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted elegirá un color esta noche?"}, "text": {"en": "Will you choose a color tonight?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Elegiremos un color mañana?"}, "text": {"en": "Will we choose a color tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Elegiréis un color la semana que viene?"}, "text": {"en": "Will you all choose a color next week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Elegirán un color más tarde?"}, "text": {"en": "Will they choose a color later?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes elegirán un color dentro de dos días?"}, "text": {"en": "Will you all choose a color in two days?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "La semana que viene, no elegiré un asiento."}, "text": {"en": "Next week, I will not choose a seat."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Más tarde, no elegirás un asiento."}, "text": {"en": "Later, you will not choose a seat."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Dentro de dos días, él no elegirá un asiento."}, "text": {"en": "In two days, he will not choose a seat."}},
+          "She": {"sentence": {"es": "Esta noche, ella no elegirá un asiento."}, "text": {"en": "Tonight, she will not choose a seat."}},
+          "YouFormal": {"sentence": {"es": "Mañana, usted no elegirá un asiento."}, "text": {"en": "Tomorrow, you will not choose a seat."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "La semana que viene, no elegiremos un asiento."}, "text": {"en": "Next week, we will not choose a seat."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Más tarde, no elegiréis un asiento."}, "text": {"en": "Later, you all will not choose a seat."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Dentro de dos días, no elegirán un asiento."}, "text": {"en": "In two days, they will not choose a seat."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta noche, ustedes no elegirán un asiento."}, "text": {"en": "Tonight, you all will not choose a seat."}}
+        }
+      }
+    ],
+    "conditionalSimple": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Con más tiempo, yo elegiría una opción."}, "text": {"en": "With more time, I would choose an option."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En ese caso, tú elegirías una opción."}, "text": {"en": "In that case, you would choose an option."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Si fuera posible, él elegiría una opción."}, "text": {"en": "If possible, he would choose an option."}},
+          "She": {"sentence": {"es": "Con más tiempo, ella elegiría una opción."}, "text": {"en": "With more time, she would choose an option."}},
+          "YouFormal": {"sentence": {"es": "En ese caso, usted elegiría una opción."}, "text": {"en": "In that case, you would choose an option."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Si fuera posible, nosotros elegiríamos una opción."}, "text": {"en": "If possible, we would choose an option."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Con más tiempo, vosotros elegiríais una opción."}, "text": {"en": "With more time, you all would choose an option."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En ese caso, ellos elegirían una opción."}, "text": {"en": "In that case, they would choose an option."}},
+          "YouPluralFormal": {"sentence": {"es": "Si fuera posible, ustedes elegirían una opción."}, "text": {"en": "If possible, you all would choose an option."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En ese caso, elegiría un color."}, "text": {"en": "In that case, I would choose a color."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Elegirías un color si fuera posible?"}, "text": {"en": "Would you choose a color if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él elegiría un color con más tiempo?"}, "text": {"en": "Would he choose a color with more time?"}},
+          "She": {"sentence": {"es": "¿Ella elegiría un color en ese caso?"}, "text": {"en": "Would she choose a color in that case?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted elegiría un color si fuera posible?"}, "text": {"en": "Would you choose a color if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Elegiríamos un color con más tiempo?"}, "text": {"en": "Would we choose a color with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Elegiríais un color en ese caso?"}, "text": {"en": "Would you all choose a color in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Elegirían un color si fuera posible?"}, "text": {"en": "Would they choose a color if possible?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes elegirían un color con más tiempo?"}, "text": {"en": "Would you all choose a color with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Si fuera posible, no elegiría un asiento."}, "text": {"en": "If possible, I would not choose a seat."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Con más tiempo, no elegirías un asiento."}, "text": {"en": "With more time, you would not choose a seat."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En ese caso, él no elegiría un asiento."}, "text": {"en": "In that case, he would not choose a seat."}},
+          "She": {"sentence": {"es": "Si fuera posible, ella no elegiría un asiento."}, "text": {"en": "If possible, she would not choose a seat."}},
+          "YouFormal": {"sentence": {"es": "Con más tiempo, usted no elegiría un asiento."}, "text": {"en": "With more time, you would not choose a seat."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En ese caso, no elegiríamos un asiento."}, "text": {"en": "In that case, we would not choose a seat."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Si fuera posible, no elegiríais un asiento."}, "text": {"en": "If possible, you all would not choose a seat."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Con más tiempo, no elegirían un asiento."}, "text": {"en": "With more time, they would not choose a seat."}},
+          "YouPluralFormal": {"sentence": {"es": "En ese caso, ustedes no elegirían un asiento."}, "text": {"en": "In that case, you all would not choose a seat."}}
+        }
+      }
+    ],
+    "presentSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Es importante que yo elija una opción."}, "text": {"en": "It is important for me to choose an option."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Es importante que tú elijas una opción."}, "text": {"en": "It is important for you to choose an option."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Es importante que él elija una opción."}, "text": {"en": "It is important for him to choose an option."}},
+          "She": {"sentence": {"es": "Es importante que ella elija una opción."}, "text": {"en": "It is important for her to choose an option."}},
+          "YouFormal": {"sentence": {"es": "Es importante que usted elija una opción."}, "text": {"en": "It is important for you to choose an option."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Es importante que nosotros elijamos una opción."}, "text": {"en": "It is important for us to choose an option."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Es importante que vosotros elijáis una opción."}, "text": {"en": "It is important for you all to choose an option."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Es importante que ellos elijan una opción."}, "text": {"en": "It is important for them to choose an option."}},
+          "YouPluralFormal": {"sentence": {"es": "Es importante que ustedes elijan una opción."}, "text": {"en": "It is important for you all to choose an option."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Es necesario que elija un color?"}, "text": {"en": "Is it necessary for me to choose a color?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Es necesario que elijas un color?"}, "text": {"en": "Is it necessary for you to choose a color?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Es necesario que él elija un color?"}, "text": {"en": "Is it necessary for him to choose a color?"}},
+          "She": {"sentence": {"es": "¿Es necesario que ella elija un color?"}, "text": {"en": "Is it necessary for her to choose a color?"}},
+          "YouFormal": {"sentence": {"es": "¿Es necesario que usted elija un color?"}, "text": {"en": "Is it necessary for you to choose a color?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Es necesario que elijamos un color?"}, "text": {"en": "Is it necessary for us to choose a color?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Es necesario que elijáis un color?"}, "text": {"en": "Is it necessary for you all to choose a color?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Es necesario que elijan un color?"}, "text": {"en": "Is it necessary for them to choose a color?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Es necesario que ustedes elijan un color?"}, "text": {"en": "Is it necessary for you all to choose a color?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No es necesario que elija un asiento."}, "text": {"en": "It is not necessary for me to choose a seat."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No es necesario que elijas un asiento."}, "text": {"en": "It is not necessary for you to choose a seat."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No es necesario que él elija un asiento."}, "text": {"en": "It is not necessary for him to choose a seat."}},
+          "She": {"sentence": {"es": "No es necesario que ella elija un asiento."}, "text": {"en": "It is not necessary for her to choose a seat."}},
+          "YouFormal": {"sentence": {"es": "No es necesario que usted elija un asiento."}, "text": {"en": "It is not necessary for you to choose a seat."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No es necesario que elijamos un asiento."}, "text": {"en": "It is not necessary for us to choose a seat."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No es necesario que elijáis un asiento."}, "text": {"en": "It is not necessary for you all to choose a seat."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No es necesario que elijan un asiento."}, "text": {"en": "It is not necessary for them to choose a seat."}},
+          "YouPluralFormal": {"sentence": {"es": "No es necesario que ustedes elijan un asiento."}, "text": {"en": "It is not necessary for you all to choose a seat."}}
+        }
+      }
+    ],
+    "imperfectSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Era importante que yo eligiera una opción."}, "text": {"en": "It was important for me to choose an option."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Era importante que tú eligieras una opción."}, "text": {"en": "It was important for you to choose an option."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Era importante que él eligiera una opción."}, "text": {"en": "It was important for him to choose an option."}},
+          "She": {"sentence": {"es": "Era importante que ella eligiera una opción."}, "text": {"en": "It was important for her to choose an option."}},
+          "YouFormal": {"sentence": {"es": "Era importante que usted eligiera una opción."}, "text": {"en": "It was important for you to choose an option."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Era importante que nosotros eligiéramos una opción."}, "text": {"en": "It was important for us to choose an option."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Era importante que vosotros eligierais una opción."}, "text": {"en": "It was important for you all to choose an option."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Era importante que ellos eligieran una opción."}, "text": {"en": "It was important for them to choose an option."}},
+          "YouPluralFormal": {"sentence": {"es": "Era importante que ustedes eligieran una opción."}, "text": {"en": "It was important for you all to choose an option."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Era necesario que eligiera un color?"}, "text": {"en": "Was it necessary for me to choose a color?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Era necesario que eligieras un color?"}, "text": {"en": "Was it necessary for you to choose a color?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Era necesario que él eligiera un color?"}, "text": {"en": "Was it necessary for him to choose a color?"}},
+          "She": {"sentence": {"es": "¿Era necesario que ella eligiera un color?"}, "text": {"en": "Was it necessary for her to choose a color?"}},
+          "YouFormal": {"sentence": {"es": "¿Era necesario que usted eligiera un color?"}, "text": {"en": "Was it necessary for you to choose a color?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Era necesario que eligiéramos un color?"}, "text": {"en": "Was it necessary for us to choose a color?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Era necesario que eligierais un color?"}, "text": {"en": "Was it necessary for you all to choose a color?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Era necesario que eligieran un color?"}, "text": {"en": "Was it necessary for them to choose a color?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Era necesario que ustedes eligieran un color?"}, "text": {"en": "Was it necessary for you all to choose a color?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No era necesario que eligiera un asiento."}, "text": {"en": "It was not necessary for me to choose a seat."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No era necesario que eligieras un asiento."}, "text": {"en": "It was not necessary for you to choose a seat."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No era necesario que él eligiera un asiento."}, "text": {"en": "It was not necessary for him to choose a seat."}},
+          "She": {"sentence": {"es": "No era necesario que ella eligiera un asiento."}, "text": {"en": "It was not necessary for her to choose a seat."}},
+          "YouFormal": {"sentence": {"es": "No era necesario que usted eligiera un asiento."}, "text": {"en": "It was not necessary for you to choose a seat."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No era necesario que eligiéramos un asiento."}, "text": {"en": "It was not necessary for us to choose a seat."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No era necesario que eligierais un asiento."}, "text": {"en": "It was not necessary for you all to choose a seat."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No era necesario que eligieran un asiento."}, "text": {"en": "It was not necessary for them to choose a seat."}},
+          "YouPluralFormal": {"sentence": {"es": "No era necesario que ustedes eligieran un asiento."}, "text": {"en": "It was not necessary for you all to choose a seat."}}
         }
       }
     ]

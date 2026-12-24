@@ -9,477 +9,1408 @@
     "meaning": {
       "en": {
         "short": "to stay home",
-        "description": "Practice to stay home in present, past, and future sentences."
+        "description": "Practice this meaning in varied everyday contexts and verb forms."
       },
       "es": {
         "short": "quedarse en casa",
-        "description": "Practicar quedarse en casa en frases de presente, pasado y futuro."
+        "description": "Practica este significado en situaciones cotidianas y distintas formas verbales."
       }
     }
-  },
+  }
+,
   "examples": {
     "presentIndicative": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo quedo en casa."
-            },
-            "text": {
-              "en": "I stay home."
-            }
-          }
+          "I": {"sentence": {"es": "A veces, yo me quedo en casa."}, "text": {"en": "Sometimes, I stay home."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú quedas en casa."
-            },
-            "text": {
-              "en": "You stay home."
-            }
-          }
+          "You": {"sentence": {"es": "Por lo general, tú te quedas en casa."}, "text": {"en": "Usually, you stay home."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él queda en casa."
-            },
-            "text": {
-              "en": "He stays home."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella queda en casa."
-            },
-            "text": {
-              "en": "She stays home."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted queda en casa."
-            },
-            "text": {
-              "en": "You stay home."
-            }
-          }
+          "He": {"sentence": {"es": "Normalmente, él se queda en casa."}, "text": {"en": "Normally, he stays home."}},
+          "She": {"sentence": {"es": "A menudo, ella se queda en casa."}, "text": {"en": "Often, she stays home."}},
+          "YouFormal": {"sentence": {"es": "A veces, usted se queda en casa."}, "text": {"en": "Sometimes, you stay home."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros quedamos en casa."
-            },
-            "text": {
-              "en": "We stay home."
-            }
-          }
+          "We": {"sentence": {"es": "Por lo general, nosotros nos quedamos en casa."}, "text": {"en": "Usually, we stay home."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros quedáis en casa."
-            },
-            "text": {
-              "en": "You stay home."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Normalmente, vosotros os quedáis en casa."}, "text": {"en": "Normally, you all stay home."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos quedan en casa."
-            },
-            "text": {
-              "en": "They stay home."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes quedan en casa."
-            },
-            "text": {
-              "en": "You stay home."
-            }
-          }
+          "They": {"sentence": {"es": "A menudo, ellos se quedan en casa."}, "text": {"en": "Often, they stay home."}},
+          "YouPluralFormal": {"sentence": {"es": "A veces, ustedes se quedan en casa."}, "text": {"en": "Sometimes, you all stay home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Por lo general, me quedo en casa por la lluvia."}, "text": {"en": "Usually, I stay at home because of the rain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Te quedas en casa por la lluvia?"}, "text": {"en": "Do you stay at home because of the rain?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él se queda en casa por la lluvia?"}, "text": {"en": "Does he stay at home because of the rain?"}},
+          "She": {"sentence": {"es": "¿Ella se queda en casa por la lluvia?"}, "text": {"en": "Does she stay at home because of the rain?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted se queda en casa por la lluvia?"}, "text": {"en": "Do you stay at home because of the rain?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Nos quedamos en casa por la lluvia?"}, "text": {"en": "Do we stay at home because of the rain?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Os quedáis en casa por la lluvia?"}, "text": {"en": "Do you all stay at home because of the rain?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Se quedan en casa por la lluvia?"}, "text": {"en": "Do they stay at home because of the rain?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes se quedan en casa por la lluvia?"}, "text": {"en": "Do you all stay at home because of the rain?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Normalmente, no me quedo en casa el fin de semana."}, "text": {"en": "Normally, I do not stay at home over the weekend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "A menudo, no te quedas en casa el fin de semana."}, "text": {"en": "Often, you do not stay at home over the weekend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "A veces, él no se queda en casa el fin de semana."}, "text": {"en": "Sometimes, he does not stay at home over the weekend."}},
+          "She": {"sentence": {"es": "Por lo general, ella no se queda en casa el fin de semana."}, "text": {"en": "Usually, she does not stay at home over the weekend."}},
+          "YouFormal": {"sentence": {"es": "Normalmente, usted no se queda en casa el fin de semana."}, "text": {"en": "Normally, you do not stay at home over the weekend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "A menudo, no nos quedamos en casa el fin de semana."}, "text": {"en": "Often, we do not stay at home over the weekend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "A veces, no os quedáis en casa el fin de semana."}, "text": {"en": "Sometimes, you all do not stay at home over the weekend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Por lo general, no se quedan en casa el fin de semana."}, "text": {"en": "Usually, they do not stay at home over the weekend."}},
+          "YouPluralFormal": {"sentence": {"es": "Normalmente, ustedes no se quedan en casa el fin de semana."}, "text": {"en": "Normally, you all do not stay at home over the weekend."}}
+        }
+      }
+    ],
+    "presentPerfect": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta mañana, yo me he quedado en casa."}, "text": {"en": "This morning, I have stayed home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Últimamente, tú te has quedado en casa."}, "text": {"en": "Lately, you have stayed home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Hoy, él se ha quedado en casa."}, "text": {"en": "Today, he has stayed home."}},
+          "She": {"sentence": {"es": "Esta semana, ella se ha quedado en casa."}, "text": {"en": "This week, she has stayed home."}},
+          "YouFormal": {"sentence": {"es": "Esta mañana, usted se ha quedado en casa."}, "text": {"en": "This morning, you have stayed home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Últimamente, nosotros nos hemos quedado en casa."}, "text": {"en": "Lately, we have stayed home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Hoy, vosotros os habéis quedado en casa."}, "text": {"en": "Today, you all have stayed home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Esta semana, ellos se han quedado en casa."}, "text": {"en": "This week, they have stayed home."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta mañana, ustedes se han quedado en casa."}, "text": {"en": "This morning, you all have stayed home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Últimamente, me he quedado en casa por la lluvia."}, "text": {"en": "Lately, I have stayed at home because of the rain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Te has quedado en casa por la lluvia hoy?"}, "text": {"en": "Have you stayed at home because of the rain today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él se ha quedado en casa por la lluvia esta semana?"}, "text": {"en": "Has he stayed at home because of the rain this week?"}},
+          "She": {"sentence": {"es": "¿Ella se ha quedado en casa por la lluvia esta mañana?"}, "text": {"en": "Has she stayed at home because of the rain this morning?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted se ha quedado en casa por la lluvia últimamente?"}, "text": {"en": "Have you stayed at home because of the rain lately?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Nos hemos quedado en casa por la lluvia hoy?"}, "text": {"en": "Have we stayed at home because of the rain today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Os habéis quedado en casa por la lluvia esta semana?"}, "text": {"en": "Have you all stayed at home because of the rain this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Se han quedado en casa por la lluvia esta mañana?"}, "text": {"en": "Have they stayed at home because of the rain this morning?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes se han quedado en casa por la lluvia últimamente?"}, "text": {"en": "Have you all stayed at home because of the rain lately?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todavía no me he quedado en casa el fin de semana."}, "text": {"en": "I have not stayed at home over the weekend yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todavía no te has quedado en casa el fin de semana."}, "text": {"en": "You have not stayed at home over the weekend yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él todavía no se ha quedado en casa el fin de semana."}, "text": {"en": "He has not stayed at home over the weekend yet."}},
+          "She": {"sentence": {"es": "Ella todavía no se ha quedado en casa el fin de semana."}, "text": {"en": "She has not stayed at home over the weekend yet."}},
+          "YouFormal": {"sentence": {"es": "Usted todavía no se ha quedado en casa el fin de semana."}, "text": {"en": "You have not stayed at home over the weekend yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todavía no nos hemos quedado en casa el fin de semana."}, "text": {"en": "We have not stayed at home over the weekend yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todavía no os habéis quedado en casa el fin de semana."}, "text": {"en": "You all have not stayed at home over the weekend yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todavía no se han quedado en casa el fin de semana."}, "text": {"en": "They have not stayed at home over the weekend yet."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes todavía no se han quedado en casa el fin de semana."}, "text": {"en": "You all have not stayed at home over the weekend yet."}}
         }
       }
     ],
     "preterite": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo quedé en casa ayer."
-            },
-            "text": {
-              "en": "I stayed home yesterday."
-            }
-          }
+          "I": {"sentence": {"es": "Ayer, yo me quedé en casa."}, "text": {"en": "Yesterday, I stayed home."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú quedaste en casa ayer."
-            },
-            "text": {
-              "en": "You stayed home yesterday."
-            }
-          }
+          "You": {"sentence": {"es": "El lunes pasado, tú te quedaste en casa."}, "text": {"en": "Last Monday, you stayed home."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él quedó en casa ayer."
-            },
-            "text": {
-              "en": "He stayed home yesterday."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella quedó en casa ayer."
-            },
-            "text": {
-              "en": "She stayed home yesterday."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted quedó en casa ayer."
-            },
-            "text": {
-              "en": "You stayed home yesterday."
-            }
-          }
+          "He": {"sentence": {"es": "La semana pasada, él se quedó en casa."}, "text": {"en": "Last week, he stayed home."}},
+          "She": {"sentence": {"es": "Hace dos días, ella se quedó en casa."}, "text": {"en": "Two days ago, she stayed home."}},
+          "YouFormal": {"sentence": {"es": "El otro día, usted se quedó en casa."}, "text": {"en": "The other day, you stayed home."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros quedamos en casa ayer."
-            },
-            "text": {
-              "en": "We stayed home yesterday."
-            }
-          }
+          "We": {"sentence": {"es": "Anoche, nosotros nos quedamos en casa."}, "text": {"en": "Last night, we stayed home."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros quedasteis en casa ayer."
-            },
-            "text": {
-              "en": "You stayed home yesterday."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Ayer, vosotros os quedasteis en casa."}, "text": {"en": "Yesterday, you all stayed home."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos quedaron en casa ayer."
-            },
-            "text": {
-              "en": "They stayed home yesterday."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes quedaron en casa ayer."
-            },
-            "text": {
-              "en": "You stayed home yesterday."
-            }
-          }
+          "They": {"sentence": {"es": "El lunes pasado, ellos se quedaron en casa."}, "text": {"en": "Last Monday, they stayed home."}},
+          "YouPluralFormal": {"sentence": {"es": "La semana pasada, ustedes se quedaron en casa."}, "text": {"en": "Last week, you all stayed home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "El lunes pasado, me quedé en casa por la lluvia."}, "text": {"en": "Last Monday, I stayed at home because of the rain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Te quedaste en casa por la lluvia la semana pasada?"}, "text": {"en": "Did you stay at home because of the rain last week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él se quedó en casa por la lluvia hace dos días?"}, "text": {"en": "Did he stay at home because of the rain two days ago?"}},
+          "She": {"sentence": {"es": "¿Ella se quedó en casa por la lluvia el otro día?"}, "text": {"en": "Did she stay at home because of the rain the other day?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted se quedó en casa por la lluvia anoche?"}, "text": {"en": "Did you stay at home because of the rain last night?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Nos quedamos en casa por la lluvia ayer?"}, "text": {"en": "Did we stay at home because of the rain yesterday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Os quedasteis en casa por la lluvia el lunes pasado?"}, "text": {"en": "Did you all stay at home because of the rain last Monday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Se quedaron en casa por la lluvia la semana pasada?"}, "text": {"en": "Did they stay at home because of the rain last week?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes se quedaron en casa por la lluvia hace dos días?"}, "text": {"en": "Did you all stay at home because of the rain two days ago?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "La semana pasada, no me quedé en casa el fin de semana."}, "text": {"en": "Last week, I did not stay at home over the weekend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Hace dos días, no te quedaste en casa el fin de semana."}, "text": {"en": "Two days ago, you did not stay at home over the weekend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "El otro día, él no se quedó en casa el fin de semana."}, "text": {"en": "The other day, he did not stay at home over the weekend."}},
+          "She": {"sentence": {"es": "Anoche, ella no se quedó en casa el fin de semana."}, "text": {"en": "Last night, she did not stay at home over the weekend."}},
+          "YouFormal": {"sentence": {"es": "Ayer, usted no se quedó en casa el fin de semana."}, "text": {"en": "Yesterday, you did not stay at home over the weekend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "El lunes pasado, no nos quedamos en casa el fin de semana."}, "text": {"en": "Last Monday, we did not stay at home over the weekend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "La semana pasada, no os quedasteis en casa el fin de semana."}, "text": {"en": "Last week, you all did not stay at home over the weekend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Hace dos días, no se quedaron en casa el fin de semana."}, "text": {"en": "Two days ago, they did not stay at home over the weekend."}},
+          "YouPluralFormal": {"sentence": {"es": "El otro día, ustedes no se quedaron en casa el fin de semana."}, "text": {"en": "The other day, you all did not stay at home over the weekend."}}
+        }
+      }
+    ],
+    "imperfectIndicative": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Por aquel entonces, yo me quedaba en casa."}, "text": {"en": "At that time, I used to stay home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todos los días en aquella época, tú te quedabas en casa."}, "text": {"en": "Every day back then, you used to stay home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Antes, él se quedaba en casa."}, "text": {"en": "In the past, he used to stay home."}},
+          "She": {"sentence": {"es": "En aquella época, ella se quedaba en casa."}, "text": {"en": "Back then, she used to stay home."}},
+          "YouFormal": {"sentence": {"es": "Por aquel entonces, usted se quedaba en casa."}, "text": {"en": "At that time, you used to stay home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todos los días en aquella época, nosotros nos quedábamos en casa."}, "text": {"en": "Every day back then, we used to stay home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Antes, vosotros os quedabais en casa."}, "text": {"en": "In the past, you all used to stay home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En aquella época, ellos se quedaban en casa."}, "text": {"en": "Back then, they used to stay home."}},
+          "YouPluralFormal": {"sentence": {"es": "Por aquel entonces, ustedes se quedaban en casa."}, "text": {"en": "At that time, you all used to stay home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todos los días en aquella época, me quedaba en casa por la lluvia."}, "text": {"en": "Every day back then, I used to stay at home because of the rain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Te quedabas en casa por la lluvia antes?"}, "text": {"en": "Did you use to stay at home because of the rain in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él se quedaba en casa por la lluvia en aquella época?"}, "text": {"en": "Did he use to stay at home because of the rain back then?"}},
+          "She": {"sentence": {"es": "¿Ella se quedaba en casa por la lluvia por aquel entonces?"}, "text": {"en": "Did she use to stay at home because of the rain at that time?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted se quedaba en casa por la lluvia todos los días en aquella época?"}, "text": {"en": "Did you use to stay at home because of the rain every day back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Nos quedábamos en casa por la lluvia antes?"}, "text": {"en": "Did we use to stay at home because of the rain in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Os quedabais en casa por la lluvia en aquella época?"}, "text": {"en": "Did you all use to stay at home because of the rain back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Se quedaban en casa por la lluvia por aquel entonces?"}, "text": {"en": "Did they use to stay at home because of the rain at that time?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes se quedaban en casa por la lluvia todos los días en aquella época?"}, "text": {"en": "Did you all use to stay at home because of the rain every day back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Antes, no me quedaba en casa el fin de semana."}, "text": {"en": "In the past, I did not use to stay at home over the weekend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En aquella época, no te quedabas en casa el fin de semana."}, "text": {"en": "Back then, you did not use to stay at home over the weekend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Por aquel entonces, él no se quedaba en casa el fin de semana."}, "text": {"en": "At that time, he did not use to stay at home over the weekend."}},
+          "She": {"sentence": {"es": "Todos los días en aquella época, ella no se quedaba en casa el fin de semana."}, "text": {"en": "Every day back then, she did not use to stay at home over the weekend."}},
+          "YouFormal": {"sentence": {"es": "Antes, usted no se quedaba en casa el fin de semana."}, "text": {"en": "In the past, you did not use to stay at home over the weekend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En aquella época, no nos quedábamos en casa el fin de semana."}, "text": {"en": "Back then, we did not use to stay at home over the weekend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Por aquel entonces, no os quedabais en casa el fin de semana."}, "text": {"en": "At that time, you all did not use to stay at home over the weekend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todos los días en aquella época, no se quedaban en casa el fin de semana."}, "text": {"en": "Every day back then, they did not use to stay at home over the weekend."}},
+          "YouPluralFormal": {"sentence": {"es": "Antes, ustedes no se quedaban en casa el fin de semana."}, "text": {"en": "In the past, you all did not use to stay at home over the weekend."}}
+        }
+      }
+    ],
+    "nearFuture": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta tarde, yo me voy a quedar en casa."}, "text": {"en": "This afternoon, I am going to stay home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Dentro de un rato, tú te vas a quedar en casa."}, "text": {"en": "In a little while, you are going to stay home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Este fin de semana, él se va a quedar en casa."}, "text": {"en": "This weekend, he is going to stay home."}},
+          "She": {"sentence": {"es": "En unos minutos, ella se va a quedar en casa."}, "text": {"en": "In a few minutes, she is going to stay home."}},
+          "YouFormal": {"sentence": {"es": "Mañana, usted se va a quedar en casa."}, "text": {"en": "Tomorrow, you are going to stay home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Esta tarde, nosotros nos vamos a quedar en casa."}, "text": {"en": "This afternoon, we are going to stay home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Dentro de un rato, vosotros os vais a quedar en casa."}, "text": {"en": "In a little while, you all are going to stay home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Este fin de semana, ellos se van a quedar en casa."}, "text": {"en": "This weekend, they are going to stay home."}},
+          "YouPluralFormal": {"sentence": {"es": "En unos minutos, ustedes se van a quedar en casa."}, "text": {"en": "In a few minutes, you all are going to stay home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Hoy me voy a quedar en casa porque llueve."}, "text": {"en": "I am going to stay home today because it is raining."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Te vas a quedar en casa por la lluvia este fin de semana?"}, "text": {"en": "Are you going to stay at home because of the rain this weekend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él se va a quedar en casa por la lluvia en unos minutos?"}, "text": {"en": "Is he going to stay at home because of the rain in a few minutes?"}},
+          "She": {"sentence": {"es": "¿Ella se va a quedar en casa por la lluvia mañana?"}, "text": {"en": "Is she going to stay at home because of the rain tomorrow?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted se va a quedar en casa por la lluvia esta tarde?"}, "text": {"en": "Are you going to stay at home because of the rain this afternoon?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Nos vamos a quedar en casa por la lluvia dentro de un rato?"}, "text": {"en": "Are we going to stay at home because of the rain in a little while?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Os vais a quedar en casa por la lluvia este fin de semana?"}, "text": {"en": "Are you all going to stay at home because of the rain this weekend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Se van a quedar en casa por la lluvia en unos minutos?"}, "text": {"en": "Are they going to stay at home because of the rain in a few minutes?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes se van a quedar en casa por la lluvia mañana?"}, "text": {"en": "Are you all going to stay at home because of the rain tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Este fin de semana, no me voy a quedar en casa el fin de semana."}, "text": {"en": "This weekend, I am not going to stay at home over the weekend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En unos minutos, no te vas a quedar en casa el fin de semana."}, "text": {"en": "In a few minutes, you are not going to stay at home over the weekend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Mañana, él no se va a quedar en casa el fin de semana."}, "text": {"en": "Tomorrow, he is not going to stay at home over the weekend."}},
+          "She": {"sentence": {"es": "Esta tarde, ella no se va a quedar en casa el fin de semana."}, "text": {"en": "This afternoon, she is not going to stay at home over the weekend."}},
+          "YouFormal": {"sentence": {"es": "Dentro de un rato, usted no se va a quedar en casa el fin de semana."}, "text": {"en": "In a little while, you are not going to stay at home over the weekend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Este fin de semana, no nos vamos a quedar en casa el fin de semana."}, "text": {"en": "This weekend, we are not going to stay at home over the weekend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En unos minutos, no os vais a quedar en casa el fin de semana."}, "text": {"en": "In a few minutes, you all are not going to stay at home over the weekend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Mañana, no se van a quedar en casa el fin de semana."}, "text": {"en": "Tomorrow, they are not going to stay at home over the weekend."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta tarde, ustedes no se van a quedar en casa el fin de semana."}, "text": {"en": "This afternoon, you all are not going to stay at home over the weekend."}}
         }
       }
     ],
     "futureSimple": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo quedarseé en casa mañana."
-            },
-            "text": {
-              "en": "I will stay home tomorrow."
-            }
-          }
+          "I": {"sentence": {"es": "Mañana, yo me quedaré en casa."}, "text": {"en": "Tomorrow, I will stay home."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú quedarseás en casa mañana."
-            },
-            "text": {
-              "en": "You will stay home tomorrow."
-            }
-          }
+          "You": {"sentence": {"es": "La semana que viene, tú te quedarás en casa."}, "text": {"en": "Next week, you will stay home."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él quedarseá en casa mañana."
-            },
-            "text": {
-              "en": "He will stay home tomorrow."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella quedarseá en casa mañana."
-            },
-            "text": {
-              "en": "She will stay home tomorrow."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted quedarseá en casa mañana."
-            },
-            "text": {
-              "en": "You will stay home tomorrow."
-            }
-          }
+          "He": {"sentence": {"es": "Más tarde, él se quedará en casa."}, "text": {"en": "Later, he will stay home."}},
+          "She": {"sentence": {"es": "Dentro de dos días, ella se quedará en casa."}, "text": {"en": "In two days, she will stay home."}},
+          "YouFormal": {"sentence": {"es": "Esta noche, usted se quedará en casa."}, "text": {"en": "Tonight, you will stay home."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros quedarseemos en casa mañana."
-            },
-            "text": {
-              "en": "We will stay home tomorrow."
-            }
-          }
+          "We": {"sentence": {"es": "Mañana, nosotros nos quedaremos en casa."}, "text": {"en": "Tomorrow, we will stay home."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros quedarseéis en casa mañana."
-            },
-            "text": {
-              "en": "You will stay home tomorrow."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "La semana que viene, vosotros os quedaréis en casa."}, "text": {"en": "Next week, you all will stay home."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos quedarseán en casa mañana."
-            },
-            "text": {
-              "en": "They will stay home tomorrow."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes quedarseán en casa mañana."
-            },
-            "text": {
-              "en": "You will stay home tomorrow."
-            }
-          }
+          "They": {"sentence": {"es": "Más tarde, ellos se quedarán en casa."}, "text": {"en": "Later, they will stay home."}},
+          "YouPluralFormal": {"sentence": {"es": "Dentro de dos días, ustedes se quedarán en casa."}, "text": {"en": "In two days, you all will stay home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "La semana que viene, me quedaré en casa por la lluvia."}, "text": {"en": "Next week, I will stay at home because of the rain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Te quedarás en casa por la lluvia más tarde?"}, "text": {"en": "Will you stay at home because of the rain later?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él se quedará en casa por la lluvia dentro de dos días?"}, "text": {"en": "Will he stay at home because of the rain in two days?"}},
+          "She": {"sentence": {"es": "¿Ella se quedará en casa por la lluvia esta noche?"}, "text": {"en": "Will she stay at home because of the rain tonight?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted se quedará en casa por la lluvia mañana?"}, "text": {"en": "Will you stay at home because of the rain tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Nos quedaremos en casa por la lluvia la semana que viene?"}, "text": {"en": "Will we stay at home because of the rain next week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Os quedaréis en casa por la lluvia más tarde?"}, "text": {"en": "Will you all stay at home because of the rain later?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Se quedarán en casa por la lluvia dentro de dos días?"}, "text": {"en": "Will they stay at home because of the rain in two days?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes se quedarán en casa por la lluvia esta noche?"}, "text": {"en": "Will you all stay at home because of the rain tonight?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Más tarde, no me quedaré en casa el fin de semana."}, "text": {"en": "Later, I will not stay at home over the weekend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Dentro de dos días, no te quedarás en casa el fin de semana."}, "text": {"en": "In two days, you will not stay at home over the weekend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Esta noche, él no se quedará en casa el fin de semana."}, "text": {"en": "Tonight, he will not stay at home over the weekend."}},
+          "She": {"sentence": {"es": "Mañana, ella no se quedará en casa el fin de semana."}, "text": {"en": "Tomorrow, she will not stay at home over the weekend."}},
+          "YouFormal": {"sentence": {"es": "La semana que viene, usted no se quedará en casa el fin de semana."}, "text": {"en": "Next week, you will not stay at home over the weekend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Más tarde, no nos quedaremos en casa el fin de semana."}, "text": {"en": "Later, we will not stay at home over the weekend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Dentro de dos días, no os quedaréis en casa el fin de semana."}, "text": {"en": "In two days, you all will not stay at home over the weekend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Esta noche, no se quedarán en casa el fin de semana."}, "text": {"en": "Tonight, they will not stay at home over the weekend."}},
+          "YouPluralFormal": {"sentence": {"es": "Mañana, ustedes no se quedarán en casa el fin de semana."}, "text": {"en": "Tomorrow, you all will not stay at home over the weekend."}}
+        }
+      }
+    ],
+    "conditionalSimple": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En ese caso, yo me quedaría en casa."}, "text": {"en": "In that case, I would stay home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Si fuera posible, tú te quedarías en casa."}, "text": {"en": "If possible, you would stay home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Con más tiempo, él se quedaría en casa."}, "text": {"en": "With more time, he would stay home."}},
+          "She": {"sentence": {"es": "En ese caso, ella se quedaría en casa."}, "text": {"en": "In that case, she would stay home."}},
+          "YouFormal": {"sentence": {"es": "Si fuera posible, usted se quedaría en casa."}, "text": {"en": "If possible, you would stay home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Con más tiempo, nosotros nos quedaríamos en casa."}, "text": {"en": "With more time, we would stay home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En ese caso, vosotros os quedaríais en casa."}, "text": {"en": "In that case, you all would stay home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Si fuera posible, ellos se quedarían en casa."}, "text": {"en": "If possible, they would stay home."}},
+          "YouPluralFormal": {"sentence": {"es": "Con más tiempo, ustedes se quedarían en casa."}, "text": {"en": "With more time, you all would stay home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Me quedaría en casa si no tuviera entradas."}, "text": {"en": "I would stay home if I did not have tickets."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Te quedarías en casa por la lluvia con más tiempo?"}, "text": {"en": "Would you stay at home because of the rain with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él se quedaría en casa por la lluvia en ese caso?"}, "text": {"en": "Would he stay at home because of the rain in that case?"}},
+          "She": {"sentence": {"es": "¿Ella se quedaría en casa por la lluvia si fuera posible?"}, "text": {"en": "Would she stay at home because of the rain if possible?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted se quedaría en casa por la lluvia con más tiempo?"}, "text": {"en": "Would you stay at home because of the rain with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Nos quedaríamos en casa por la lluvia en ese caso?"}, "text": {"en": "Would we stay at home because of the rain in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Os quedaríais en casa por la lluvia si fuera posible?"}, "text": {"en": "Would you all stay at home because of the rain if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Se quedarían en casa por la lluvia con más tiempo?"}, "text": {"en": "Would they stay at home because of the rain with more time?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes se quedarían en casa por la lluvia en ese caso?"}, "text": {"en": "Would you all stay at home because of the rain in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Con más tiempo, no me quedaría en casa el fin de semana."}, "text": {"en": "With more time, I would not stay at home over the weekend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En ese caso, no te quedarías en casa el fin de semana."}, "text": {"en": "In that case, you would not stay at home over the weekend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Si fuera posible, él no se quedaría en casa el fin de semana."}, "text": {"en": "If possible, he would not stay at home over the weekend."}},
+          "She": {"sentence": {"es": "Con más tiempo, ella no se quedaría en casa el fin de semana."}, "text": {"en": "With more time, she would not stay at home over the weekend."}},
+          "YouFormal": {"sentence": {"es": "En ese caso, usted no se quedaría en casa el fin de semana."}, "text": {"en": "In that case, you would not stay at home over the weekend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Si fuera posible, no nos quedaríamos en casa el fin de semana."}, "text": {"en": "If possible, we would not stay at home over the weekend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Con más tiempo, no os quedaríais en casa el fin de semana."}, "text": {"en": "With more time, you all would not stay at home over the weekend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En ese caso, no se quedarían en casa el fin de semana."}, "text": {"en": "In that case, they would not stay at home over the weekend."}},
+          "YouPluralFormal": {"sentence": {"es": "Si fuera posible, ustedes no se quedarían en casa el fin de semana."}, "text": {"en": "If possible, you all would not stay at home over the weekend."}}
+        }
+      }
+    ],
+    "presentSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Es importante que yo me quede en casa."}, "text": {"en": "It is important for me to stay home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Es importante que tú te quedes en casa."}, "text": {"en": "It is important for you to stay home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Es importante que él se quede en casa."}, "text": {"en": "It is important for him to stay home."}},
+          "She": {"sentence": {"es": "Es importante que ella se quede en casa."}, "text": {"en": "It is important for her to stay home."}},
+          "YouFormal": {"sentence": {"es": "Es importante que usted se quede en casa."}, "text": {"en": "It is important for you to stay home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Es importante que nosotros nos quedemos en casa."}, "text": {"en": "It is important for us to stay home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Es importante que vosotros os quedéis en casa."}, "text": {"en": "It is important for you all to stay home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Es importante que ellos se queden en casa."}, "text": {"en": "It is important for them to stay home."}},
+          "YouPluralFormal": {"sentence": {"es": "Es importante que ustedes se queden en casa."}, "text": {"en": "It is important for you all to stay home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Es necesario que me quede en casa por la lluvia?"}, "text": {"en": "Is it necessary for me to stay at home because of the rain?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Es necesario que te quedes en casa por la lluvia?"}, "text": {"en": "Is it necessary for you to stay at home because of the rain?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Es necesario que él se quede en casa por la lluvia?"}, "text": {"en": "Is it necessary for him to stay at home because of the rain?"}},
+          "She": {"sentence": {"es": "¿Es necesario que ella se quede en casa por la lluvia?"}, "text": {"en": "Is it necessary for her to stay at home because of the rain?"}},
+          "YouFormal": {"sentence": {"es": "¿Es necesario que usted se quede en casa por la lluvia?"}, "text": {"en": "Is it necessary for you to stay at home because of the rain?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Es necesario que nos quedemos en casa por la lluvia?"}, "text": {"en": "Is it necessary for us to stay at home because of the rain?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Es necesario que os quedéis en casa por la lluvia?"}, "text": {"en": "Is it necessary for you all to stay at home because of the rain?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Es necesario que se queden en casa por la lluvia?"}, "text": {"en": "Is it necessary for them to stay at home because of the rain?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Es necesario que ustedes se queden en casa por la lluvia?"}, "text": {"en": "Is it necessary for you all to stay at home because of the rain?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No es necesario que me quede en casa el fin de semana."}, "text": {"en": "It is not necessary for me to stay at home over the weekend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No es necesario que te quedes en casa el fin de semana."}, "text": {"en": "It is not necessary for you to stay at home over the weekend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No es necesario que él se quede en casa el fin de semana."}, "text": {"en": "It is not necessary for him to stay at home over the weekend."}},
+          "She": {"sentence": {"es": "No es necesario que ella se quede en casa el fin de semana."}, "text": {"en": "It is not necessary for her to stay at home over the weekend."}},
+          "YouFormal": {"sentence": {"es": "No es necesario que usted se quede en casa el fin de semana."}, "text": {"en": "It is not necessary for you to stay at home over the weekend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No es necesario que nos quedemos en casa el fin de semana."}, "text": {"en": "It is not necessary for us to stay at home over the weekend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No es necesario que os quedéis en casa el fin de semana."}, "text": {"en": "It is not necessary for you all to stay at home over the weekend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No es necesario que se queden en casa el fin de semana."}, "text": {"en": "It is not necessary for them to stay at home over the weekend."}},
+          "YouPluralFormal": {"sentence": {"es": "No es necesario que ustedes se queden en casa el fin de semana."}, "text": {"en": "It is not necessary for you all to stay at home over the weekend."}}
+        }
+      }
+    ],
+    "imperfectSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Era importante que yo me quedara en casa."}, "text": {"en": "It was important for me to stay home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Era importante que tú te quedaras en casa."}, "text": {"en": "It was important for you to stay home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Era importante que él se quedara en casa."}, "text": {"en": "It was important for him to stay home."}},
+          "She": {"sentence": {"es": "Era importante que ella se quedara en casa."}, "text": {"en": "It was important for her to stay home."}},
+          "YouFormal": {"sentence": {"es": "Era importante que usted se quedara en casa."}, "text": {"en": "It was important for you to stay home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Era importante que nosotros nos quedáramos en casa."}, "text": {"en": "It was important for us to stay home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Era importante que vosotros os quedarais en casa."}, "text": {"en": "It was important for you all to stay home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Era importante que ellos se quedaran en casa."}, "text": {"en": "It was important for them to stay home."}},
+          "YouPluralFormal": {"sentence": {"es": "Era importante que ustedes se quedaran en casa."}, "text": {"en": "It was important for you all to stay home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Era necesario que me quedara en casa por la lluvia?"}, "text": {"en": "Was it necessary for me to stay at home because of the rain?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Era necesario que te quedaras en casa por la lluvia?"}, "text": {"en": "Was it necessary for you to stay at home because of the rain?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Era necesario que él se quedara en casa por la lluvia?"}, "text": {"en": "Was it necessary for him to stay at home because of the rain?"}},
+          "She": {"sentence": {"es": "¿Era necesario que ella se quedara en casa por la lluvia?"}, "text": {"en": "Was it necessary for her to stay at home because of the rain?"}},
+          "YouFormal": {"sentence": {"es": "¿Era necesario que usted se quedara en casa por la lluvia?"}, "text": {"en": "Was it necessary for you to stay at home because of the rain?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Era necesario que nos quedáramos en casa por la lluvia?"}, "text": {"en": "Was it necessary for us to stay at home because of the rain?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Era necesario que os quedarais en casa por la lluvia?"}, "text": {"en": "Was it necessary for you all to stay at home because of the rain?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Era necesario que se quedaran en casa por la lluvia?"}, "text": {"en": "Was it necessary for them to stay at home because of the rain?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Era necesario que ustedes se quedaran en casa por la lluvia?"}, "text": {"en": "Was it necessary for you all to stay at home because of the rain?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No era necesario que me quedara en casa el fin de semana."}, "text": {"en": "It was not necessary for me to stay at home over the weekend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No era necesario que te quedaras en casa el fin de semana."}, "text": {"en": "It was not necessary for you to stay at home over the weekend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No era necesario que él se quedara en casa el fin de semana."}, "text": {"en": "It was not necessary for him to stay at home over the weekend."}},
+          "She": {"sentence": {"es": "No era necesario que ella se quedara en casa el fin de semana."}, "text": {"en": "It was not necessary for her to stay at home over the weekend."}},
+          "YouFormal": {"sentence": {"es": "No era necesario que usted se quedara en casa el fin de semana."}, "text": {"en": "It was not necessary for you to stay at home over the weekend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No era necesario que nos quedáramos en casa el fin de semana."}, "text": {"en": "It was not necessary for us to stay at home over the weekend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No era necesario que os quedarais en casa el fin de semana."}, "text": {"en": "It was not necessary for you all to stay at home over the weekend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No era necesario que se quedaran en casa el fin de semana."}, "text": {"en": "It was not necessary for them to stay at home over the weekend."}},
+          "YouPluralFormal": {"sentence": {"es": "No era necesario que ustedes se quedaran en casa el fin de semana."}, "text": {"en": "It was not necessary for you all to stay at home over the weekend."}}
         }
       }
     ]

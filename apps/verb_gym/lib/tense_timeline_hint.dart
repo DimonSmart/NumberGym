@@ -55,6 +55,7 @@ class VerbTenseTimelineLabels {
       VerbTenseIds.presentPerfect: 'Present perfect',
       VerbTenseIds.preterite: 'Simple past',
       VerbTenseIds.imperfectIndicative: 'Imperfect indicative',
+      VerbTenseIds.nearFuture: 'Near future (ir a)',
       VerbTenseIds.futureSimple: 'Future simple',
       VerbTenseIds.conditionalSimple: 'Conditional simple',
       VerbTenseIds.presentSubjunctive: 'Present subjunctive',
@@ -73,6 +74,7 @@ class VerbTenseTimelineLabels {
       VerbTenseIds.presentPerfect: 'Pretérito perfecto',
       VerbTenseIds.preterite: 'Pretérito indefinido',
       VerbTenseIds.imperfectIndicative: 'Pretérito imperfecto',
+      VerbTenseIds.nearFuture: 'Futuro próximo',
       VerbTenseIds.futureSimple: 'Futuro simple',
       VerbTenseIds.conditionalSimple: 'Condicional simple',
       VerbTenseIds.presentSubjunctive: 'Presente de subjuntivo',
@@ -208,6 +210,10 @@ const Map<String, _VerbTimelineDefinition> _timelineDefinitions =
         region: VerbTimelineRegion.past,
         aspect: VerbTimelineAspect.continuous,
       ),
+      VerbTenseIds.nearFuture: _VerbTimelineDefinition(
+        region: VerbTimelineRegion.future,
+        aspect: VerbTimelineAspect.simple,
+      ),
       VerbTenseIds.futureSimple: _VerbTimelineDefinition(
         region: VerbTimelineRegion.future,
         aspect: VerbTimelineAspect.simple,
@@ -273,9 +279,14 @@ const Map<String, List<String>> _comparisonTenseIds = <String, List<String>>{
     VerbTenseIds.imperfectIndicative,
     VerbTenseIds.preterite,
   ],
+  VerbTenseIds.nearFuture: <String>[
+    VerbTenseIds.nearFuture,
+    VerbTenseIds.futureSimple,
+    VerbTenseIds.presentIndicative,
+  ],
   VerbTenseIds.futureSimple: <String>[
     VerbTenseIds.futureSimple,
-    _futureContinuousTenseId,
+    VerbTenseIds.nearFuture,
     _futurePerfectTenseId,
   ],
   _futureContinuousTenseId: <String>[

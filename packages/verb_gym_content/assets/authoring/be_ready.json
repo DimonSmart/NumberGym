@@ -9,477 +9,1408 @@
     "meaning": {
       "en": {
         "short": "to be ready",
-        "description": "Practice to be ready in present, past, and future sentences."
+        "description": "Practice this meaning in varied everyday contexts and verb forms."
       },
       "es": {
         "short": "estar listo",
-        "description": "Practicar estar listo en frases de presente, pasado y futuro."
+        "description": "Practica este significado en situaciones cotidianas y distintas formas verbales."
       }
     }
-  },
+  }
+,
   "examples": {
     "presentIndicative": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo estoy listo."
-            },
-            "text": {
-              "en": "I am ready."
-            }
-          }
+          "I": {"sentence": {"es": "Yo estoy listo."}, "text": {"en": "I am ready."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú estás listo."
-            },
-            "text": {
-              "en": "You are ready."
-            }
-          }
+          "You": {"sentence": {"es": "Tú estás listo."}, "text": {"en": "You are ready."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él está listo."
-            },
-            "text": {
-              "en": "He is ready."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella está lista."
-            },
-            "text": {
-              "en": "She is ready."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted está listo."
-            },
-            "text": {
-              "en": "You are ready."
-            }
-          }
+          "He": {"sentence": {"es": "Él está listo."}, "text": {"en": "He is ready."}},
+          "She": {"sentence": {"es": "Ella está lista."}, "text": {"en": "She is ready."}},
+          "YouFormal": {"sentence": {"es": "Usted está listo."}, "text": {"en": "You are ready."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros estamos listos."
-            },
-            "text": {
-              "en": "We are ready."
-            }
-          }
+          "We": {"sentence": {"es": "Nosotros estamos listos."}, "text": {"en": "We are ready."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros estáis listos."
-            },
-            "text": {
-              "en": "You are ready."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Vosotros estáis listos."}, "text": {"en": "You all are ready."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos están listos."
-            },
-            "text": {
-              "en": "They are ready."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes están listos."
-            },
-            "text": {
-              "en": "You are ready."
-            }
-          }
+          "They": {"sentence": {"es": "Ellos están listos."}, "text": {"en": "They are ready."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes están listos."}, "text": {"en": "You all are ready."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Estoy preparado para salir."}, "text": {"en": "I am ready to leave."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Estás preparado para salir?"}, "text": {"en": "Are you ready to leave?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él está preparado para salir?"}, "text": {"en": "Is he ready to leave?"}},
+          "She": {"sentence": {"es": "¿Ella está preparada para salir?"}, "text": {"en": "Is she ready to leave?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted está preparado para salir?"}, "text": {"en": "Are you ready to leave?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Estamos preparados para salir?"}, "text": {"en": "Are we ready to leave?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Estáis preparados para salir?"}, "text": {"en": "Are you all ready to leave?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Están preparados para salir?"}, "text": {"en": "Are they ready to leave?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes están preparados para salir?"}, "text": {"en": "Are you all ready to leave?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No estoy listo para empezar."}, "text": {"en": "I am not ready to start."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No estás listo para empezar."}, "text": {"en": "You are not ready to start."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él no está listo para empezar."}, "text": {"en": "He is not ready to start."}},
+          "She": {"sentence": {"es": "Ella no está lista para empezar."}, "text": {"en": "She is not ready to start."}},
+          "YouFormal": {"sentence": {"es": "Usted no está listo para empezar."}, "text": {"en": "You are not ready to start."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No estamos listos para empezar."}, "text": {"en": "We are not ready to start."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No estáis listos para empezar."}, "text": {"en": "You all are not ready to start."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No están listos para empezar."}, "text": {"en": "They are not ready to start."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes no están listos para empezar."}, "text": {"en": "You all are not ready to start."}}
+        }
+      }
+    ],
+    "presentPerfect": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta semana, yo he estado listo."}, "text": {"en": "This week, I have been ready."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Esta mañana, tú has estado listo."}, "text": {"en": "This morning, you have been ready."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Últimamente, él ha estado listo."}, "text": {"en": "Lately, he has been ready."}},
+          "She": {"sentence": {"es": "Hoy, ella ha estado lista."}, "text": {"en": "Today, she has been ready."}},
+          "YouFormal": {"sentence": {"es": "Esta semana, usted ha estado listo."}, "text": {"en": "This week, you have been ready."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Esta mañana, nosotros hemos estado listos."}, "text": {"en": "This morning, we have been ready."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Últimamente, vosotros habéis estado listos."}, "text": {"en": "Lately, you all have been ready."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Hoy, ellos han estado listos."}, "text": {"en": "Today, they have been ready."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta semana, ustedes han estado listos."}, "text": {"en": "This week, you all have been ready."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta mañana, he estado preparado para salir."}, "text": {"en": "This morning, I have been ready to leave."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Has estado preparado para salir últimamente?"}, "text": {"en": "Have you been ready to leave lately?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él ha estado preparado para salir hoy?"}, "text": {"en": "Has he been ready to leave today?"}},
+          "She": {"sentence": {"es": "¿Ella ha estado preparada para salir esta semana?"}, "text": {"en": "Has she been ready to leave this week?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted ha estado preparado para salir esta mañana?"}, "text": {"en": "Have you been ready to leave this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Hemos estado preparados para salir últimamente?"}, "text": {"en": "Have we been ready to leave lately?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Habéis estado preparados para salir hoy?"}, "text": {"en": "Have you all been ready to leave today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Han estado preparados para salir esta semana?"}, "text": {"en": "Have they been ready to leave this week?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes han estado preparados para salir esta mañana?"}, "text": {"en": "Have you all been ready to leave this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todavía no he estado listo para empezar."}, "text": {"en": "I have not been ready to start yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todavía no has estado listo para empezar."}, "text": {"en": "You have not been ready to start yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él todavía no ha estado listo para empezar."}, "text": {"en": "He has not been ready to start yet."}},
+          "She": {"sentence": {"es": "Ella todavía no ha estado lista para empezar."}, "text": {"en": "She has not been ready to start yet."}},
+          "YouFormal": {"sentence": {"es": "Usted todavía no ha estado listo para empezar."}, "text": {"en": "You have not been ready to start yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todavía no hemos estado listos para empezar."}, "text": {"en": "We have not been ready to start yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todavía no habéis estado listos para empezar."}, "text": {"en": "You all have not been ready to start yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todavía no han estado listos para empezar."}, "text": {"en": "They have not been ready to start yet."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes todavía no han estado listos para empezar."}, "text": {"en": "You all have not been ready to start yet."}}
         }
       }
     ],
     "preterite": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo estuve listo ayer."
-            },
-            "text": {
-              "en": "I was ready yesterday."
-            }
-          }
+          "I": {"sentence": {"es": "El lunes pasado, yo estuve listo."}, "text": {"en": "Last Monday, I was ready."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú estuviste listo ayer."
-            },
-            "text": {
-              "en": "You were ready yesterday."
-            }
-          }
+          "You": {"sentence": {"es": "La semana pasada, tú estuviste listo."}, "text": {"en": "Last week, you were ready."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él estuvo listo ayer."
-            },
-            "text": {
-              "en": "He was ready yesterday."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella estuvo lista ayer."
-            },
-            "text": {
-              "en": "She was ready yesterday."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted estuvo listo ayer."
-            },
-            "text": {
-              "en": "You were ready yesterday."
-            }
-          }
+          "He": {"sentence": {"es": "Hace dos días, él estuvo listo."}, "text": {"en": "Two days ago, he was ready."}},
+          "She": {"sentence": {"es": "El otro día, ella estuvo lista."}, "text": {"en": "The other day, she was ready."}},
+          "YouFormal": {"sentence": {"es": "Anoche, usted estuvo listo."}, "text": {"en": "Last night, you were ready."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros estuvimos listos ayer."
-            },
-            "text": {
-              "en": "We were ready yesterday."
-            }
-          }
+          "We": {"sentence": {"es": "Ayer, nosotros estuvimos listos."}, "text": {"en": "Yesterday, we were ready."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros estuvisteis listos ayer."
-            },
-            "text": {
-              "en": "You were ready yesterday."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "El lunes pasado, vosotros estuvisteis listos."}, "text": {"en": "Last Monday, you all were ready."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos estuvieron listos ayer."
-            },
-            "text": {
-              "en": "They were ready yesterday."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes estuvieron listos ayer."
-            },
-            "text": {
-              "en": "You were ready yesterday."
-            }
-          }
+          "They": {"sentence": {"es": "La semana pasada, ellos estuvieron listos."}, "text": {"en": "Last week, they were ready."}},
+          "YouPluralFormal": {"sentence": {"es": "Hace dos días, ustedes estuvieron listos."}, "text": {"en": "Two days ago, you all were ready."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "La semana pasada, estuve preparado para salir."}, "text": {"en": "Last week, I was ready to leave."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Estuviste preparado para salir hace dos días?"}, "text": {"en": "Were you ready to leave two days ago?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él estuvo preparado para salir el otro día?"}, "text": {"en": "Was he ready to leave the other day?"}},
+          "She": {"sentence": {"es": "¿Ella estuvo preparada para salir anoche?"}, "text": {"en": "Was she ready to leave last night?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted estuvo preparado para salir ayer?"}, "text": {"en": "Were you ready to leave yesterday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Estuvimos preparados para salir el lunes pasado?"}, "text": {"en": "Were we ready to leave last Monday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Estuvisteis preparados para salir la semana pasada?"}, "text": {"en": "Were you all ready to leave last week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Estuvieron preparados para salir hace dos días?"}, "text": {"en": "Were they ready to leave two days ago?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes estuvieron preparados para salir el otro día?"}, "text": {"en": "Were you all ready to leave the other day?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Hace dos días, no estuve listo para empezar."}, "text": {"en": "Two days ago, I was not ready to start."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "El otro día, no estuviste listo para empezar."}, "text": {"en": "The other day, you were not ready to start."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Anoche, él no estuvo listo para empezar."}, "text": {"en": "Last night, he was not ready to start."}},
+          "She": {"sentence": {"es": "Ayer, ella no estuvo lista para empezar."}, "text": {"en": "Yesterday, she was not ready to start."}},
+          "YouFormal": {"sentence": {"es": "El lunes pasado, usted no estuvo listo para empezar."}, "text": {"en": "Last Monday, you were not ready to start."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "La semana pasada, no estuvimos listos para empezar."}, "text": {"en": "Last week, we were not ready to start."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Hace dos días, no estuvisteis listos para empezar."}, "text": {"en": "Two days ago, you all were not ready to start."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "El otro día, no estuvieron listos para empezar."}, "text": {"en": "The other day, they were not ready to start."}},
+          "YouPluralFormal": {"sentence": {"es": "Anoche, ustedes no estuvieron listos para empezar."}, "text": {"en": "Last night, you all were not ready to start."}}
+        }
+      }
+    ],
+    "imperfectIndicative": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En aquella época, yo estaba listo."}, "text": {"en": "Back then, I was ready."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Por aquel entonces, tú estabas listo."}, "text": {"en": "At that time, you were ready."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Todos los días en aquella época, él estaba listo."}, "text": {"en": "Every day back then, he was ready."}},
+          "She": {"sentence": {"es": "Antes, ella estaba lista."}, "text": {"en": "In the past, she was ready."}},
+          "YouFormal": {"sentence": {"es": "En aquella época, usted estaba listo."}, "text": {"en": "Back then, you were ready."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Por aquel entonces, nosotros estábamos listos."}, "text": {"en": "At that time, we were ready."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todos los días en aquella época, vosotros estabais listos."}, "text": {"en": "Every day back then, you all were ready."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Antes, ellos estaban listos."}, "text": {"en": "In the past, they were ready."}},
+          "YouPluralFormal": {"sentence": {"es": "En aquella época, ustedes estaban listos."}, "text": {"en": "Back then, you all were ready."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Por aquel entonces, estaba preparado para salir."}, "text": {"en": "At that time, I was ready to leave."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Estabas preparado para salir todos los días en aquella época?"}, "text": {"en": "Were you ready to leave every day back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él estaba preparado para salir antes?"}, "text": {"en": "Was he ready to leave in the past?"}},
+          "She": {"sentence": {"es": "¿Ella estaba preparada para salir en aquella época?"}, "text": {"en": "Was she ready to leave back then?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted estaba preparado para salir por aquel entonces?"}, "text": {"en": "Were you ready to leave at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Estábamos preparados para salir todos los días en aquella época?"}, "text": {"en": "Were we ready to leave every day back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Estabais preparados para salir antes?"}, "text": {"en": "Were you all ready to leave in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Estaban preparados para salir en aquella época?"}, "text": {"en": "Were they ready to leave back then?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes estaban preparados para salir por aquel entonces?"}, "text": {"en": "Were you all ready to leave at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todos los días en aquella época, no estaba listo para empezar."}, "text": {"en": "Every day back then, I was not ready to start."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Antes, no estabas listo para empezar."}, "text": {"en": "In the past, you were not ready to start."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En aquella época, él no estaba listo para empezar."}, "text": {"en": "Back then, he was not ready to start."}},
+          "She": {"sentence": {"es": "Por aquel entonces, ella no estaba lista para empezar."}, "text": {"en": "At that time, she was not ready to start."}},
+          "YouFormal": {"sentence": {"es": "Todos los días en aquella época, usted no estaba listo para empezar."}, "text": {"en": "Every day back then, you were not ready to start."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Antes, no estábamos listos para empezar."}, "text": {"en": "In the past, we were not ready to start."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En aquella época, no estabais listos para empezar."}, "text": {"en": "Back then, you all were not ready to start."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Por aquel entonces, no estaban listos para empezar."}, "text": {"en": "At that time, they were not ready to start."}},
+          "YouPluralFormal": {"sentence": {"es": "Todos los días en aquella época, ustedes no estaban listos para empezar."}, "text": {"en": "Every day back then, you all were not ready to start."}}
+        }
+      }
+    ],
+    "nearFuture": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Este fin de semana, yo voy a estar listo."}, "text": {"en": "This weekend, I am going to be ready."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En unos minutos, tú vas a estar listo."}, "text": {"en": "In a few minutes, you are going to be ready."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Mañana, él va a estar listo."}, "text": {"en": "Tomorrow, he is going to be ready."}},
+          "She": {"sentence": {"es": "Esta tarde, ella va a estar lista."}, "text": {"en": "This afternoon, she is going to be ready."}},
+          "YouFormal": {"sentence": {"es": "Dentro de un rato, usted va a estar listo."}, "text": {"en": "In a little while, you are going to be ready."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Este fin de semana, nosotros vamos a estar listos."}, "text": {"en": "This weekend, we are going to be ready."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En unos minutos, vosotros vais a estar listos."}, "text": {"en": "In a few minutes, you all are going to be ready."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Mañana, ellos van a estar listos."}, "text": {"en": "Tomorrow, they are going to be ready."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta tarde, ustedes van a estar listos."}, "text": {"en": "This afternoon, you all are going to be ready."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En unos minutos, voy a estar preparado para salir."}, "text": {"en": "In a few minutes, I am going to be ready to leave."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Vas a estar preparado para salir mañana?"}, "text": {"en": "Are you going to be ready to leave tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él va a estar preparado para salir esta tarde?"}, "text": {"en": "Is he going to be ready to leave this afternoon?"}},
+          "She": {"sentence": {"es": "¿Ella va a estar preparada para salir dentro de un rato?"}, "text": {"en": "Is she going to be ready to leave in a little while?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted va a estar preparado para salir este fin de semana?"}, "text": {"en": "Are you going to be ready to leave this weekend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Vamos a estar preparados para salir en unos minutos?"}, "text": {"en": "Are we going to be ready to leave in a few minutes?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Vais a estar preparados para salir mañana?"}, "text": {"en": "Are you all going to be ready to leave tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Van a estar preparados para salir esta tarde?"}, "text": {"en": "Are they going to be ready to leave this afternoon?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes van a estar preparados para salir dentro de un rato?"}, "text": {"en": "Are you all going to be ready to leave in a little while?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Mañana, no voy a estar listo para empezar."}, "text": {"en": "Tomorrow, I am not going to be ready to start."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Esta tarde, no vas a estar listo para empezar."}, "text": {"en": "This afternoon, you are not going to be ready to start."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Dentro de un rato, él no va a estar listo para empezar."}, "text": {"en": "In a little while, he is not going to be ready to start."}},
+          "She": {"sentence": {"es": "Este fin de semana, ella no va a estar lista para empezar."}, "text": {"en": "This weekend, she is not going to be ready to start."}},
+          "YouFormal": {"sentence": {"es": "En unos minutos, usted no va a estar listo para empezar."}, "text": {"en": "In a few minutes, you are not going to be ready to start."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Mañana, no vamos a estar listos para empezar."}, "text": {"en": "Tomorrow, we are not going to be ready to start."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta tarde, no vais a estar listos para empezar."}, "text": {"en": "This afternoon, you all are not going to be ready to start."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Dentro de un rato, no van a estar listos para empezar."}, "text": {"en": "In a little while, they are not going to be ready to start."}},
+          "YouPluralFormal": {"sentence": {"es": "Este fin de semana, ustedes no van a estar listos para empezar."}, "text": {"en": "This weekend, you all are not going to be ready to start."}}
         }
       }
     ],
     "futureSimple": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo estaré listo mañana."
-            },
-            "text": {
-              "en": "I will be ready tomorrow."
-            }
-          }
+          "I": {"sentence": {"es": "Más tarde, yo estaré listo."}, "text": {"en": "Later, I will be ready."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú estarás listo mañana."
-            },
-            "text": {
-              "en": "You will be ready tomorrow."
-            }
-          }
+          "You": {"sentence": {"es": "Dentro de dos días, tú estarás listo."}, "text": {"en": "In two days, you will be ready."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él estará listo mañana."
-            },
-            "text": {
-              "en": "He will be ready tomorrow."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella estará lista mañana."
-            },
-            "text": {
-              "en": "She will be ready tomorrow."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted estará listo mañana."
-            },
-            "text": {
-              "en": "You will be ready tomorrow."
-            }
-          }
+          "He": {"sentence": {"es": "Esta noche, él estará listo."}, "text": {"en": "Tonight, he will be ready."}},
+          "She": {"sentence": {"es": "Mañana, ella estará lista."}, "text": {"en": "Tomorrow, she will be ready."}},
+          "YouFormal": {"sentence": {"es": "La semana que viene, usted estará listo."}, "text": {"en": "Next week, you will be ready."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros estaremos listos mañana."
-            },
-            "text": {
-              "en": "We will be ready tomorrow."
-            }
-          }
+          "We": {"sentence": {"es": "Más tarde, nosotros estaremos listos."}, "text": {"en": "Later, we will be ready."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros estaréis listos mañana."
-            },
-            "text": {
-              "en": "You will be ready tomorrow."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Dentro de dos días, vosotros estaréis listos."}, "text": {"en": "In two days, you all will be ready."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos estarán listos mañana."
-            },
-            "text": {
-              "en": "They will be ready tomorrow."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes estarán listos mañana."
-            },
-            "text": {
-              "en": "You will be ready tomorrow."
-            }
-          }
+          "They": {"sentence": {"es": "Esta noche, ellos estarán listos."}, "text": {"en": "Tonight, they will be ready."}},
+          "YouPluralFormal": {"sentence": {"es": "Mañana, ustedes estarán listos."}, "text": {"en": "Tomorrow, you all will be ready."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Dentro de dos días, estaré preparado para salir."}, "text": {"en": "In two days, I will be ready to leave."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Estarás preparado para salir esta noche?"}, "text": {"en": "Will you be ready to leave tonight?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él estará preparado para salir mañana?"}, "text": {"en": "Will he be ready to leave tomorrow?"}},
+          "She": {"sentence": {"es": "¿Ella estará preparada para salir la semana que viene?"}, "text": {"en": "Will she be ready to leave next week?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted estará preparado para salir más tarde?"}, "text": {"en": "Will you be ready to leave later?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Estaremos preparados para salir dentro de dos días?"}, "text": {"en": "Will we be ready to leave in two days?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Estaréis preparados para salir esta noche?"}, "text": {"en": "Will you all be ready to leave tonight?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Estarán preparados para salir mañana?"}, "text": {"en": "Will they be ready to leave tomorrow?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes estarán preparados para salir la semana que viene?"}, "text": {"en": "Will you all be ready to leave next week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta noche, no estaré listo para empezar."}, "text": {"en": "Tonight, I will not be ready to start."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Mañana, no estarás listo para empezar."}, "text": {"en": "Tomorrow, you will not be ready to start."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "La semana que viene, él no estará listo para empezar."}, "text": {"en": "Next week, he will not be ready to start."}},
+          "She": {"sentence": {"es": "Más tarde, ella no estará lista para empezar."}, "text": {"en": "Later, she will not be ready to start."}},
+          "YouFormal": {"sentence": {"es": "Dentro de dos días, usted no estará listo para empezar."}, "text": {"en": "In two days, you will not be ready to start."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Esta noche, no estaremos listos para empezar."}, "text": {"en": "Tonight, we will not be ready to start."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Mañana, no estaréis listos para empezar."}, "text": {"en": "Tomorrow, you all will not be ready to start."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "La semana que viene, no estarán listos para empezar."}, "text": {"en": "Next week, they will not be ready to start."}},
+          "YouPluralFormal": {"sentence": {"es": "Más tarde, ustedes no estarán listos para empezar."}, "text": {"en": "Later, you all will not be ready to start."}}
+        }
+      }
+    ],
+    "conditionalSimple": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Si fuera posible, yo estaría listo."}, "text": {"en": "If possible, I would be ready."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Con más tiempo, tú estarías listo."}, "text": {"en": "With more time, you would be ready."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En ese caso, él estaría listo."}, "text": {"en": "In that case, he would be ready."}},
+          "She": {"sentence": {"es": "Si fuera posible, ella estaría lista."}, "text": {"en": "If possible, she would be ready."}},
+          "YouFormal": {"sentence": {"es": "Con más tiempo, usted estaría listo."}, "text": {"en": "With more time, you would be ready."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En ese caso, nosotros estaríamos listos."}, "text": {"en": "In that case, we would be ready."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Si fuera posible, vosotros estaríais listos."}, "text": {"en": "If possible, you all would be ready."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Con más tiempo, ellos estarían listos."}, "text": {"en": "With more time, they would be ready."}},
+          "YouPluralFormal": {"sentence": {"es": "En ese caso, ustedes estarían listos."}, "text": {"en": "In that case, you all would be ready."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Con más tiempo, estaría preparado para salir."}, "text": {"en": "With more time, I would be ready to leave."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Estarías preparado para salir en ese caso?"}, "text": {"en": "Would you be ready to leave in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él estaría preparado para salir si fuera posible?"}, "text": {"en": "Would he be ready to leave if possible?"}},
+          "She": {"sentence": {"es": "¿Ella estaría preparada para salir con más tiempo?"}, "text": {"en": "Would she be ready to leave with more time?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted estaría preparado para salir en ese caso?"}, "text": {"en": "Would you be ready to leave in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Estaríamos preparados para salir si fuera posible?"}, "text": {"en": "Would we be ready to leave if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Estaríais preparados para salir con más tiempo?"}, "text": {"en": "Would you all be ready to leave with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Estarían preparados para salir en ese caso?"}, "text": {"en": "Would they be ready to leave in that case?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes estarían preparados para salir si fuera posible?"}, "text": {"en": "Would you all be ready to leave if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En ese caso, no estaría listo para empezar."}, "text": {"en": "In that case, I would not be ready to start."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Si fuera posible, no estarías listo para empezar."}, "text": {"en": "If possible, you would not be ready to start."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Con más tiempo, él no estaría listo para empezar."}, "text": {"en": "With more time, he would not be ready to start."}},
+          "She": {"sentence": {"es": "En ese caso, ella no estaría lista para empezar."}, "text": {"en": "In that case, she would not be ready to start."}},
+          "YouFormal": {"sentence": {"es": "Si fuera posible, usted no estaría listo para empezar."}, "text": {"en": "If possible, you would not be ready to start."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Con más tiempo, no estaríamos listos para empezar."}, "text": {"en": "With more time, we would not be ready to start."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En ese caso, no estaríais listos para empezar."}, "text": {"en": "In that case, you all would not be ready to start."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Si fuera posible, no estarían listos para empezar."}, "text": {"en": "If possible, they would not be ready to start."}},
+          "YouPluralFormal": {"sentence": {"es": "Con más tiempo, ustedes no estarían listos para empezar."}, "text": {"en": "With more time, you all would not be ready to start."}}
+        }
+      }
+    ],
+    "presentSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Es importante que yo esté listo."}, "text": {"en": "It is important for me to be ready."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Es importante que tú estés listo."}, "text": {"en": "It is important for you to be ready."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Es importante que él esté listo."}, "text": {"en": "It is important for him to be ready."}},
+          "She": {"sentence": {"es": "Es importante que ella esté lista."}, "text": {"en": "It is important for her to be ready."}},
+          "YouFormal": {"sentence": {"es": "Es importante que usted esté listo."}, "text": {"en": "It is important for you to be ready."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Es importante que nosotros estemos listos."}, "text": {"en": "It is important for us to be ready."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Es importante que vosotros estéis listos."}, "text": {"en": "It is important for you all to be ready."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Es importante que ellos estén listos."}, "text": {"en": "It is important for them to be ready."}},
+          "YouPluralFormal": {"sentence": {"es": "Es importante que ustedes estén listos."}, "text": {"en": "It is important for you all to be ready."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Es necesario que esté preparado para salir?"}, "text": {"en": "Is it necessary for me to be ready to leave?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Es necesario que estés preparado para salir?"}, "text": {"en": "Is it necessary for you to be ready to leave?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Es necesario que él esté preparado para salir?"}, "text": {"en": "Is it necessary for him to be ready to leave?"}},
+          "She": {"sentence": {"es": "¿Es necesario que ella esté preparada para salir?"}, "text": {"en": "Is it necessary for her to be ready to leave?"}},
+          "YouFormal": {"sentence": {"es": "¿Es necesario que usted esté preparado para salir?"}, "text": {"en": "Is it necessary for you to be ready to leave?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Es necesario que estemos preparados para salir?"}, "text": {"en": "Is it necessary for us to be ready to leave?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Es necesario que estéis preparados para salir?"}, "text": {"en": "Is it necessary for you all to be ready to leave?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Es necesario que estén preparados para salir?"}, "text": {"en": "Is it necessary for them to be ready to leave?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Es necesario que ustedes estén preparados para salir?"}, "text": {"en": "Is it necessary for you all to be ready to leave?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No es necesario que esté listo para empezar."}, "text": {"en": "It is not necessary for me to be ready to start."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No es necesario que estés listo para empezar."}, "text": {"en": "It is not necessary for you to be ready to start."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No es necesario que él esté listo para empezar."}, "text": {"en": "It is not necessary for him to be ready to start."}},
+          "She": {"sentence": {"es": "No es necesario que ella esté lista para empezar."}, "text": {"en": "It is not necessary for her to be ready to start."}},
+          "YouFormal": {"sentence": {"es": "No es necesario que usted esté listo para empezar."}, "text": {"en": "It is not necessary for you to be ready to start."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No es necesario que estemos listos para empezar."}, "text": {"en": "It is not necessary for us to be ready to start."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No es necesario que estéis listos para empezar."}, "text": {"en": "It is not necessary for you all to be ready to start."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No es necesario que estén listos para empezar."}, "text": {"en": "It is not necessary for them to be ready to start."}},
+          "YouPluralFormal": {"sentence": {"es": "No es necesario que ustedes estén listos para empezar."}, "text": {"en": "It is not necessary for you all to be ready to start."}}
+        }
+      }
+    ],
+    "imperfectSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Era importante que yo estuviera listo."}, "text": {"en": "It was important for me to be ready."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Era importante que tú estuvieras listo."}, "text": {"en": "It was important for you to be ready."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Era importante que él estuviera listo."}, "text": {"en": "It was important for him to be ready."}},
+          "She": {"sentence": {"es": "Era importante que ella estuviera lista."}, "text": {"en": "It was important for her to be ready."}},
+          "YouFormal": {"sentence": {"es": "Era importante que usted estuviera listo."}, "text": {"en": "It was important for you to be ready."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Era importante que nosotros estuviéramos listos."}, "text": {"en": "It was important for us to be ready."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Era importante que vosotros estuvierais listos."}, "text": {"en": "It was important for you all to be ready."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Era importante que ellos estuvieran listos."}, "text": {"en": "It was important for them to be ready."}},
+          "YouPluralFormal": {"sentence": {"es": "Era importante que ustedes estuvieran listos."}, "text": {"en": "It was important for you all to be ready."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Era necesario que estuviera preparado para salir?"}, "text": {"en": "Was it necessary for me to be ready to leave?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Era necesario que estuvieras preparado para salir?"}, "text": {"en": "Was it necessary for you to be ready to leave?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Era necesario que él estuviera preparado para salir?"}, "text": {"en": "Was it necessary for him to be ready to leave?"}},
+          "She": {"sentence": {"es": "¿Era necesario que ella estuviera preparada para salir?"}, "text": {"en": "Was it necessary for her to be ready to leave?"}},
+          "YouFormal": {"sentence": {"es": "¿Era necesario que usted estuviera preparado para salir?"}, "text": {"en": "Was it necessary for you to be ready to leave?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Era necesario que estuviéramos preparados para salir?"}, "text": {"en": "Was it necessary for us to be ready to leave?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Era necesario que estuvierais preparados para salir?"}, "text": {"en": "Was it necessary for you all to be ready to leave?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Era necesario que estuvieran preparados para salir?"}, "text": {"en": "Was it necessary for them to be ready to leave?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Era necesario que ustedes estuvieran preparados para salir?"}, "text": {"en": "Was it necessary for you all to be ready to leave?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No era necesario que estuviera listo para empezar."}, "text": {"en": "It was not necessary for me to be ready to start."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No era necesario que estuvieras listo para empezar."}, "text": {"en": "It was not necessary for you to be ready to start."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No era necesario que él estuviera listo para empezar."}, "text": {"en": "It was not necessary for him to be ready to start."}},
+          "She": {"sentence": {"es": "No era necesario que ella estuviera lista para empezar."}, "text": {"en": "It was not necessary for her to be ready to start."}},
+          "YouFormal": {"sentence": {"es": "No era necesario que usted estuviera listo para empezar."}, "text": {"en": "It was not necessary for you to be ready to start."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No era necesario que estuviéramos listos para empezar."}, "text": {"en": "It was not necessary for us to be ready to start."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No era necesario que estuvierais listos para empezar."}, "text": {"en": "It was not necessary for you all to be ready to start."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No era necesario que estuvieran listos para empezar."}, "text": {"en": "It was not necessary for them to be ready to start."}},
+          "YouPluralFormal": {"sentence": {"es": "No era necesario que ustedes estuvieran listos para empezar."}, "text": {"en": "It was not necessary for you all to be ready to start."}}
         }
       }
     ]

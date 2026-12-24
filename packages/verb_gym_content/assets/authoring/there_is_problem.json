@@ -9,477 +9,247 @@
     "meaning": {
       "en": {
         "short": "there to be a problem",
-        "description": "Practice there to be a problem in present, past, and future sentences."
+        "description": "Practice this meaning in varied everyday contexts and verb forms."
       },
       "es": {
         "short": "haber un problema",
-        "description": "Practicar haber un problema en frases de presente, pasado y futuro."
+        "description": "Practica este significado en situaciones cotidianas y distintas formas verbales."
       }
     }
-  },
+  }
+,
   "examples": {
     "presentIndicative": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["It"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Hay un problema."
-            },
-            "text": {
-              "en": "There is a problem."
-            }
-          }
+          "It": {"sentence": {"es": "A veces, hay un problema con el pago."}, "text": {"en": "Sometimes, there is a problem with the payment."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["It"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Hay un problema."
-            },
-            "text": {
-              "en": "There is a problem."
-            }
-          }
+          "It": {"sentence": {"es": "¿Hay una cola en la entrada por lo general?"}, "text": {"en": "Is there a line at the entrance usually?"}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["It"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Hay un problema."
-            },
-            "text": {
-              "en": "There is a problem."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Hay un problema."
-            },
-            "text": {
-              "en": "There is a problem."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Hay un problema."
-            },
-            "text": {
-              "en": "There is a problem."
-            }
-          }
+          "It": {"sentence": {"es": "No hay muchas personas en la sala normalmente."}, "text": {"en": "There are not many people in the room normally."}}
+        }
+      }
+    ],
+    "presentPerfect": [
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["It"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "It": {"sentence": {"es": "Esta mañana, ha habido un problema con el pago."}, "text": {"en": "This morning, there has been a problem with the payment."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["It"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Hay un problema."
-            },
-            "text": {
-              "en": "There is a problem."
-            }
-          }
+          "It": {"sentence": {"es": "¿Ha habido algún problema con la reserva?"}, "text": {"en": "Has there been a problem with the reservation?"}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["It"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Hay un problema."
-            },
-            "text": {
-              "en": "There is a problem."
-            }
-          }
-        }
-      },
-      {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
-        "variants": {
-          "They": {
-            "sentence": {
-              "es": "Hay un problema."
-            },
-            "text": {
-              "en": "There is a problem."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Hay un problema."
-            },
-            "text": {
-              "en": "There is a problem."
-            }
-          }
+          "It": {"sentence": {"es": "No ha habido muchas personas en la sala hoy."}, "text": {"en": "There have not been many people in the room today."}}
         }
       }
     ],
     "preterite": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["It"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Hubo un problema ayer."
-            },
-            "text": {
-              "en": "There was a problem yesterday."
-            }
-          }
+          "It": {"sentence": {"es": "La semana pasada, hubo un problema con el pago."}, "text": {"en": "Last week, there was a problem with the payment."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["It"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Hubo un problema ayer."
-            },
-            "text": {
-              "en": "There was a problem yesterday."
-            }
-          }
+          "It": {"sentence": {"es": "¿Hubo una cola en la entrada hace dos días?"}, "text": {"en": "Was there a line at the entrance two days ago?"}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["It"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Hubo un problema ayer."
-            },
-            "text": {
-              "en": "There was a problem yesterday."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Hubo un problema ayer."
-            },
-            "text": {
-              "en": "There was a problem yesterday."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Hubo un problema ayer."
-            },
-            "text": {
-              "en": "There was a problem yesterday."
-            }
-          }
+          "It": {"sentence": {"es": "No hubo muchas personas en la sala el otro día."}, "text": {"en": "There were not many people in the room the other day."}}
+        }
+      }
+    ],
+    "imperfectIndicative": [
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["It"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "It": {"sentence": {"es": "Por aquel entonces, había un problema con el pago."}, "text": {"en": "At that time, there used to be a problem with the payment."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["It"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Hubo un problema ayer."
-            },
-            "text": {
-              "en": "There was a problem yesterday."
-            }
-          }
+          "It": {"sentence": {"es": "Había una cola cuando llegamos."}, "text": {"en": "There was a line when we arrived."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["It"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Hubo un problema ayer."
-            },
-            "text": {
-              "en": "There was a problem yesterday."
-            }
-          }
+          "It": {"sentence": {"es": "No había muchas personas en la sala antes."}, "text": {"en": "There did not use to be many people in the room in the past."}}
+        }
+      }
+    ],
+    "nearFuture": [
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["It"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "It": {"sentence": {"es": "Esta tarde, va a haber un problema con el pago."}, "text": {"en": "This afternoon, there is going to be a problem with the payment."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["It"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Hubo un problema ayer."
-            },
-            "text": {
-              "en": "There was a problem yesterday."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Hubo un problema ayer."
-            },
-            "text": {
-              "en": "There was a problem yesterday."
-            }
-          }
+          "It": {"sentence": {"es": "¿Va a haber una cola en la entrada dentro de un rato?"}, "text": {"en": "Is there going to be a line at the entrance in a little while?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["It"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "It": {"sentence": {"es": "No va a haber muchas personas en la sala este fin de semana."}, "text": {"en": "There are not going to be many people in the room this weekend."}}
         }
       }
     ],
     "futureSimple": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["It"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Habrá un problema mañana."
-            },
-            "text": {
-              "en": "There will be a problem tomorrow."
-            }
-          }
+          "It": {"sentence": {"es": "Mañana, habrá un problema con el pago."}, "text": {"en": "Tomorrow, there will be a problem with the payment."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["It"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Habrá un problema mañana."
-            },
-            "text": {
-              "en": "There will be a problem tomorrow."
-            }
-          }
+          "It": {"sentence": {"es": "¿Habrá sitio para todos?"}, "text": {"en": "Will there be room for everyone?"}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["It"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Habrá un problema mañana."
-            },
-            "text": {
-              "en": "There will be a problem tomorrow."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Habrá un problema mañana."
-            },
-            "text": {
-              "en": "There will be a problem tomorrow."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Habrá un problema mañana."
-            },
-            "text": {
-              "en": "There will be a problem tomorrow."
-            }
-          }
+          "It": {"sentence": {"es": "No habrá muchas personas en la sala más tarde."}, "text": {"en": "There will not be many people in the room later."}}
+        }
+      }
+    ],
+    "conditionalSimple": [
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["It"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "It": {"sentence": {"es": "Con más tiempo, habría un problema con el pago."}, "text": {"en": "With more time, there would be a problem with the payment."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["It"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Habrá un problema mañana."
-            },
-            "text": {
-              "en": "There will be a problem tomorrow."
-            }
-          }
+          "It": {"sentence": {"es": "¿Habría una cola en la entrada en ese caso?"}, "text": {"en": "Would there be a line at the entrance in that case?"}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["It"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Habrá un problema mañana."
-            },
-            "text": {
-              "en": "There will be a problem tomorrow."
-            }
-          }
+          "It": {"sentence": {"es": "No habría muchas personas en la sala si fuera posible."}, "text": {"en": "There would not be many people in the room if possible."}}
+        }
+      }
+    ],
+    "presentSubjunctive": [
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["It"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "It": {"sentence": {"es": "Es posible que haya un problema con el pago."}, "text": {"en": "It is possible that there is a problem with the payment."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["It"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Habrá un problema mañana."
-            },
-            "text": {
-              "en": "There will be a problem tomorrow."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Habrá un problema mañana."
-            },
-            "text": {
-              "en": "There will be a problem tomorrow."
-            }
-          }
+          "It": {"sentence": {"es": "¿Es posible que haya una cola en la entrada?"}, "text": {"en": "Is it possible that there is a line at the entrance?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["It"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "It": {"sentence": {"es": "No es seguro que haya muchas personas en la sala."}, "text": {"en": "It is not certain that there are many people in the room."}}
+        }
+      }
+    ],
+    "imperfectSubjunctive": [
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["It"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "It": {"sentence": {"es": "Era posible que hubiera un problema con el pago."}, "text": {"en": "It was possible that there was a problem with the payment."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["It"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "It": {"sentence": {"es": "¿Era posible que hubiera una cola en la entrada?"}, "text": {"en": "Was it possible that there was a line at the entrance?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["It"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "It": {"sentence": {"es": "No era seguro que hubiera muchas personas en la sala."}, "text": {"en": "It was not certain that there were many people in the room."}}
         }
       }
     ]

@@ -8,478 +8,1409 @@
     "id": "take_item",
     "meaning": {
       "en": {
-        "short": "to take the item",
-        "description": "Practice to take the item in present, past, and future sentences."
+        "short": "to take the book",
+        "description": "Practice this meaning in varied everyday contexts and verb forms."
       },
       "es": {
-        "short": "tomar el objeto",
-        "description": "Practicar tomar el objeto en frases de presente, pasado y futuro."
+        "short": "tomar el libro",
+        "description": "Practica este significado en situaciones cotidianas y distintas formas verbales."
       }
     }
-  },
+  }
+,
   "examples": {
     "presentIndicative": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo tomo el objeto."
-            },
-            "text": {
-              "en": "I take the item."
-            }
-          }
+          "I": {"sentence": {"es": "Por lo general, yo tomo el libro."}, "text": {"en": "Usually, I take the book."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú tomas el objeto."
-            },
-            "text": {
-              "en": "You take the item."
-            }
-          }
+          "You": {"sentence": {"es": "Normalmente, tú tomas el libro."}, "text": {"en": "Normally, you take the book."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él toma el objeto."
-            },
-            "text": {
-              "en": "He takes the item."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella toma el objeto."
-            },
-            "text": {
-              "en": "She takes the item."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted toma el objeto."
-            },
-            "text": {
-              "en": "You take the item."
-            }
-          }
+          "He": {"sentence": {"es": "A menudo, él toma el libro."}, "text": {"en": "Often, he takes the book."}},
+          "She": {"sentence": {"es": "A veces, ella toma el libro."}, "text": {"en": "Sometimes, she takes the book."}},
+          "YouFormal": {"sentence": {"es": "Por lo general, usted toma el libro."}, "text": {"en": "Usually, you take the book."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros tomamos el objeto."
-            },
-            "text": {
-              "en": "We take the item."
-            }
-          }
+          "We": {"sentence": {"es": "Normalmente, nosotros tomamos el libro."}, "text": {"en": "Normally, we take the book."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros tomáis el objeto."
-            },
-            "text": {
-              "en": "You take the item."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "A menudo, vosotros tomáis el libro."}, "text": {"en": "Often, you all take the book."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos toman el objeto."
-            },
-            "text": {
-              "en": "They take the item."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes toman el objeto."
-            },
-            "text": {
-              "en": "You take the item."
-            }
-          }
+          "They": {"sentence": {"es": "A veces, ellos toman el libro."}, "text": {"en": "Sometimes, they take the book."}},
+          "YouPluralFormal": {"sentence": {"es": "Por lo general, ustedes toman el libro."}, "text": {"en": "Usually, you all take the book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Normalmente, tomo el documento."}, "text": {"en": "Normally, I take the document."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Tomas el documento?"}, "text": {"en": "Do you take the document?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él toma el documento?"}, "text": {"en": "Does he take the document?"}},
+          "She": {"sentence": {"es": "¿Ella toma el documento?"}, "text": {"en": "Does she take the document?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted toma el documento?"}, "text": {"en": "Do you take the document?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Tomamos el documento?"}, "text": {"en": "Do we take the document?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Tomáis el documento?"}, "text": {"en": "Do you all take the document?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Toman el documento?"}, "text": {"en": "Do they take the document?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes toman el documento?"}, "text": {"en": "Do you all take the document?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "A menudo, no tomo el bolígrafo."}, "text": {"en": "Often, I do not take the pen."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "A veces, no tomas el bolígrafo."}, "text": {"en": "Sometimes, you do not take the pen."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Por lo general, él no toma el bolígrafo."}, "text": {"en": "Usually, he does not take the pen."}},
+          "She": {"sentence": {"es": "Normalmente, ella no toma el bolígrafo."}, "text": {"en": "Normally, she does not take the pen."}},
+          "YouFormal": {"sentence": {"es": "A menudo, usted no toma el bolígrafo."}, "text": {"en": "Often, you do not take the pen."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "A veces, no tomamos el bolígrafo."}, "text": {"en": "Sometimes, we do not take the pen."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Por lo general, no tomáis el bolígrafo."}, "text": {"en": "Usually, you all do not take the pen."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Normalmente, no toman el bolígrafo."}, "text": {"en": "Normally, they do not take the pen."}},
+          "YouPluralFormal": {"sentence": {"es": "A menudo, ustedes no toman el bolígrafo."}, "text": {"en": "Often, you all do not take the pen."}}
+        }
+      }
+    ],
+    "presentPerfect": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Últimamente, yo he tomado el libro."}, "text": {"en": "Lately, I have taken the book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Hoy, tú has tomado el libro."}, "text": {"en": "Today, you have taken the book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Esta semana, él ha tomado el libro."}, "text": {"en": "This week, he has taken the book."}},
+          "She": {"sentence": {"es": "Esta mañana, ella ha tomado el libro."}, "text": {"en": "This morning, she has taken the book."}},
+          "YouFormal": {"sentence": {"es": "Últimamente, usted ha tomado el libro."}, "text": {"en": "Lately, you have taken the book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Hoy, nosotros hemos tomado el libro."}, "text": {"en": "Today, we have taken the book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta semana, vosotros habéis tomado el libro."}, "text": {"en": "This week, you all have taken the book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Esta mañana, ellos han tomado el libro."}, "text": {"en": "This morning, they have taken the book."}},
+          "YouPluralFormal": {"sentence": {"es": "Últimamente, ustedes han tomado el libro."}, "text": {"en": "Lately, you all have taken the book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Hoy, he tomado el documento."}, "text": {"en": "Today, I have taken the document."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Has tomado el documento esta semana?"}, "text": {"en": "Have you taken the document this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él ha tomado el documento esta mañana?"}, "text": {"en": "Has he taken the document this morning?"}},
+          "She": {"sentence": {"es": "¿Ella ha tomado el documento últimamente?"}, "text": {"en": "Has she taken the document lately?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted ha tomado el documento hoy?"}, "text": {"en": "Have you taken the document today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Hemos tomado el documento esta semana?"}, "text": {"en": "Have we taken the document this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Habéis tomado el documento esta mañana?"}, "text": {"en": "Have you all taken the document this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Han tomado el documento últimamente?"}, "text": {"en": "Have they taken the document lately?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes han tomado el documento hoy?"}, "text": {"en": "Have you all taken the document today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todavía no he tomado el bolígrafo."}, "text": {"en": "I have not taken the pen yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todavía no has tomado el bolígrafo."}, "text": {"en": "You have not taken the pen yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él todavía no ha tomado el bolígrafo."}, "text": {"en": "He has not taken the pen yet."}},
+          "She": {"sentence": {"es": "Ella todavía no ha tomado el bolígrafo."}, "text": {"en": "She has not taken the pen yet."}},
+          "YouFormal": {"sentence": {"es": "Usted todavía no ha tomado el bolígrafo."}, "text": {"en": "You have not taken the pen yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todavía no hemos tomado el bolígrafo."}, "text": {"en": "We have not taken the pen yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todavía no habéis tomado el bolígrafo."}, "text": {"en": "You all have not taken the pen yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todavía no han tomado el bolígrafo."}, "text": {"en": "They have not taken the pen yet."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes todavía no han tomado el bolígrafo."}, "text": {"en": "You all have not taken the pen yet."}}
         }
       }
     ],
     "preterite": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo tomé el objeto ayer."
-            },
-            "text": {
-              "en": "I took the item yesterday."
-            }
-          }
+          "I": {"sentence": {"es": "Hace dos días, yo tomé el libro."}, "text": {"en": "Two days ago, I took the book."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú tomaste el objeto ayer."
-            },
-            "text": {
-              "en": "You took the item yesterday."
-            }
-          }
+          "You": {"sentence": {"es": "El otro día, tú tomaste el libro."}, "text": {"en": "The other day, you took the book."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él tomó el objeto ayer."
-            },
-            "text": {
-              "en": "He took the item yesterday."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella tomó el objeto ayer."
-            },
-            "text": {
-              "en": "She took the item yesterday."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted tomó el objeto ayer."
-            },
-            "text": {
-              "en": "You took the item yesterday."
-            }
-          }
+          "He": {"sentence": {"es": "Anoche, él tomó el libro."}, "text": {"en": "Last night, he took the book."}},
+          "She": {"sentence": {"es": "Ayer, ella tomó el libro."}, "text": {"en": "Yesterday, she took the book."}},
+          "YouFormal": {"sentence": {"es": "El lunes pasado, usted tomó el libro."}, "text": {"en": "Last Monday, you took the book."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros tomamos el objeto ayer."
-            },
-            "text": {
-              "en": "We took the item yesterday."
-            }
-          }
+          "We": {"sentence": {"es": "La semana pasada, nosotros tomamos el libro."}, "text": {"en": "Last week, we took the book."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros tomasteis el objeto ayer."
-            },
-            "text": {
-              "en": "You took the item yesterday."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Hace dos días, vosotros tomasteis el libro."}, "text": {"en": "Two days ago, you all took the book."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos tomaron el objeto ayer."
-            },
-            "text": {
-              "en": "They took the item yesterday."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes tomaron el objeto ayer."
-            },
-            "text": {
-              "en": "You took the item yesterday."
-            }
-          }
+          "They": {"sentence": {"es": "El otro día, ellos tomaron el libro."}, "text": {"en": "The other day, they took the book."}},
+          "YouPluralFormal": {"sentence": {"es": "Anoche, ustedes tomaron el libro."}, "text": {"en": "Last night, you all took the book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "El otro día, tomé el documento."}, "text": {"en": "The other day, I took the document."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Tomaste el documento anoche?"}, "text": {"en": "Did you take the document last night?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él tomó el documento ayer?"}, "text": {"en": "Did he take the document yesterday?"}},
+          "She": {"sentence": {"es": "¿Ella tomó el documento el lunes pasado?"}, "text": {"en": "Did she take the document last Monday?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted tomó el documento la semana pasada?"}, "text": {"en": "Did you take the document last week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Tomamos el documento hace dos días?"}, "text": {"en": "Did we take the document two days ago?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Tomasteis el documento el otro día?"}, "text": {"en": "Did you all take the document the other day?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Tomaron el documento anoche?"}, "text": {"en": "Did they take the document last night?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes tomaron el documento ayer?"}, "text": {"en": "Did you all take the document yesterday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Anoche, no tomé el bolígrafo."}, "text": {"en": "Last night, I did not take the pen."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Ayer, no tomaste el bolígrafo."}, "text": {"en": "Yesterday, you did not take the pen."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "El lunes pasado, él no tomó el bolígrafo."}, "text": {"en": "Last Monday, he did not take the pen."}},
+          "She": {"sentence": {"es": "La semana pasada, ella no tomó el bolígrafo."}, "text": {"en": "Last week, she did not take the pen."}},
+          "YouFormal": {"sentence": {"es": "Hace dos días, usted no tomó el bolígrafo."}, "text": {"en": "Two days ago, you did not take the pen."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "El otro día, no tomamos el bolígrafo."}, "text": {"en": "The other day, we did not take the pen."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Anoche, no tomasteis el bolígrafo."}, "text": {"en": "Last night, you all did not take the pen."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Ayer, no tomaron el bolígrafo."}, "text": {"en": "Yesterday, they did not take the pen."}},
+          "YouPluralFormal": {"sentence": {"es": "El lunes pasado, ustedes no tomaron el bolígrafo."}, "text": {"en": "Last Monday, you all did not take the pen."}}
+        }
+      }
+    ],
+    "imperfectIndicative": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todos los días en aquella época, yo tomaba el libro."}, "text": {"en": "Every day back then, I used to take the book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Antes, tú tomabas el libro."}, "text": {"en": "In the past, you used to take the book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En aquella época, él tomaba el libro."}, "text": {"en": "Back then, he used to take the book."}},
+          "She": {"sentence": {"es": "Por aquel entonces, ella tomaba el libro."}, "text": {"en": "At that time, she used to take the book."}},
+          "YouFormal": {"sentence": {"es": "Todos los días en aquella época, usted tomaba el libro."}, "text": {"en": "Every day back then, you used to take the book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Antes, nosotros tomábamos el libro."}, "text": {"en": "In the past, we used to take the book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En aquella época, vosotros tomabais el libro."}, "text": {"en": "Back then, you all used to take the book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Por aquel entonces, ellos tomaban el libro."}, "text": {"en": "At that time, they used to take the book."}},
+          "YouPluralFormal": {"sentence": {"es": "Todos los días en aquella época, ustedes tomaban el libro."}, "text": {"en": "Every day back then, you all used to take the book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Antes, tomaba el documento."}, "text": {"en": "In the past, I used to take the document."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Tomabas el documento en aquella época?"}, "text": {"en": "Did you use to take the document back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él tomaba el documento por aquel entonces?"}, "text": {"en": "Did he use to take the document at that time?"}},
+          "She": {"sentence": {"es": "¿Ella tomaba el documento todos los días en aquella época?"}, "text": {"en": "Did she use to take the document every day back then?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted tomaba el documento antes?"}, "text": {"en": "Did you use to take the document in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Tomábamos el documento en aquella época?"}, "text": {"en": "Did we use to take the document back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Tomabais el documento por aquel entonces?"}, "text": {"en": "Did you all use to take the document at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Tomaban el documento todos los días en aquella época?"}, "text": {"en": "Did they use to take the document every day back then?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes tomaban el documento antes?"}, "text": {"en": "Did you all use to take the document in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En aquella época, no tomaba el bolígrafo."}, "text": {"en": "Back then, I did not use to take the pen."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Por aquel entonces, no tomabas el bolígrafo."}, "text": {"en": "At that time, you did not use to take the pen."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Todos los días en aquella época, él no tomaba el bolígrafo."}, "text": {"en": "Every day back then, he did not use to take the pen."}},
+          "She": {"sentence": {"es": "Antes, ella no tomaba el bolígrafo."}, "text": {"en": "In the past, she did not use to take the pen."}},
+          "YouFormal": {"sentence": {"es": "En aquella época, usted no tomaba el bolígrafo."}, "text": {"en": "Back then, you did not use to take the pen."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Por aquel entonces, no tomábamos el bolígrafo."}, "text": {"en": "At that time, we did not use to take the pen."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todos los días en aquella época, no tomabais el bolígrafo."}, "text": {"en": "Every day back then, you all did not use to take the pen."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Antes, no tomaban el bolígrafo."}, "text": {"en": "In the past, they did not use to take the pen."}},
+          "YouPluralFormal": {"sentence": {"es": "En aquella época, ustedes no tomaban el bolígrafo."}, "text": {"en": "Back then, you all did not use to take the pen."}}
+        }
+      }
+    ],
+    "nearFuture": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Mañana, yo voy a tomar el libro."}, "text": {"en": "Tomorrow, I am going to take the book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Esta tarde, tú vas a tomar el libro."}, "text": {"en": "This afternoon, you are going to take the book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Dentro de un rato, él va a tomar el libro."}, "text": {"en": "In a little while, he is going to take the book."}},
+          "She": {"sentence": {"es": "Este fin de semana, ella va a tomar el libro."}, "text": {"en": "This weekend, she is going to take the book."}},
+          "YouFormal": {"sentence": {"es": "En unos minutos, usted va a tomar el libro."}, "text": {"en": "In a few minutes, you are going to take the book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Mañana, nosotros vamos a tomar el libro."}, "text": {"en": "Tomorrow, we are going to take the book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta tarde, vosotros vais a tomar el libro."}, "text": {"en": "This afternoon, you all are going to take the book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Dentro de un rato, ellos van a tomar el libro."}, "text": {"en": "In a little while, they are going to take the book."}},
+          "YouPluralFormal": {"sentence": {"es": "Este fin de semana, ustedes van a tomar el libro."}, "text": {"en": "This weekend, you all are going to take the book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta tarde, voy a tomar el documento."}, "text": {"en": "This afternoon, I am going to take the document."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Vas a tomar el documento dentro de un rato?"}, "text": {"en": "Are you going to take the document in a little while?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él va a tomar el documento este fin de semana?"}, "text": {"en": "Is he going to take the document this weekend?"}},
+          "She": {"sentence": {"es": "¿Ella va a tomar el documento en unos minutos?"}, "text": {"en": "Is she going to take the document in a few minutes?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted va a tomar el documento mañana?"}, "text": {"en": "Are you going to take the document tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Vamos a tomar el documento esta tarde?"}, "text": {"en": "Are we going to take the document this afternoon?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Vais a tomar el documento dentro de un rato?"}, "text": {"en": "Are you all going to take the document in a little while?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Van a tomar el documento este fin de semana?"}, "text": {"en": "Are they going to take the document this weekend?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes van a tomar el documento en unos minutos?"}, "text": {"en": "Are you all going to take the document in a few minutes?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Dentro de un rato, no voy a tomar el bolígrafo."}, "text": {"en": "In a little while, I am not going to take the pen."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Este fin de semana, no vas a tomar el bolígrafo."}, "text": {"en": "This weekend, you are not going to take the pen."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En unos minutos, él no va a tomar el bolígrafo."}, "text": {"en": "In a few minutes, he is not going to take the pen."}},
+          "She": {"sentence": {"es": "Mañana, ella no va a tomar el bolígrafo."}, "text": {"en": "Tomorrow, she is not going to take the pen."}},
+          "YouFormal": {"sentence": {"es": "Esta tarde, usted no va a tomar el bolígrafo."}, "text": {"en": "This afternoon, you are not going to take the pen."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Dentro de un rato, no vamos a tomar el bolígrafo."}, "text": {"en": "In a little while, we are not going to take the pen."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Este fin de semana, no vais a tomar el bolígrafo."}, "text": {"en": "This weekend, you all are not going to take the pen."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En unos minutos, no van a tomar el bolígrafo."}, "text": {"en": "In a few minutes, they are not going to take the pen."}},
+          "YouPluralFormal": {"sentence": {"es": "Mañana, ustedes no van a tomar el bolígrafo."}, "text": {"en": "Tomorrow, you all are not going to take the pen."}}
         }
       }
     ],
     "futureSimple": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo tomaré el objeto mañana."
-            },
-            "text": {
-              "en": "I will take the item tomorrow."
-            }
-          }
+          "I": {"sentence": {"es": "Esta noche, yo tomaré el libro."}, "text": {"en": "Tonight, I will take the book."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú tomarás el objeto mañana."
-            },
-            "text": {
-              "en": "You will take the item tomorrow."
-            }
-          }
+          "You": {"sentence": {"es": "Mañana, tú tomarás el libro."}, "text": {"en": "Tomorrow, you will take the book."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él tomará el objeto mañana."
-            },
-            "text": {
-              "en": "He will take the item tomorrow."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella tomará el objeto mañana."
-            },
-            "text": {
-              "en": "She will take the item tomorrow."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted tomará el objeto mañana."
-            },
-            "text": {
-              "en": "You will take the item tomorrow."
-            }
-          }
+          "He": {"sentence": {"es": "La semana que viene, él tomará el libro."}, "text": {"en": "Next week, he will take the book."}},
+          "She": {"sentence": {"es": "Más tarde, ella tomará el libro."}, "text": {"en": "Later, she will take the book."}},
+          "YouFormal": {"sentence": {"es": "Dentro de dos días, usted tomará el libro."}, "text": {"en": "In two days, you will take the book."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros tomaremos el objeto mañana."
-            },
-            "text": {
-              "en": "We will take the item tomorrow."
-            }
-          }
+          "We": {"sentence": {"es": "Esta noche, nosotros tomaremos el libro."}, "text": {"en": "Tonight, we will take the book."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros tomaréis el objeto mañana."
-            },
-            "text": {
-              "en": "You will take the item tomorrow."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Mañana, vosotros tomaréis el libro."}, "text": {"en": "Tomorrow, you all will take the book."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos tomarán el objeto mañana."
-            },
-            "text": {
-              "en": "They will take the item tomorrow."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes tomarán el objeto mañana."
-            },
-            "text": {
-              "en": "You will take the item tomorrow."
-            }
-          }
+          "They": {"sentence": {"es": "La semana que viene, ellos tomarán el libro."}, "text": {"en": "Next week, they will take the book."}},
+          "YouPluralFormal": {"sentence": {"es": "Más tarde, ustedes tomarán el libro."}, "text": {"en": "Later, you all will take the book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Mañana, tomaré el documento."}, "text": {"en": "Tomorrow, I will take the document."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Tomarás el documento la semana que viene?"}, "text": {"en": "Will you take the document next week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él tomará el documento más tarde?"}, "text": {"en": "Will he take the document later?"}},
+          "She": {"sentence": {"es": "¿Ella tomará el documento dentro de dos días?"}, "text": {"en": "Will she take the document in two days?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted tomará el documento esta noche?"}, "text": {"en": "Will you take the document tonight?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Tomaremos el documento mañana?"}, "text": {"en": "Will we take the document tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Tomaréis el documento la semana que viene?"}, "text": {"en": "Will you all take the document next week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Tomarán el documento más tarde?"}, "text": {"en": "Will they take the document later?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes tomarán el documento dentro de dos días?"}, "text": {"en": "Will you all take the document in two days?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "La semana que viene, no tomaré el bolígrafo."}, "text": {"en": "Next week, I will not take the pen."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Más tarde, no tomarás el bolígrafo."}, "text": {"en": "Later, you will not take the pen."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Dentro de dos días, él no tomará el bolígrafo."}, "text": {"en": "In two days, he will not take the pen."}},
+          "She": {"sentence": {"es": "Esta noche, ella no tomará el bolígrafo."}, "text": {"en": "Tonight, she will not take the pen."}},
+          "YouFormal": {"sentence": {"es": "Mañana, usted no tomará el bolígrafo."}, "text": {"en": "Tomorrow, you will not take the pen."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "La semana que viene, no tomaremos el bolígrafo."}, "text": {"en": "Next week, we will not take the pen."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Más tarde, no tomaréis el bolígrafo."}, "text": {"en": "Later, you all will not take the pen."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Dentro de dos días, no tomarán el bolígrafo."}, "text": {"en": "In two days, they will not take the pen."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta noche, ustedes no tomarán el bolígrafo."}, "text": {"en": "Tonight, you all will not take the pen."}}
+        }
+      }
+    ],
+    "conditionalSimple": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En ese caso, yo tomaría el libro."}, "text": {"en": "In that case, I would take the book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Si fuera posible, tú tomarías el libro."}, "text": {"en": "If possible, you would take the book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Con más tiempo, él tomaría el libro."}, "text": {"en": "With more time, he would take the book."}},
+          "She": {"sentence": {"es": "En ese caso, ella tomaría el libro."}, "text": {"en": "In that case, she would take the book."}},
+          "YouFormal": {"sentence": {"es": "Si fuera posible, usted tomaría el libro."}, "text": {"en": "If possible, you would take the book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Con más tiempo, nosotros tomaríamos el libro."}, "text": {"en": "With more time, we would take the book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En ese caso, vosotros tomaríais el libro."}, "text": {"en": "In that case, you all would take the book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Si fuera posible, ellos tomarían el libro."}, "text": {"en": "If possible, they would take the book."}},
+          "YouPluralFormal": {"sentence": {"es": "Con más tiempo, ustedes tomarían el libro."}, "text": {"en": "With more time, you all would take the book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Si fuera posible, tomaría el documento."}, "text": {"en": "If possible, I would take the document."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Tomarías el documento con más tiempo?"}, "text": {"en": "Would you take the document with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él tomaría el documento en ese caso?"}, "text": {"en": "Would he take the document in that case?"}},
+          "She": {"sentence": {"es": "¿Ella tomaría el documento si fuera posible?"}, "text": {"en": "Would she take the document if possible?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted tomaría el documento con más tiempo?"}, "text": {"en": "Would you take the document with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Tomaríamos el documento en ese caso?"}, "text": {"en": "Would we take the document in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Tomaríais el documento si fuera posible?"}, "text": {"en": "Would you all take the document if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Tomarían el documento con más tiempo?"}, "text": {"en": "Would they take the document with more time?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes tomarían el documento en ese caso?"}, "text": {"en": "Would you all take the document in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Con más tiempo, no tomaría el bolígrafo."}, "text": {"en": "With more time, I would not take the pen."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En ese caso, no tomarías el bolígrafo."}, "text": {"en": "In that case, you would not take the pen."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Si fuera posible, él no tomaría el bolígrafo."}, "text": {"en": "If possible, he would not take the pen."}},
+          "She": {"sentence": {"es": "Con más tiempo, ella no tomaría el bolígrafo."}, "text": {"en": "With more time, she would not take the pen."}},
+          "YouFormal": {"sentence": {"es": "En ese caso, usted no tomaría el bolígrafo."}, "text": {"en": "In that case, you would not take the pen."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Si fuera posible, no tomaríamos el bolígrafo."}, "text": {"en": "If possible, we would not take the pen."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Con más tiempo, no tomaríais el bolígrafo."}, "text": {"en": "With more time, you all would not take the pen."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En ese caso, no tomarían el bolígrafo."}, "text": {"en": "In that case, they would not take the pen."}},
+          "YouPluralFormal": {"sentence": {"es": "Si fuera posible, ustedes no tomarían el bolígrafo."}, "text": {"en": "If possible, you all would not take the pen."}}
+        }
+      }
+    ],
+    "presentSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Es importante que yo tome el libro."}, "text": {"en": "It is important for me to take the book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Es importante que tú tomes el libro."}, "text": {"en": "It is important for you to take the book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Es importante que él tome el libro."}, "text": {"en": "It is important for him to take the book."}},
+          "She": {"sentence": {"es": "Es importante que ella tome el libro."}, "text": {"en": "It is important for her to take the book."}},
+          "YouFormal": {"sentence": {"es": "Es importante que usted tome el libro."}, "text": {"en": "It is important for you to take the book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Es importante que nosotros tomemos el libro."}, "text": {"en": "It is important for us to take the book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Es importante que vosotros toméis el libro."}, "text": {"en": "It is important for you all to take the book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Es importante que ellos tomen el libro."}, "text": {"en": "It is important for them to take the book."}},
+          "YouPluralFormal": {"sentence": {"es": "Es importante que ustedes tomen el libro."}, "text": {"en": "It is important for you all to take the book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Es necesario que tome el documento?"}, "text": {"en": "Is it necessary for me to take the document?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Es necesario que tomes el documento?"}, "text": {"en": "Is it necessary for you to take the document?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Es necesario que él tome el documento?"}, "text": {"en": "Is it necessary for him to take the document?"}},
+          "She": {"sentence": {"es": "¿Es necesario que ella tome el documento?"}, "text": {"en": "Is it necessary for her to take the document?"}},
+          "YouFormal": {"sentence": {"es": "¿Es necesario que usted tome el documento?"}, "text": {"en": "Is it necessary for you to take the document?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Es necesario que tomemos el documento?"}, "text": {"en": "Is it necessary for us to take the document?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Es necesario que toméis el documento?"}, "text": {"en": "Is it necessary for you all to take the document?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Es necesario que tomen el documento?"}, "text": {"en": "Is it necessary for them to take the document?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Es necesario que ustedes tomen el documento?"}, "text": {"en": "Is it necessary for you all to take the document?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No es necesario que tome el bolígrafo."}, "text": {"en": "It is not necessary for me to take the pen."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No es necesario que tomes el bolígrafo."}, "text": {"en": "It is not necessary for you to take the pen."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No es necesario que él tome el bolígrafo."}, "text": {"en": "It is not necessary for him to take the pen."}},
+          "She": {"sentence": {"es": "No es necesario que ella tome el bolígrafo."}, "text": {"en": "It is not necessary for her to take the pen."}},
+          "YouFormal": {"sentence": {"es": "No es necesario que usted tome el bolígrafo."}, "text": {"en": "It is not necessary for you to take the pen."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No es necesario que tomemos el bolígrafo."}, "text": {"en": "It is not necessary for us to take the pen."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No es necesario que toméis el bolígrafo."}, "text": {"en": "It is not necessary for you all to take the pen."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No es necesario que tomen el bolígrafo."}, "text": {"en": "It is not necessary for them to take the pen."}},
+          "YouPluralFormal": {"sentence": {"es": "No es necesario que ustedes tomen el bolígrafo."}, "text": {"en": "It is not necessary for you all to take the pen."}}
+        }
+      }
+    ],
+    "imperfectSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Era importante que yo tomara el libro."}, "text": {"en": "It was important for me to take the book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Era importante que tú tomaras el libro."}, "text": {"en": "It was important for you to take the book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Era importante que él tomara el libro."}, "text": {"en": "It was important for him to take the book."}},
+          "She": {"sentence": {"es": "Era importante que ella tomara el libro."}, "text": {"en": "It was important for her to take the book."}},
+          "YouFormal": {"sentence": {"es": "Era importante que usted tomara el libro."}, "text": {"en": "It was important for you to take the book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Era importante que nosotros tomáramos el libro."}, "text": {"en": "It was important for us to take the book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Era importante que vosotros tomarais el libro."}, "text": {"en": "It was important for you all to take the book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Era importante que ellos tomaran el libro."}, "text": {"en": "It was important for them to take the book."}},
+          "YouPluralFormal": {"sentence": {"es": "Era importante que ustedes tomaran el libro."}, "text": {"en": "It was important for you all to take the book."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Era necesario que tomara el documento?"}, "text": {"en": "Was it necessary for me to take the document?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Era necesario que tomaras el documento?"}, "text": {"en": "Was it necessary for you to take the document?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Era necesario que él tomara el documento?"}, "text": {"en": "Was it necessary for him to take the document?"}},
+          "She": {"sentence": {"es": "¿Era necesario que ella tomara el documento?"}, "text": {"en": "Was it necessary for her to take the document?"}},
+          "YouFormal": {"sentence": {"es": "¿Era necesario que usted tomara el documento?"}, "text": {"en": "Was it necessary for you to take the document?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Era necesario que tomáramos el documento?"}, "text": {"en": "Was it necessary for us to take the document?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Era necesario que tomarais el documento?"}, "text": {"en": "Was it necessary for you all to take the document?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Era necesario que tomaran el documento?"}, "text": {"en": "Was it necessary for them to take the document?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Era necesario que ustedes tomaran el documento?"}, "text": {"en": "Was it necessary for you all to take the document?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No era necesario que tomara el bolígrafo."}, "text": {"en": "It was not necessary for me to take the pen."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No era necesario que tomaras el bolígrafo."}, "text": {"en": "It was not necessary for you to take the pen."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No era necesario que él tomara el bolígrafo."}, "text": {"en": "It was not necessary for him to take the pen."}},
+          "She": {"sentence": {"es": "No era necesario que ella tomara el bolígrafo."}, "text": {"en": "It was not necessary for her to take the pen."}},
+          "YouFormal": {"sentence": {"es": "No era necesario que usted tomara el bolígrafo."}, "text": {"en": "It was not necessary for you to take the pen."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No era necesario que tomáramos el bolígrafo."}, "text": {"en": "It was not necessary for us to take the pen."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No era necesario que tomarais el bolígrafo."}, "text": {"en": "It was not necessary for you all to take the pen."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No era necesario que tomaran el bolígrafo."}, "text": {"en": "It was not necessary for them to take the pen."}},
+          "YouPluralFormal": {"sentence": {"es": "No era necesario que ustedes tomaran el bolígrafo."}, "text": {"en": "It was not necessary for you all to take the pen."}}
         }
       }
     ]

@@ -9,477 +9,1459 @@
     "meaning": {
       "en": {
         "short": "to study a lesson",
-        "description": "Practice to study a lesson in present, past, and future sentences."
+        "description": "Practice this meaning in varied everyday contexts and verb forms."
       },
       "es": {
         "short": "estudiar una lección",
-        "description": "Practicar estudiar una lección en frases de presente, pasado y futuro."
+        "description": "Practica este significado en situaciones cotidianas y distintas formas verbales."
       }
     }
-  },
+  }
+,
   "examples": {
     "presentIndicative": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo estudio una lección."
-            },
-            "text": {
-              "en": "I study a lesson."
-            }
-          }
+          "I": {"sentence": {"es": "Por lo general, yo estudio una lección."}, "text": {"en": "Usually, I study a lesson."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú estudias una lección."
-            },
-            "text": {
-              "en": "You study a lesson."
-            }
-          }
+          "You": {"sentence": {"es": "Normalmente, tú estudias una lección."}, "text": {"en": "Normally, you study a lesson."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él estudia una lección."
-            },
-            "text": {
-              "en": "He studies a lesson."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella estudia una lección."
-            },
-            "text": {
-              "en": "She studies a lesson."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted estudia una lección."
-            },
-            "text": {
-              "en": "You study a lesson."
-            }
-          }
+          "He": {"sentence": {"es": "A menudo, él estudia una lección."}, "text": {"en": "Often, he studies a lesson."}},
+          "She": {"sentence": {"es": "A veces, ella estudia una lección."}, "text": {"en": "Sometimes, she studies a lesson."}},
+          "YouFormal": {"sentence": {"es": "Por lo general, usted estudia una lección."}, "text": {"en": "Usually, you study a lesson."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros estudiamos una lección."
-            },
-            "text": {
-              "en": "We study a lesson."
-            }
-          }
+          "We": {"sentence": {"es": "Normalmente, nosotros estudiamos una lección."}, "text": {"en": "Normally, we study a lesson."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros estudiáis una lección."
-            },
-            "text": {
-              "en": "You study a lesson."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "A menudo, vosotros estudiáis una lección."}, "text": {"en": "Often, you all study a lesson."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos estudian una lección."
-            },
-            "text": {
-              "en": "They study a lesson."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes estudian una lección."
-            },
-            "text": {
-              "en": "You study a lesson."
-            }
-          }
+          "They": {"sentence": {"es": "A veces, ellos estudian una lección."}, "text": {"en": "Sometimes, they study a lesson."}},
+          "YouPluralFormal": {"sentence": {"es": "Por lo general, ustedes estudian una lección."}, "text": {"en": "Usually, you all study a lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Normalmente, estudio español."}, "text": {"en": "Normally, I study Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Estudias español?"}, "text": {"en": "Do you study Spanish?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él estudia español?"}, "text": {"en": "Does he study Spanish?"}},
+          "She": {"sentence": {"es": "¿Ella estudia español?"}, "text": {"en": "Does she study Spanish?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted estudia español?"}, "text": {"en": "Do you study Spanish?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Estudiamos español?"}, "text": {"en": "Do we study Spanish?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Estudiáis español?"}, "text": {"en": "Do you all study Spanish?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Estudian español?"}, "text": {"en": "Do they study Spanish?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes estudian español?"}, "text": {"en": "Do you all study Spanish?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "A menudo, no estudio para el examen."}, "text": {"en": "Often, I do not study for the exam."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "A veces, no estudias para el examen."}, "text": {"en": "Sometimes, you do not study for the exam."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Por lo general, él no estudia para el examen."}, "text": {"en": "Usually, he does not study for the exam."}},
+          "She": {"sentence": {"es": "Normalmente, ella no estudia para el examen."}, "text": {"en": "Normally, she does not study for the exam."}},
+          "YouFormal": {"sentence": {"es": "A menudo, usted no estudia para el examen."}, "text": {"en": "Often, you do not study for the exam."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "A veces, no estudiamos para el examen."}, "text": {"en": "Sometimes, we do not study for the exam."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Por lo general, no estudiáis para el examen."}, "text": {"en": "Usually, you all do not study for the exam."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Normalmente, no estudian para el examen."}, "text": {"en": "Normally, they do not study for the exam."}},
+          "YouPluralFormal": {"sentence": {"es": "A menudo, ustedes no estudian para el examen."}, "text": {"en": "Often, you all do not study for the exam."}}
+        }
+      }
+    ],
+    "presentPerfect": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Últimamente, yo he estudiado una lección."}, "text": {"en": "Lately, I have studied a lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Hoy, tú has estudiado una lección."}, "text": {"en": "Today, you have studied a lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Esta semana, él ha estudiado una lección."}, "text": {"en": "This week, he has studied a lesson."}},
+          "She": {"sentence": {"es": "Esta mañana, ella ha estudiado una lección."}, "text": {"en": "This morning, she has studied a lesson."}},
+          "YouFormal": {"sentence": {"es": "Últimamente, usted ha estudiado una lección."}, "text": {"en": "Lately, you have studied a lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Hoy, nosotros hemos estudiado una lección."}, "text": {"en": "Today, we have studied a lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta semana, vosotros habéis estudiado una lección."}, "text": {"en": "This week, you all have studied a lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Esta mañana, ellos han estudiado una lección."}, "text": {"en": "This morning, they have studied a lesson."}},
+          "YouPluralFormal": {"sentence": {"es": "Últimamente, ustedes han estudiado una lección."}, "text": {"en": "Lately, you all have studied a lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Hoy, he estudiado español."}, "text": {"en": "Today, I have studied Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Has estudiado español esta semana?"}, "text": {"en": "Have you studied Spanish this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él ha estudiado español esta mañana?"}, "text": {"en": "Has he studied Spanish this morning?"}},
+          "She": {"sentence": {"es": "¿Ella ha estudiado español últimamente?"}, "text": {"en": "Has she studied Spanish lately?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted ha estudiado español hoy?"}, "text": {"en": "Have you studied Spanish today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Hemos estudiado español esta semana?"}, "text": {"en": "Have we studied Spanish this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Habéis estudiado español esta mañana?"}, "text": {"en": "Have you all studied Spanish this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Han estudiado español últimamente?"}, "text": {"en": "Have they studied Spanish lately?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes han estudiado español hoy?"}, "text": {"en": "Have you all studied Spanish today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todavía no he estudiado para el examen."}, "text": {"en": "I have not studied for the exam yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todavía no has estudiado para el examen."}, "text": {"en": "You have not studied for the exam yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él todavía no ha estudiado para el examen."}, "text": {"en": "He has not studied for the exam yet."}},
+          "She": {"sentence": {"es": "Ella todavía no ha estudiado para el examen."}, "text": {"en": "She has not studied for the exam yet."}},
+          "YouFormal": {"sentence": {"es": "Usted todavía no ha estudiado para el examen."}, "text": {"en": "You have not studied for the exam yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todavía no hemos estudiado para el examen."}, "text": {"en": "We have not studied for the exam yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todavía no habéis estudiado para el examen."}, "text": {"en": "You all have not studied for the exam yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todavía no han estudiado para el examen."}, "text": {"en": "They have not studied for the exam yet."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes todavía no han estudiado para el examen."}, "text": {"en": "You all have not studied for the exam yet."}}
         }
       }
     ],
     "preterite": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo estudié una lección ayer."
-            },
-            "text": {
-              "en": "I studied a lesson yesterday."
-            }
-          }
+          "I": {"sentence": {"es": "Hace dos días, yo estudié una lección."}, "text": {"en": "Two days ago, I studied a lesson."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú estudiaste una lección ayer."
-            },
-            "text": {
-              "en": "You studied a lesson yesterday."
-            }
-          }
+          "You": {"sentence": {"es": "El otro día, tú estudiaste una lección."}, "text": {"en": "The other day, you studied a lesson."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él estudió una lección ayer."
-            },
-            "text": {
-              "en": "He studied a lesson yesterday."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella estudió una lección ayer."
-            },
-            "text": {
-              "en": "She studied a lesson yesterday."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted estudió una lección ayer."
-            },
-            "text": {
-              "en": "You studied a lesson yesterday."
-            }
-          }
+          "He": {"sentence": {"es": "Anoche, él estudió una lección."}, "text": {"en": "Last night, he studied a lesson."}},
+          "She": {"sentence": {"es": "Ayer, ella estudió una lección."}, "text": {"en": "Yesterday, she studied a lesson."}},
+          "YouFormal": {"sentence": {"es": "El lunes pasado, usted estudió una lección."}, "text": {"en": "Last Monday, you studied a lesson."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros estudiamos una lección ayer."
-            },
-            "text": {
-              "en": "We studied a lesson yesterday."
-            }
-          }
+          "We": {"sentence": {"es": "La semana pasada, nosotros estudiamos una lección."}, "text": {"en": "Last week, we studied a lesson."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros estudiasteis una lección ayer."
-            },
-            "text": {
-              "en": "You studied a lesson yesterday."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Hace dos días, vosotros estudiasteis una lección."}, "text": {"en": "Two days ago, you all studied a lesson."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos estudiaron una lección ayer."
-            },
-            "text": {
-              "en": "They studied a lesson yesterday."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes estudiaron una lección ayer."
-            },
-            "text": {
-              "en": "You studied a lesson yesterday."
-            }
-          }
+          "They": {"sentence": {"es": "El otro día, ellos estudiaron una lección."}, "text": {"en": "The other day, they studied a lesson."}},
+          "YouPluralFormal": {"sentence": {"es": "Anoche, ustedes estudiaron una lección."}, "text": {"en": "Last night, you all studied a lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "El otro día, estudié español."}, "text": {"en": "The other day, I studied Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Estudiaste español anoche?"}, "text": {"en": "Did you study Spanish last night?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él estudió español ayer?"}, "text": {"en": "Did he study Spanish yesterday?"}},
+          "She": {"sentence": {"es": "¿Ella estudió español el lunes pasado?"}, "text": {"en": "Did she study Spanish last Monday?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted estudió español la semana pasada?"}, "text": {"en": "Did you study Spanish last week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Estudiamos español hace dos días?"}, "text": {"en": "Did we study Spanish two days ago?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Estudiasteis español el otro día?"}, "text": {"en": "Did you all study Spanish the other day?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Estudiaron español anoche?"}, "text": {"en": "Did they study Spanish last night?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes estudiaron español ayer?"}, "text": {"en": "Did you all study Spanish yesterday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Anoche, no estudié para el examen."}, "text": {"en": "Last night, I did not study for the exam."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Ayer, no estudiaste para el examen."}, "text": {"en": "Yesterday, you did not study for the exam."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "El lunes pasado, él no estudió para el examen."}, "text": {"en": "Last Monday, he did not study for the exam."}},
+          "She": {"sentence": {"es": "La semana pasada, ella no estudió para el examen."}, "text": {"en": "Last week, she did not study for the exam."}},
+          "YouFormal": {"sentence": {"es": "Hace dos días, usted no estudió para el examen."}, "text": {"en": "Two days ago, you did not study for the exam."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "El otro día, no estudiamos para el examen."}, "text": {"en": "The other day, we did not study for the exam."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Anoche, no estudiasteis para el examen."}, "text": {"en": "Last night, you all did not study for the exam."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Ayer, no estudiaron para el examen."}, "text": {"en": "Yesterday, they did not study for the exam."}},
+          "YouPluralFormal": {"sentence": {"es": "El lunes pasado, ustedes no estudiaron para el examen."}, "text": {"en": "Last Monday, you all did not study for the exam."}}
+        }
+      }
+    ],
+    "imperfectIndicative": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todos los días en aquella época, yo estudiaba una lección."}, "text": {"en": "Every day back then, I used to study a lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Antes, tú estudiabas una lección."}, "text": {"en": "In the past, you used to study a lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En aquella época, él estudiaba una lección."}, "text": {"en": "Back then, he used to study a lesson."}},
+          "She": {"sentence": {"es": "Por aquel entonces, ella estudiaba una lección."}, "text": {"en": "At that time, she used to study a lesson."}},
+          "YouFormal": {"sentence": {"es": "Todos los días en aquella época, usted estudiaba una lección."}, "text": {"en": "Every day back then, you used to study a lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Antes, nosotros estudiábamos una lección."}, "text": {"en": "In the past, we used to study a lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En aquella época, vosotros estudiabais una lección."}, "text": {"en": "Back then, you all used to study a lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Por aquel entonces, ellos estudiaban una lección."}, "text": {"en": "At that time, they used to study a lesson."}},
+          "YouPluralFormal": {"sentence": {"es": "Todos los días en aquella época, ustedes estudiaban una lección."}, "text": {"en": "Every day back then, you all used to study a lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Antes, estudiaba español."}, "text": {"en": "In the past, I used to study Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Estudiabas español en aquella época?"}, "text": {"en": "Did you use to study Spanish back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él estudiaba español por aquel entonces?"}, "text": {"en": "Did he use to study Spanish at that time?"}},
+          "She": {"sentence": {"es": "¿Ella estudiaba español todos los días en aquella época?"}, "text": {"en": "Did she use to study Spanish every day back then?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted estudiaba español antes?"}, "text": {"en": "Did you use to study Spanish in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Estudiábamos español en aquella época?"}, "text": {"en": "Did we use to study Spanish back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Estudiabais español por aquel entonces?"}, "text": {"en": "Did you all use to study Spanish at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Estudiaban español todos los días en aquella época?"}, "text": {"en": "Did they use to study Spanish every day back then?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes estudiaban español antes?"}, "text": {"en": "Did you all use to study Spanish in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En aquella época, no estudiaba para el examen."}, "text": {"en": "Back then, I did not use to study for the exam."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Por aquel entonces, no estudiabas para el examen."}, "text": {"en": "At that time, you did not use to study for the exam."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Todos los días en aquella época, él no estudiaba para el examen."}, "text": {"en": "Every day back then, he did not use to study for the exam."}},
+          "She": {"sentence": {"es": "Antes, ella no estudiaba para el examen."}, "text": {"en": "In the past, she did not use to study for the exam."}},
+          "YouFormal": {"sentence": {"es": "En aquella época, usted no estudiaba para el examen."}, "text": {"en": "Back then, you did not use to study for the exam."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Por aquel entonces, no estudiábamos para el examen."}, "text": {"en": "At that time, we did not use to study for the exam."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todos los días en aquella época, no estudiabais para el examen."}, "text": {"en": "Every day back then, you all did not use to study for the exam."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Antes, no estudiaban para el examen."}, "text": {"en": "In the past, they did not use to study for the exam."}},
+          "YouPluralFormal": {"sentence": {"es": "En aquella época, ustedes no estudiaban para el examen."}, "text": {"en": "Back then, you all did not use to study for the exam."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Cuando sonó el teléfono, yo estudiaba una lección."}, "text": {"en": "When the phone rang, I was studying a lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Cuando sonó el teléfono, tú estudiabas una lección."}, "text": {"en": "When the phone rang, you were studying a lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Cuando sonó el teléfono, él estudiaba una lección."}, "text": {"en": "When the phone rang, he was studying a lesson."}},
+          "She": {"sentence": {"es": "Cuando sonó el teléfono, ella estudiaba una lección."}, "text": {"en": "When the phone rang, she was studying a lesson."}},
+          "YouFormal": {"sentence": {"es": "Cuando sonó el teléfono, usted estudiaba una lección."}, "text": {"en": "When the phone rang, you were studying a lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Cuando sonó el teléfono, nosotros estudiábamos una lección."}, "text": {"en": "When the phone rang, we were studying a lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Cuando sonó el teléfono, vosotros estudiabais una lección."}, "text": {"en": "When the phone rang, you all were studying a lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Cuando sonó el teléfono, ellos estudiaban una lección."}, "text": {"en": "When the phone rang, they were studying a lesson."}},
+          "YouPluralFormal": {"sentence": {"es": "Cuando sonó el teléfono, ustedes estudiaban una lección."}, "text": {"en": "When the phone rang, you all were studying a lesson."}}
+        }
+      }
+    ],
+    "nearFuture": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En unos minutos, yo voy a estudiar una lección."}, "text": {"en": "In a few minutes, I am going to study a lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Mañana, tú vas a estudiar una lección."}, "text": {"en": "Tomorrow, you are going to study a lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Esta tarde, él va a estudiar una lección."}, "text": {"en": "This afternoon, he is going to study a lesson."}},
+          "She": {"sentence": {"es": "Dentro de un rato, ella va a estudiar una lección."}, "text": {"en": "In a little while, she is going to study a lesson."}},
+          "YouFormal": {"sentence": {"es": "Este fin de semana, usted va a estudiar una lección."}, "text": {"en": "This weekend, you are going to study a lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En unos minutos, nosotros vamos a estudiar una lección."}, "text": {"en": "In a few minutes, we are going to study a lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Mañana, vosotros vais a estudiar una lección."}, "text": {"en": "Tomorrow, you all are going to study a lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Esta tarde, ellos van a estudiar una lección."}, "text": {"en": "This afternoon, they are going to study a lesson."}},
+          "YouPluralFormal": {"sentence": {"es": "Dentro de un rato, ustedes van a estudiar una lección."}, "text": {"en": "In a little while, you all are going to study a lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Mañana, voy a estudiar español."}, "text": {"en": "Tomorrow, I am going to study Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Vas a estudiar español esta tarde?"}, "text": {"en": "Are you going to study Spanish this afternoon?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él va a estudiar español dentro de un rato?"}, "text": {"en": "Is he going to study Spanish in a little while?"}},
+          "She": {"sentence": {"es": "¿Ella va a estudiar español este fin de semana?"}, "text": {"en": "Is she going to study Spanish this weekend?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted va a estudiar español en unos minutos?"}, "text": {"en": "Are you going to study Spanish in a few minutes?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Vamos a estudiar español mañana?"}, "text": {"en": "Are we going to study Spanish tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Vais a estudiar español esta tarde?"}, "text": {"en": "Are you all going to study Spanish this afternoon?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Van a estudiar español dentro de un rato?"}, "text": {"en": "Are they going to study Spanish in a little while?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes van a estudiar español este fin de semana?"}, "text": {"en": "Are you all going to study Spanish this weekend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta tarde, no voy a estudiar para el examen."}, "text": {"en": "This afternoon, I am not going to study for the exam."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Dentro de un rato, no vas a estudiar para el examen."}, "text": {"en": "In a little while, you are not going to study for the exam."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Este fin de semana, él no va a estudiar para el examen."}, "text": {"en": "This weekend, he is not going to study for the exam."}},
+          "She": {"sentence": {"es": "En unos minutos, ella no va a estudiar para el examen."}, "text": {"en": "In a few minutes, she is not going to study for the exam."}},
+          "YouFormal": {"sentence": {"es": "Mañana, usted no va a estudiar para el examen."}, "text": {"en": "Tomorrow, you are not going to study for the exam."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Esta tarde, no vamos a estudiar para el examen."}, "text": {"en": "This afternoon, we are not going to study for the exam."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Dentro de un rato, no vais a estudiar para el examen."}, "text": {"en": "In a little while, you all are not going to study for the exam."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Este fin de semana, no van a estudiar para el examen."}, "text": {"en": "This weekend, they are not going to study for the exam."}},
+          "YouPluralFormal": {"sentence": {"es": "En unos minutos, ustedes no van a estudiar para el examen."}, "text": {"en": "In a few minutes, you all are not going to study for the exam."}}
         }
       }
     ],
     "futureSimple": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo estudiaré una lección mañana."
-            },
-            "text": {
-              "en": "I will study a lesson tomorrow."
-            }
-          }
+          "I": {"sentence": {"es": "Dentro de dos días, yo estudiaré una lección."}, "text": {"en": "In two days, I will study a lesson."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú estudiarás una lección mañana."
-            },
-            "text": {
-              "en": "You will study a lesson tomorrow."
-            }
-          }
+          "You": {"sentence": {"es": "Esta noche, tú estudiarás una lección."}, "text": {"en": "Tonight, you will study a lesson."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él estudiará una lección mañana."
-            },
-            "text": {
-              "en": "He will study a lesson tomorrow."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella estudiará una lección mañana."
-            },
-            "text": {
-              "en": "She will study a lesson tomorrow."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted estudiará una lección mañana."
-            },
-            "text": {
-              "en": "You will study a lesson tomorrow."
-            }
-          }
+          "He": {"sentence": {"es": "Mañana, él estudiará una lección."}, "text": {"en": "Tomorrow, he will study a lesson."}},
+          "She": {"sentence": {"es": "La semana que viene, ella estudiará una lección."}, "text": {"en": "Next week, she will study a lesson."}},
+          "YouFormal": {"sentence": {"es": "Más tarde, usted estudiará una lección."}, "text": {"en": "Later, you will study a lesson."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros estudiaremos una lección mañana."
-            },
-            "text": {
-              "en": "We will study a lesson tomorrow."
-            }
-          }
+          "We": {"sentence": {"es": "Dentro de dos días, nosotros estudiaremos una lección."}, "text": {"en": "In two days, we will study a lesson."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros estudiaréis una lección mañana."
-            },
-            "text": {
-              "en": "You will study a lesson tomorrow."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Esta noche, vosotros estudiaréis una lección."}, "text": {"en": "Tonight, you all will study a lesson."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos estudiarán una lección mañana."
-            },
-            "text": {
-              "en": "They will study a lesson tomorrow."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes estudiarán una lección mañana."
-            },
-            "text": {
-              "en": "You will study a lesson tomorrow."
-            }
-          }
+          "They": {"sentence": {"es": "Mañana, ellos estudiarán una lección."}, "text": {"en": "Tomorrow, they will study a lesson."}},
+          "YouPluralFormal": {"sentence": {"es": "La semana que viene, ustedes estudiarán una lección."}, "text": {"en": "Next week, you all will study a lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta noche, estudiaré español."}, "text": {"en": "Tonight, I will study Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Estudiarás español mañana?"}, "text": {"en": "Will you study Spanish tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él estudiará español la semana que viene?"}, "text": {"en": "Will he study Spanish next week?"}},
+          "She": {"sentence": {"es": "¿Ella estudiará español más tarde?"}, "text": {"en": "Will she study Spanish later?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted estudiará español dentro de dos días?"}, "text": {"en": "Will you study Spanish in two days?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Estudiaremos español esta noche?"}, "text": {"en": "Will we study Spanish tonight?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Estudiaréis español mañana?"}, "text": {"en": "Will you all study Spanish tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Estudiarán español la semana que viene?"}, "text": {"en": "Will they study Spanish next week?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes estudiarán español más tarde?"}, "text": {"en": "Will you all study Spanish later?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Mañana, no estudiaré para el examen."}, "text": {"en": "Tomorrow, I will not study for the exam."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "La semana que viene, no estudiarás para el examen."}, "text": {"en": "Next week, you will not study for the exam."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Más tarde, él no estudiará para el examen."}, "text": {"en": "Later, he will not study for the exam."}},
+          "She": {"sentence": {"es": "Dentro de dos días, ella no estudiará para el examen."}, "text": {"en": "In two days, she will not study for the exam."}},
+          "YouFormal": {"sentence": {"es": "Esta noche, usted no estudiará para el examen."}, "text": {"en": "Tonight, you will not study for the exam."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Mañana, no estudiaremos para el examen."}, "text": {"en": "Tomorrow, we will not study for the exam."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "La semana que viene, no estudiaréis para el examen."}, "text": {"en": "Next week, you all will not study for the exam."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Más tarde, no estudiarán para el examen."}, "text": {"en": "Later, they will not study for the exam."}},
+          "YouPluralFormal": {"sentence": {"es": "Dentro de dos días, ustedes no estudiarán para el examen."}, "text": {"en": "In two days, you all will not study for the exam."}}
+        }
+      }
+    ],
+    "conditionalSimple": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En ese caso, yo estudiaría una lección."}, "text": {"en": "In that case, I would study a lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Si fuera posible, tú estudiarías una lección."}, "text": {"en": "If possible, you would study a lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Con más tiempo, él estudiaría una lección."}, "text": {"en": "With more time, he would study a lesson."}},
+          "She": {"sentence": {"es": "En ese caso, ella estudiaría una lección."}, "text": {"en": "In that case, she would study a lesson."}},
+          "YouFormal": {"sentence": {"es": "Si fuera posible, usted estudiaría una lección."}, "text": {"en": "If possible, you would study a lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Con más tiempo, nosotros estudiaríamos una lección."}, "text": {"en": "With more time, we would study a lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En ese caso, vosotros estudiaríais una lección."}, "text": {"en": "In that case, you all would study a lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Si fuera posible, ellos estudiarían una lección."}, "text": {"en": "If possible, they would study a lesson."}},
+          "YouPluralFormal": {"sentence": {"es": "Con más tiempo, ustedes estudiarían una lección."}, "text": {"en": "With more time, you all would study a lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Si fuera posible, estudiaría español."}, "text": {"en": "If possible, I would study Spanish."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Estudiarías español con más tiempo?"}, "text": {"en": "Would you study Spanish with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él estudiaría español en ese caso?"}, "text": {"en": "Would he study Spanish in that case?"}},
+          "She": {"sentence": {"es": "¿Ella estudiaría español si fuera posible?"}, "text": {"en": "Would she study Spanish if possible?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted estudiaría español con más tiempo?"}, "text": {"en": "Would you study Spanish with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Estudiaríamos español en ese caso?"}, "text": {"en": "Would we study Spanish in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Estudiaríais español si fuera posible?"}, "text": {"en": "Would you all study Spanish if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Estudiarían español con más tiempo?"}, "text": {"en": "Would they study Spanish with more time?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes estudiarían español en ese caso?"}, "text": {"en": "Would you all study Spanish in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Con más tiempo, no estudiaría para el examen."}, "text": {"en": "With more time, I would not study for the exam."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En ese caso, no estudiarías para el examen."}, "text": {"en": "In that case, you would not study for the exam."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Si fuera posible, él no estudiaría para el examen."}, "text": {"en": "If possible, he would not study for the exam."}},
+          "She": {"sentence": {"es": "Con más tiempo, ella no estudiaría para el examen."}, "text": {"en": "With more time, she would not study for the exam."}},
+          "YouFormal": {"sentence": {"es": "En ese caso, usted no estudiaría para el examen."}, "text": {"en": "In that case, you would not study for the exam."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Si fuera posible, no estudiaríamos para el examen."}, "text": {"en": "If possible, we would not study for the exam."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Con más tiempo, no estudiaríais para el examen."}, "text": {"en": "With more time, you all would not study for the exam."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En ese caso, no estudiarían para el examen."}, "text": {"en": "In that case, they would not study for the exam."}},
+          "YouPluralFormal": {"sentence": {"es": "Si fuera posible, ustedes no estudiarían para el examen."}, "text": {"en": "If possible, you all would not study for the exam."}}
+        }
+      }
+    ],
+    "presentSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Es importante que yo estudie una lección."}, "text": {"en": "It is important for me to study a lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Es importante que tú estudies una lección."}, "text": {"en": "It is important for you to study a lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Es importante que él estudie una lección."}, "text": {"en": "It is important for him to study a lesson."}},
+          "She": {"sentence": {"es": "Es importante que ella estudie una lección."}, "text": {"en": "It is important for her to study a lesson."}},
+          "YouFormal": {"sentence": {"es": "Es importante que usted estudie una lección."}, "text": {"en": "It is important for you to study a lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Es importante que nosotros estudiemos una lección."}, "text": {"en": "It is important for us to study a lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Es importante que vosotros estudiéis una lección."}, "text": {"en": "It is important for you all to study a lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Es importante que ellos estudien una lección."}, "text": {"en": "It is important for them to study a lesson."}},
+          "YouPluralFormal": {"sentence": {"es": "Es importante que ustedes estudien una lección."}, "text": {"en": "It is important for you all to study a lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Es necesario que estudie español?"}, "text": {"en": "Is it necessary for me to study Spanish?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Es necesario que estudies español?"}, "text": {"en": "Is it necessary for you to study Spanish?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Es necesario que él estudie español?"}, "text": {"en": "Is it necessary for him to study Spanish?"}},
+          "She": {"sentence": {"es": "¿Es necesario que ella estudie español?"}, "text": {"en": "Is it necessary for her to study Spanish?"}},
+          "YouFormal": {"sentence": {"es": "¿Es necesario que usted estudie español?"}, "text": {"en": "Is it necessary for you to study Spanish?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Es necesario que estudiemos español?"}, "text": {"en": "Is it necessary for us to study Spanish?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Es necesario que estudiéis español?"}, "text": {"en": "Is it necessary for you all to study Spanish?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Es necesario que estudien español?"}, "text": {"en": "Is it necessary for them to study Spanish?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Es necesario que ustedes estudien español?"}, "text": {"en": "Is it necessary for you all to study Spanish?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No es necesario que estudie para el examen."}, "text": {"en": "It is not necessary for me to study for the exam."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No es necesario que estudies para el examen."}, "text": {"en": "It is not necessary for you to study for the exam."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No es necesario que él estudie para el examen."}, "text": {"en": "It is not necessary for him to study for the exam."}},
+          "She": {"sentence": {"es": "No es necesario que ella estudie para el examen."}, "text": {"en": "It is not necessary for her to study for the exam."}},
+          "YouFormal": {"sentence": {"es": "No es necesario que usted estudie para el examen."}, "text": {"en": "It is not necessary for you to study for the exam."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No es necesario que estudiemos para el examen."}, "text": {"en": "It is not necessary for us to study for the exam."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No es necesario que estudiéis para el examen."}, "text": {"en": "It is not necessary for you all to study for the exam."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No es necesario que estudien para el examen."}, "text": {"en": "It is not necessary for them to study for the exam."}},
+          "YouPluralFormal": {"sentence": {"es": "No es necesario que ustedes estudien para el examen."}, "text": {"en": "It is not necessary for you all to study for the exam."}}
+        }
+      }
+    ],
+    "imperfectSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Era importante que yo estudiara una lección."}, "text": {"en": "It was important for me to study a lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Era importante que tú estudiaras una lección."}, "text": {"en": "It was important for you to study a lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Era importante que él estudiara una lección."}, "text": {"en": "It was important for him to study a lesson."}},
+          "She": {"sentence": {"es": "Era importante que ella estudiara una lección."}, "text": {"en": "It was important for her to study a lesson."}},
+          "YouFormal": {"sentence": {"es": "Era importante que usted estudiara una lección."}, "text": {"en": "It was important for you to study a lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Era importante que nosotros estudiáramos una lección."}, "text": {"en": "It was important for us to study a lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Era importante que vosotros estudiarais una lección."}, "text": {"en": "It was important for you all to study a lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Era importante que ellos estudiaran una lección."}, "text": {"en": "It was important for them to study a lesson."}},
+          "YouPluralFormal": {"sentence": {"es": "Era importante que ustedes estudiaran una lección."}, "text": {"en": "It was important for you all to study a lesson."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Era necesario que estudiara español?"}, "text": {"en": "Was it necessary for me to study Spanish?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Era necesario que estudiaras español?"}, "text": {"en": "Was it necessary for you to study Spanish?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Era necesario que él estudiara español?"}, "text": {"en": "Was it necessary for him to study Spanish?"}},
+          "She": {"sentence": {"es": "¿Era necesario que ella estudiara español?"}, "text": {"en": "Was it necessary for her to study Spanish?"}},
+          "YouFormal": {"sentence": {"es": "¿Era necesario que usted estudiara español?"}, "text": {"en": "Was it necessary for you to study Spanish?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Era necesario que estudiáramos español?"}, "text": {"en": "Was it necessary for us to study Spanish?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Era necesario que estudiarais español?"}, "text": {"en": "Was it necessary for you all to study Spanish?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Era necesario que estudiaran español?"}, "text": {"en": "Was it necessary for them to study Spanish?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Era necesario que ustedes estudiaran español?"}, "text": {"en": "Was it necessary for you all to study Spanish?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No era necesario que estudiara para el examen."}, "text": {"en": "It was not necessary for me to study for the exam."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No era necesario que estudiaras para el examen."}, "text": {"en": "It was not necessary for you to study for the exam."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No era necesario que él estudiara para el examen."}, "text": {"en": "It was not necessary for him to study for the exam."}},
+          "She": {"sentence": {"es": "No era necesario que ella estudiara para el examen."}, "text": {"en": "It was not necessary for her to study for the exam."}},
+          "YouFormal": {"sentence": {"es": "No era necesario que usted estudiara para el examen."}, "text": {"en": "It was not necessary for you to study for the exam."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No era necesario que estudiáramos para el examen."}, "text": {"en": "It was not necessary for us to study for the exam."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No era necesario que estudiarais para el examen."}, "text": {"en": "It was not necessary for you all to study for the exam."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No era necesario que estudiaran para el examen."}, "text": {"en": "It was not necessary for them to study for the exam."}},
+          "YouPluralFormal": {"sentence": {"es": "No era necesario que ustedes estudiaran para el examen."}, "text": {"en": "It was not necessary for you all to study for the exam."}}
         }
       }
     ]

@@ -9,477 +9,1408 @@
     "meaning": {
       "en": {
         "short": "to help a person",
-        "description": "Practice to help a person in present, past, and future sentences."
+        "description": "Practice this meaning in varied everyday contexts and verb forms."
       },
       "es": {
         "short": "ayudar a una persona",
-        "description": "Practicar ayudar a una persona en frases de presente, pasado y futuro."
+        "description": "Practica este significado en situaciones cotidianas y distintas formas verbales."
       }
     }
-  },
+  }
+,
   "examples": {
     "presentIndicative": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo ayudo a una persona."
-            },
-            "text": {
-              "en": "I help a person."
-            }
-          }
+          "I": {"sentence": {"es": "Normalmente, yo ayudo a una persona."}, "text": {"en": "Normally, I help a person."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú ayudas a una persona."
-            },
-            "text": {
-              "en": "You help a person."
-            }
-          }
+          "You": {"sentence": {"es": "A menudo, tú ayudas a una persona."}, "text": {"en": "Often, you help a person."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él ayuda a una persona."
-            },
-            "text": {
-              "en": "He helps a person."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella ayuda a una persona."
-            },
-            "text": {
-              "en": "She helps a person."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted ayuda a una persona."
-            },
-            "text": {
-              "en": "You help a person."
-            }
-          }
+          "He": {"sentence": {"es": "A veces, él ayuda a una persona."}, "text": {"en": "Sometimes, he helps a person."}},
+          "She": {"sentence": {"es": "Por lo general, ella ayuda a una persona."}, "text": {"en": "Usually, she helps a person."}},
+          "YouFormal": {"sentence": {"es": "Normalmente, usted ayuda a una persona."}, "text": {"en": "Normally, you help a person."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros ayudamos a una persona."
-            },
-            "text": {
-              "en": "We help a person."
-            }
-          }
+          "We": {"sentence": {"es": "A menudo, nosotros ayudamos a una persona."}, "text": {"en": "Often, we help a person."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros ayudáis a una persona."
-            },
-            "text": {
-              "en": "You help a person."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "A veces, vosotros ayudáis a una persona."}, "text": {"en": "Sometimes, you all help a person."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos ayudan a una persona."
-            },
-            "text": {
-              "en": "They help a person."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes ayudan a una persona."
-            },
-            "text": {
-              "en": "You help a person."
-            }
-          }
+          "They": {"sentence": {"es": "Por lo general, ellos ayudan a una persona."}, "text": {"en": "Usually, they help a person."}},
+          "YouPluralFormal": {"sentence": {"es": "Normalmente, ustedes ayudan a una persona."}, "text": {"en": "Normally, you all help a person."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "A menudo, ayudo a un compañero."}, "text": {"en": "Often, I help a colleague."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Ayudas a un compañero?"}, "text": {"en": "Do you help a colleague?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él ayuda a un compañero?"}, "text": {"en": "Does he help a colleague?"}},
+          "She": {"sentence": {"es": "¿Ella ayuda a un compañero?"}, "text": {"en": "Does she help a colleague?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted ayuda a un compañero?"}, "text": {"en": "Do you help a colleague?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Ayudamos a un compañero?"}, "text": {"en": "Do we help a colleague?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Ayudáis a un compañero?"}, "text": {"en": "Do you all help a colleague?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Ayudan a un compañero?"}, "text": {"en": "Do they help a colleague?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes ayudan a un compañero?"}, "text": {"en": "Do you all help a colleague?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "A veces, no ayudo a un vecino."}, "text": {"en": "Sometimes, I do not help a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Por lo general, no ayudas a un vecino."}, "text": {"en": "Usually, you do not help a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Normalmente, él no ayuda a un vecino."}, "text": {"en": "Normally, he does not help a neighbor."}},
+          "She": {"sentence": {"es": "A menudo, ella no ayuda a un vecino."}, "text": {"en": "Often, she does not help a neighbor."}},
+          "YouFormal": {"sentence": {"es": "A veces, usted no ayuda a un vecino."}, "text": {"en": "Sometimes, you do not help a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Por lo general, no ayudamos a un vecino."}, "text": {"en": "Usually, we do not help a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Normalmente, no ayudáis a un vecino."}, "text": {"en": "Normally, you all do not help a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "A menudo, no ayudan a un vecino."}, "text": {"en": "Often, they do not help a neighbor."}},
+          "YouPluralFormal": {"sentence": {"es": "A veces, ustedes no ayudan a un vecino."}, "text": {"en": "Sometimes, you all do not help a neighbor."}}
+        }
+      }
+    ],
+    "presentPerfect": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Hoy, yo he ayudado a una persona."}, "text": {"en": "Today, I have helped a person."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Esta semana, tú has ayudado a una persona."}, "text": {"en": "This week, you have helped a person."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Esta mañana, él ha ayudado a una persona."}, "text": {"en": "This morning, he has helped a person."}},
+          "She": {"sentence": {"es": "Últimamente, ella ha ayudado a una persona."}, "text": {"en": "Lately, she has helped a person."}},
+          "YouFormal": {"sentence": {"es": "Hoy, usted ha ayudado a una persona."}, "text": {"en": "Today, you have helped a person."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Esta semana, nosotros hemos ayudado a una persona."}, "text": {"en": "This week, we have helped a person."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta mañana, vosotros habéis ayudado a una persona."}, "text": {"en": "This morning, you all have helped a person."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Últimamente, ellos han ayudado a una persona."}, "text": {"en": "Lately, they have helped a person."}},
+          "YouPluralFormal": {"sentence": {"es": "Hoy, ustedes han ayudado a una persona."}, "text": {"en": "Today, you all have helped a person."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta semana, he ayudado a un compañero."}, "text": {"en": "This week, I have helped a colleague."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Has ayudado a un compañero esta mañana?"}, "text": {"en": "Have you helped a colleague this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él ha ayudado a un compañero últimamente?"}, "text": {"en": "Has he helped a colleague lately?"}},
+          "She": {"sentence": {"es": "¿Ella ha ayudado a un compañero hoy?"}, "text": {"en": "Has she helped a colleague today?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted ha ayudado a un compañero esta semana?"}, "text": {"en": "Have you helped a colleague this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Hemos ayudado a un compañero esta mañana?"}, "text": {"en": "Have we helped a colleague this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Habéis ayudado a un compañero últimamente?"}, "text": {"en": "Have you all helped a colleague lately?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Han ayudado a un compañero hoy?"}, "text": {"en": "Have they helped a colleague today?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes han ayudado a un compañero esta semana?"}, "text": {"en": "Have you all helped a colleague this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todavía no he ayudado a un vecino."}, "text": {"en": "I have not helped a neighbor yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todavía no has ayudado a un vecino."}, "text": {"en": "You have not helped a neighbor yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él todavía no ha ayudado a un vecino."}, "text": {"en": "He has not helped a neighbor yet."}},
+          "She": {"sentence": {"es": "Ella todavía no ha ayudado a un vecino."}, "text": {"en": "She has not helped a neighbor yet."}},
+          "YouFormal": {"sentence": {"es": "Usted todavía no ha ayudado a un vecino."}, "text": {"en": "You have not helped a neighbor yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todavía no hemos ayudado a un vecino."}, "text": {"en": "We have not helped a neighbor yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todavía no habéis ayudado a un vecino."}, "text": {"en": "You all have not helped a neighbor yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todavía no han ayudado a un vecino."}, "text": {"en": "They have not helped a neighbor yet."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes todavía no han ayudado a un vecino."}, "text": {"en": "You all have not helped a neighbor yet."}}
         }
       }
     ],
     "preterite": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo ayudé a una persona ayer."
-            },
-            "text": {
-              "en": "I helped a person yesterday."
-            }
-          }
+          "I": {"sentence": {"es": "Ayer, yo ayudé a una persona."}, "text": {"en": "Yesterday, I helped a person."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú ayudaste a una persona ayer."
-            },
-            "text": {
-              "en": "You helped a person yesterday."
-            }
-          }
+          "You": {"sentence": {"es": "El lunes pasado, tú ayudaste a una persona."}, "text": {"en": "Last Monday, you helped a person."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él ayudó a una persona ayer."
-            },
-            "text": {
-              "en": "He helped a person yesterday."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella ayudó a una persona ayer."
-            },
-            "text": {
-              "en": "She helped a person yesterday."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted ayudó a una persona ayer."
-            },
-            "text": {
-              "en": "You helped a person yesterday."
-            }
-          }
+          "He": {"sentence": {"es": "La semana pasada, él ayudó a una persona."}, "text": {"en": "Last week, he helped a person."}},
+          "She": {"sentence": {"es": "Hace dos días, ella ayudó a una persona."}, "text": {"en": "Two days ago, she helped a person."}},
+          "YouFormal": {"sentence": {"es": "El otro día, usted ayudó a una persona."}, "text": {"en": "The other day, you helped a person."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros ayudamos a una persona ayer."
-            },
-            "text": {
-              "en": "We helped a person yesterday."
-            }
-          }
+          "We": {"sentence": {"es": "Anoche, nosotros ayudamos a una persona."}, "text": {"en": "Last night, we helped a person."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros ayudasteis a una persona ayer."
-            },
-            "text": {
-              "en": "You helped a person yesterday."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Ayer, vosotros ayudasteis a una persona."}, "text": {"en": "Yesterday, you all helped a person."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos ayudaron a una persona ayer."
-            },
-            "text": {
-              "en": "They helped a person yesterday."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes ayudaron a una persona ayer."
-            },
-            "text": {
-              "en": "You helped a person yesterday."
-            }
-          }
+          "They": {"sentence": {"es": "El lunes pasado, ellos ayudaron a una persona."}, "text": {"en": "Last Monday, they helped a person."}},
+          "YouPluralFormal": {"sentence": {"es": "La semana pasada, ustedes ayudaron a una persona."}, "text": {"en": "Last week, you all helped a person."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "El lunes pasado, ayudé a un compañero."}, "text": {"en": "Last Monday, I helped a colleague."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Ayudaste a un compañero la semana pasada?"}, "text": {"en": "Did you help a colleague last week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él ayudó a un compañero hace dos días?"}, "text": {"en": "Did he help a colleague two days ago?"}},
+          "She": {"sentence": {"es": "¿Ella ayudó a un compañero el otro día?"}, "text": {"en": "Did she help a colleague the other day?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted ayudó a un compañero anoche?"}, "text": {"en": "Did you help a colleague last night?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Ayudamos a un compañero ayer?"}, "text": {"en": "Did we help a colleague yesterday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Ayudasteis a un compañero el lunes pasado?"}, "text": {"en": "Did you all help a colleague last Monday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Ayudaron a un compañero la semana pasada?"}, "text": {"en": "Did they help a colleague last week?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes ayudaron a un compañero hace dos días?"}, "text": {"en": "Did you all help a colleague two days ago?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "La semana pasada, no ayudé a un vecino."}, "text": {"en": "Last week, I did not help a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Hace dos días, no ayudaste a un vecino."}, "text": {"en": "Two days ago, you did not help a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "El otro día, él no ayudó a un vecino."}, "text": {"en": "The other day, he did not help a neighbor."}},
+          "She": {"sentence": {"es": "Anoche, ella no ayudó a un vecino."}, "text": {"en": "Last night, she did not help a neighbor."}},
+          "YouFormal": {"sentence": {"es": "Ayer, usted no ayudó a un vecino."}, "text": {"en": "Yesterday, you did not help a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "El lunes pasado, no ayudamos a un vecino."}, "text": {"en": "Last Monday, we did not help a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "La semana pasada, no ayudasteis a un vecino."}, "text": {"en": "Last week, you all did not help a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Hace dos días, no ayudaron a un vecino."}, "text": {"en": "Two days ago, they did not help a neighbor."}},
+          "YouPluralFormal": {"sentence": {"es": "El otro día, ustedes no ayudaron a un vecino."}, "text": {"en": "The other day, you all did not help a neighbor."}}
+        }
+      }
+    ],
+    "imperfectIndicative": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Antes, yo ayudaba a una persona."}, "text": {"en": "In the past, I used to help a person."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En aquella época, tú ayudabas a una persona."}, "text": {"en": "Back then, you used to help a person."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Por aquel entonces, él ayudaba a una persona."}, "text": {"en": "At that time, he used to help a person."}},
+          "She": {"sentence": {"es": "Todos los días en aquella época, ella ayudaba a una persona."}, "text": {"en": "Every day back then, she used to help a person."}},
+          "YouFormal": {"sentence": {"es": "Antes, usted ayudaba a una persona."}, "text": {"en": "In the past, you used to help a person."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En aquella época, nosotros ayudábamos a una persona."}, "text": {"en": "Back then, we used to help a person."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Por aquel entonces, vosotros ayudabais a una persona."}, "text": {"en": "At that time, you all used to help a person."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todos los días en aquella época, ellos ayudaban a una persona."}, "text": {"en": "Every day back then, they used to help a person."}},
+          "YouPluralFormal": {"sentence": {"es": "Antes, ustedes ayudaban a una persona."}, "text": {"en": "In the past, you all used to help a person."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En aquella época, ayudaba a un compañero."}, "text": {"en": "Back then, I used to help a colleague."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Ayudabas a un compañero por aquel entonces?"}, "text": {"en": "Did you use to help a colleague at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él ayudaba a un compañero todos los días en aquella época?"}, "text": {"en": "Did he use to help a colleague every day back then?"}},
+          "She": {"sentence": {"es": "¿Ella ayudaba a un compañero antes?"}, "text": {"en": "Did she use to help a colleague in the past?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted ayudaba a un compañero en aquella época?"}, "text": {"en": "Did you use to help a colleague back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Ayudábamos a un compañero por aquel entonces?"}, "text": {"en": "Did we use to help a colleague at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Ayudabais a un compañero todos los días en aquella época?"}, "text": {"en": "Did you all use to help a colleague every day back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Ayudaban a un compañero antes?"}, "text": {"en": "Did they use to help a colleague in the past?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes ayudaban a un compañero en aquella época?"}, "text": {"en": "Did you all use to help a colleague back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Por aquel entonces, no ayudaba a un vecino."}, "text": {"en": "At that time, I did not use to help a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todos los días en aquella época, no ayudabas a un vecino."}, "text": {"en": "Every day back then, you did not use to help a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Antes, él no ayudaba a un vecino."}, "text": {"en": "In the past, he did not use to help a neighbor."}},
+          "She": {"sentence": {"es": "En aquella época, ella no ayudaba a un vecino."}, "text": {"en": "Back then, she did not use to help a neighbor."}},
+          "YouFormal": {"sentence": {"es": "Por aquel entonces, usted no ayudaba a un vecino."}, "text": {"en": "At that time, you did not use to help a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todos los días en aquella época, no ayudábamos a un vecino."}, "text": {"en": "Every day back then, we did not use to help a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Antes, no ayudabais a un vecino."}, "text": {"en": "In the past, you all did not use to help a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En aquella época, no ayudaban a un vecino."}, "text": {"en": "Back then, they did not use to help a neighbor."}},
+          "YouPluralFormal": {"sentence": {"es": "Por aquel entonces, ustedes no ayudaban a un vecino."}, "text": {"en": "At that time, you all did not use to help a neighbor."}}
+        }
+      }
+    ],
+    "nearFuture": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Este fin de semana, yo voy a ayudar a una persona."}, "text": {"en": "This weekend, I am going to help a person."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En unos minutos, tú vas a ayudar a una persona."}, "text": {"en": "In a few minutes, you are going to help a person."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Mañana, él va a ayudar a una persona."}, "text": {"en": "Tomorrow, he is going to help a person."}},
+          "She": {"sentence": {"es": "Esta tarde, ella va a ayudar a una persona."}, "text": {"en": "This afternoon, she is going to help a person."}},
+          "YouFormal": {"sentence": {"es": "Dentro de un rato, usted va a ayudar a una persona."}, "text": {"en": "In a little while, you are going to help a person."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Este fin de semana, nosotros vamos a ayudar a una persona."}, "text": {"en": "This weekend, we are going to help a person."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En unos minutos, vosotros vais a ayudar a una persona."}, "text": {"en": "In a few minutes, you all are going to help a person."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Mañana, ellos van a ayudar a una persona."}, "text": {"en": "Tomorrow, they are going to help a person."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta tarde, ustedes van a ayudar a una persona."}, "text": {"en": "This afternoon, you all are going to help a person."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En unos minutos, voy a ayudar a un compañero."}, "text": {"en": "In a few minutes, I am going to help a colleague."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Vas a ayudar a un compañero mañana?"}, "text": {"en": "Are you going to help a colleague tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él va a ayudar a un compañero esta tarde?"}, "text": {"en": "Is he going to help a colleague this afternoon?"}},
+          "She": {"sentence": {"es": "¿Ella va a ayudar a un compañero dentro de un rato?"}, "text": {"en": "Is she going to help a colleague in a little while?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted va a ayudar a un compañero este fin de semana?"}, "text": {"en": "Are you going to help a colleague this weekend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Vamos a ayudar a un compañero en unos minutos?"}, "text": {"en": "Are we going to help a colleague in a few minutes?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Vais a ayudar a un compañero mañana?"}, "text": {"en": "Are you all going to help a colleague tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Van a ayudar a un compañero esta tarde?"}, "text": {"en": "Are they going to help a colleague this afternoon?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes van a ayudar a un compañero dentro de un rato?"}, "text": {"en": "Are you all going to help a colleague in a little while?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Mañana, no voy a ayudar a un vecino."}, "text": {"en": "Tomorrow, I am not going to help a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Esta tarde, no vas a ayudar a un vecino."}, "text": {"en": "This afternoon, you are not going to help a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Dentro de un rato, él no va a ayudar a un vecino."}, "text": {"en": "In a little while, he is not going to help a neighbor."}},
+          "She": {"sentence": {"es": "Este fin de semana, ella no va a ayudar a un vecino."}, "text": {"en": "This weekend, she is not going to help a neighbor."}},
+          "YouFormal": {"sentence": {"es": "En unos minutos, usted no va a ayudar a un vecino."}, "text": {"en": "In a few minutes, you are not going to help a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Mañana, no vamos a ayudar a un vecino."}, "text": {"en": "Tomorrow, we are not going to help a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta tarde, no vais a ayudar a un vecino."}, "text": {"en": "This afternoon, you all are not going to help a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Dentro de un rato, no van a ayudar a un vecino."}, "text": {"en": "In a little while, they are not going to help a neighbor."}},
+          "YouPluralFormal": {"sentence": {"es": "Este fin de semana, ustedes no van a ayudar a un vecino."}, "text": {"en": "This weekend, you all are not going to help a neighbor."}}
         }
       }
     ],
     "futureSimple": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo ayudaré a una persona mañana."
-            },
-            "text": {
-              "en": "I will help a person tomorrow."
-            }
-          }
+          "I": {"sentence": {"es": "Más tarde, yo ayudaré a una persona."}, "text": {"en": "Later, I will help a person."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú ayudarás a una persona mañana."
-            },
-            "text": {
-              "en": "You will help a person tomorrow."
-            }
-          }
+          "You": {"sentence": {"es": "Dentro de dos días, tú ayudarás a una persona."}, "text": {"en": "In two days, you will help a person."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él ayudará a una persona mañana."
-            },
-            "text": {
-              "en": "He will help a person tomorrow."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella ayudará a una persona mañana."
-            },
-            "text": {
-              "en": "She will help a person tomorrow."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted ayudará a una persona mañana."
-            },
-            "text": {
-              "en": "You will help a person tomorrow."
-            }
-          }
+          "He": {"sentence": {"es": "Esta noche, él ayudará a una persona."}, "text": {"en": "Tonight, he will help a person."}},
+          "She": {"sentence": {"es": "Mañana, ella ayudará a una persona."}, "text": {"en": "Tomorrow, she will help a person."}},
+          "YouFormal": {"sentence": {"es": "La semana que viene, usted ayudará a una persona."}, "text": {"en": "Next week, you will help a person."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros ayudaremos a una persona mañana."
-            },
-            "text": {
-              "en": "We will help a person tomorrow."
-            }
-          }
+          "We": {"sentence": {"es": "Más tarde, nosotros ayudaremos a una persona."}, "text": {"en": "Later, we will help a person."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros ayudaréis a una persona mañana."
-            },
-            "text": {
-              "en": "You will help a person tomorrow."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Dentro de dos días, vosotros ayudaréis a una persona."}, "text": {"en": "In two days, you all will help a person."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos ayudarán a una persona mañana."
-            },
-            "text": {
-              "en": "They will help a person tomorrow."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes ayudarán a una persona mañana."
-            },
-            "text": {
-              "en": "You will help a person tomorrow."
-            }
-          }
+          "They": {"sentence": {"es": "Esta noche, ellos ayudarán a una persona."}, "text": {"en": "Tonight, they will help a person."}},
+          "YouPluralFormal": {"sentence": {"es": "Mañana, ustedes ayudarán a una persona."}, "text": {"en": "Tomorrow, you all will help a person."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Dentro de dos días, ayudaré a un compañero."}, "text": {"en": "In two days, I will help a colleague."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Ayudarás a un compañero esta noche?"}, "text": {"en": "Will you help a colleague tonight?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él ayudará a un compañero mañana?"}, "text": {"en": "Will he help a colleague tomorrow?"}},
+          "She": {"sentence": {"es": "¿Ella ayudará a un compañero la semana que viene?"}, "text": {"en": "Will she help a colleague next week?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted ayudará a un compañero más tarde?"}, "text": {"en": "Will you help a colleague later?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Ayudaremos a un compañero dentro de dos días?"}, "text": {"en": "Will we help a colleague in two days?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Ayudaréis a un compañero esta noche?"}, "text": {"en": "Will you all help a colleague tonight?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Ayudarán a un compañero mañana?"}, "text": {"en": "Will they help a colleague tomorrow?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes ayudarán a un compañero la semana que viene?"}, "text": {"en": "Will you all help a colleague next week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta noche, no ayudaré a un vecino."}, "text": {"en": "Tonight, I will not help a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Mañana, no ayudarás a un vecino."}, "text": {"en": "Tomorrow, you will not help a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "La semana que viene, él no ayudará a un vecino."}, "text": {"en": "Next week, he will not help a neighbor."}},
+          "She": {"sentence": {"es": "Más tarde, ella no ayudará a un vecino."}, "text": {"en": "Later, she will not help a neighbor."}},
+          "YouFormal": {"sentence": {"es": "Dentro de dos días, usted no ayudará a un vecino."}, "text": {"en": "In two days, you will not help a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Esta noche, no ayudaremos a un vecino."}, "text": {"en": "Tonight, we will not help a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Mañana, no ayudaréis a un vecino."}, "text": {"en": "Tomorrow, you all will not help a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "La semana que viene, no ayudarán a un vecino."}, "text": {"en": "Next week, they will not help a neighbor."}},
+          "YouPluralFormal": {"sentence": {"es": "Más tarde, ustedes no ayudarán a un vecino."}, "text": {"en": "Later, you all will not help a neighbor."}}
+        }
+      }
+    ],
+    "conditionalSimple": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En ese caso, yo ayudaría a una persona."}, "text": {"en": "In that case, I would help a person."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Si fuera posible, tú ayudarías a una persona."}, "text": {"en": "If possible, you would help a person."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Con más tiempo, él ayudaría a una persona."}, "text": {"en": "With more time, he would help a person."}},
+          "She": {"sentence": {"es": "En ese caso, ella ayudaría a una persona."}, "text": {"en": "In that case, she would help a person."}},
+          "YouFormal": {"sentence": {"es": "Si fuera posible, usted ayudaría a una persona."}, "text": {"en": "If possible, you would help a person."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Con más tiempo, nosotros ayudaríamos a una persona."}, "text": {"en": "With more time, we would help a person."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En ese caso, vosotros ayudaríais a una persona."}, "text": {"en": "In that case, you all would help a person."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Si fuera posible, ellos ayudarían a una persona."}, "text": {"en": "If possible, they would help a person."}},
+          "YouPluralFormal": {"sentence": {"es": "Con más tiempo, ustedes ayudarían a una persona."}, "text": {"en": "With more time, you all would help a person."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Si fuera posible, ayudaría a un compañero."}, "text": {"en": "If possible, I would help a colleague."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Ayudarías a un compañero con más tiempo?"}, "text": {"en": "Would you help a colleague with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él ayudaría a un compañero en ese caso?"}, "text": {"en": "Would he help a colleague in that case?"}},
+          "She": {"sentence": {"es": "¿Ella ayudaría a un compañero si fuera posible?"}, "text": {"en": "Would she help a colleague if possible?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted ayudaría a un compañero con más tiempo?"}, "text": {"en": "Would you help a colleague with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Ayudaríamos a un compañero en ese caso?"}, "text": {"en": "Would we help a colleague in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Ayudaríais a un compañero si fuera posible?"}, "text": {"en": "Would you all help a colleague if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Ayudarían a un compañero con más tiempo?"}, "text": {"en": "Would they help a colleague with more time?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes ayudarían a un compañero en ese caso?"}, "text": {"en": "Would you all help a colleague in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Con más tiempo, no ayudaría a un vecino."}, "text": {"en": "With more time, I would not help a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En ese caso, no ayudarías a un vecino."}, "text": {"en": "In that case, you would not help a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Si fuera posible, él no ayudaría a un vecino."}, "text": {"en": "If possible, he would not help a neighbor."}},
+          "She": {"sentence": {"es": "Con más tiempo, ella no ayudaría a un vecino."}, "text": {"en": "With more time, she would not help a neighbor."}},
+          "YouFormal": {"sentence": {"es": "En ese caso, usted no ayudaría a un vecino."}, "text": {"en": "In that case, you would not help a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Si fuera posible, no ayudaríamos a un vecino."}, "text": {"en": "If possible, we would not help a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Con más tiempo, no ayudaríais a un vecino."}, "text": {"en": "With more time, you all would not help a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En ese caso, no ayudarían a un vecino."}, "text": {"en": "In that case, they would not help a neighbor."}},
+          "YouPluralFormal": {"sentence": {"es": "Si fuera posible, ustedes no ayudarían a un vecino."}, "text": {"en": "If possible, you all would not help a neighbor."}}
+        }
+      }
+    ],
+    "presentSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Es importante que yo ayude a una persona."}, "text": {"en": "It is important for me to help a person."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Es importante que tú ayudes a una persona."}, "text": {"en": "It is important for you to help a person."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Es importante que él ayude a una persona."}, "text": {"en": "It is important for him to help a person."}},
+          "She": {"sentence": {"es": "Es importante que ella ayude a una persona."}, "text": {"en": "It is important for her to help a person."}},
+          "YouFormal": {"sentence": {"es": "Es importante que usted ayude a una persona."}, "text": {"en": "It is important for you to help a person."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Es importante que nosotros ayudemos a una persona."}, "text": {"en": "It is important for us to help a person."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Es importante que vosotros ayudéis a una persona."}, "text": {"en": "It is important for you all to help a person."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Es importante que ellos ayuden a una persona."}, "text": {"en": "It is important for them to help a person."}},
+          "YouPluralFormal": {"sentence": {"es": "Es importante que ustedes ayuden a una persona."}, "text": {"en": "It is important for you all to help a person."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Es necesario que ayude a un compañero?"}, "text": {"en": "Is it necessary for me to help a colleague?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Es necesario que ayudes a un compañero?"}, "text": {"en": "Is it necessary for you to help a colleague?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Es necesario que él ayude a un compañero?"}, "text": {"en": "Is it necessary for him to help a colleague?"}},
+          "She": {"sentence": {"es": "¿Es necesario que ella ayude a un compañero?"}, "text": {"en": "Is it necessary for her to help a colleague?"}},
+          "YouFormal": {"sentence": {"es": "¿Es necesario que usted ayude a un compañero?"}, "text": {"en": "Is it necessary for you to help a colleague?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Es necesario que ayudemos a un compañero?"}, "text": {"en": "Is it necessary for us to help a colleague?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Es necesario que ayudéis a un compañero?"}, "text": {"en": "Is it necessary for you all to help a colleague?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Es necesario que ayuden a un compañero?"}, "text": {"en": "Is it necessary for them to help a colleague?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Es necesario que ustedes ayuden a un compañero?"}, "text": {"en": "Is it necessary for you all to help a colleague?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No es necesario que ayude a un vecino."}, "text": {"en": "It is not necessary for me to help a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No es necesario que ayudes a un vecino."}, "text": {"en": "It is not necessary for you to help a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No es necesario que él ayude a un vecino."}, "text": {"en": "It is not necessary for him to help a neighbor."}},
+          "She": {"sentence": {"es": "No es necesario que ella ayude a un vecino."}, "text": {"en": "It is not necessary for her to help a neighbor."}},
+          "YouFormal": {"sentence": {"es": "No es necesario que usted ayude a un vecino."}, "text": {"en": "It is not necessary for you to help a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No es necesario que ayudemos a un vecino."}, "text": {"en": "It is not necessary for us to help a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No es necesario que ayudéis a un vecino."}, "text": {"en": "It is not necessary for you all to help a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No es necesario que ayuden a un vecino."}, "text": {"en": "It is not necessary for them to help a neighbor."}},
+          "YouPluralFormal": {"sentence": {"es": "No es necesario que ustedes ayuden a un vecino."}, "text": {"en": "It is not necessary for you all to help a neighbor."}}
+        }
+      }
+    ],
+    "imperfectSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Era importante que yo ayudara a una persona."}, "text": {"en": "It was important for me to help a person."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Era importante que tú ayudaras a una persona."}, "text": {"en": "It was important for you to help a person."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Era importante que él ayudara a una persona."}, "text": {"en": "It was important for him to help a person."}},
+          "She": {"sentence": {"es": "Era importante que ella ayudara a una persona."}, "text": {"en": "It was important for her to help a person."}},
+          "YouFormal": {"sentence": {"es": "Era importante que usted ayudara a una persona."}, "text": {"en": "It was important for you to help a person."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Era importante que nosotros ayudáramos a una persona."}, "text": {"en": "It was important for us to help a person."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Era importante que vosotros ayudarais a una persona."}, "text": {"en": "It was important for you all to help a person."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Era importante que ellos ayudaran a una persona."}, "text": {"en": "It was important for them to help a person."}},
+          "YouPluralFormal": {"sentence": {"es": "Era importante que ustedes ayudaran a una persona."}, "text": {"en": "It was important for you all to help a person."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Era necesario que ayudara a un compañero?"}, "text": {"en": "Was it necessary for me to help a colleague?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Era necesario que ayudaras a un compañero?"}, "text": {"en": "Was it necessary for you to help a colleague?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Era necesario que él ayudara a un compañero?"}, "text": {"en": "Was it necessary for him to help a colleague?"}},
+          "She": {"sentence": {"es": "¿Era necesario que ella ayudara a un compañero?"}, "text": {"en": "Was it necessary for her to help a colleague?"}},
+          "YouFormal": {"sentence": {"es": "¿Era necesario que usted ayudara a un compañero?"}, "text": {"en": "Was it necessary for you to help a colleague?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Era necesario que ayudáramos a un compañero?"}, "text": {"en": "Was it necessary for us to help a colleague?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Era necesario que ayudarais a un compañero?"}, "text": {"en": "Was it necessary for you all to help a colleague?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Era necesario que ayudaran a un compañero?"}, "text": {"en": "Was it necessary for them to help a colleague?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Era necesario que ustedes ayudaran a un compañero?"}, "text": {"en": "Was it necessary for you all to help a colleague?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No era necesario que ayudara a un vecino."}, "text": {"en": "It was not necessary for me to help a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No era necesario que ayudaras a un vecino."}, "text": {"en": "It was not necessary for you to help a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No era necesario que él ayudara a un vecino."}, "text": {"en": "It was not necessary for him to help a neighbor."}},
+          "She": {"sentence": {"es": "No era necesario que ella ayudara a un vecino."}, "text": {"en": "It was not necessary for her to help a neighbor."}},
+          "YouFormal": {"sentence": {"es": "No era necesario que usted ayudara a un vecino."}, "text": {"en": "It was not necessary for you to help a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No era necesario que ayudáramos a un vecino."}, "text": {"en": "It was not necessary for us to help a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No era necesario que ayudarais a un vecino."}, "text": {"en": "It was not necessary for you all to help a neighbor."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No era necesario que ayudaran a un vecino."}, "text": {"en": "It was not necessary for them to help a neighbor."}},
+          "YouPluralFormal": {"sentence": {"es": "No era necesario que ustedes ayudaran a un vecino."}, "text": {"en": "It was not necessary for you all to help a neighbor."}}
         }
       }
     ]

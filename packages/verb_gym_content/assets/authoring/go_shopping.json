@@ -9,477 +9,1408 @@
     "meaning": {
       "en": {
         "short": "to go shopping",
-        "description": "Practice to go shopping in present, past, and future sentences."
+        "description": "Practice this meaning in varied everyday contexts and verb forms."
       },
       "es": {
         "short": "ir de compras",
-        "description": "Practicar ir de compras en frases de presente, pasado y futuro."
+        "description": "Practica este significado en situaciones cotidianas y distintas formas verbales."
       }
     }
-  },
+  }
+,
   "examples": {
     "presentIndicative": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo voy de compras."
-            },
-            "text": {
-              "en": "I go shopping."
-            }
-          }
+          "I": {"sentence": {"es": "A menudo, yo voy de compras."}, "text": {"en": "Often, I go shopping."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú vas de compras."
-            },
-            "text": {
-              "en": "You go shopping."
-            }
-          }
+          "You": {"sentence": {"es": "A veces, tú vas de compras."}, "text": {"en": "Sometimes, you go shopping."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él va de compras."
-            },
-            "text": {
-              "en": "He goes shopping."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella va de compras."
-            },
-            "text": {
-              "en": "She goes shopping."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted va de compras."
-            },
-            "text": {
-              "en": "You go shopping."
-            }
-          }
+          "He": {"sentence": {"es": "Por lo general, él va de compras."}, "text": {"en": "Usually, he goes shopping."}},
+          "She": {"sentence": {"es": "Normalmente, ella va de compras."}, "text": {"en": "Normally, she goes shopping."}},
+          "YouFormal": {"sentence": {"es": "A menudo, usted va de compras."}, "text": {"en": "Often, you go shopping."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros vamos de compras."
-            },
-            "text": {
-              "en": "We go shopping."
-            }
-          }
+          "We": {"sentence": {"es": "A veces, nosotros vamos de compras."}, "text": {"en": "Sometimes, we go shopping."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros vais de compras."
-            },
-            "text": {
-              "en": "You go shopping."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Por lo general, vosotros vais de compras."}, "text": {"en": "Usually, you all go shopping."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos van de compras."
-            },
-            "text": {
-              "en": "They go shopping."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes van de compras."
-            },
-            "text": {
-              "en": "You go shopping."
-            }
-          }
+          "They": {"sentence": {"es": "Normalmente, ellos van de compras."}, "text": {"en": "Normally, they go shopping."}},
+          "YouPluralFormal": {"sentence": {"es": "A menudo, ustedes van de compras."}, "text": {"en": "Often, you all go shopping."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "A veces, voy al mercado."}, "text": {"en": "Sometimes, I go to the market."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Vas al mercado?"}, "text": {"en": "Do you go to the market?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él va al mercado?"}, "text": {"en": "Does he go to the market?"}},
+          "She": {"sentence": {"es": "¿Ella va al mercado?"}, "text": {"en": "Does she go to the market?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted va al mercado?"}, "text": {"en": "Do you go to the market?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Vamos al mercado?"}, "text": {"en": "Do we go to the market?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Vais al mercado?"}, "text": {"en": "Do you all go to the market?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Van al mercado?"}, "text": {"en": "Do they go to the market?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes van al mercado?"}, "text": {"en": "Do you all go to the market?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Por lo general, no voy al supermercado."}, "text": {"en": "Usually, I do not go to the supermarket."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Normalmente, no vas al supermercado."}, "text": {"en": "Normally, you do not go to the supermarket."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "A menudo, él no va al supermercado."}, "text": {"en": "Often, he does not go to the supermarket."}},
+          "She": {"sentence": {"es": "A veces, ella no va al supermercado."}, "text": {"en": "Sometimes, she does not go to the supermarket."}},
+          "YouFormal": {"sentence": {"es": "Por lo general, usted no va al supermercado."}, "text": {"en": "Usually, you do not go to the supermarket."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Normalmente, no vamos al supermercado."}, "text": {"en": "Normally, we do not go to the supermarket."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "A menudo, no vais al supermercado."}, "text": {"en": "Often, you all do not go to the supermarket."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "A veces, no van al supermercado."}, "text": {"en": "Sometimes, they do not go to the supermarket."}},
+          "YouPluralFormal": {"sentence": {"es": "Por lo general, ustedes no van al supermercado."}, "text": {"en": "Usually, you all do not go to the supermarket."}}
+        }
+      }
+    ],
+    "presentPerfect": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta semana, yo he ido de compras."}, "text": {"en": "This week, I have gone shopping."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Esta mañana, tú has ido de compras."}, "text": {"en": "This morning, you have gone shopping."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Últimamente, él ha ido de compras."}, "text": {"en": "Lately, he has gone shopping."}},
+          "She": {"sentence": {"es": "Hoy, ella ha ido de compras."}, "text": {"en": "Today, she has gone shopping."}},
+          "YouFormal": {"sentence": {"es": "Esta semana, usted ha ido de compras."}, "text": {"en": "This week, you have gone shopping."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Esta mañana, nosotros hemos ido de compras."}, "text": {"en": "This morning, we have gone shopping."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Últimamente, vosotros habéis ido de compras."}, "text": {"en": "Lately, you all have gone shopping."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Hoy, ellos han ido de compras."}, "text": {"en": "Today, they have gone shopping."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta semana, ustedes han ido de compras."}, "text": {"en": "This week, you all have gone shopping."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta mañana, he ido al mercado."}, "text": {"en": "This morning, I have gone to the market."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Has ido al mercado últimamente?"}, "text": {"en": "Have you gone to the market lately?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él ha ido al mercado hoy?"}, "text": {"en": "Has he gone to the market today?"}},
+          "She": {"sentence": {"es": "¿Ella ha ido al mercado esta semana?"}, "text": {"en": "Has she gone to the market this week?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted ha ido al mercado esta mañana?"}, "text": {"en": "Have you gone to the market this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Hemos ido al mercado últimamente?"}, "text": {"en": "Have we gone to the market lately?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Habéis ido al mercado hoy?"}, "text": {"en": "Have you all gone to the market today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Han ido al mercado esta semana?"}, "text": {"en": "Have they gone to the market this week?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes han ido al mercado esta mañana?"}, "text": {"en": "Have you all gone to the market this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todavía no he ido al supermercado."}, "text": {"en": "I have not gone to the supermarket yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todavía no has ido al supermercado."}, "text": {"en": "You have not gone to the supermarket yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él todavía no ha ido al supermercado."}, "text": {"en": "He has not gone to the supermarket yet."}},
+          "She": {"sentence": {"es": "Ella todavía no ha ido al supermercado."}, "text": {"en": "She has not gone to the supermarket yet."}},
+          "YouFormal": {"sentence": {"es": "Usted todavía no ha ido al supermercado."}, "text": {"en": "You have not gone to the supermarket yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todavía no hemos ido al supermercado."}, "text": {"en": "We have not gone to the supermarket yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todavía no habéis ido al supermercado."}, "text": {"en": "You all have not gone to the supermarket yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todavía no han ido al supermercado."}, "text": {"en": "They have not gone to the supermarket yet."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes todavía no han ido al supermercado."}, "text": {"en": "You all have not gone to the supermarket yet."}}
         }
       }
     ],
     "preterite": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo fui de compras ayer."
-            },
-            "text": {
-              "en": "I went shopping yesterday."
-            }
-          }
+          "I": {"sentence": {"es": "El lunes pasado, yo fui de compras."}, "text": {"en": "Last Monday, I went shopping."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú fuiste de compras ayer."
-            },
-            "text": {
-              "en": "You went shopping yesterday."
-            }
-          }
+          "You": {"sentence": {"es": "La semana pasada, tú fuiste de compras."}, "text": {"en": "Last week, you went shopping."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él fue de compras ayer."
-            },
-            "text": {
-              "en": "He went shopping yesterday."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella fue de compras ayer."
-            },
-            "text": {
-              "en": "She went shopping yesterday."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted fue de compras ayer."
-            },
-            "text": {
-              "en": "You went shopping yesterday."
-            }
-          }
+          "He": {"sentence": {"es": "Hace dos días, él fue de compras."}, "text": {"en": "Two days ago, he went shopping."}},
+          "She": {"sentence": {"es": "El otro día, ella fue de compras."}, "text": {"en": "The other day, she went shopping."}},
+          "YouFormal": {"sentence": {"es": "Anoche, usted fue de compras."}, "text": {"en": "Last night, you went shopping."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros fuimos de compras ayer."
-            },
-            "text": {
-              "en": "We went shopping yesterday."
-            }
-          }
+          "We": {"sentence": {"es": "Ayer, nosotros fuimos de compras."}, "text": {"en": "Yesterday, we went shopping."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros fuisteis de compras ayer."
-            },
-            "text": {
-              "en": "You went shopping yesterday."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "El lunes pasado, vosotros fuisteis de compras."}, "text": {"en": "Last Monday, you all went shopping."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos fueron de compras ayer."
-            },
-            "text": {
-              "en": "They went shopping yesterday."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes fueron de compras ayer."
-            },
-            "text": {
-              "en": "You went shopping yesterday."
-            }
-          }
+          "They": {"sentence": {"es": "La semana pasada, ellos fueron de compras."}, "text": {"en": "Last week, they went shopping."}},
+          "YouPluralFormal": {"sentence": {"es": "Hace dos días, ustedes fueron de compras."}, "text": {"en": "Two days ago, you all went shopping."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "La semana pasada, fui al mercado."}, "text": {"en": "Last week, I went to the market."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Fuiste al mercado hace dos días?"}, "text": {"en": "Did you go to the market two days ago?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él fue al mercado el otro día?"}, "text": {"en": "Did he go to the market the other day?"}},
+          "She": {"sentence": {"es": "¿Ella fue al mercado anoche?"}, "text": {"en": "Did she go to the market last night?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted fue al mercado ayer?"}, "text": {"en": "Did you go to the market yesterday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Fuimos al mercado el sábado."}, "text": {"en": "We went to the market on Saturday."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Fuisteis al mercado la semana pasada?"}, "text": {"en": "Did you all go to the market last week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Fueron al mercado hace dos días?"}, "text": {"en": "Did they go to the market two days ago?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes fueron al mercado el otro día?"}, "text": {"en": "Did you all go to the market the other day?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Hace dos días, no fui al supermercado."}, "text": {"en": "Two days ago, I did not go to the supermarket."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "El otro día, no fuiste al supermercado."}, "text": {"en": "The other day, you did not go to the supermarket."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Anoche, él no fue al supermercado."}, "text": {"en": "Last night, he did not go to the supermarket."}},
+          "She": {"sentence": {"es": "Ayer, ella no fue al supermercado."}, "text": {"en": "Yesterday, she did not go to the supermarket."}},
+          "YouFormal": {"sentence": {"es": "El lunes pasado, usted no fue al supermercado."}, "text": {"en": "Last Monday, you did not go to the supermarket."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "La semana pasada, no fuimos al supermercado."}, "text": {"en": "Last week, we did not go to the supermarket."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Hace dos días, no fuisteis al supermercado."}, "text": {"en": "Two days ago, you all did not go to the supermarket."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "El otro día, no fueron al supermercado."}, "text": {"en": "The other day, they did not go to the supermarket."}},
+          "YouPluralFormal": {"sentence": {"es": "Anoche, ustedes no fueron al supermercado."}, "text": {"en": "Last night, you all did not go to the supermarket."}}
+        }
+      }
+    ],
+    "imperfectIndicative": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En aquella época, yo iba de compras."}, "text": {"en": "Back then, I used to go shopping."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Por aquel entonces, tú ibas de compras."}, "text": {"en": "At that time, you used to go shopping."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Todos los días en aquella época, él iba de compras."}, "text": {"en": "Every day back then, he used to go shopping."}},
+          "She": {"sentence": {"es": "Antes, ella iba de compras."}, "text": {"en": "In the past, she used to go shopping."}},
+          "YouFormal": {"sentence": {"es": "En aquella época, usted iba de compras."}, "text": {"en": "Back then, you used to go shopping."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Por aquel entonces, nosotros íbamos de compras."}, "text": {"en": "At that time, we used to go shopping."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todos los días en aquella época, vosotros ibais de compras."}, "text": {"en": "Every day back then, you all used to go shopping."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Antes, ellos iban de compras."}, "text": {"en": "In the past, they used to go shopping."}},
+          "YouPluralFormal": {"sentence": {"es": "En aquella época, ustedes iban de compras."}, "text": {"en": "Back then, you all used to go shopping."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Por aquel entonces, iba al mercado."}, "text": {"en": "At that time, I used to go to the market."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Ibas al mercado todos los días en aquella época?"}, "text": {"en": "Did you use to go to the market every day back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él iba al mercado antes?"}, "text": {"en": "Did he use to go to the market in the past?"}},
+          "She": {"sentence": {"es": "¿Ella iba al mercado en aquella época?"}, "text": {"en": "Did she use to go to the market back then?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted iba al mercado por aquel entonces?"}, "text": {"en": "Did you use to go to the market at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Íbamos al mercado todos los sábados."}, "text": {"en": "We used to go to the market every Saturday."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Ibais al mercado antes?"}, "text": {"en": "Did you all use to go to the market in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Iban al mercado en aquella época?"}, "text": {"en": "Did they use to go to the market back then?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes iban al mercado por aquel entonces?"}, "text": {"en": "Did you all use to go to the market at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todos los días en aquella época, no iba al supermercado."}, "text": {"en": "Every day back then, I did not use to go to the supermarket."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Antes, no ibas al supermercado."}, "text": {"en": "In the past, you did not use to go to the supermarket."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En aquella época, él no iba al supermercado."}, "text": {"en": "Back then, he did not use to go to the supermarket."}},
+          "She": {"sentence": {"es": "Por aquel entonces, ella no iba al supermercado."}, "text": {"en": "At that time, she did not use to go to the supermarket."}},
+          "YouFormal": {"sentence": {"es": "Todos los días en aquella época, usted no iba al supermercado."}, "text": {"en": "Every day back then, you did not use to go to the supermarket."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Antes, no íbamos al supermercado."}, "text": {"en": "In the past, we did not use to go to the supermarket."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En aquella época, no ibais al supermercado."}, "text": {"en": "Back then, you all did not use to go to the supermarket."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Por aquel entonces, no iban al supermercado."}, "text": {"en": "At that time, they did not use to go to the supermarket."}},
+          "YouPluralFormal": {"sentence": {"es": "Todos los días en aquella época, ustedes no iban al supermercado."}, "text": {"en": "Every day back then, you all did not use to go to the supermarket."}}
+        }
+      }
+    ],
+    "nearFuture": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta tarde, yo voy a ir de compras."}, "text": {"en": "This afternoon, I am going to go shopping."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Dentro de un rato, tú vas a ir de compras."}, "text": {"en": "In a little while, you are going to go shopping."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Este fin de semana, él va a ir de compras."}, "text": {"en": "This weekend, he is going to go shopping."}},
+          "She": {"sentence": {"es": "En unos minutos, ella va a ir de compras."}, "text": {"en": "In a few minutes, she is going to go shopping."}},
+          "YouFormal": {"sentence": {"es": "Mañana, usted va a ir de compras."}, "text": {"en": "Tomorrow, you are going to go shopping."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Esta tarde, nosotros vamos a ir de compras."}, "text": {"en": "This afternoon, we are going to go shopping."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Dentro de un rato, vosotros vais a ir de compras."}, "text": {"en": "In a little while, you all are going to go shopping."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Este fin de semana, ellos van a ir de compras."}, "text": {"en": "This weekend, they are going to go shopping."}},
+          "YouPluralFormal": {"sentence": {"es": "En unos minutos, ustedes van a ir de compras."}, "text": {"en": "In a few minutes, you all are going to go shopping."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Dentro de un rato, voy a ir al mercado."}, "text": {"en": "In a little while, I am going to go to the market."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Vas a ir al mercado este fin de semana?"}, "text": {"en": "Are you going to go to the market this weekend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él va a ir al mercado en unos minutos?"}, "text": {"en": "Is he going to go to the market in a few minutes?"}},
+          "She": {"sentence": {"es": "¿Ella va a ir al mercado mañana?"}, "text": {"en": "Is she going to go to the market tomorrow?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted va a ir al mercado esta tarde?"}, "text": {"en": "Are you going to go to the market this afternoon?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Vamos a ir de compras después de comer."}, "text": {"en": "We are going to go shopping after lunch."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Vais a ir al mercado este fin de semana?"}, "text": {"en": "Are you all going to go to the market this weekend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Van a ir al mercado en unos minutos?"}, "text": {"en": "Are they going to go to the market in a few minutes?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes van a ir al mercado mañana?"}, "text": {"en": "Are you all going to go to the market tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Este fin de semana, no voy a ir al supermercado."}, "text": {"en": "This weekend, I am not going to go to the supermarket."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En unos minutos, no vas a ir al supermercado."}, "text": {"en": "In a few minutes, you are not going to go to the supermarket."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Mañana, él no va a ir al supermercado."}, "text": {"en": "Tomorrow, he is not going to go to the supermarket."}},
+          "She": {"sentence": {"es": "Esta tarde, ella no va a ir al supermercado."}, "text": {"en": "This afternoon, she is not going to go to the supermarket."}},
+          "YouFormal": {"sentence": {"es": "Dentro de un rato, usted no va a ir al supermercado."}, "text": {"en": "In a little while, you are not going to go to the supermarket."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Este fin de semana, no vamos a ir al supermercado."}, "text": {"en": "This weekend, we are not going to go to the supermarket."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En unos minutos, no vais a ir al supermercado."}, "text": {"en": "In a few minutes, you all are not going to go to the supermarket."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Mañana, no van a ir al supermercado."}, "text": {"en": "Tomorrow, they are not going to go to the supermarket."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta tarde, ustedes no van a ir al supermercado."}, "text": {"en": "This afternoon, you all are not going to go to the supermarket."}}
         }
       }
     ],
     "futureSimple": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo iré de compras mañana."
-            },
-            "text": {
-              "en": "I will go shopping tomorrow."
-            }
-          }
+          "I": {"sentence": {"es": "Mañana, yo iré de compras."}, "text": {"en": "Tomorrow, I will go shopping."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú irás de compras mañana."
-            },
-            "text": {
-              "en": "You will go shopping tomorrow."
-            }
-          }
+          "You": {"sentence": {"es": "La semana que viene, tú irás de compras."}, "text": {"en": "Next week, you will go shopping."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él irá de compras mañana."
-            },
-            "text": {
-              "en": "He will go shopping tomorrow."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella irá de compras mañana."
-            },
-            "text": {
-              "en": "She will go shopping tomorrow."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted irá de compras mañana."
-            },
-            "text": {
-              "en": "You will go shopping tomorrow."
-            }
-          }
+          "He": {"sentence": {"es": "Más tarde, él irá de compras."}, "text": {"en": "Later, he will go shopping."}},
+          "She": {"sentence": {"es": "Dentro de dos días, ella irá de compras."}, "text": {"en": "In two days, she will go shopping."}},
+          "YouFormal": {"sentence": {"es": "Esta noche, usted irá de compras."}, "text": {"en": "Tonight, you will go shopping."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros iremos de compras mañana."
-            },
-            "text": {
-              "en": "We will go shopping tomorrow."
-            }
-          }
+          "We": {"sentence": {"es": "Mañana, nosotros iremos de compras."}, "text": {"en": "Tomorrow, we will go shopping."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros iréis de compras mañana."
-            },
-            "text": {
-              "en": "You will go shopping tomorrow."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "La semana que viene, vosotros iréis de compras."}, "text": {"en": "Next week, you all will go shopping."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos irán de compras mañana."
-            },
-            "text": {
-              "en": "They will go shopping tomorrow."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes irán de compras mañana."
-            },
-            "text": {
-              "en": "You will go shopping tomorrow."
-            }
-          }
+          "They": {"sentence": {"es": "Más tarde, ellos irán de compras."}, "text": {"en": "Later, they will go shopping."}},
+          "YouPluralFormal": {"sentence": {"es": "Dentro de dos días, ustedes irán de compras."}, "text": {"en": "In two days, you all will go shopping."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "La semana que viene, iré al mercado."}, "text": {"en": "Next week, I will go to the market."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Irás al mercado más tarde?"}, "text": {"en": "Will you go to the market later?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él irá al mercado dentro de dos días?"}, "text": {"en": "Will he go to the market in two days?"}},
+          "She": {"sentence": {"es": "¿Ella irá al mercado esta noche?"}, "text": {"en": "Will she go to the market tonight?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted irá al mercado mañana?"}, "text": {"en": "Will you go to the market tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Iremos al mercado la semana que viene?"}, "text": {"en": "Will we go to the market next week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Iréis al mercado más tarde?"}, "text": {"en": "Will you all go to the market later?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Irán al mercado dentro de dos días?"}, "text": {"en": "Will they go to the market in two days?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes irán al mercado esta noche?"}, "text": {"en": "Will you all go to the market tonight?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Más tarde, no iré al supermercado."}, "text": {"en": "Later, I will not go to the supermarket."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Dentro de dos días, no irás al supermercado."}, "text": {"en": "In two days, you will not go to the supermarket."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Esta noche, él no irá al supermercado."}, "text": {"en": "Tonight, he will not go to the supermarket."}},
+          "She": {"sentence": {"es": "Mañana, ella no irá al supermercado."}, "text": {"en": "Tomorrow, she will not go to the supermarket."}},
+          "YouFormal": {"sentence": {"es": "La semana que viene, usted no irá al supermercado."}, "text": {"en": "Next week, you will not go to the supermarket."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Más tarde, no iremos al supermercado."}, "text": {"en": "Later, we will not go to the supermarket."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Dentro de dos días, no iréis al supermercado."}, "text": {"en": "In two days, you all will not go to the supermarket."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Esta noche, no irán al supermercado."}, "text": {"en": "Tonight, they will not go to the supermarket."}},
+          "YouPluralFormal": {"sentence": {"es": "Mañana, ustedes no irán al supermercado."}, "text": {"en": "Tomorrow, you all will not go to the supermarket."}}
+        }
+      }
+    ],
+    "conditionalSimple": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Si fuera posible, yo iría de compras."}, "text": {"en": "If possible, I would go shopping."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Con más tiempo, tú irías de compras."}, "text": {"en": "With more time, you would go shopping."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En ese caso, él iría de compras."}, "text": {"en": "In that case, he would go shopping."}},
+          "She": {"sentence": {"es": "Si fuera posible, ella iría de compras."}, "text": {"en": "If possible, she would go shopping."}},
+          "YouFormal": {"sentence": {"es": "Con más tiempo, usted iría de compras."}, "text": {"en": "With more time, you would go shopping."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En ese caso, nosotros iríamos de compras."}, "text": {"en": "In that case, we would go shopping."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Si fuera posible, vosotros iríais de compras."}, "text": {"en": "If possible, you all would go shopping."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Con más tiempo, ellos irían de compras."}, "text": {"en": "With more time, they would go shopping."}},
+          "YouPluralFormal": {"sentence": {"es": "En ese caso, ustedes irían de compras."}, "text": {"en": "In that case, you all would go shopping."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Con más tiempo, iría al mercado."}, "text": {"en": "With more time, I would go to the market."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Irías al mercado en ese caso?"}, "text": {"en": "Would you go to the market in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él iría al mercado si fuera posible?"}, "text": {"en": "Would he go to the market if possible?"}},
+          "She": {"sentence": {"es": "¿Ella iría al mercado con más tiempo?"}, "text": {"en": "Would she go to the market with more time?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted iría al mercado en ese caso?"}, "text": {"en": "Would you go to the market in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Iríamos al mercado si fuera posible?"}, "text": {"en": "Would we go to the market if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Iríais al mercado con más tiempo?"}, "text": {"en": "Would you all go to the market with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Irían al mercado en ese caso?"}, "text": {"en": "Would they go to the market in that case?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes irían al mercado si fuera posible?"}, "text": {"en": "Would you all go to the market if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En ese caso, no iría al supermercado."}, "text": {"en": "In that case, I would not go to the supermarket."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Si fuera posible, no irías al supermercado."}, "text": {"en": "If possible, you would not go to the supermarket."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Con más tiempo, él no iría al supermercado."}, "text": {"en": "With more time, he would not go to the supermarket."}},
+          "She": {"sentence": {"es": "En ese caso, ella no iría al supermercado."}, "text": {"en": "In that case, she would not go to the supermarket."}},
+          "YouFormal": {"sentence": {"es": "Si fuera posible, usted no iría al supermercado."}, "text": {"en": "If possible, you would not go to the supermarket."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Con más tiempo, no iríamos al supermercado."}, "text": {"en": "With more time, we would not go to the supermarket."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En ese caso, no iríais al supermercado."}, "text": {"en": "In that case, you all would not go to the supermarket."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Si fuera posible, no irían al supermercado."}, "text": {"en": "If possible, they would not go to the supermarket."}},
+          "YouPluralFormal": {"sentence": {"es": "Con más tiempo, ustedes no irían al supermercado."}, "text": {"en": "With more time, you all would not go to the supermarket."}}
+        }
+      }
+    ],
+    "presentSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Es importante que yo vaya de compras."}, "text": {"en": "It is important for me to go shopping."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Es importante que tú vayas de compras."}, "text": {"en": "It is important for you to go shopping."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Es importante que él vaya de compras."}, "text": {"en": "It is important for him to go shopping."}},
+          "She": {"sentence": {"es": "Es importante que ella vaya de compras."}, "text": {"en": "It is important for her to go shopping."}},
+          "YouFormal": {"sentence": {"es": "Es importante que usted vaya de compras."}, "text": {"en": "It is important for you to go shopping."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Es importante que nosotros vayamos de compras."}, "text": {"en": "It is important for us to go shopping."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Es importante que vosotros vayáis de compras."}, "text": {"en": "It is important for you all to go shopping."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Es importante que ellos vayan de compras."}, "text": {"en": "It is important for them to go shopping."}},
+          "YouPluralFormal": {"sentence": {"es": "Es importante que ustedes vayan de compras."}, "text": {"en": "It is important for you all to go shopping."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Es necesario que vaya al mercado?"}, "text": {"en": "Is it necessary for me to go to the market?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Es necesario que vayas al mercado?"}, "text": {"en": "Is it necessary for you to go to the market?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Es necesario que él vaya al mercado?"}, "text": {"en": "Is it necessary for him to go to the market?"}},
+          "She": {"sentence": {"es": "¿Es necesario que ella vaya al mercado?"}, "text": {"en": "Is it necessary for her to go to the market?"}},
+          "YouFormal": {"sentence": {"es": "¿Es necesario que usted vaya al mercado?"}, "text": {"en": "Is it necessary for you to go to the market?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Es necesario que vayamos al mercado?"}, "text": {"en": "Is it necessary for us to go to the market?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Es necesario que vayáis al mercado?"}, "text": {"en": "Is it necessary for you all to go to the market?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Es necesario que vayan al mercado?"}, "text": {"en": "Is it necessary for them to go to the market?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Es necesario que ustedes vayan al mercado?"}, "text": {"en": "Is it necessary for you all to go to the market?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No es necesario que vaya al supermercado."}, "text": {"en": "It is not necessary for me to go to the supermarket."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No es necesario que vayas al supermercado."}, "text": {"en": "It is not necessary for you to go to the supermarket."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No es necesario que él vaya al supermercado."}, "text": {"en": "It is not necessary for him to go to the supermarket."}},
+          "She": {"sentence": {"es": "No es necesario que ella vaya al supermercado."}, "text": {"en": "It is not necessary for her to go to the supermarket."}},
+          "YouFormal": {"sentence": {"es": "No es necesario que usted vaya al supermercado."}, "text": {"en": "It is not necessary for you to go to the supermarket."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No es necesario que vayamos al supermercado."}, "text": {"en": "It is not necessary for us to go to the supermarket."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No es necesario que vayáis al supermercado."}, "text": {"en": "It is not necessary for you all to go to the supermarket."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No es necesario que vayan al supermercado."}, "text": {"en": "It is not necessary for them to go to the supermarket."}},
+          "YouPluralFormal": {"sentence": {"es": "No es necesario que ustedes vayan al supermercado."}, "text": {"en": "It is not necessary for you all to go to the supermarket."}}
+        }
+      }
+    ],
+    "imperfectSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Era importante que yo fuera de compras."}, "text": {"en": "It was important for me to go shopping."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Era importante que tú fueras de compras."}, "text": {"en": "It was important for you to go shopping."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Era importante que él fuera de compras."}, "text": {"en": "It was important for him to go shopping."}},
+          "She": {"sentence": {"es": "Era importante que ella fuera de compras."}, "text": {"en": "It was important for her to go shopping."}},
+          "YouFormal": {"sentence": {"es": "Era importante que usted fuera de compras."}, "text": {"en": "It was important for you to go shopping."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Era importante que nosotros fuéramos de compras."}, "text": {"en": "It was important for us to go shopping."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Era importante que vosotros fuerais de compras."}, "text": {"en": "It was important for you all to go shopping."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Era importante que ellos fueran de compras."}, "text": {"en": "It was important for them to go shopping."}},
+          "YouPluralFormal": {"sentence": {"es": "Era importante que ustedes fueran de compras."}, "text": {"en": "It was important for you all to go shopping."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Era necesario que fuera al mercado?"}, "text": {"en": "Was it necessary for me to go to the market?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Era necesario que fueras al mercado?"}, "text": {"en": "Was it necessary for you to go to the market?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Era necesario que él fuera al mercado?"}, "text": {"en": "Was it necessary for him to go to the market?"}},
+          "She": {"sentence": {"es": "¿Era necesario que ella fuera al mercado?"}, "text": {"en": "Was it necessary for her to go to the market?"}},
+          "YouFormal": {"sentence": {"es": "¿Era necesario que usted fuera al mercado?"}, "text": {"en": "Was it necessary for you to go to the market?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Era necesario que fuéramos al mercado?"}, "text": {"en": "Was it necessary for us to go to the market?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Era necesario que fuerais al mercado?"}, "text": {"en": "Was it necessary for you all to go to the market?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Era necesario que fueran al mercado?"}, "text": {"en": "Was it necessary for them to go to the market?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Era necesario que ustedes fueran al mercado?"}, "text": {"en": "Was it necessary for you all to go to the market?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No era necesario que fuera al supermercado."}, "text": {"en": "It was not necessary for me to go to the supermarket."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No era necesario que fueras al supermercado."}, "text": {"en": "It was not necessary for you to go to the supermarket."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No era necesario que él fuera al supermercado."}, "text": {"en": "It was not necessary for him to go to the supermarket."}},
+          "She": {"sentence": {"es": "No era necesario que ella fuera al supermercado."}, "text": {"en": "It was not necessary for her to go to the supermarket."}},
+          "YouFormal": {"sentence": {"es": "No era necesario que usted fuera al supermercado."}, "text": {"en": "It was not necessary for you to go to the supermarket."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No era necesario que fuéramos al supermercado."}, "text": {"en": "It was not necessary for us to go to the supermarket."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No era necesario que fuerais al supermercado."}, "text": {"en": "It was not necessary for you all to go to the supermarket."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No era necesario que fueran al supermercado."}, "text": {"en": "It was not necessary for them to go to the supermarket."}},
+          "YouPluralFormal": {"sentence": {"es": "No era necesario que ustedes fueran al supermercado."}, "text": {"en": "It was not necessary for you all to go to the supermarket."}}
         }
       }
     ]

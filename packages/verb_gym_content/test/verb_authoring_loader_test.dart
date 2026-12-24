@@ -74,15 +74,97 @@ void main() {
         file.readAsStringSync(),
       );
       expect(runtime.id.value, _fileStem(file));
-      _expectTenseExamples(runtime, VerbTenseIds.presentIndicative);
-      _expectTenseExamples(runtime, VerbTenseIds.preterite);
-      _expectTenseExamples(runtime, VerbTenseIds.futureSimple);
+      for (final tense in VerbTenseIds.all) {
+        _expectTenseExamples(runtime, tense);
+      }
       for (final example in runtime.examples) {
         expect(example.text['en'], isNotEmpty);
         expect(example.text['es'], isNotEmpty);
       }
     }
   });
+  test(
+    'catalog covers all authored tense families and irregular reference forms',
+    () async {
+      final catalog = await VerbAuthoringAssetLoader(
+        bundle: _FileAssetBundle(_authoringAssetDirectory()),
+      ).loadRuntimeCatalog();
+      final examples = catalog.concepts.expand((c) => c.examples).toList();
+      expect(examples, hasLength(27090));
+      expect(
+        examples.map((e) => e.text['es']).toSet(),
+        hasLength(examples.length),
+      );
+      expect(
+        examples.where((e) => e.text['es']!.startsWith('¿')).length,
+        greaterThan(8000),
+      );
+      expect(
+        examples
+            .where(
+              (e) => RegExp(
+                r'\bno\b',
+                caseSensitive: false,
+              ).hasMatch(e.text['es']!),
+            )
+            .length,
+        greaterThan(8000),
+      );
+      expect(
+        examples.where(
+          (e) => RegExp(
+            r'\byou (is|has|was|does)\b',
+            caseSensitive: false,
+          ).hasMatch(e.text['en']!),
+        ),
+        isEmpty,
+      );
+
+      String first(String concept, String tense, String role) =>
+          catalog[VerbConceptId(concept)]!
+              .examplesByTenseAndRole[tense]![role]!
+              .first
+              .text['es']!;
+      final cases = [
+        ('return_home', 'presentIndicative', 'I', 'vuelvo'),
+        ('think_about_problem', 'presentIndicative', 'I', 'pienso'),
+        ('send_message', 'presentIndicative', 'I', 'envío'),
+        ('continue_task', 'presentIndicative', 'I', 'continúo'),
+        ('stay_home', 'futureSimple', 'I', 'me quedaré'),
+        ('believe_story', 'preterite', 'He', 'creyó'),
+        ('believe_story', 'preterite', 'You', 'creíste'),
+        ('believe_story', 'preterite', 'They', 'creyeron'),
+        ('sleep_at_night', 'preterite', 'He', 'durmió'),
+        ('drive_car', 'preterite', 'They', 'condujeron'),
+        ('return_home', 'presentPerfect', 'I', 'he vuelto'),
+        ('write_email', 'presentPerfect', 'I', 'he escrito'),
+        ('see_person', 'presentPerfect', 'I', 'he visto'),
+        ('be_from_country', 'imperfectIndicative', 'I', 'era'),
+        ('go_shopping', 'imperfectIndicative', 'We', 'íbamos'),
+        ('watch_movie', 'imperfectIndicative', 'I', 'veía'),
+        ('sleep_at_night', 'presentSubjunctive', 'We', 'durmamos'),
+        ('prefer_coffee', 'presentSubjunctive', 'We', 'prefiramos'),
+        ('start_task', 'presentSubjunctive', 'We', 'empecemos'),
+        ('tell_story', 'imperfectSubjunctive', 'We', 'contáramos'),
+        ('tell_story', 'nearFuture', 'I', 'voy a contar'),
+        ('there_is_problem', 'presentSubjunctive', 'It', 'haya'),
+        ('there_is_problem', 'presentPerfect', 'It', 'ha habido'),
+        ('there_is_problem', 'imperfectSubjunctive', 'It', 'hubiera'),
+      ];
+      for (final (concept, tense, role, form) in cases) {
+        expect(
+          first(concept, tense, role),
+          contains(form),
+          reason: '$concept $tense $role',
+        );
+      }
+      for (final example in examples) {
+        expect(example.text['es'], isNot(contains('hoy ayer')));
+        expect(example.text['es'], isNot(contains('ahora ayer')));
+        expect(example.text['es'], isNot(contains('hoy mañana')));
+      }
+    },
+  );
 }
 
 Directory _authoringAssetDirectory() {
@@ -103,11 +185,21 @@ List<String> _readAuthoringIndex(Directory directory) {
 void _expectTenseExamples(VerbRuntimeConcept runtime, String tenseId) {
   final examplesByRole = runtime.examplesByTenseAndRole[tenseId];
   expect(examplesByRole, isNotNull, reason: runtime.id.value);
-  expect(
-    examplesByRole!.values.expand((examples) => examples),
-    hasLength(9),
-    reason: '${runtime.id.value} $tenseId',
-  );
+  final expectedRoles = runtime.id.value == 'there_is_problem'
+      ? {VerbRoleIds.it}
+      : VerbRoleIds.all.difference({VerbRoleIds.it});
+  expect(examplesByRole!.keys.toSet(), expectedRoles);
+  for (final examples in examplesByRole.values) {
+    expect(
+      examples.length,
+      inInclusiveRange(3, 5),
+      reason: '${runtime.id.value} $tenseId',
+    );
+    expect(
+      examples.map((e) => e.text['es']).toSet(),
+      hasLength(examples.length),
+    );
+  }
 }
 
 Directory _findWorkspaceRoot() {

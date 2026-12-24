@@ -9,477 +9,1408 @@
     "meaning": {
       "en": {
         "short": "to have to work",
-        "description": "Practice to have to work in present, past, and future sentences."
+        "description": "Practice this meaning in varied everyday contexts and verb forms."
       },
       "es": {
         "short": "tener que trabajar",
-        "description": "Practicar tener que trabajar en frases de presente, pasado y futuro."
+        "description": "Practica este significado en situaciones cotidianas y distintas formas verbales."
       }
     }
-  },
+  }
+,
   "examples": {
     "presentIndicative": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo tengo que trabajar."
-            },
-            "text": {
-              "en": "I have to work."
-            }
-          }
+          "I": {"sentence": {"es": "Yo tengo que trabajar."}, "text": {"en": "I have to work."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú tienes que trabajar."
-            },
-            "text": {
-              "en": "You have to work."
-            }
-          }
+          "You": {"sentence": {"es": "Tú tienes que trabajar."}, "text": {"en": "You have to work."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él tiene que trabajar."
-            },
-            "text": {
-              "en": "He has to work."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella tiene que trabajar."
-            },
-            "text": {
-              "en": "She has to work."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted tiene que trabajar."
-            },
-            "text": {
-              "en": "You have to work."
-            }
-          }
+          "He": {"sentence": {"es": "Él tiene que trabajar."}, "text": {"en": "He has to work."}},
+          "She": {"sentence": {"es": "Ella tiene que trabajar."}, "text": {"en": "She has to work."}},
+          "YouFormal": {"sentence": {"es": "Usted tiene que trabajar."}, "text": {"en": "You have to work."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros tenemos que trabajar."
-            },
-            "text": {
-              "en": "We have to work."
-            }
-          }
+          "We": {"sentence": {"es": "Nosotros tenemos que trabajar."}, "text": {"en": "We have to work."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros tenéis que trabajar."
-            },
-            "text": {
-              "en": "You have to work."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Vosotros tenéis que trabajar."}, "text": {"en": "You all have to work."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos tienen que trabajar."
-            },
-            "text": {
-              "en": "They have to work."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes tienen que trabajar."
-            },
-            "text": {
-              "en": "You have to work."
-            }
-          }
+          "They": {"sentence": {"es": "Ellos tienen que trabajar."}, "text": {"en": "They have to work."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes tienen que trabajar."}, "text": {"en": "You all have to work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Tengo que estudiar."}, "text": {"en": "I have to study."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Tienes que estudiar?"}, "text": {"en": "Do you have to study?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él tiene que estudiar?"}, "text": {"en": "Does he have to study?"}},
+          "She": {"sentence": {"es": "¿Ella tiene que estudiar?"}, "text": {"en": "Does she have to study?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted tiene que estudiar?"}, "text": {"en": "Do you have to study?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Tenemos que estudiar?"}, "text": {"en": "Do we have to study?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Tenéis que estudiar?"}, "text": {"en": "Do you all have to study?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Tienen que estudiar?"}, "text": {"en": "Do they have to study?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes tienen que estudiar?"}, "text": {"en": "Do you all have to study?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No tengo que salir temprano."}, "text": {"en": "I do not have to leave early."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No tienes que salir temprano."}, "text": {"en": "You do not have to leave early."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él no tiene que salir temprano."}, "text": {"en": "He does not have to leave early."}},
+          "She": {"sentence": {"es": "Ella no tiene que salir temprano."}, "text": {"en": "She does not have to leave early."}},
+          "YouFormal": {"sentence": {"es": "Usted no tiene que salir temprano."}, "text": {"en": "You do not have to leave early."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No tenemos que salir temprano."}, "text": {"en": "We do not have to leave early."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No tenéis que salir temprano."}, "text": {"en": "You all do not have to leave early."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No tienen que salir temprano."}, "text": {"en": "They do not have to leave early."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes no tienen que salir temprano."}, "text": {"en": "You all do not have to leave early."}}
+        }
+      }
+    ],
+    "presentPerfect": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Últimamente, yo he tenido que trabajar."}, "text": {"en": "Lately, I have had to work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Hoy, tú has tenido que trabajar."}, "text": {"en": "Today, you have had to work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Esta semana, él ha tenido que trabajar."}, "text": {"en": "This week, he has had to work."}},
+          "She": {"sentence": {"es": "Esta mañana, ella ha tenido que trabajar."}, "text": {"en": "This morning, she has had to work."}},
+          "YouFormal": {"sentence": {"es": "Últimamente, usted ha tenido que trabajar."}, "text": {"en": "Lately, you have had to work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Hoy, nosotros hemos tenido que trabajar."}, "text": {"en": "Today, we have had to work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta semana, vosotros habéis tenido que trabajar."}, "text": {"en": "This week, you all have had to work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Esta mañana, ellos han tenido que trabajar."}, "text": {"en": "This morning, they have had to work."}},
+          "YouPluralFormal": {"sentence": {"es": "Últimamente, ustedes han tenido que trabajar."}, "text": {"en": "Lately, you all have had to work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Hoy, he tenido que estudiar."}, "text": {"en": "Today, I have had to study."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Has tenido que estudiar esta semana?"}, "text": {"en": "Have you had to study this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él ha tenido que estudiar esta mañana?"}, "text": {"en": "Has he had to study this morning?"}},
+          "She": {"sentence": {"es": "¿Ella ha tenido que estudiar últimamente?"}, "text": {"en": "Has she had to study lately?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted ha tenido que estudiar hoy?"}, "text": {"en": "Have you had to study today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Hemos tenido que estudiar esta semana?"}, "text": {"en": "Have we had to study this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Habéis tenido que estudiar esta mañana?"}, "text": {"en": "Have you all had to study this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Han tenido que estudiar últimamente?"}, "text": {"en": "Have they had to study lately?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes han tenido que estudiar hoy?"}, "text": {"en": "Have you all had to study today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todavía no he tenido que salir temprano."}, "text": {"en": "I have not had to leave early yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todavía no has tenido que salir temprano."}, "text": {"en": "You have not had to leave early yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él todavía no ha tenido que salir temprano."}, "text": {"en": "He has not had to leave early yet."}},
+          "She": {"sentence": {"es": "Ella todavía no ha tenido que salir temprano."}, "text": {"en": "She has not had to leave early yet."}},
+          "YouFormal": {"sentence": {"es": "Usted todavía no ha tenido que salir temprano."}, "text": {"en": "You have not had to leave early yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todavía no hemos tenido que salir temprano."}, "text": {"en": "We have not had to leave early yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todavía no habéis tenido que salir temprano."}, "text": {"en": "You all have not had to leave early yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todavía no han tenido que salir temprano."}, "text": {"en": "They have not had to leave early yet."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes todavía no han tenido que salir temprano."}, "text": {"en": "You all have not had to leave early yet."}}
         }
       }
     ],
     "preterite": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo tuve que trabajar ayer."
-            },
-            "text": {
-              "en": "I had to work yesterday."
-            }
-          }
+          "I": {"sentence": {"es": "Anoche, yo tuve que trabajar."}, "text": {"en": "Last night, I had to work."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú tuviste que trabajar ayer."
-            },
-            "text": {
-              "en": "You had to work yesterday."
-            }
-          }
+          "You": {"sentence": {"es": "Ayer, tú tuviste que trabajar."}, "text": {"en": "Yesterday, you had to work."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él tuvo que trabajar ayer."
-            },
-            "text": {
-              "en": "He had to work yesterday."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella tuvo que trabajar ayer."
-            },
-            "text": {
-              "en": "She had to work yesterday."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted tuvo que trabajar ayer."
-            },
-            "text": {
-              "en": "You had to work yesterday."
-            }
-          }
+          "He": {"sentence": {"es": "El lunes pasado, él tuvo que trabajar."}, "text": {"en": "Last Monday, he had to work."}},
+          "She": {"sentence": {"es": "La semana pasada, ella tuvo que trabajar."}, "text": {"en": "Last week, she had to work."}},
+          "YouFormal": {"sentence": {"es": "Hace dos días, usted tuvo que trabajar."}, "text": {"en": "Two days ago, you had to work."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros tuvimos que trabajar ayer."
-            },
-            "text": {
-              "en": "We had to work yesterday."
-            }
-          }
+          "We": {"sentence": {"es": "El otro día, nosotros tuvimos que trabajar."}, "text": {"en": "The other day, we had to work."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros tuvisteis que trabajar ayer."
-            },
-            "text": {
-              "en": "You had to work yesterday."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Anoche, vosotros tuvisteis que trabajar."}, "text": {"en": "Last night, you all had to work."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos tuvieron que trabajar ayer."
-            },
-            "text": {
-              "en": "They had to work yesterday."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes tuvieron que trabajar ayer."
-            },
-            "text": {
-              "en": "You had to work yesterday."
-            }
-          }
+          "They": {"sentence": {"es": "Ayer, ellos tuvieron que trabajar."}, "text": {"en": "Yesterday, they had to work."}},
+          "YouPluralFormal": {"sentence": {"es": "El lunes pasado, ustedes tuvieron que trabajar."}, "text": {"en": "Last Monday, you all had to work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Ayer, tuve que estudiar."}, "text": {"en": "Yesterday, I had to study."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Tuviste que estudiar el lunes pasado?"}, "text": {"en": "Did you have to study last Monday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él tuvo que estudiar la semana pasada?"}, "text": {"en": "Did he have to study last week?"}},
+          "She": {"sentence": {"es": "¿Ella tuvo que estudiar hace dos días?"}, "text": {"en": "Did she have to study two days ago?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted tuvo que estudiar el otro día?"}, "text": {"en": "Did you have to study the other day?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Tuvimos que estudiar anoche?"}, "text": {"en": "Did we have to study last night?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Tuvisteis que estudiar ayer?"}, "text": {"en": "Did you all have to study yesterday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Tuvieron que estudiar el lunes pasado?"}, "text": {"en": "Did they have to study last Monday?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes tuvieron que estudiar la semana pasada?"}, "text": {"en": "Did you all have to study last week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "El lunes pasado, no tuve que salir temprano."}, "text": {"en": "Last Monday, I did not have to leave early."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "La semana pasada, no tuviste que salir temprano."}, "text": {"en": "Last week, you did not have to leave early."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Hace dos días, él no tuvo que salir temprano."}, "text": {"en": "Two days ago, he did not have to leave early."}},
+          "She": {"sentence": {"es": "El otro día, ella no tuvo que salir temprano."}, "text": {"en": "The other day, she did not have to leave early."}},
+          "YouFormal": {"sentence": {"es": "Anoche, usted no tuvo que salir temprano."}, "text": {"en": "Last night, you did not have to leave early."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Ayer, no tuvimos que salir temprano."}, "text": {"en": "Yesterday, we did not have to leave early."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "El lunes pasado, no tuvisteis que salir temprano."}, "text": {"en": "Last Monday, you all did not have to leave early."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "La semana pasada, no tuvieron que salir temprano."}, "text": {"en": "Last week, they did not have to leave early."}},
+          "YouPluralFormal": {"sentence": {"es": "Hace dos días, ustedes no tuvieron que salir temprano."}, "text": {"en": "Two days ago, you all did not have to leave early."}}
+        }
+      }
+    ],
+    "imperfectIndicative": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todos los días en aquella época, yo tenía que trabajar."}, "text": {"en": "Every day back then, I had to work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Antes, tú tenías que trabajar."}, "text": {"en": "In the past, you had to work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En aquella época, él tenía que trabajar."}, "text": {"en": "Back then, he had to work."}},
+          "She": {"sentence": {"es": "Por aquel entonces, ella tenía que trabajar."}, "text": {"en": "At that time, she had to work."}},
+          "YouFormal": {"sentence": {"es": "Todos los días en aquella época, usted tenía que trabajar."}, "text": {"en": "Every day back then, you had to work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Antes, nosotros teníamos que trabajar."}, "text": {"en": "In the past, we had to work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En aquella época, vosotros teníais que trabajar."}, "text": {"en": "Back then, you all had to work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Por aquel entonces, ellos tenían que trabajar."}, "text": {"en": "At that time, they had to work."}},
+          "YouPluralFormal": {"sentence": {"es": "Todos los días en aquella época, ustedes tenían que trabajar."}, "text": {"en": "Every day back then, you all had to work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Antes, tenía que estudiar."}, "text": {"en": "In the past, I had to study."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Tenías que estudiar en aquella época?"}, "text": {"en": "Did you have to study back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él tenía que estudiar por aquel entonces?"}, "text": {"en": "Did he have to study at that time?"}},
+          "She": {"sentence": {"es": "¿Ella tenía que estudiar todos los días en aquella época?"}, "text": {"en": "Did she have to study every day back then?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted tenía que estudiar antes?"}, "text": {"en": "Did you have to study in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Teníamos que estudiar en aquella época?"}, "text": {"en": "Did we have to study back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Teníais que estudiar por aquel entonces?"}, "text": {"en": "Did you all have to study at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Tenían que estudiar todos los días en aquella época?"}, "text": {"en": "Did they have to study every day back then?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes tenían que estudiar antes?"}, "text": {"en": "Did you all have to study in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En aquella época, no tenía que salir temprano."}, "text": {"en": "Back then, I did not have to leave early."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Por aquel entonces, no tenías que salir temprano."}, "text": {"en": "At that time, you did not have to leave early."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Todos los días en aquella época, él no tenía que salir temprano."}, "text": {"en": "Every day back then, he did not have to leave early."}},
+          "She": {"sentence": {"es": "Antes, ella no tenía que salir temprano."}, "text": {"en": "In the past, she did not have to leave early."}},
+          "YouFormal": {"sentence": {"es": "En aquella época, usted no tenía que salir temprano."}, "text": {"en": "Back then, you did not have to leave early."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Por aquel entonces, no teníamos que salir temprano."}, "text": {"en": "At that time, we did not have to leave early."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todos los días en aquella época, no teníais que salir temprano."}, "text": {"en": "Every day back then, you all did not have to leave early."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Antes, no tenían que salir temprano."}, "text": {"en": "In the past, they did not have to leave early."}},
+          "YouPluralFormal": {"sentence": {"es": "En aquella época, ustedes no tenían que salir temprano."}, "text": {"en": "Back then, you all did not have to leave early."}}
+        }
+      }
+    ],
+    "nearFuture": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Este fin de semana, yo voy a tener que trabajar."}, "text": {"en": "This weekend, I am going to have to work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En unos minutos, tú vas a tener que trabajar."}, "text": {"en": "In a few minutes, you are going to have to work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Mañana, él va a tener que trabajar."}, "text": {"en": "Tomorrow, he is going to have to work."}},
+          "She": {"sentence": {"es": "Esta tarde, ella va a tener que trabajar."}, "text": {"en": "This afternoon, she is going to have to work."}},
+          "YouFormal": {"sentence": {"es": "Dentro de un rato, usted va a tener que trabajar."}, "text": {"en": "In a little while, you are going to have to work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Este fin de semana, nosotros vamos a tener que trabajar."}, "text": {"en": "This weekend, we are going to have to work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En unos minutos, vosotros vais a tener que trabajar."}, "text": {"en": "In a few minutes, you all are going to have to work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Mañana, ellos van a tener que trabajar."}, "text": {"en": "Tomorrow, they are going to have to work."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta tarde, ustedes van a tener que trabajar."}, "text": {"en": "This afternoon, you all are going to have to work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En unos minutos, voy a tener que estudiar."}, "text": {"en": "In a few minutes, I am going to have to study."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Vas a tener que estudiar mañana?"}, "text": {"en": "Are you going to have to study tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él va a tener que estudiar esta tarde?"}, "text": {"en": "Is he going to have to study this afternoon?"}},
+          "She": {"sentence": {"es": "¿Ella va a tener que estudiar dentro de un rato?"}, "text": {"en": "Is she going to have to study in a little while?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted va a tener que estudiar este fin de semana?"}, "text": {"en": "Are you going to have to study this weekend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Vamos a tener que estudiar en unos minutos?"}, "text": {"en": "Are we going to have to study in a few minutes?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Vais a tener que estudiar mañana?"}, "text": {"en": "Are you all going to have to study tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Van a tener que estudiar esta tarde?"}, "text": {"en": "Are they going to have to study this afternoon?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes van a tener que estudiar dentro de un rato?"}, "text": {"en": "Are you all going to have to study in a little while?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Mañana, no voy a tener que salir temprano."}, "text": {"en": "Tomorrow, I am not going to have to leave early."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Esta tarde, no vas a tener que salir temprano."}, "text": {"en": "This afternoon, you are not going to have to leave early."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Dentro de un rato, él no va a tener que salir temprano."}, "text": {"en": "In a little while, he is not going to have to leave early."}},
+          "She": {"sentence": {"es": "Este fin de semana, ella no va a tener que salir temprano."}, "text": {"en": "This weekend, she is not going to have to leave early."}},
+          "YouFormal": {"sentence": {"es": "En unos minutos, usted no va a tener que salir temprano."}, "text": {"en": "In a few minutes, you are not going to have to leave early."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Mañana, no vamos a tener que salir temprano."}, "text": {"en": "Tomorrow, we are not going to have to leave early."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta tarde, no vais a tener que salir temprano."}, "text": {"en": "This afternoon, you all are not going to have to leave early."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Dentro de un rato, no van a tener que salir temprano."}, "text": {"en": "In a little while, they are not going to have to leave early."}},
+          "YouPluralFormal": {"sentence": {"es": "Este fin de semana, ustedes no van a tener que salir temprano."}, "text": {"en": "This weekend, you all are not going to have to leave early."}}
         }
       }
     ],
     "futureSimple": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo tendré que trabajar mañana."
-            },
-            "text": {
-              "en": "I will have to work tomorrow."
-            }
-          }
+          "I": {"sentence": {"es": "Más tarde, yo tendré que trabajar."}, "text": {"en": "Later, I will have to work."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú tendrás que trabajar mañana."
-            },
-            "text": {
-              "en": "You will have to work tomorrow."
-            }
-          }
+          "You": {"sentence": {"es": "Dentro de dos días, tú tendrás que trabajar."}, "text": {"en": "In two days, you will have to work."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él tendrá que trabajar mañana."
-            },
-            "text": {
-              "en": "He will have to work tomorrow."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella tendrá que trabajar mañana."
-            },
-            "text": {
-              "en": "She will have to work tomorrow."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted tendrá que trabajar mañana."
-            },
-            "text": {
-              "en": "You will have to work tomorrow."
-            }
-          }
+          "He": {"sentence": {"es": "Esta noche, él tendrá que trabajar."}, "text": {"en": "Tonight, he will have to work."}},
+          "She": {"sentence": {"es": "Mañana, ella tendrá que trabajar."}, "text": {"en": "Tomorrow, she will have to work."}},
+          "YouFormal": {"sentence": {"es": "La semana que viene, usted tendrá que trabajar."}, "text": {"en": "Next week, you will have to work."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros tendremos que trabajar mañana."
-            },
-            "text": {
-              "en": "We will have to work tomorrow."
-            }
-          }
+          "We": {"sentence": {"es": "Más tarde, nosotros tendremos que trabajar."}, "text": {"en": "Later, we will have to work."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros tendréis que trabajar mañana."
-            },
-            "text": {
-              "en": "You will have to work tomorrow."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Dentro de dos días, vosotros tendréis que trabajar."}, "text": {"en": "In two days, you all will have to work."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos tendrán que trabajar mañana."
-            },
-            "text": {
-              "en": "They will have to work tomorrow."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes tendrán que trabajar mañana."
-            },
-            "text": {
-              "en": "You will have to work tomorrow."
-            }
-          }
+          "They": {"sentence": {"es": "Esta noche, ellos tendrán que trabajar."}, "text": {"en": "Tonight, they will have to work."}},
+          "YouPluralFormal": {"sentence": {"es": "Mañana, ustedes tendrán que trabajar."}, "text": {"en": "Tomorrow, you all will have to work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Dentro de dos días, tendré que estudiar."}, "text": {"en": "In two days, I will have to study."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Tendrás que estudiar esta noche?"}, "text": {"en": "Will you have to study tonight?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él tendrá que estudiar mañana?"}, "text": {"en": "Will he have to study tomorrow?"}},
+          "She": {"sentence": {"es": "¿Ella tendrá que estudiar la semana que viene?"}, "text": {"en": "Will she have to study next week?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted tendrá que estudiar más tarde?"}, "text": {"en": "Will you have to study later?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Tendremos que estudiar dentro de dos días?"}, "text": {"en": "Will we have to study in two days?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Tendréis que estudiar esta noche?"}, "text": {"en": "Will you all have to study tonight?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Tendrán que estudiar mañana?"}, "text": {"en": "Will they have to study tomorrow?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes tendrán que estudiar la semana que viene?"}, "text": {"en": "Will you all have to study next week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta noche, no tendré que salir temprano."}, "text": {"en": "Tonight, I will not have to leave early."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Mañana, no tendrás que salir temprano."}, "text": {"en": "Tomorrow, you will not have to leave early."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "La semana que viene, él no tendrá que salir temprano."}, "text": {"en": "Next week, he will not have to leave early."}},
+          "She": {"sentence": {"es": "Más tarde, ella no tendrá que salir temprano."}, "text": {"en": "Later, she will not have to leave early."}},
+          "YouFormal": {"sentence": {"es": "Dentro de dos días, usted no tendrá que salir temprano."}, "text": {"en": "In two days, you will not have to leave early."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Esta noche, no tendremos que salir temprano."}, "text": {"en": "Tonight, we will not have to leave early."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Mañana, no tendréis que salir temprano."}, "text": {"en": "Tomorrow, you all will not have to leave early."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "La semana que viene, no tendrán que salir temprano."}, "text": {"en": "Next week, they will not have to leave early."}},
+          "YouPluralFormal": {"sentence": {"es": "Más tarde, ustedes no tendrán que salir temprano."}, "text": {"en": "Later, you all will not have to leave early."}}
+        }
+      }
+    ],
+    "conditionalSimple": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Con más tiempo, yo tendría que trabajar."}, "text": {"en": "With more time, I would have to work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En ese caso, tú tendrías que trabajar."}, "text": {"en": "In that case, you would have to work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Si fuera posible, él tendría que trabajar."}, "text": {"en": "If possible, he would have to work."}},
+          "She": {"sentence": {"es": "Con más tiempo, ella tendría que trabajar."}, "text": {"en": "With more time, she would have to work."}},
+          "YouFormal": {"sentence": {"es": "En ese caso, usted tendría que trabajar."}, "text": {"en": "In that case, you would have to work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Si fuera posible, nosotros tendríamos que trabajar."}, "text": {"en": "If possible, we would have to work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Con más tiempo, vosotros tendríais que trabajar."}, "text": {"en": "With more time, you all would have to work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En ese caso, ellos tendrían que trabajar."}, "text": {"en": "In that case, they would have to work."}},
+          "YouPluralFormal": {"sentence": {"es": "Si fuera posible, ustedes tendrían que trabajar."}, "text": {"en": "If possible, you all would have to work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En ese caso, tendría que estudiar."}, "text": {"en": "In that case, I would have to study."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Tendrías que estudiar si fuera posible?"}, "text": {"en": "Would you have to study if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él tendría que estudiar con más tiempo?"}, "text": {"en": "Would he have to study with more time?"}},
+          "She": {"sentence": {"es": "¿Ella tendría que estudiar en ese caso?"}, "text": {"en": "Would she have to study in that case?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted tendría que estudiar si fuera posible?"}, "text": {"en": "Would you have to study if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Tendríamos que estudiar con más tiempo?"}, "text": {"en": "Would we have to study with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Tendríais que estudiar en ese caso?"}, "text": {"en": "Would you all have to study in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Tendrían que estudiar si fuera posible?"}, "text": {"en": "Would they have to study if possible?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes tendrían que estudiar con más tiempo?"}, "text": {"en": "Would you all have to study with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Si fuera posible, no tendría que salir temprano."}, "text": {"en": "If possible, I would not have to leave early."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Con más tiempo, no tendrías que salir temprano."}, "text": {"en": "With more time, you would not have to leave early."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En ese caso, él no tendría que salir temprano."}, "text": {"en": "In that case, he would not have to leave early."}},
+          "She": {"sentence": {"es": "Si fuera posible, ella no tendría que salir temprano."}, "text": {"en": "If possible, she would not have to leave early."}},
+          "YouFormal": {"sentence": {"es": "Con más tiempo, usted no tendría que salir temprano."}, "text": {"en": "With more time, you would not have to leave early."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En ese caso, no tendríamos que salir temprano."}, "text": {"en": "In that case, we would not have to leave early."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Si fuera posible, no tendríais que salir temprano."}, "text": {"en": "If possible, you all would not have to leave early."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Con más tiempo, no tendrían que salir temprano."}, "text": {"en": "With more time, they would not have to leave early."}},
+          "YouPluralFormal": {"sentence": {"es": "En ese caso, ustedes no tendrían que salir temprano."}, "text": {"en": "In that case, you all would not have to leave early."}}
+        }
+      }
+    ],
+    "presentSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Es importante que yo tenga que trabajar."}, "text": {"en": "It is important for me to have to work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Es importante que tú tengas que trabajar."}, "text": {"en": "It is important for you to have to work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Es importante que él tenga que trabajar."}, "text": {"en": "It is important for him to have to work."}},
+          "She": {"sentence": {"es": "Es importante que ella tenga que trabajar."}, "text": {"en": "It is important for her to have to work."}},
+          "YouFormal": {"sentence": {"es": "Es importante que usted tenga que trabajar."}, "text": {"en": "It is important for you to have to work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Es importante que nosotros tengamos que trabajar."}, "text": {"en": "It is important for us to have to work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Es importante que vosotros tengáis que trabajar."}, "text": {"en": "It is important for you all to have to work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Es importante que ellos tengan que trabajar."}, "text": {"en": "It is important for them to have to work."}},
+          "YouPluralFormal": {"sentence": {"es": "Es importante que ustedes tengan que trabajar."}, "text": {"en": "It is important for you all to have to work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Es necesario que tenga que estudiar?"}, "text": {"en": "Is it necessary for me to have to study?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Es necesario que tengas que estudiar?"}, "text": {"en": "Is it necessary for you to have to study?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Es necesario que él tenga que estudiar?"}, "text": {"en": "Is it necessary for him to have to study?"}},
+          "She": {"sentence": {"es": "¿Es necesario que ella tenga que estudiar?"}, "text": {"en": "Is it necessary for her to have to study?"}},
+          "YouFormal": {"sentence": {"es": "¿Es necesario que usted tenga que estudiar?"}, "text": {"en": "Is it necessary for you to have to study?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Es necesario que tengamos que estudiar?"}, "text": {"en": "Is it necessary for us to have to study?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Es necesario que tengáis que estudiar?"}, "text": {"en": "Is it necessary for you all to have to study?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Es necesario que tengan que estudiar?"}, "text": {"en": "Is it necessary for them to have to study?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Es necesario que ustedes tengan que estudiar?"}, "text": {"en": "Is it necessary for you all to have to study?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No es necesario que tenga que salir temprano."}, "text": {"en": "It is not necessary for me to have to leave early."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No es necesario que tengas que salir temprano."}, "text": {"en": "It is not necessary for you to have to leave early."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No es necesario que él tenga que salir temprano."}, "text": {"en": "It is not necessary for him to have to leave early."}},
+          "She": {"sentence": {"es": "No es necesario que ella tenga que salir temprano."}, "text": {"en": "It is not necessary for her to have to leave early."}},
+          "YouFormal": {"sentence": {"es": "No es necesario que usted tenga que salir temprano."}, "text": {"en": "It is not necessary for you to have to leave early."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No es necesario que tengamos que salir temprano."}, "text": {"en": "It is not necessary for us to have to leave early."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No es necesario que tengáis que salir temprano."}, "text": {"en": "It is not necessary for you all to have to leave early."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No es necesario que tengan que salir temprano."}, "text": {"en": "It is not necessary for them to have to leave early."}},
+          "YouPluralFormal": {"sentence": {"es": "No es necesario que ustedes tengan que salir temprano."}, "text": {"en": "It is not necessary for you all to have to leave early."}}
+        }
+      }
+    ],
+    "imperfectSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Era importante que yo tuviera que trabajar."}, "text": {"en": "It was important for me to have to work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Era importante que tú tuvieras que trabajar."}, "text": {"en": "It was important for you to have to work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Era importante que él tuviera que trabajar."}, "text": {"en": "It was important for him to have to work."}},
+          "She": {"sentence": {"es": "Era importante que ella tuviera que trabajar."}, "text": {"en": "It was important for her to have to work."}},
+          "YouFormal": {"sentence": {"es": "Era importante que usted tuviera que trabajar."}, "text": {"en": "It was important for you to have to work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Era importante que nosotros tuviéramos que trabajar."}, "text": {"en": "It was important for us to have to work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Era importante que vosotros tuvierais que trabajar."}, "text": {"en": "It was important for you all to have to work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Era importante que ellos tuvieran que trabajar."}, "text": {"en": "It was important for them to have to work."}},
+          "YouPluralFormal": {"sentence": {"es": "Era importante que ustedes tuvieran que trabajar."}, "text": {"en": "It was important for you all to have to work."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Era necesario que tuviera que estudiar?"}, "text": {"en": "Was it necessary for me to have to study?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Era necesario que tuvieras que estudiar?"}, "text": {"en": "Was it necessary for you to have to study?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Era necesario que él tuviera que estudiar?"}, "text": {"en": "Was it necessary for him to have to study?"}},
+          "She": {"sentence": {"es": "¿Era necesario que ella tuviera que estudiar?"}, "text": {"en": "Was it necessary for her to have to study?"}},
+          "YouFormal": {"sentence": {"es": "¿Era necesario que usted tuviera que estudiar?"}, "text": {"en": "Was it necessary for you to have to study?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Era necesario que tuviéramos que estudiar?"}, "text": {"en": "Was it necessary for us to have to study?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Era necesario que tuvierais que estudiar?"}, "text": {"en": "Was it necessary for you all to have to study?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Era necesario que tuvieran que estudiar?"}, "text": {"en": "Was it necessary for them to have to study?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Era necesario que ustedes tuvieran que estudiar?"}, "text": {"en": "Was it necessary for you all to have to study?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No era necesario que tuviera que salir temprano."}, "text": {"en": "It was not necessary for me to have to leave early."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No era necesario que tuvieras que salir temprano."}, "text": {"en": "It was not necessary for you to have to leave early."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No era necesario que él tuviera que salir temprano."}, "text": {"en": "It was not necessary for him to have to leave early."}},
+          "She": {"sentence": {"es": "No era necesario que ella tuviera que salir temprano."}, "text": {"en": "It was not necessary for her to have to leave early."}},
+          "YouFormal": {"sentence": {"es": "No era necesario que usted tuviera que salir temprano."}, "text": {"en": "It was not necessary for you to have to leave early."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No era necesario que tuviéramos que salir temprano."}, "text": {"en": "It was not necessary for us to have to leave early."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No era necesario que tuvierais que salir temprano."}, "text": {"en": "It was not necessary for you all to have to leave early."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No era necesario que tuvieran que salir temprano."}, "text": {"en": "It was not necessary for them to have to leave early."}},
+          "YouPluralFormal": {"sentence": {"es": "No era necesario que ustedes tuvieran que salir temprano."}, "text": {"en": "It was not necessary for you all to have to leave early."}}
         }
       }
     ]

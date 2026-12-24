@@ -9,477 +9,1408 @@
     "meaning": {
       "en": {
         "short": "to have money",
-        "description": "Practice to have money in present, past, and future sentences."
+        "description": "Practice this meaning in varied everyday contexts and verb forms."
       },
       "es": {
         "short": "tener dinero",
-        "description": "Practicar tener dinero en frases de presente, pasado y futuro."
+        "description": "Practica este significado en situaciones cotidianas y distintas formas verbales."
       }
     }
-  },
+  }
+,
   "examples": {
     "presentIndicative": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo tengo dinero."
-            },
-            "text": {
-              "en": "I have money."
-            }
-          }
+          "I": {"sentence": {"es": "Yo tengo dinero."}, "text": {"en": "I have money."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú tienes dinero."
-            },
-            "text": {
-              "en": "You have money."
-            }
-          }
+          "You": {"sentence": {"es": "Tú tienes dinero."}, "text": {"en": "You have money."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él tiene dinero."
-            },
-            "text": {
-              "en": "He has money."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella tiene dinero."
-            },
-            "text": {
-              "en": "She has money."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted tiene dinero."
-            },
-            "text": {
-              "en": "You have money."
-            }
-          }
+          "He": {"sentence": {"es": "Él tiene dinero."}, "text": {"en": "He has money."}},
+          "She": {"sentence": {"es": "Ella tiene dinero."}, "text": {"en": "She has money."}},
+          "YouFormal": {"sentence": {"es": "Usted tiene dinero."}, "text": {"en": "You have money."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros tenemos dinero."
-            },
-            "text": {
-              "en": "We have money."
-            }
-          }
+          "We": {"sentence": {"es": "Nosotros tenemos dinero."}, "text": {"en": "We have money."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros tenéis dinero."
-            },
-            "text": {
-              "en": "You have money."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Vosotros tenéis dinero."}, "text": {"en": "You all have money."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos tienen dinero."
-            },
-            "text": {
-              "en": "They have money."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes tienen dinero."
-            },
-            "text": {
-              "en": "You have money."
-            }
-          }
+          "They": {"sentence": {"es": "Ellos tienen dinero."}, "text": {"en": "They have money."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes tienen dinero."}, "text": {"en": "You all have money."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Tengo suficiente dinero."}, "text": {"en": "I have enough money."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Tienes suficiente dinero?"}, "text": {"en": "Do you have enough money?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él tiene suficiente dinero?"}, "text": {"en": "Does he have enough money?"}},
+          "She": {"sentence": {"es": "¿Ella tiene suficiente dinero?"}, "text": {"en": "Does she have enough money?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted tiene suficiente dinero?"}, "text": {"en": "Do you have enough money?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Tenemos suficiente dinero?"}, "text": {"en": "Do we have enough money?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Tenéis suficiente dinero?"}, "text": {"en": "Do you all have enough money?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Tienen suficiente dinero?"}, "text": {"en": "Do they have enough money?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes tienen suficiente dinero?"}, "text": {"en": "Do you all have enough money?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No tengo dinero en efectivo."}, "text": {"en": "I do not have any cash."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No tienes dinero en efectivo."}, "text": {"en": "You do not have any cash."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él no tiene dinero en efectivo."}, "text": {"en": "He does not have any cash."}},
+          "She": {"sentence": {"es": "Ella no tiene dinero en efectivo."}, "text": {"en": "She does not have any cash."}},
+          "YouFormal": {"sentence": {"es": "Usted no tiene dinero en efectivo."}, "text": {"en": "You do not have any cash."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No tenemos dinero en efectivo."}, "text": {"en": "We do not have any cash."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No tenéis dinero en efectivo."}, "text": {"en": "You all do not have any cash."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No tienen dinero en efectivo."}, "text": {"en": "They do not have any cash."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes no tienen dinero en efectivo."}, "text": {"en": "You all do not have any cash."}}
+        }
+      }
+    ],
+    "presentPerfect": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta mañana, yo he tenido dinero."}, "text": {"en": "This morning, I have had money."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Últimamente, tú has tenido dinero."}, "text": {"en": "Lately, you have had money."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Hoy, él ha tenido dinero."}, "text": {"en": "Today, he has had money."}},
+          "She": {"sentence": {"es": "Esta semana, ella ha tenido dinero."}, "text": {"en": "This week, she has had money."}},
+          "YouFormal": {"sentence": {"es": "Esta mañana, usted ha tenido dinero."}, "text": {"en": "This morning, you have had money."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Últimamente, nosotros hemos tenido dinero."}, "text": {"en": "Lately, we have had money."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Hoy, vosotros habéis tenido dinero."}, "text": {"en": "Today, you all have had money."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Esta semana, ellos han tenido dinero."}, "text": {"en": "This week, they have had money."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta mañana, ustedes han tenido dinero."}, "text": {"en": "This morning, you all have had money."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Últimamente, he tenido suficiente dinero."}, "text": {"en": "Lately, I have had enough money."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Has tenido suficiente dinero hoy?"}, "text": {"en": "Have you had enough money today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él ha tenido suficiente dinero esta semana?"}, "text": {"en": "Has he had enough money this week?"}},
+          "She": {"sentence": {"es": "¿Ella ha tenido suficiente dinero esta mañana?"}, "text": {"en": "Has she had enough money this morning?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted ha tenido suficiente dinero últimamente?"}, "text": {"en": "Have you had enough money lately?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Hemos tenido suficiente dinero hoy?"}, "text": {"en": "Have we had enough money today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Habéis tenido suficiente dinero esta semana?"}, "text": {"en": "Have you all had enough money this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Han tenido suficiente dinero esta mañana?"}, "text": {"en": "Have they had enough money this morning?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes han tenido suficiente dinero últimamente?"}, "text": {"en": "Have you all had enough money lately?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todavía no he tenido dinero en efectivo."}, "text": {"en": "I have not had any cash yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todavía no has tenido dinero en efectivo."}, "text": {"en": "You have not had any cash yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él todavía no ha tenido dinero en efectivo."}, "text": {"en": "He has not had any cash yet."}},
+          "She": {"sentence": {"es": "Ella todavía no ha tenido dinero en efectivo."}, "text": {"en": "She has not had any cash yet."}},
+          "YouFormal": {"sentence": {"es": "Usted todavía no ha tenido dinero en efectivo."}, "text": {"en": "You have not had any cash yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todavía no hemos tenido dinero en efectivo."}, "text": {"en": "We have not had any cash yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todavía no habéis tenido dinero en efectivo."}, "text": {"en": "You all have not had any cash yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todavía no han tenido dinero en efectivo."}, "text": {"en": "They have not had any cash yet."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes todavía no han tenido dinero en efectivo."}, "text": {"en": "You all have not had any cash yet."}}
         }
       }
     ],
     "preterite": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo tuve dinero ayer."
-            },
-            "text": {
-              "en": "I had money yesterday."
-            }
-          }
+          "I": {"sentence": {"es": "El otro día, yo tuve dinero."}, "text": {"en": "The other day, I had money."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú tuviste dinero ayer."
-            },
-            "text": {
-              "en": "You had money yesterday."
-            }
-          }
+          "You": {"sentence": {"es": "Anoche, tú tuviste dinero."}, "text": {"en": "Last night, you had money."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él tuvo dinero ayer."
-            },
-            "text": {
-              "en": "He had money yesterday."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella tuvo dinero ayer."
-            },
-            "text": {
-              "en": "She had money yesterday."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted tuvo dinero ayer."
-            },
-            "text": {
-              "en": "You had money yesterday."
-            }
-          }
+          "He": {"sentence": {"es": "Ayer, él tuvo dinero."}, "text": {"en": "Yesterday, he had money."}},
+          "She": {"sentence": {"es": "El lunes pasado, ella tuvo dinero."}, "text": {"en": "Last Monday, she had money."}},
+          "YouFormal": {"sentence": {"es": "La semana pasada, usted tuvo dinero."}, "text": {"en": "Last week, you had money."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros tuvimos dinero ayer."
-            },
-            "text": {
-              "en": "We had money yesterday."
-            }
-          }
+          "We": {"sentence": {"es": "Hace dos días, nosotros tuvimos dinero."}, "text": {"en": "Two days ago, we had money."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros tuvisteis dinero ayer."
-            },
-            "text": {
-              "en": "You had money yesterday."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "El otro día, vosotros tuvisteis dinero."}, "text": {"en": "The other day, you all had money."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos tuvieron dinero ayer."
-            },
-            "text": {
-              "en": "They had money yesterday."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes tuvieron dinero ayer."
-            },
-            "text": {
-              "en": "You had money yesterday."
-            }
-          }
+          "They": {"sentence": {"es": "Anoche, ellos tuvieron dinero."}, "text": {"en": "Last night, they had money."}},
+          "YouPluralFormal": {"sentence": {"es": "Ayer, ustedes tuvieron dinero."}, "text": {"en": "Yesterday, you all had money."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Anoche, tuve suficiente dinero."}, "text": {"en": "Last night, I had enough money."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Tuviste suficiente dinero ayer?"}, "text": {"en": "Did you have enough money yesterday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él tuvo suficiente dinero el lunes pasado?"}, "text": {"en": "Did he have enough money last Monday?"}},
+          "She": {"sentence": {"es": "¿Ella tuvo suficiente dinero la semana pasada?"}, "text": {"en": "Did she have enough money last week?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted tuvo suficiente dinero hace dos días?"}, "text": {"en": "Did you have enough money two days ago?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Tuvimos suficiente dinero el otro día?"}, "text": {"en": "Did we have enough money the other day?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Tuvisteis suficiente dinero anoche?"}, "text": {"en": "Did you all have enough money last night?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Tuvieron suficiente dinero ayer?"}, "text": {"en": "Did they have enough money yesterday?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes tuvieron suficiente dinero el lunes pasado?"}, "text": {"en": "Did you all have enough money last Monday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Ayer, no tuve dinero en efectivo."}, "text": {"en": "Yesterday, I did not have any cash."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "El lunes pasado, no tuviste dinero en efectivo."}, "text": {"en": "Last Monday, you did not have any cash."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "La semana pasada, él no tuvo dinero en efectivo."}, "text": {"en": "Last week, he did not have any cash."}},
+          "She": {"sentence": {"es": "Hace dos días, ella no tuvo dinero en efectivo."}, "text": {"en": "Two days ago, she did not have any cash."}},
+          "YouFormal": {"sentence": {"es": "El otro día, usted no tuvo dinero en efectivo."}, "text": {"en": "The other day, you did not have any cash."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Anoche, no tuvimos dinero en efectivo."}, "text": {"en": "Last night, we did not have any cash."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Ayer, no tuvisteis dinero en efectivo."}, "text": {"en": "Yesterday, you all did not have any cash."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "El lunes pasado, no tuvieron dinero en efectivo."}, "text": {"en": "Last Monday, they did not have any cash."}},
+          "YouPluralFormal": {"sentence": {"es": "La semana pasada, ustedes no tuvieron dinero en efectivo."}, "text": {"en": "Last week, you all did not have any cash."}}
+        }
+      }
+    ],
+    "imperfectIndicative": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Por aquel entonces, yo tenía dinero."}, "text": {"en": "At that time, I had money."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todos los días en aquella época, tú tenías dinero."}, "text": {"en": "Every day back then, you had money."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Antes, él tenía dinero."}, "text": {"en": "In the past, he had money."}},
+          "She": {"sentence": {"es": "En aquella época, ella tenía dinero."}, "text": {"en": "Back then, she had money."}},
+          "YouFormal": {"sentence": {"es": "Por aquel entonces, usted tenía dinero."}, "text": {"en": "At that time, you had money."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todos los días en aquella época, nosotros teníamos dinero."}, "text": {"en": "Every day back then, we had money."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Antes, vosotros teníais dinero."}, "text": {"en": "In the past, you all had money."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En aquella época, ellos tenían dinero."}, "text": {"en": "Back then, they had money."}},
+          "YouPluralFormal": {"sentence": {"es": "Por aquel entonces, ustedes tenían dinero."}, "text": {"en": "At that time, you all had money."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todos los días en aquella época, tenía suficiente dinero."}, "text": {"en": "Every day back then, I had enough money."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Tenías suficiente dinero antes?"}, "text": {"en": "Did you have enough money in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él tenía suficiente dinero en aquella época?"}, "text": {"en": "Did he have enough money back then?"}},
+          "She": {"sentence": {"es": "¿Ella tenía suficiente dinero por aquel entonces?"}, "text": {"en": "Did she have enough money at that time?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted tenía suficiente dinero todos los días en aquella época?"}, "text": {"en": "Did you have enough money every day back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Teníamos suficiente dinero antes?"}, "text": {"en": "Did we have enough money in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Teníais suficiente dinero en aquella época?"}, "text": {"en": "Did you all have enough money back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Tenían suficiente dinero por aquel entonces?"}, "text": {"en": "Did they have enough money at that time?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes tenían suficiente dinero todos los días en aquella época?"}, "text": {"en": "Did you all have enough money every day back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Antes, no tenía dinero en efectivo."}, "text": {"en": "In the past, I did not have any cash."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En aquella época, no tenías dinero en efectivo."}, "text": {"en": "Back then, you did not have any cash."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Por aquel entonces, él no tenía dinero en efectivo."}, "text": {"en": "At that time, he did not have any cash."}},
+          "She": {"sentence": {"es": "Todos los días en aquella época, ella no tenía dinero en efectivo."}, "text": {"en": "Every day back then, she did not have any cash."}},
+          "YouFormal": {"sentence": {"es": "Antes, usted no tenía dinero en efectivo."}, "text": {"en": "In the past, you did not have any cash."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En aquella época, no teníamos dinero en efectivo."}, "text": {"en": "Back then, we did not have any cash."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Por aquel entonces, no teníais dinero en efectivo."}, "text": {"en": "At that time, you all did not have any cash."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todos los días en aquella época, no tenían dinero en efectivo."}, "text": {"en": "Every day back then, they did not have any cash."}},
+          "YouPluralFormal": {"sentence": {"es": "Antes, ustedes no tenían dinero en efectivo."}, "text": {"en": "In the past, you all did not have any cash."}}
+        }
+      }
+    ],
+    "nearFuture": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Dentro de un rato, yo voy a tener dinero."}, "text": {"en": "In a little while, I am going to have money."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Este fin de semana, tú vas a tener dinero."}, "text": {"en": "This weekend, you are going to have money."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En unos minutos, él va a tener dinero."}, "text": {"en": "In a few minutes, he is going to have money."}},
+          "She": {"sentence": {"es": "Mañana, ella va a tener dinero."}, "text": {"en": "Tomorrow, she is going to have money."}},
+          "YouFormal": {"sentence": {"es": "Esta tarde, usted va a tener dinero."}, "text": {"en": "This afternoon, you are going to have money."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Dentro de un rato, nosotros vamos a tener dinero."}, "text": {"en": "In a little while, we are going to have money."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Este fin de semana, vosotros vais a tener dinero."}, "text": {"en": "This weekend, you all are going to have money."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En unos minutos, ellos van a tener dinero."}, "text": {"en": "In a few minutes, they are going to have money."}},
+          "YouPluralFormal": {"sentence": {"es": "Mañana, ustedes van a tener dinero."}, "text": {"en": "Tomorrow, you all are going to have money."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Este fin de semana, voy a tener suficiente dinero."}, "text": {"en": "This weekend, I am going to have enough money."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Vas a tener suficiente dinero en unos minutos?"}, "text": {"en": "Are you going to have enough money in a few minutes?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él va a tener suficiente dinero mañana?"}, "text": {"en": "Is he going to have enough money tomorrow?"}},
+          "She": {"sentence": {"es": "¿Ella va a tener suficiente dinero esta tarde?"}, "text": {"en": "Is she going to have enough money this afternoon?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted va a tener suficiente dinero dentro de un rato?"}, "text": {"en": "Are you going to have enough money in a little while?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Vamos a tener suficiente dinero este fin de semana?"}, "text": {"en": "Are we going to have enough money this weekend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Vais a tener suficiente dinero en unos minutos?"}, "text": {"en": "Are you all going to have enough money in a few minutes?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Van a tener suficiente dinero mañana?"}, "text": {"en": "Are they going to have enough money tomorrow?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes van a tener suficiente dinero esta tarde?"}, "text": {"en": "Are you all going to have enough money this afternoon?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En unos minutos, no voy a tener dinero en efectivo."}, "text": {"en": "In a few minutes, I am not going to have any cash."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Mañana, no vas a tener dinero en efectivo."}, "text": {"en": "Tomorrow, you are not going to have any cash."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Esta tarde, él no va a tener dinero en efectivo."}, "text": {"en": "This afternoon, he is not going to have any cash."}},
+          "She": {"sentence": {"es": "Dentro de un rato, ella no va a tener dinero en efectivo."}, "text": {"en": "In a little while, she is not going to have any cash."}},
+          "YouFormal": {"sentence": {"es": "Este fin de semana, usted no va a tener dinero en efectivo."}, "text": {"en": "This weekend, you are not going to have any cash."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En unos minutos, no vamos a tener dinero en efectivo."}, "text": {"en": "In a few minutes, we are not going to have any cash."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Mañana, no vais a tener dinero en efectivo."}, "text": {"en": "Tomorrow, you all are not going to have any cash."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Esta tarde, no van a tener dinero en efectivo."}, "text": {"en": "This afternoon, they are not going to have any cash."}},
+          "YouPluralFormal": {"sentence": {"es": "Dentro de un rato, ustedes no van a tener dinero en efectivo."}, "text": {"en": "In a little while, you all are not going to have any cash."}}
         }
       }
     ],
     "futureSimple": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo tendré dinero mañana."
-            },
-            "text": {
-              "en": "I will have money tomorrow."
-            }
-          }
+          "I": {"sentence": {"es": "La semana que viene, yo tendré dinero."}, "text": {"en": "Next week, I will have money."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú tendrás dinero mañana."
-            },
-            "text": {
-              "en": "You will have money tomorrow."
-            }
-          }
+          "You": {"sentence": {"es": "Más tarde, tú tendrás dinero."}, "text": {"en": "Later, you will have money."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él tendrá dinero mañana."
-            },
-            "text": {
-              "en": "He will have money tomorrow."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella tendrá dinero mañana."
-            },
-            "text": {
-              "en": "She will have money tomorrow."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted tendrá dinero mañana."
-            },
-            "text": {
-              "en": "You will have money tomorrow."
-            }
-          }
+          "He": {"sentence": {"es": "Dentro de dos días, él tendrá dinero."}, "text": {"en": "In two days, he will have money."}},
+          "She": {"sentence": {"es": "Esta noche, ella tendrá dinero."}, "text": {"en": "Tonight, she will have money."}},
+          "YouFormal": {"sentence": {"es": "Mañana, usted tendrá dinero."}, "text": {"en": "Tomorrow, you will have money."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros tendremos dinero mañana."
-            },
-            "text": {
-              "en": "We will have money tomorrow."
-            }
-          }
+          "We": {"sentence": {"es": "La semana que viene, nosotros tendremos dinero."}, "text": {"en": "Next week, we will have money."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros tendréis dinero mañana."
-            },
-            "text": {
-              "en": "You will have money tomorrow."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Más tarde, vosotros tendréis dinero."}, "text": {"en": "Later, you all will have money."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos tendrán dinero mañana."
-            },
-            "text": {
-              "en": "They will have money tomorrow."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes tendrán dinero mañana."
-            },
-            "text": {
-              "en": "You will have money tomorrow."
-            }
-          }
+          "They": {"sentence": {"es": "Dentro de dos días, ellos tendrán dinero."}, "text": {"en": "In two days, they will have money."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta noche, ustedes tendrán dinero."}, "text": {"en": "Tonight, you all will have money."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Más tarde, tendré suficiente dinero."}, "text": {"en": "Later, I will have enough money."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Tendrás suficiente dinero dentro de dos días?"}, "text": {"en": "Will you have enough money in two days?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él tendrá suficiente dinero esta noche?"}, "text": {"en": "Will he have enough money tonight?"}},
+          "She": {"sentence": {"es": "¿Ella tendrá suficiente dinero mañana?"}, "text": {"en": "Will she have enough money tomorrow?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted tendrá suficiente dinero la semana que viene?"}, "text": {"en": "Will you have enough money next week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Tendremos suficiente dinero más tarde?"}, "text": {"en": "Will we have enough money later?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Tendréis suficiente dinero dentro de dos días?"}, "text": {"en": "Will you all have enough money in two days?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Tendrán suficiente dinero esta noche?"}, "text": {"en": "Will they have enough money tonight?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes tendrán suficiente dinero mañana?"}, "text": {"en": "Will you all have enough money tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Dentro de dos días, no tendré dinero en efectivo."}, "text": {"en": "In two days, I will not have any cash."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Esta noche, no tendrás dinero en efectivo."}, "text": {"en": "Tonight, you will not have any cash."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Mañana, él no tendrá dinero en efectivo."}, "text": {"en": "Tomorrow, he will not have any cash."}},
+          "She": {"sentence": {"es": "La semana que viene, ella no tendrá dinero en efectivo."}, "text": {"en": "Next week, she will not have any cash."}},
+          "YouFormal": {"sentence": {"es": "Más tarde, usted no tendrá dinero en efectivo."}, "text": {"en": "Later, you will not have any cash."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Dentro de dos días, no tendremos dinero en efectivo."}, "text": {"en": "In two days, we will not have any cash."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta noche, no tendréis dinero en efectivo."}, "text": {"en": "Tonight, you all will not have any cash."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Mañana, no tendrán dinero en efectivo."}, "text": {"en": "Tomorrow, they will not have any cash."}},
+          "YouPluralFormal": {"sentence": {"es": "La semana que viene, ustedes no tendrán dinero en efectivo."}, "text": {"en": "Next week, you all will not have any cash."}}
+        }
+      }
+    ],
+    "conditionalSimple": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Si fuera posible, yo tendría dinero."}, "text": {"en": "If possible, I would have money."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Con más tiempo, tú tendrías dinero."}, "text": {"en": "With more time, you would have money."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En ese caso, él tendría dinero."}, "text": {"en": "In that case, he would have money."}},
+          "She": {"sentence": {"es": "Si fuera posible, ella tendría dinero."}, "text": {"en": "If possible, she would have money."}},
+          "YouFormal": {"sentence": {"es": "Con más tiempo, usted tendría dinero."}, "text": {"en": "With more time, you would have money."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En ese caso, nosotros tendríamos dinero."}, "text": {"en": "In that case, we would have money."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Si fuera posible, vosotros tendríais dinero."}, "text": {"en": "If possible, you all would have money."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Con más tiempo, ellos tendrían dinero."}, "text": {"en": "With more time, they would have money."}},
+          "YouPluralFormal": {"sentence": {"es": "En ese caso, ustedes tendrían dinero."}, "text": {"en": "In that case, you all would have money."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Con más tiempo, tendría suficiente dinero."}, "text": {"en": "With more time, I would have enough money."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Tendrías suficiente dinero en ese caso?"}, "text": {"en": "Would you have enough money in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él tendría suficiente dinero si fuera posible?"}, "text": {"en": "Would he have enough money if possible?"}},
+          "She": {"sentence": {"es": "¿Ella tendría suficiente dinero con más tiempo?"}, "text": {"en": "Would she have enough money with more time?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted tendría suficiente dinero en ese caso?"}, "text": {"en": "Would you have enough money in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Tendríamos suficiente dinero si fuera posible?"}, "text": {"en": "Would we have enough money if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Tendríais suficiente dinero con más tiempo?"}, "text": {"en": "Would you all have enough money with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Tendrían suficiente dinero en ese caso?"}, "text": {"en": "Would they have enough money in that case?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes tendrían suficiente dinero si fuera posible?"}, "text": {"en": "Would you all have enough money if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En ese caso, no tendría dinero en efectivo."}, "text": {"en": "In that case, I would not have any cash."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Si fuera posible, no tendrías dinero en efectivo."}, "text": {"en": "If possible, you would not have any cash."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Con más tiempo, él no tendría dinero en efectivo."}, "text": {"en": "With more time, he would not have any cash."}},
+          "She": {"sentence": {"es": "En ese caso, ella no tendría dinero en efectivo."}, "text": {"en": "In that case, she would not have any cash."}},
+          "YouFormal": {"sentence": {"es": "Si fuera posible, usted no tendría dinero en efectivo."}, "text": {"en": "If possible, you would not have any cash."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Con más tiempo, no tendríamos dinero en efectivo."}, "text": {"en": "With more time, we would not have any cash."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En ese caso, no tendríais dinero en efectivo."}, "text": {"en": "In that case, you all would not have any cash."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Si fuera posible, no tendrían dinero en efectivo."}, "text": {"en": "If possible, they would not have any cash."}},
+          "YouPluralFormal": {"sentence": {"es": "Con más tiempo, ustedes no tendrían dinero en efectivo."}, "text": {"en": "With more time, you all would not have any cash."}}
+        }
+      }
+    ],
+    "presentSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Es importante que yo tenga dinero."}, "text": {"en": "It is important for me to have money."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Es importante que tú tengas dinero."}, "text": {"en": "It is important for you to have money."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Es importante que él tenga dinero."}, "text": {"en": "It is important for him to have money."}},
+          "She": {"sentence": {"es": "Es importante que ella tenga dinero."}, "text": {"en": "It is important for her to have money."}},
+          "YouFormal": {"sentence": {"es": "Es importante que usted tenga dinero."}, "text": {"en": "It is important for you to have money."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Es importante que nosotros tengamos dinero."}, "text": {"en": "It is important for us to have money."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Es importante que vosotros tengáis dinero."}, "text": {"en": "It is important for you all to have money."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Es importante que ellos tengan dinero."}, "text": {"en": "It is important for them to have money."}},
+          "YouPluralFormal": {"sentence": {"es": "Es importante que ustedes tengan dinero."}, "text": {"en": "It is important for you all to have money."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Es necesario que tenga suficiente dinero?"}, "text": {"en": "Is it necessary for me to have enough money?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Es necesario que tengas suficiente dinero?"}, "text": {"en": "Is it necessary for you to have enough money?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Es necesario que él tenga suficiente dinero?"}, "text": {"en": "Is it necessary for him to have enough money?"}},
+          "She": {"sentence": {"es": "¿Es necesario que ella tenga suficiente dinero?"}, "text": {"en": "Is it necessary for her to have enough money?"}},
+          "YouFormal": {"sentence": {"es": "¿Es necesario que usted tenga suficiente dinero?"}, "text": {"en": "Is it necessary for you to have enough money?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Es necesario que tengamos suficiente dinero?"}, "text": {"en": "Is it necessary for us to have enough money?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Es necesario que tengáis suficiente dinero?"}, "text": {"en": "Is it necessary for you all to have enough money?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Es necesario que tengan suficiente dinero?"}, "text": {"en": "Is it necessary for them to have enough money?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Es necesario que ustedes tengan suficiente dinero?"}, "text": {"en": "Is it necessary for you all to have enough money?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No es necesario que tenga dinero en efectivo."}, "text": {"en": "It is not necessary for me to have any cash."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No es necesario que tengas dinero en efectivo."}, "text": {"en": "It is not necessary for you to have any cash."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No es necesario que él tenga dinero en efectivo."}, "text": {"en": "It is not necessary for him to have any cash."}},
+          "She": {"sentence": {"es": "No es necesario que ella tenga dinero en efectivo."}, "text": {"en": "It is not necessary for her to have any cash."}},
+          "YouFormal": {"sentence": {"es": "No es necesario que usted tenga dinero en efectivo."}, "text": {"en": "It is not necessary for you to have any cash."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No es necesario que tengamos dinero en efectivo."}, "text": {"en": "It is not necessary for us to have any cash."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No es necesario que tengáis dinero en efectivo."}, "text": {"en": "It is not necessary for you all to have any cash."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No es necesario que tengan dinero en efectivo."}, "text": {"en": "It is not necessary for them to have any cash."}},
+          "YouPluralFormal": {"sentence": {"es": "No es necesario que ustedes tengan dinero en efectivo."}, "text": {"en": "It is not necessary for you all to have any cash."}}
+        }
+      }
+    ],
+    "imperfectSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Era importante que yo tuviera dinero."}, "text": {"en": "It was important for me to have money."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Era importante que tú tuvieras dinero."}, "text": {"en": "It was important for you to have money."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Era importante que él tuviera dinero."}, "text": {"en": "It was important for him to have money."}},
+          "She": {"sentence": {"es": "Era importante que ella tuviera dinero."}, "text": {"en": "It was important for her to have money."}},
+          "YouFormal": {"sentence": {"es": "Era importante que usted tuviera dinero."}, "text": {"en": "It was important for you to have money."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Era importante que nosotros tuviéramos dinero."}, "text": {"en": "It was important for us to have money."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Era importante que vosotros tuvierais dinero."}, "text": {"en": "It was important for you all to have money."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Era importante que ellos tuvieran dinero."}, "text": {"en": "It was important for them to have money."}},
+          "YouPluralFormal": {"sentence": {"es": "Era importante que ustedes tuvieran dinero."}, "text": {"en": "It was important for you all to have money."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Era necesario que tuviera suficiente dinero?"}, "text": {"en": "Was it necessary for me to have enough money?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Era necesario que tuvieras suficiente dinero?"}, "text": {"en": "Was it necessary for you to have enough money?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Era necesario que él tuviera suficiente dinero?"}, "text": {"en": "Was it necessary for him to have enough money?"}},
+          "She": {"sentence": {"es": "¿Era necesario que ella tuviera suficiente dinero?"}, "text": {"en": "Was it necessary for her to have enough money?"}},
+          "YouFormal": {"sentence": {"es": "¿Era necesario que usted tuviera suficiente dinero?"}, "text": {"en": "Was it necessary for you to have enough money?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Era necesario que tuviéramos suficiente dinero?"}, "text": {"en": "Was it necessary for us to have enough money?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Era necesario que tuvierais suficiente dinero?"}, "text": {"en": "Was it necessary for you all to have enough money?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Era necesario que tuvieran suficiente dinero?"}, "text": {"en": "Was it necessary for them to have enough money?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Era necesario que ustedes tuvieran suficiente dinero?"}, "text": {"en": "Was it necessary for you all to have enough money?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No era necesario que tuviera dinero en efectivo."}, "text": {"en": "It was not necessary for me to have any cash."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No era necesario que tuvieras dinero en efectivo."}, "text": {"en": "It was not necessary for you to have any cash."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No era necesario que él tuviera dinero en efectivo."}, "text": {"en": "It was not necessary for him to have any cash."}},
+          "She": {"sentence": {"es": "No era necesario que ella tuviera dinero en efectivo."}, "text": {"en": "It was not necessary for her to have any cash."}},
+          "YouFormal": {"sentence": {"es": "No era necesario que usted tuviera dinero en efectivo."}, "text": {"en": "It was not necessary for you to have any cash."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No era necesario que tuviéramos dinero en efectivo."}, "text": {"en": "It was not necessary for us to have any cash."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No era necesario que tuvierais dinero en efectivo."}, "text": {"en": "It was not necessary for you all to have any cash."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No era necesario que tuvieran dinero en efectivo."}, "text": {"en": "It was not necessary for them to have any cash."}},
+          "YouPluralFormal": {"sentence": {"es": "No era necesario que ustedes tuvieran dinero en efectivo."}, "text": {"en": "It was not necessary for you all to have any cash."}}
         }
       }
     ]

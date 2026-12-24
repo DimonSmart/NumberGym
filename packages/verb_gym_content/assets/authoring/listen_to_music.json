@@ -9,477 +9,1459 @@
     "meaning": {
       "en": {
         "short": "to listen to music",
-        "description": "Practice to listen to music in present, past, and future sentences."
+        "description": "Practice this meaning in varied everyday contexts and verb forms."
       },
       "es": {
         "short": "escuchar música",
-        "description": "Practicar escuchar música en frases de presente, pasado y futuro."
+        "description": "Practica este significado en situaciones cotidianas y distintas formas verbales."
       }
     }
-  },
+  }
+,
   "examples": {
     "presentIndicative": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo escucho música."
-            },
-            "text": {
-              "en": "I listen to music."
-            }
-          }
+          "I": {"sentence": {"es": "A menudo, yo escucho música."}, "text": {"en": "Often, I listen to music."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú escuchas música."
-            },
-            "text": {
-              "en": "You listen to music."
-            }
-          }
+          "You": {"sentence": {"es": "A veces, tú escuchas música."}, "text": {"en": "Sometimes, you listen to music."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él escucha música."
-            },
-            "text": {
-              "en": "He listens to music."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella escucha música."
-            },
-            "text": {
-              "en": "She listens to music."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted escucha música."
-            },
-            "text": {
-              "en": "You listen to music."
-            }
-          }
+          "He": {"sentence": {"es": "Por lo general, él escucha música."}, "text": {"en": "Usually, he listens to music."}},
+          "She": {"sentence": {"es": "Normalmente, ella escucha música."}, "text": {"en": "Normally, she listens to music."}},
+          "YouFormal": {"sentence": {"es": "A menudo, usted escucha música."}, "text": {"en": "Often, you listen to music."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros escuchamos música."
-            },
-            "text": {
-              "en": "We listen to music."
-            }
-          }
+          "We": {"sentence": {"es": "A veces, nosotros escuchamos música."}, "text": {"en": "Sometimes, we listen to music."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros escucháis música."
-            },
-            "text": {
-              "en": "You listen to music."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Por lo general, vosotros escucháis música."}, "text": {"en": "Usually, you all listen to music."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos escuchan música."
-            },
-            "text": {
-              "en": "They listen to music."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes escuchan música."
-            },
-            "text": {
-              "en": "You listen to music."
-            }
-          }
+          "They": {"sentence": {"es": "Normalmente, ellos escuchan música."}, "text": {"en": "Normally, they listen to music."}},
+          "YouPluralFormal": {"sentence": {"es": "A menudo, ustedes escuchan música."}, "text": {"en": "Often, you all listen to music."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "A veces, escucho la radio."}, "text": {"en": "Sometimes, I listen to the radio."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Escuchas la radio?"}, "text": {"en": "Do you listen to the radio?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él escucha la radio?"}, "text": {"en": "Does he listen to the radio?"}},
+          "She": {"sentence": {"es": "¿Ella escucha la radio?"}, "text": {"en": "Does she listen to the radio?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted escucha la radio?"}, "text": {"en": "Do you listen to the radio?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Escuchamos la radio?"}, "text": {"en": "Do we listen to the radio?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Escucháis la radio?"}, "text": {"en": "Do you all listen to the radio?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Escuchan la radio?"}, "text": {"en": "Do they listen to the radio?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes escuchan la radio?"}, "text": {"en": "Do you all listen to the radio?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Por lo general, no escucho un podcast."}, "text": {"en": "Usually, I do not listen to a podcast."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Normalmente, no escuchas un podcast."}, "text": {"en": "Normally, you do not listen to a podcast."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "A menudo, él no escucha un podcast."}, "text": {"en": "Often, he does not listen to a podcast."}},
+          "She": {"sentence": {"es": "A veces, ella no escucha un podcast."}, "text": {"en": "Sometimes, she does not listen to a podcast."}},
+          "YouFormal": {"sentence": {"es": "Por lo general, usted no escucha un podcast."}, "text": {"en": "Usually, you do not listen to a podcast."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Normalmente, no escuchamos un podcast."}, "text": {"en": "Normally, we do not listen to a podcast."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "A menudo, no escucháis un podcast."}, "text": {"en": "Often, you all do not listen to a podcast."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "A veces, no escuchan un podcast."}, "text": {"en": "Sometimes, they do not listen to a podcast."}},
+          "YouPluralFormal": {"sentence": {"es": "Por lo general, ustedes no escuchan un podcast."}, "text": {"en": "Usually, you all do not listen to a podcast."}}
+        }
+      }
+    ],
+    "presentPerfect": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta semana, yo he escuchado música."}, "text": {"en": "This week, I have listened to music."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Esta mañana, tú has escuchado música."}, "text": {"en": "This morning, you have listened to music."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Últimamente, él ha escuchado música."}, "text": {"en": "Lately, he has listened to music."}},
+          "She": {"sentence": {"es": "Hoy, ella ha escuchado música."}, "text": {"en": "Today, she has listened to music."}},
+          "YouFormal": {"sentence": {"es": "Esta semana, usted ha escuchado música."}, "text": {"en": "This week, you have listened to music."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Esta mañana, nosotros hemos escuchado música."}, "text": {"en": "This morning, we have listened to music."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Últimamente, vosotros habéis escuchado música."}, "text": {"en": "Lately, you all have listened to music."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Hoy, ellos han escuchado música."}, "text": {"en": "Today, they have listened to music."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta semana, ustedes han escuchado música."}, "text": {"en": "This week, you all have listened to music."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta mañana, he escuchado la radio."}, "text": {"en": "This morning, I have listened to the radio."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Has escuchado la radio últimamente?"}, "text": {"en": "Have you listened to the radio lately?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él ha escuchado la radio hoy?"}, "text": {"en": "Has he listened to the radio today?"}},
+          "She": {"sentence": {"es": "¿Ella ha escuchado la radio esta semana?"}, "text": {"en": "Has she listened to the radio this week?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted ha escuchado la radio esta mañana?"}, "text": {"en": "Have you listened to the radio this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Hemos escuchado la radio últimamente?"}, "text": {"en": "Have we listened to the radio lately?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Habéis escuchado la radio hoy?"}, "text": {"en": "Have you all listened to the radio today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Han escuchado la radio esta semana?"}, "text": {"en": "Have they listened to the radio this week?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes han escuchado la radio esta mañana?"}, "text": {"en": "Have you all listened to the radio this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todavía no he escuchado un podcast."}, "text": {"en": "I have not listened to a podcast yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todavía no has escuchado un podcast."}, "text": {"en": "You have not listened to a podcast yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él todavía no ha escuchado un podcast."}, "text": {"en": "He has not listened to a podcast yet."}},
+          "She": {"sentence": {"es": "Ella todavía no ha escuchado un podcast."}, "text": {"en": "She has not listened to a podcast yet."}},
+          "YouFormal": {"sentence": {"es": "Usted todavía no ha escuchado un podcast."}, "text": {"en": "You have not listened to a podcast yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todavía no hemos escuchado un podcast."}, "text": {"en": "We have not listened to a podcast yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todavía no habéis escuchado un podcast."}, "text": {"en": "You all have not listened to a podcast yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todavía no han escuchado un podcast."}, "text": {"en": "They have not listened to a podcast yet."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes todavía no han escuchado un podcast."}, "text": {"en": "You all have not listened to a podcast yet."}}
         }
       }
     ],
     "preterite": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo escuché música ayer."
-            },
-            "text": {
-              "en": "I listened to music yesterday."
-            }
-          }
+          "I": {"sentence": {"es": "Hace dos días, yo escuché música."}, "text": {"en": "Two days ago, I listened to music."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú escuchaste música ayer."
-            },
-            "text": {
-              "en": "You listened to music yesterday."
-            }
-          }
+          "You": {"sentence": {"es": "El otro día, tú escuchaste música."}, "text": {"en": "The other day, you listened to music."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él escuchó música ayer."
-            },
-            "text": {
-              "en": "He listened to music yesterday."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella escuchó música ayer."
-            },
-            "text": {
-              "en": "She listened to music yesterday."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted escuchó música ayer."
-            },
-            "text": {
-              "en": "You listened to music yesterday."
-            }
-          }
+          "He": {"sentence": {"es": "Anoche, él escuchó música."}, "text": {"en": "Last night, he listened to music."}},
+          "She": {"sentence": {"es": "Ayer, ella escuchó música."}, "text": {"en": "Yesterday, she listened to music."}},
+          "YouFormal": {"sentence": {"es": "El lunes pasado, usted escuchó música."}, "text": {"en": "Last Monday, you listened to music."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros escuchamos música ayer."
-            },
-            "text": {
-              "en": "We listened to music yesterday."
-            }
-          }
+          "We": {"sentence": {"es": "La semana pasada, nosotros escuchamos música."}, "text": {"en": "Last week, we listened to music."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros escuchasteis música ayer."
-            },
-            "text": {
-              "en": "You listened to music yesterday."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Hace dos días, vosotros escuchasteis música."}, "text": {"en": "Two days ago, you all listened to music."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos escucharon música ayer."
-            },
-            "text": {
-              "en": "They listened to music yesterday."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes escucharon música ayer."
-            },
-            "text": {
-              "en": "You listened to music yesterday."
-            }
-          }
+          "They": {"sentence": {"es": "El otro día, ellos escucharon música."}, "text": {"en": "The other day, they listened to music."}},
+          "YouPluralFormal": {"sentence": {"es": "Anoche, ustedes escucharon música."}, "text": {"en": "Last night, you all listened to music."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "El otro día, escuché la radio."}, "text": {"en": "The other day, I listened to the radio."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Escuchaste la radio anoche?"}, "text": {"en": "Did you listen to the radio last night?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él escuchó la radio ayer?"}, "text": {"en": "Did he listen to the radio yesterday?"}},
+          "She": {"sentence": {"es": "¿Ella escuchó la radio el lunes pasado?"}, "text": {"en": "Did she listen to the radio last Monday?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted escuchó la radio la semana pasada?"}, "text": {"en": "Did you listen to the radio last week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Escuchamos la radio hace dos días?"}, "text": {"en": "Did we listen to the radio two days ago?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Escuchasteis la radio el otro día?"}, "text": {"en": "Did you all listen to the radio the other day?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Escucharon la radio anoche?"}, "text": {"en": "Did they listen to the radio last night?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes escucharon la radio ayer?"}, "text": {"en": "Did you all listen to the radio yesterday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Anoche, no escuché un podcast."}, "text": {"en": "Last night, I did not listen to a podcast."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Ayer, no escuchaste un podcast."}, "text": {"en": "Yesterday, you did not listen to a podcast."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "El lunes pasado, él no escuchó un podcast."}, "text": {"en": "Last Monday, he did not listen to a podcast."}},
+          "She": {"sentence": {"es": "La semana pasada, ella no escuchó un podcast."}, "text": {"en": "Last week, she did not listen to a podcast."}},
+          "YouFormal": {"sentence": {"es": "Hace dos días, usted no escuchó un podcast."}, "text": {"en": "Two days ago, you did not listen to a podcast."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "El otro día, no escuchamos un podcast."}, "text": {"en": "The other day, we did not listen to a podcast."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Anoche, no escuchasteis un podcast."}, "text": {"en": "Last night, you all did not listen to a podcast."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Ayer, no escucharon un podcast."}, "text": {"en": "Yesterday, they did not listen to a podcast."}},
+          "YouPluralFormal": {"sentence": {"es": "El lunes pasado, ustedes no escucharon un podcast."}, "text": {"en": "Last Monday, you all did not listen to a podcast."}}
+        }
+      }
+    ],
+    "imperfectIndicative": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En aquella época, yo escuchaba música."}, "text": {"en": "Back then, I used to listen to music."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Por aquel entonces, tú escuchabas música."}, "text": {"en": "At that time, you used to listen to music."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Todos los días en aquella época, él escuchaba música."}, "text": {"en": "Every day back then, he used to listen to music."}},
+          "She": {"sentence": {"es": "Antes, ella escuchaba música."}, "text": {"en": "In the past, she used to listen to music."}},
+          "YouFormal": {"sentence": {"es": "En aquella época, usted escuchaba música."}, "text": {"en": "Back then, you used to listen to music."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Por aquel entonces, nosotros escuchábamos música."}, "text": {"en": "At that time, we used to listen to music."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todos los días en aquella época, vosotros escuchabais música."}, "text": {"en": "Every day back then, you all used to listen to music."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Antes, ellos escuchaban música."}, "text": {"en": "In the past, they used to listen to music."}},
+          "YouPluralFormal": {"sentence": {"es": "En aquella época, ustedes escuchaban música."}, "text": {"en": "Back then, you all used to listen to music."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Por aquel entonces, escuchaba la radio."}, "text": {"en": "At that time, I used to listen to the radio."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Escuchabas la radio todos los días en aquella época?"}, "text": {"en": "Did you use to listen to the radio every day back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él escuchaba la radio antes?"}, "text": {"en": "Did he use to listen to the radio in the past?"}},
+          "She": {"sentence": {"es": "¿Ella escuchaba la radio en aquella época?"}, "text": {"en": "Did she use to listen to the radio back then?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted escuchaba la radio por aquel entonces?"}, "text": {"en": "Did you use to listen to the radio at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Escuchábamos la radio todos los días en aquella época?"}, "text": {"en": "Did we use to listen to the radio every day back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Escuchabais la radio antes?"}, "text": {"en": "Did you all use to listen to the radio in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Escuchaban la radio en aquella época?"}, "text": {"en": "Did they use to listen to the radio back then?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes escuchaban la radio por aquel entonces?"}, "text": {"en": "Did you all use to listen to the radio at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todos los días en aquella época, no escuchaba un podcast."}, "text": {"en": "Every day back then, I did not use to listen to a podcast."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Antes, no escuchabas un podcast."}, "text": {"en": "In the past, you did not use to listen to a podcast."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En aquella época, él no escuchaba un podcast."}, "text": {"en": "Back then, he did not use to listen to a podcast."}},
+          "She": {"sentence": {"es": "Por aquel entonces, ella no escuchaba un podcast."}, "text": {"en": "At that time, she did not use to listen to a podcast."}},
+          "YouFormal": {"sentence": {"es": "Todos los días en aquella época, usted no escuchaba un podcast."}, "text": {"en": "Every day back then, you did not use to listen to a podcast."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Antes, no escuchábamos un podcast."}, "text": {"en": "In the past, we did not use to listen to a podcast."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En aquella época, no escuchabais un podcast."}, "text": {"en": "Back then, you all did not use to listen to a podcast."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Por aquel entonces, no escuchaban un podcast."}, "text": {"en": "At that time, they did not use to listen to a podcast."}},
+          "YouPluralFormal": {"sentence": {"es": "Todos los días en aquella época, ustedes no escuchaban un podcast."}, "text": {"en": "Every day back then, you all did not use to listen to a podcast."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Cuando sonó el teléfono, yo escuchaba música."}, "text": {"en": "When the phone rang, I was listening to music."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Cuando sonó el teléfono, tú escuchabas música."}, "text": {"en": "When the phone rang, you were listening to music."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Cuando sonó el teléfono, él escuchaba música."}, "text": {"en": "When the phone rang, he was listening to music."}},
+          "She": {"sentence": {"es": "Cuando sonó el teléfono, ella escuchaba música."}, "text": {"en": "When the phone rang, she was listening to music."}},
+          "YouFormal": {"sentence": {"es": "Cuando sonó el teléfono, usted escuchaba música."}, "text": {"en": "When the phone rang, you were listening to music."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Cuando sonó el teléfono, nosotros escuchábamos música."}, "text": {"en": "When the phone rang, we were listening to music."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Cuando sonó el teléfono, vosotros escuchabais música."}, "text": {"en": "When the phone rang, you all were listening to music."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Cuando sonó el teléfono, ellos escuchaban música."}, "text": {"en": "When the phone rang, they were listening to music."}},
+          "YouPluralFormal": {"sentence": {"es": "Cuando sonó el teléfono, ustedes escuchaban música."}, "text": {"en": "When the phone rang, you all were listening to music."}}
+        }
+      }
+    ],
+    "nearFuture": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Este fin de semana, yo voy a escuchar música."}, "text": {"en": "This weekend, I am going to listen to music."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En unos minutos, tú vas a escuchar música."}, "text": {"en": "In a few minutes, you are going to listen to music."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Mañana, él va a escuchar música."}, "text": {"en": "Tomorrow, he is going to listen to music."}},
+          "She": {"sentence": {"es": "Esta tarde, ella va a escuchar música."}, "text": {"en": "This afternoon, she is going to listen to music."}},
+          "YouFormal": {"sentence": {"es": "Dentro de un rato, usted va a escuchar música."}, "text": {"en": "In a little while, you are going to listen to music."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Este fin de semana, nosotros vamos a escuchar música."}, "text": {"en": "This weekend, we are going to listen to music."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En unos minutos, vosotros vais a escuchar música."}, "text": {"en": "In a few minutes, you all are going to listen to music."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Mañana, ellos van a escuchar música."}, "text": {"en": "Tomorrow, they are going to listen to music."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta tarde, ustedes van a escuchar música."}, "text": {"en": "This afternoon, you all are going to listen to music."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En unos minutos, voy a escuchar la radio."}, "text": {"en": "In a few minutes, I am going to listen to the radio."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Vas a escuchar la radio mañana?"}, "text": {"en": "Are you going to listen to the radio tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él va a escuchar la radio esta tarde?"}, "text": {"en": "Is he going to listen to the radio this afternoon?"}},
+          "She": {"sentence": {"es": "¿Ella va a escuchar la radio dentro de un rato?"}, "text": {"en": "Is she going to listen to the radio in a little while?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted va a escuchar la radio este fin de semana?"}, "text": {"en": "Are you going to listen to the radio this weekend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Vamos a escuchar la radio en unos minutos?"}, "text": {"en": "Are we going to listen to the radio in a few minutes?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Vais a escuchar la radio mañana?"}, "text": {"en": "Are you all going to listen to the radio tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Van a escuchar la radio esta tarde?"}, "text": {"en": "Are they going to listen to the radio this afternoon?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes van a escuchar la radio dentro de un rato?"}, "text": {"en": "Are you all going to listen to the radio in a little while?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Mañana, no voy a escuchar un podcast."}, "text": {"en": "Tomorrow, I am not going to listen to a podcast."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Esta tarde, no vas a escuchar un podcast."}, "text": {"en": "This afternoon, you are not going to listen to a podcast."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Dentro de un rato, él no va a escuchar un podcast."}, "text": {"en": "In a little while, he is not going to listen to a podcast."}},
+          "She": {"sentence": {"es": "Este fin de semana, ella no va a escuchar un podcast."}, "text": {"en": "This weekend, she is not going to listen to a podcast."}},
+          "YouFormal": {"sentence": {"es": "En unos minutos, usted no va a escuchar un podcast."}, "text": {"en": "In a few minutes, you are not going to listen to a podcast."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Mañana, no vamos a escuchar un podcast."}, "text": {"en": "Tomorrow, we are not going to listen to a podcast."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta tarde, no vais a escuchar un podcast."}, "text": {"en": "This afternoon, you all are not going to listen to a podcast."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Dentro de un rato, no van a escuchar un podcast."}, "text": {"en": "In a little while, they are not going to listen to a podcast."}},
+          "YouPluralFormal": {"sentence": {"es": "Este fin de semana, ustedes no van a escuchar un podcast."}, "text": {"en": "This weekend, you all are not going to listen to a podcast."}}
         }
       }
     ],
     "futureSimple": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo escucharé música mañana."
-            },
-            "text": {
-              "en": "I will listen to music tomorrow."
-            }
-          }
+          "I": {"sentence": {"es": "Más tarde, yo escucharé música."}, "text": {"en": "Later, I will listen to music."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú escucharás música mañana."
-            },
-            "text": {
-              "en": "You will listen to music tomorrow."
-            }
-          }
+          "You": {"sentence": {"es": "Dentro de dos días, tú escucharás música."}, "text": {"en": "In two days, you will listen to music."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él escuchará música mañana."
-            },
-            "text": {
-              "en": "He will listen to music tomorrow."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella escuchará música mañana."
-            },
-            "text": {
-              "en": "She will listen to music tomorrow."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted escuchará música mañana."
-            },
-            "text": {
-              "en": "You will listen to music tomorrow."
-            }
-          }
+          "He": {"sentence": {"es": "Esta noche, él escuchará música."}, "text": {"en": "Tonight, he will listen to music."}},
+          "She": {"sentence": {"es": "Mañana, ella escuchará música."}, "text": {"en": "Tomorrow, she will listen to music."}},
+          "YouFormal": {"sentence": {"es": "La semana que viene, usted escuchará música."}, "text": {"en": "Next week, you will listen to music."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros escucharemos música mañana."
-            },
-            "text": {
-              "en": "We will listen to music tomorrow."
-            }
-          }
+          "We": {"sentence": {"es": "Más tarde, nosotros escucharemos música."}, "text": {"en": "Later, we will listen to music."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros escucharéis música mañana."
-            },
-            "text": {
-              "en": "You will listen to music tomorrow."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Dentro de dos días, vosotros escucharéis música."}, "text": {"en": "In two days, you all will listen to music."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos escucharán música mañana."
-            },
-            "text": {
-              "en": "They will listen to music tomorrow."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes escucharán música mañana."
-            },
-            "text": {
-              "en": "You will listen to music tomorrow."
-            }
-          }
+          "They": {"sentence": {"es": "Esta noche, ellos escucharán música."}, "text": {"en": "Tonight, they will listen to music."}},
+          "YouPluralFormal": {"sentence": {"es": "Mañana, ustedes escucharán música."}, "text": {"en": "Tomorrow, you all will listen to music."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Dentro de dos días, escucharé la radio."}, "text": {"en": "In two days, I will listen to the radio."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Escucharás la radio esta noche?"}, "text": {"en": "Will you listen to the radio tonight?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él escuchará la radio mañana?"}, "text": {"en": "Will he listen to the radio tomorrow?"}},
+          "She": {"sentence": {"es": "¿Ella escuchará la radio la semana que viene?"}, "text": {"en": "Will she listen to the radio next week?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted escuchará la radio más tarde?"}, "text": {"en": "Will you listen to the radio later?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Escucharemos la radio dentro de dos días?"}, "text": {"en": "Will we listen to the radio in two days?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Escucharéis la radio esta noche?"}, "text": {"en": "Will you all listen to the radio tonight?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Escucharán la radio mañana?"}, "text": {"en": "Will they listen to the radio tomorrow?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes escucharán la radio la semana que viene?"}, "text": {"en": "Will you all listen to the radio next week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta noche, no escucharé un podcast."}, "text": {"en": "Tonight, I will not listen to a podcast."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Mañana, no escucharás un podcast."}, "text": {"en": "Tomorrow, you will not listen to a podcast."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "La semana que viene, él no escuchará un podcast."}, "text": {"en": "Next week, he will not listen to a podcast."}},
+          "She": {"sentence": {"es": "Más tarde, ella no escuchará un podcast."}, "text": {"en": "Later, she will not listen to a podcast."}},
+          "YouFormal": {"sentence": {"es": "Dentro de dos días, usted no escuchará un podcast."}, "text": {"en": "In two days, you will not listen to a podcast."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Esta noche, no escucharemos un podcast."}, "text": {"en": "Tonight, we will not listen to a podcast."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Mañana, no escucharéis un podcast."}, "text": {"en": "Tomorrow, you all will not listen to a podcast."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "La semana que viene, no escucharán un podcast."}, "text": {"en": "Next week, they will not listen to a podcast."}},
+          "YouPluralFormal": {"sentence": {"es": "Más tarde, ustedes no escucharán un podcast."}, "text": {"en": "Later, you all will not listen to a podcast."}}
+        }
+      }
+    ],
+    "conditionalSimple": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En ese caso, yo escucharía música."}, "text": {"en": "In that case, I would listen to music."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Si fuera posible, tú escucharías música."}, "text": {"en": "If possible, you would listen to music."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Con más tiempo, él escucharía música."}, "text": {"en": "With more time, he would listen to music."}},
+          "She": {"sentence": {"es": "En ese caso, ella escucharía música."}, "text": {"en": "In that case, she would listen to music."}},
+          "YouFormal": {"sentence": {"es": "Si fuera posible, usted escucharía música."}, "text": {"en": "If possible, you would listen to music."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Con más tiempo, nosotros escucharíamos música."}, "text": {"en": "With more time, we would listen to music."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En ese caso, vosotros escucharíais música."}, "text": {"en": "In that case, you all would listen to music."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Si fuera posible, ellos escucharían música."}, "text": {"en": "If possible, they would listen to music."}},
+          "YouPluralFormal": {"sentence": {"es": "Con más tiempo, ustedes escucharían música."}, "text": {"en": "With more time, you all would listen to music."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Si fuera posible, escucharía la radio."}, "text": {"en": "If possible, I would listen to the radio."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Escucharías la radio con más tiempo?"}, "text": {"en": "Would you listen to the radio with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él escucharía la radio en ese caso?"}, "text": {"en": "Would he listen to the radio in that case?"}},
+          "She": {"sentence": {"es": "¿Ella escucharía la radio si fuera posible?"}, "text": {"en": "Would she listen to the radio if possible?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted escucharía la radio con más tiempo?"}, "text": {"en": "Would you listen to the radio with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Escucharíamos la radio en ese caso?"}, "text": {"en": "Would we listen to the radio in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Escucharíais la radio si fuera posible?"}, "text": {"en": "Would you all listen to the radio if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Escucharían la radio con más tiempo?"}, "text": {"en": "Would they listen to the radio with more time?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes escucharían la radio en ese caso?"}, "text": {"en": "Would you all listen to the radio in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Con más tiempo, no escucharía un podcast."}, "text": {"en": "With more time, I would not listen to a podcast."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En ese caso, no escucharías un podcast."}, "text": {"en": "In that case, you would not listen to a podcast."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Si fuera posible, él no escucharía un podcast."}, "text": {"en": "If possible, he would not listen to a podcast."}},
+          "She": {"sentence": {"es": "Con más tiempo, ella no escucharía un podcast."}, "text": {"en": "With more time, she would not listen to a podcast."}},
+          "YouFormal": {"sentence": {"es": "En ese caso, usted no escucharía un podcast."}, "text": {"en": "In that case, you would not listen to a podcast."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Si fuera posible, no escucharíamos un podcast."}, "text": {"en": "If possible, we would not listen to a podcast."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Con más tiempo, no escucharíais un podcast."}, "text": {"en": "With more time, you all would not listen to a podcast."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En ese caso, no escucharían un podcast."}, "text": {"en": "In that case, they would not listen to a podcast."}},
+          "YouPluralFormal": {"sentence": {"es": "Si fuera posible, ustedes no escucharían un podcast."}, "text": {"en": "If possible, you all would not listen to a podcast."}}
+        }
+      }
+    ],
+    "presentSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Es importante que yo escuche música."}, "text": {"en": "It is important for me to listen to music."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Es importante que tú escuches música."}, "text": {"en": "It is important for you to listen to music."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Es importante que él escuche música."}, "text": {"en": "It is important for him to listen to music."}},
+          "She": {"sentence": {"es": "Es importante que ella escuche música."}, "text": {"en": "It is important for her to listen to music."}},
+          "YouFormal": {"sentence": {"es": "Es importante que usted escuche música."}, "text": {"en": "It is important for you to listen to music."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Es importante que nosotros escuchemos música."}, "text": {"en": "It is important for us to listen to music."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Es importante que vosotros escuchéis música."}, "text": {"en": "It is important for you all to listen to music."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Es importante que ellos escuchen música."}, "text": {"en": "It is important for them to listen to music."}},
+          "YouPluralFormal": {"sentence": {"es": "Es importante que ustedes escuchen música."}, "text": {"en": "It is important for you all to listen to music."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Es necesario que escuche la radio?"}, "text": {"en": "Is it necessary for me to listen to the radio?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Es necesario que escuches la radio?"}, "text": {"en": "Is it necessary for you to listen to the radio?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Es necesario que él escuche la radio?"}, "text": {"en": "Is it necessary for him to listen to the radio?"}},
+          "She": {"sentence": {"es": "¿Es necesario que ella escuche la radio?"}, "text": {"en": "Is it necessary for her to listen to the radio?"}},
+          "YouFormal": {"sentence": {"es": "¿Es necesario que usted escuche la radio?"}, "text": {"en": "Is it necessary for you to listen to the radio?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Es necesario que escuchemos la radio?"}, "text": {"en": "Is it necessary for us to listen to the radio?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Es necesario que escuchéis la radio?"}, "text": {"en": "Is it necessary for you all to listen to the radio?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Es necesario que escuchen la radio?"}, "text": {"en": "Is it necessary for them to listen to the radio?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Es necesario que ustedes escuchen la radio?"}, "text": {"en": "Is it necessary for you all to listen to the radio?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No es necesario que escuche un podcast."}, "text": {"en": "It is not necessary for me to listen to a podcast."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No es necesario que escuches un podcast."}, "text": {"en": "It is not necessary for you to listen to a podcast."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No es necesario que él escuche un podcast."}, "text": {"en": "It is not necessary for him to listen to a podcast."}},
+          "She": {"sentence": {"es": "No es necesario que ella escuche un podcast."}, "text": {"en": "It is not necessary for her to listen to a podcast."}},
+          "YouFormal": {"sentence": {"es": "No es necesario que usted escuche un podcast."}, "text": {"en": "It is not necessary for you to listen to a podcast."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No es necesario que escuchemos un podcast."}, "text": {"en": "It is not necessary for us to listen to a podcast."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No es necesario que escuchéis un podcast."}, "text": {"en": "It is not necessary for you all to listen to a podcast."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No es necesario que escuchen un podcast."}, "text": {"en": "It is not necessary for them to listen to a podcast."}},
+          "YouPluralFormal": {"sentence": {"es": "No es necesario que ustedes escuchen un podcast."}, "text": {"en": "It is not necessary for you all to listen to a podcast."}}
+        }
+      }
+    ],
+    "imperfectSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Era importante que yo escuchara música."}, "text": {"en": "It was important for me to listen to music."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Era importante que tú escucharas música."}, "text": {"en": "It was important for you to listen to music."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Era importante que él escuchara música."}, "text": {"en": "It was important for him to listen to music."}},
+          "She": {"sentence": {"es": "Era importante que ella escuchara música."}, "text": {"en": "It was important for her to listen to music."}},
+          "YouFormal": {"sentence": {"es": "Era importante que usted escuchara música."}, "text": {"en": "It was important for you to listen to music."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Era importante que nosotros escucháramos música."}, "text": {"en": "It was important for us to listen to music."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Era importante que vosotros escucharais música."}, "text": {"en": "It was important for you all to listen to music."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Era importante que ellos escucharan música."}, "text": {"en": "It was important for them to listen to music."}},
+          "YouPluralFormal": {"sentence": {"es": "Era importante que ustedes escucharan música."}, "text": {"en": "It was important for you all to listen to music."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Era necesario que escuchara la radio?"}, "text": {"en": "Was it necessary for me to listen to the radio?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Era necesario que escucharas la radio?"}, "text": {"en": "Was it necessary for you to listen to the radio?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Era necesario que él escuchara la radio?"}, "text": {"en": "Was it necessary for him to listen to the radio?"}},
+          "She": {"sentence": {"es": "¿Era necesario que ella escuchara la radio?"}, "text": {"en": "Was it necessary for her to listen to the radio?"}},
+          "YouFormal": {"sentence": {"es": "¿Era necesario que usted escuchara la radio?"}, "text": {"en": "Was it necessary for you to listen to the radio?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Era necesario que escucháramos la radio?"}, "text": {"en": "Was it necessary for us to listen to the radio?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Era necesario que escucharais la radio?"}, "text": {"en": "Was it necessary for you all to listen to the radio?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Era necesario que escucharan la radio?"}, "text": {"en": "Was it necessary for them to listen to the radio?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Era necesario que ustedes escucharan la radio?"}, "text": {"en": "Was it necessary for you all to listen to the radio?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No era necesario que escuchara un podcast."}, "text": {"en": "It was not necessary for me to listen to a podcast."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No era necesario que escucharas un podcast."}, "text": {"en": "It was not necessary for you to listen to a podcast."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No era necesario que él escuchara un podcast."}, "text": {"en": "It was not necessary for him to listen to a podcast."}},
+          "She": {"sentence": {"es": "No era necesario que ella escuchara un podcast."}, "text": {"en": "It was not necessary for her to listen to a podcast."}},
+          "YouFormal": {"sentence": {"es": "No era necesario que usted escuchara un podcast."}, "text": {"en": "It was not necessary for you to listen to a podcast."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No era necesario que escucháramos un podcast."}, "text": {"en": "It was not necessary for us to listen to a podcast."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No era necesario que escucharais un podcast."}, "text": {"en": "It was not necessary for you all to listen to a podcast."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No era necesario que escucharan un podcast."}, "text": {"en": "It was not necessary for them to listen to a podcast."}},
+          "YouPluralFormal": {"sentence": {"es": "No era necesario que ustedes escucharan un podcast."}, "text": {"en": "It was not necessary for you all to listen to a podcast."}}
         }
       }
     ]

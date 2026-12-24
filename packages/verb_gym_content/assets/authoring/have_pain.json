@@ -8,478 +8,1409 @@
     "id": "have_pain",
     "meaning": {
       "en": {
-        "short": "to have pain",
-        "description": "Practice to have pain in present, past, and future sentences."
+        "short": "to have some pain",
+        "description": "Practice this meaning in varied everyday contexts and verb forms."
       },
       "es": {
         "short": "tener dolor",
-        "description": "Practicar tener dolor en frases de presente, pasado y futuro."
+        "description": "Practica este significado en situaciones cotidianas y distintas formas verbales."
       }
     }
-  },
+  }
+,
   "examples": {
     "presentIndicative": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo tengo dolor."
-            },
-            "text": {
-              "en": "I have pain."
-            }
-          }
+          "I": {"sentence": {"es": "Yo tengo dolor."}, "text": {"en": "I have some pain."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú tienes dolor."
-            },
-            "text": {
-              "en": "You have pain."
-            }
-          }
+          "You": {"sentence": {"es": "Tú tienes dolor."}, "text": {"en": "You have some pain."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él tiene dolor."
-            },
-            "text": {
-              "en": "He has pain."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella tiene dolor."
-            },
-            "text": {
-              "en": "She has pain."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted tiene dolor."
-            },
-            "text": {
-              "en": "You have pain."
-            }
-          }
+          "He": {"sentence": {"es": "Él tiene dolor."}, "text": {"en": "He has some pain."}},
+          "She": {"sentence": {"es": "Ella tiene dolor."}, "text": {"en": "She has some pain."}},
+          "YouFormal": {"sentence": {"es": "Usted tiene dolor."}, "text": {"en": "You have some pain."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros tenemos dolor."
-            },
-            "text": {
-              "en": "We have pain."
-            }
-          }
+          "We": {"sentence": {"es": "Nosotros tenemos dolor."}, "text": {"en": "We have some pain."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros tenéis dolor."
-            },
-            "text": {
-              "en": "You have pain."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Vosotros tenéis dolor."}, "text": {"en": "You all have some pain."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos tienen dolor."
-            },
-            "text": {
-              "en": "They have pain."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes tienen dolor."
-            },
-            "text": {
-              "en": "You have pain."
-            }
-          }
+          "They": {"sentence": {"es": "Ellos tienen dolor."}, "text": {"en": "They have some pain."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes tienen dolor."}, "text": {"en": "You all have some pain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Tengo dolor de cabeza."}, "text": {"en": "I have a headache."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Tienes dolor de cabeza?"}, "text": {"en": "Do you have a headache?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él tiene dolor de cabeza?"}, "text": {"en": "Does he have a headache?"}},
+          "She": {"sentence": {"es": "¿Ella tiene dolor de cabeza?"}, "text": {"en": "Does she have a headache?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted tiene dolor de cabeza?"}, "text": {"en": "Do you have a headache?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Tenemos dolor de cabeza?"}, "text": {"en": "Do we have a headache?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Tenéis dolor de cabeza?"}, "text": {"en": "Do you all have a headache?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Tienen dolor de cabeza?"}, "text": {"en": "Do they have a headache?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes tienen dolor de cabeza?"}, "text": {"en": "Do you all have a headache?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No tengo dolor de espalda."}, "text": {"en": "I do not have back pain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No tienes dolor de espalda."}, "text": {"en": "You do not have back pain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él no tiene dolor de espalda."}, "text": {"en": "He does not have back pain."}},
+          "She": {"sentence": {"es": "Ella no tiene dolor de espalda."}, "text": {"en": "She does not have back pain."}},
+          "YouFormal": {"sentence": {"es": "Usted no tiene dolor de espalda."}, "text": {"en": "You do not have back pain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No tenemos dolor de espalda."}, "text": {"en": "We do not have back pain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No tenéis dolor de espalda."}, "text": {"en": "You all do not have back pain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No tienen dolor de espalda."}, "text": {"en": "They do not have back pain."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes no tienen dolor de espalda."}, "text": {"en": "You all do not have back pain."}}
+        }
+      }
+    ],
+    "presentPerfect": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta mañana, yo he tenido dolor."}, "text": {"en": "This morning, I have had some pain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Últimamente, tú has tenido dolor."}, "text": {"en": "Lately, you have had some pain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Hoy, él ha tenido dolor."}, "text": {"en": "Today, he has had some pain."}},
+          "She": {"sentence": {"es": "Esta semana, ella ha tenido dolor."}, "text": {"en": "This week, she has had some pain."}},
+          "YouFormal": {"sentence": {"es": "Esta mañana, usted ha tenido dolor."}, "text": {"en": "This morning, you have had some pain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Últimamente, nosotros hemos tenido dolor."}, "text": {"en": "Lately, we have had some pain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Hoy, vosotros habéis tenido dolor."}, "text": {"en": "Today, you all have had some pain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Esta semana, ellos han tenido dolor."}, "text": {"en": "This week, they have had some pain."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta mañana, ustedes han tenido dolor."}, "text": {"en": "This morning, you all have had some pain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Últimamente, he tenido dolor de cabeza."}, "text": {"en": "Lately, I have had a headache."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Has tenido dolor de cabeza hoy?"}, "text": {"en": "Have you had a headache today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él ha tenido dolor de cabeza esta semana?"}, "text": {"en": "Has he had a headache this week?"}},
+          "She": {"sentence": {"es": "¿Ella ha tenido dolor de cabeza esta mañana?"}, "text": {"en": "Has she had a headache this morning?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted ha tenido dolor de cabeza últimamente?"}, "text": {"en": "Have you had a headache lately?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Hemos tenido dolor de cabeza hoy?"}, "text": {"en": "Have we had a headache today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Habéis tenido dolor de cabeza esta semana?"}, "text": {"en": "Have you all had a headache this week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Han tenido dolor de cabeza esta mañana?"}, "text": {"en": "Have they had a headache this morning?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes han tenido dolor de cabeza últimamente?"}, "text": {"en": "Have you all had a headache lately?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todavía no he tenido dolor de espalda."}, "text": {"en": "I have not had back pain yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todavía no has tenido dolor de espalda."}, "text": {"en": "You have not had back pain yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él todavía no ha tenido dolor de espalda."}, "text": {"en": "He has not had back pain yet."}},
+          "She": {"sentence": {"es": "Ella todavía no ha tenido dolor de espalda."}, "text": {"en": "She has not had back pain yet."}},
+          "YouFormal": {"sentence": {"es": "Usted todavía no ha tenido dolor de espalda."}, "text": {"en": "You have not had back pain yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todavía no hemos tenido dolor de espalda."}, "text": {"en": "We have not had back pain yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todavía no habéis tenido dolor de espalda."}, "text": {"en": "You all have not had back pain yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todavía no han tenido dolor de espalda."}, "text": {"en": "They have not had back pain yet."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes todavía no han tenido dolor de espalda."}, "text": {"en": "You all have not had back pain yet."}}
         }
       }
     ],
     "preterite": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo tuve dolor ayer."
-            },
-            "text": {
-              "en": "I had pain yesterday."
-            }
-          }
+          "I": {"sentence": {"es": "La semana pasada, yo tuve dolor."}, "text": {"en": "Last week, I had some pain."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú tuviste dolor ayer."
-            },
-            "text": {
-              "en": "You had pain yesterday."
-            }
-          }
+          "You": {"sentence": {"es": "Hace dos días, tú tuviste dolor."}, "text": {"en": "Two days ago, you had some pain."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él tuvo dolor ayer."
-            },
-            "text": {
-              "en": "He had pain yesterday."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella tuvo dolor ayer."
-            },
-            "text": {
-              "en": "She had pain yesterday."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted tuvo dolor ayer."
-            },
-            "text": {
-              "en": "You had pain yesterday."
-            }
-          }
+          "He": {"sentence": {"es": "El otro día, él tuvo dolor."}, "text": {"en": "The other day, he had some pain."}},
+          "She": {"sentence": {"es": "Anoche, ella tuvo dolor."}, "text": {"en": "Last night, she had some pain."}},
+          "YouFormal": {"sentence": {"es": "Ayer, usted tuvo dolor."}, "text": {"en": "Yesterday, you had some pain."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros tuvimos dolor ayer."
-            },
-            "text": {
-              "en": "We had pain yesterday."
-            }
-          }
+          "We": {"sentence": {"es": "El lunes pasado, nosotros tuvimos dolor."}, "text": {"en": "Last Monday, we had some pain."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros tuvisteis dolor ayer."
-            },
-            "text": {
-              "en": "You had pain yesterday."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "La semana pasada, vosotros tuvisteis dolor."}, "text": {"en": "Last week, you all had some pain."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos tuvieron dolor ayer."
-            },
-            "text": {
-              "en": "They had pain yesterday."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes tuvieron dolor ayer."
-            },
-            "text": {
-              "en": "You had pain yesterday."
-            }
-          }
+          "They": {"sentence": {"es": "Hace dos días, ellos tuvieron dolor."}, "text": {"en": "Two days ago, they had some pain."}},
+          "YouPluralFormal": {"sentence": {"es": "El otro día, ustedes tuvieron dolor."}, "text": {"en": "The other day, you all had some pain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Hace dos días, tuve dolor de cabeza."}, "text": {"en": "Two days ago, I had a headache."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Tuviste dolor de cabeza el otro día?"}, "text": {"en": "Did you have a headache the other day?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él tuvo dolor de cabeza anoche?"}, "text": {"en": "Did he have a headache last night?"}},
+          "She": {"sentence": {"es": "¿Ella tuvo dolor de cabeza ayer?"}, "text": {"en": "Did she have a headache yesterday?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted tuvo dolor de cabeza el lunes pasado?"}, "text": {"en": "Did you have a headache last Monday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Tuvimos dolor de cabeza la semana pasada?"}, "text": {"en": "Did we have a headache last week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Tuvisteis dolor de cabeza hace dos días?"}, "text": {"en": "Did you all have a headache two days ago?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Tuvieron dolor de cabeza el otro día?"}, "text": {"en": "Did they have a headache the other day?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes tuvieron dolor de cabeza anoche?"}, "text": {"en": "Did you all have a headache last night?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "El otro día, no tuve dolor de espalda."}, "text": {"en": "The other day, I did not have back pain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Anoche, no tuviste dolor de espalda."}, "text": {"en": "Last night, you did not have back pain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Ayer, él no tuvo dolor de espalda."}, "text": {"en": "Yesterday, he did not have back pain."}},
+          "She": {"sentence": {"es": "El lunes pasado, ella no tuvo dolor de espalda."}, "text": {"en": "Last Monday, she did not have back pain."}},
+          "YouFormal": {"sentence": {"es": "La semana pasada, usted no tuvo dolor de espalda."}, "text": {"en": "Last week, you did not have back pain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Hace dos días, no tuvimos dolor de espalda."}, "text": {"en": "Two days ago, we did not have back pain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "El otro día, no tuvisteis dolor de espalda."}, "text": {"en": "The other day, you all did not have back pain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Anoche, no tuvieron dolor de espalda."}, "text": {"en": "Last night, they did not have back pain."}},
+          "YouPluralFormal": {"sentence": {"es": "Ayer, ustedes no tuvieron dolor de espalda."}, "text": {"en": "Yesterday, you all did not have back pain."}}
+        }
+      }
+    ],
+    "imperfectIndicative": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Por aquel entonces, yo tenía dolor."}, "text": {"en": "At that time, I had some pain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todos los días en aquella época, tú tenías dolor."}, "text": {"en": "Every day back then, you had some pain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Antes, él tenía dolor."}, "text": {"en": "In the past, he had some pain."}},
+          "She": {"sentence": {"es": "En aquella época, ella tenía dolor."}, "text": {"en": "Back then, she had some pain."}},
+          "YouFormal": {"sentence": {"es": "Por aquel entonces, usted tenía dolor."}, "text": {"en": "At that time, you had some pain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todos los días en aquella época, nosotros teníamos dolor."}, "text": {"en": "Every day back then, we had some pain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Antes, vosotros teníais dolor."}, "text": {"en": "In the past, you all had some pain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En aquella época, ellos tenían dolor."}, "text": {"en": "Back then, they had some pain."}},
+          "YouPluralFormal": {"sentence": {"es": "Por aquel entonces, ustedes tenían dolor."}, "text": {"en": "At that time, you all had some pain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todos los días en aquella época, tenía dolor de cabeza."}, "text": {"en": "Every day back then, I had a headache."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Tenías dolor de cabeza antes?"}, "text": {"en": "Did you have a headache in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él tenía dolor de cabeza en aquella época?"}, "text": {"en": "Did he have a headache back then?"}},
+          "She": {"sentence": {"es": "¿Ella tenía dolor de cabeza por aquel entonces?"}, "text": {"en": "Did she have a headache at that time?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted tenía dolor de cabeza todos los días en aquella época?"}, "text": {"en": "Did you have a headache every day back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Teníamos dolor de cabeza antes?"}, "text": {"en": "Did we have a headache in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Teníais dolor de cabeza en aquella época?"}, "text": {"en": "Did you all have a headache back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Tenían dolor de cabeza por aquel entonces?"}, "text": {"en": "Did they have a headache at that time?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes tenían dolor de cabeza todos los días en aquella época?"}, "text": {"en": "Did you all have a headache every day back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Antes, no tenía dolor de espalda."}, "text": {"en": "In the past, I did not have back pain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En aquella época, no tenías dolor de espalda."}, "text": {"en": "Back then, you did not have back pain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Por aquel entonces, él no tenía dolor de espalda."}, "text": {"en": "At that time, he did not have back pain."}},
+          "She": {"sentence": {"es": "Todos los días en aquella época, ella no tenía dolor de espalda."}, "text": {"en": "Every day back then, she did not have back pain."}},
+          "YouFormal": {"sentence": {"es": "Antes, usted no tenía dolor de espalda."}, "text": {"en": "In the past, you did not have back pain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En aquella época, no teníamos dolor de espalda."}, "text": {"en": "Back then, we did not have back pain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Por aquel entonces, no teníais dolor de espalda."}, "text": {"en": "At that time, you all did not have back pain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todos los días en aquella época, no tenían dolor de espalda."}, "text": {"en": "Every day back then, they did not have back pain."}},
+          "YouPluralFormal": {"sentence": {"es": "Antes, ustedes no tenían dolor de espalda."}, "text": {"en": "In the past, you all did not have back pain."}}
+        }
+      }
+    ],
+    "nearFuture": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En unos minutos, yo voy a tener dolor."}, "text": {"en": "In a few minutes, I am going to have some pain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Mañana, tú vas a tener dolor."}, "text": {"en": "Tomorrow, you are going to have some pain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Esta tarde, él va a tener dolor."}, "text": {"en": "This afternoon, he is going to have some pain."}},
+          "She": {"sentence": {"es": "Dentro de un rato, ella va a tener dolor."}, "text": {"en": "In a little while, she is going to have some pain."}},
+          "YouFormal": {"sentence": {"es": "Este fin de semana, usted va a tener dolor."}, "text": {"en": "This weekend, you are going to have some pain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En unos minutos, nosotros vamos a tener dolor."}, "text": {"en": "In a few minutes, we are going to have some pain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Mañana, vosotros vais a tener dolor."}, "text": {"en": "Tomorrow, you all are going to have some pain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Esta tarde, ellos van a tener dolor."}, "text": {"en": "This afternoon, they are going to have some pain."}},
+          "YouPluralFormal": {"sentence": {"es": "Dentro de un rato, ustedes van a tener dolor."}, "text": {"en": "In a little while, you all are going to have some pain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Mañana, voy a tener dolor de cabeza."}, "text": {"en": "Tomorrow, I am going to have a headache."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Vas a tener dolor de cabeza esta tarde?"}, "text": {"en": "Are you going to have a headache this afternoon?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él va a tener dolor de cabeza dentro de un rato?"}, "text": {"en": "Is he going to have a headache in a little while?"}},
+          "She": {"sentence": {"es": "¿Ella va a tener dolor de cabeza este fin de semana?"}, "text": {"en": "Is she going to have a headache this weekend?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted va a tener dolor de cabeza en unos minutos?"}, "text": {"en": "Are you going to have a headache in a few minutes?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Vamos a tener dolor de cabeza mañana?"}, "text": {"en": "Are we going to have a headache tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Vais a tener dolor de cabeza esta tarde?"}, "text": {"en": "Are you all going to have a headache this afternoon?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Van a tener dolor de cabeza dentro de un rato?"}, "text": {"en": "Are they going to have a headache in a little while?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes van a tener dolor de cabeza este fin de semana?"}, "text": {"en": "Are you all going to have a headache this weekend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta tarde, no voy a tener dolor de espalda."}, "text": {"en": "This afternoon, I am not going to have back pain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Dentro de un rato, no vas a tener dolor de espalda."}, "text": {"en": "In a little while, you are not going to have back pain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Este fin de semana, él no va a tener dolor de espalda."}, "text": {"en": "This weekend, he is not going to have back pain."}},
+          "She": {"sentence": {"es": "En unos minutos, ella no va a tener dolor de espalda."}, "text": {"en": "In a few minutes, she is not going to have back pain."}},
+          "YouFormal": {"sentence": {"es": "Mañana, usted no va a tener dolor de espalda."}, "text": {"en": "Tomorrow, you are not going to have back pain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Esta tarde, no vamos a tener dolor de espalda."}, "text": {"en": "This afternoon, we are not going to have back pain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Dentro de un rato, no vais a tener dolor de espalda."}, "text": {"en": "In a little while, you all are not going to have back pain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Este fin de semana, no van a tener dolor de espalda."}, "text": {"en": "This weekend, they are not going to have back pain."}},
+          "YouPluralFormal": {"sentence": {"es": "En unos minutos, ustedes no van a tener dolor de espalda."}, "text": {"en": "In a few minutes, you all are not going to have back pain."}}
         }
       }
     ],
     "futureSimple": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo tendré dolor mañana."
-            },
-            "text": {
-              "en": "I will have pain tomorrow."
-            }
-          }
+          "I": {"sentence": {"es": "Dentro de dos días, yo tendré dolor."}, "text": {"en": "In two days, I will have some pain."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú tendrás dolor mañana."
-            },
-            "text": {
-              "en": "You will have pain tomorrow."
-            }
-          }
+          "You": {"sentence": {"es": "Esta noche, tú tendrás dolor."}, "text": {"en": "Tonight, you will have some pain."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él tendrá dolor mañana."
-            },
-            "text": {
-              "en": "He will have pain tomorrow."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella tendrá dolor mañana."
-            },
-            "text": {
-              "en": "She will have pain tomorrow."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted tendrá dolor mañana."
-            },
-            "text": {
-              "en": "You will have pain tomorrow."
-            }
-          }
+          "He": {"sentence": {"es": "Mañana, él tendrá dolor."}, "text": {"en": "Tomorrow, he will have some pain."}},
+          "She": {"sentence": {"es": "La semana que viene, ella tendrá dolor."}, "text": {"en": "Next week, she will have some pain."}},
+          "YouFormal": {"sentence": {"es": "Más tarde, usted tendrá dolor."}, "text": {"en": "Later, you will have some pain."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros tendremos dolor mañana."
-            },
-            "text": {
-              "en": "We will have pain tomorrow."
-            }
-          }
+          "We": {"sentence": {"es": "Dentro de dos días, nosotros tendremos dolor."}, "text": {"en": "In two days, we will have some pain."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros tendréis dolor mañana."
-            },
-            "text": {
-              "en": "You will have pain tomorrow."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Esta noche, vosotros tendréis dolor."}, "text": {"en": "Tonight, you all will have some pain."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos tendrán dolor mañana."
-            },
-            "text": {
-              "en": "They will have pain tomorrow."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes tendrán dolor mañana."
-            },
-            "text": {
-              "en": "You will have pain tomorrow."
-            }
-          }
+          "They": {"sentence": {"es": "Mañana, ellos tendrán dolor."}, "text": {"en": "Tomorrow, they will have some pain."}},
+          "YouPluralFormal": {"sentence": {"es": "La semana que viene, ustedes tendrán dolor."}, "text": {"en": "Next week, you all will have some pain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta noche, tendré dolor de cabeza."}, "text": {"en": "Tonight, I will have a headache."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Tendrás dolor de cabeza mañana?"}, "text": {"en": "Will you have a headache tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él tendrá dolor de cabeza la semana que viene?"}, "text": {"en": "Will he have a headache next week?"}},
+          "She": {"sentence": {"es": "¿Ella tendrá dolor de cabeza más tarde?"}, "text": {"en": "Will she have a headache later?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted tendrá dolor de cabeza dentro de dos días?"}, "text": {"en": "Will you have a headache in two days?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Tendremos dolor de cabeza esta noche?"}, "text": {"en": "Will we have a headache tonight?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Tendréis dolor de cabeza mañana?"}, "text": {"en": "Will you all have a headache tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Tendrán dolor de cabeza la semana que viene?"}, "text": {"en": "Will they have a headache next week?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes tendrán dolor de cabeza más tarde?"}, "text": {"en": "Will you all have a headache later?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Mañana, no tendré dolor de espalda."}, "text": {"en": "Tomorrow, I will not have back pain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "La semana que viene, no tendrás dolor de espalda."}, "text": {"en": "Next week, you will not have back pain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Más tarde, él no tendrá dolor de espalda."}, "text": {"en": "Later, he will not have back pain."}},
+          "She": {"sentence": {"es": "Dentro de dos días, ella no tendrá dolor de espalda."}, "text": {"en": "In two days, she will not have back pain."}},
+          "YouFormal": {"sentence": {"es": "Esta noche, usted no tendrá dolor de espalda."}, "text": {"en": "Tonight, you will not have back pain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Mañana, no tendremos dolor de espalda."}, "text": {"en": "Tomorrow, we will not have back pain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "La semana que viene, no tendréis dolor de espalda."}, "text": {"en": "Next week, you all will not have back pain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Más tarde, no tendrán dolor de espalda."}, "text": {"en": "Later, they will not have back pain."}},
+          "YouPluralFormal": {"sentence": {"es": "Dentro de dos días, ustedes no tendrán dolor de espalda."}, "text": {"en": "In two days, you all will not have back pain."}}
+        }
+      }
+    ],
+    "conditionalSimple": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Con más tiempo, yo tendría dolor."}, "text": {"en": "With more time, I would have some pain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "En ese caso, tú tendrías dolor."}, "text": {"en": "In that case, you would have some pain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Si fuera posible, él tendría dolor."}, "text": {"en": "If possible, he would have some pain."}},
+          "She": {"sentence": {"es": "Con más tiempo, ella tendría dolor."}, "text": {"en": "With more time, she would have some pain."}},
+          "YouFormal": {"sentence": {"es": "En ese caso, usted tendría dolor."}, "text": {"en": "In that case, you would have some pain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Si fuera posible, nosotros tendríamos dolor."}, "text": {"en": "If possible, we would have some pain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Con más tiempo, vosotros tendríais dolor."}, "text": {"en": "With more time, you all would have some pain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En ese caso, ellos tendrían dolor."}, "text": {"en": "In that case, they would have some pain."}},
+          "YouPluralFormal": {"sentence": {"es": "Si fuera posible, ustedes tendrían dolor."}, "text": {"en": "If possible, you all would have some pain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En ese caso, tendría dolor de cabeza."}, "text": {"en": "In that case, I would have a headache."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Tendrías dolor de cabeza si fuera posible?"}, "text": {"en": "Would you have a headache if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él tendría dolor de cabeza con más tiempo?"}, "text": {"en": "Would he have a headache with more time?"}},
+          "She": {"sentence": {"es": "¿Ella tendría dolor de cabeza en ese caso?"}, "text": {"en": "Would she have a headache in that case?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted tendría dolor de cabeza si fuera posible?"}, "text": {"en": "Would you have a headache if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Tendríamos dolor de cabeza con más tiempo?"}, "text": {"en": "Would we have a headache with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Tendríais dolor de cabeza en ese caso?"}, "text": {"en": "Would you all have a headache in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Tendrían dolor de cabeza si fuera posible?"}, "text": {"en": "Would they have a headache if possible?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes tendrían dolor de cabeza con más tiempo?"}, "text": {"en": "Would you all have a headache with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Si fuera posible, no tendría dolor de espalda."}, "text": {"en": "If possible, I would not have back pain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Con más tiempo, no tendrías dolor de espalda."}, "text": {"en": "With more time, you would not have back pain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En ese caso, él no tendría dolor de espalda."}, "text": {"en": "In that case, he would not have back pain."}},
+          "She": {"sentence": {"es": "Si fuera posible, ella no tendría dolor de espalda."}, "text": {"en": "If possible, she would not have back pain."}},
+          "YouFormal": {"sentence": {"es": "Con más tiempo, usted no tendría dolor de espalda."}, "text": {"en": "With more time, you would not have back pain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En ese caso, no tendríamos dolor de espalda."}, "text": {"en": "In that case, we would not have back pain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Si fuera posible, no tendríais dolor de espalda."}, "text": {"en": "If possible, you all would not have back pain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Con más tiempo, no tendrían dolor de espalda."}, "text": {"en": "With more time, they would not have back pain."}},
+          "YouPluralFormal": {"sentence": {"es": "En ese caso, ustedes no tendrían dolor de espalda."}, "text": {"en": "In that case, you all would not have back pain."}}
+        }
+      }
+    ],
+    "presentSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Es importante que yo tenga dolor."}, "text": {"en": "It is important for me to have some pain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Es importante que tú tengas dolor."}, "text": {"en": "It is important for you to have some pain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Es importante que él tenga dolor."}, "text": {"en": "It is important for him to have some pain."}},
+          "She": {"sentence": {"es": "Es importante que ella tenga dolor."}, "text": {"en": "It is important for her to have some pain."}},
+          "YouFormal": {"sentence": {"es": "Es importante que usted tenga dolor."}, "text": {"en": "It is important for you to have some pain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Es importante que nosotros tengamos dolor."}, "text": {"en": "It is important for us to have some pain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Es importante que vosotros tengáis dolor."}, "text": {"en": "It is important for you all to have some pain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Es importante que ellos tengan dolor."}, "text": {"en": "It is important for them to have some pain."}},
+          "YouPluralFormal": {"sentence": {"es": "Es importante que ustedes tengan dolor."}, "text": {"en": "It is important for you all to have some pain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Es necesario que tenga dolor de cabeza?"}, "text": {"en": "Is it necessary for me to have a headache?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Es necesario que tengas dolor de cabeza?"}, "text": {"en": "Is it necessary for you to have a headache?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Es necesario que él tenga dolor de cabeza?"}, "text": {"en": "Is it necessary for him to have a headache?"}},
+          "She": {"sentence": {"es": "¿Es necesario que ella tenga dolor de cabeza?"}, "text": {"en": "Is it necessary for her to have a headache?"}},
+          "YouFormal": {"sentence": {"es": "¿Es necesario que usted tenga dolor de cabeza?"}, "text": {"en": "Is it necessary for you to have a headache?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Es necesario que tengamos dolor de cabeza?"}, "text": {"en": "Is it necessary for us to have a headache?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Es necesario que tengáis dolor de cabeza?"}, "text": {"en": "Is it necessary for you all to have a headache?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Es necesario que tengan dolor de cabeza?"}, "text": {"en": "Is it necessary for them to have a headache?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Es necesario que ustedes tengan dolor de cabeza?"}, "text": {"en": "Is it necessary for you all to have a headache?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No es necesario que tenga dolor de espalda."}, "text": {"en": "It is not necessary for me to have back pain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No es necesario que tengas dolor de espalda."}, "text": {"en": "It is not necessary for you to have back pain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No es necesario que él tenga dolor de espalda."}, "text": {"en": "It is not necessary for him to have back pain."}},
+          "She": {"sentence": {"es": "No es necesario que ella tenga dolor de espalda."}, "text": {"en": "It is not necessary for her to have back pain."}},
+          "YouFormal": {"sentence": {"es": "No es necesario que usted tenga dolor de espalda."}, "text": {"en": "It is not necessary for you to have back pain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No es necesario que tengamos dolor de espalda."}, "text": {"en": "It is not necessary for us to have back pain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No es necesario que tengáis dolor de espalda."}, "text": {"en": "It is not necessary for you all to have back pain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No es necesario que tengan dolor de espalda."}, "text": {"en": "It is not necessary for them to have back pain."}},
+          "YouPluralFormal": {"sentence": {"es": "No es necesario que ustedes tengan dolor de espalda."}, "text": {"en": "It is not necessary for you all to have back pain."}}
+        }
+      }
+    ],
+    "imperfectSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Era importante que yo tuviera dolor."}, "text": {"en": "It was important for me to have some pain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Era importante que tú tuvieras dolor."}, "text": {"en": "It was important for you to have some pain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Era importante que él tuviera dolor."}, "text": {"en": "It was important for him to have some pain."}},
+          "She": {"sentence": {"es": "Era importante que ella tuviera dolor."}, "text": {"en": "It was important for her to have some pain."}},
+          "YouFormal": {"sentence": {"es": "Era importante que usted tuviera dolor."}, "text": {"en": "It was important for you to have some pain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Era importante que nosotros tuviéramos dolor."}, "text": {"en": "It was important for us to have some pain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Era importante que vosotros tuvierais dolor."}, "text": {"en": "It was important for you all to have some pain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Era importante que ellos tuvieran dolor."}, "text": {"en": "It was important for them to have some pain."}},
+          "YouPluralFormal": {"sentence": {"es": "Era importante que ustedes tuvieran dolor."}, "text": {"en": "It was important for you all to have some pain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Era necesario que tuviera dolor de cabeza?"}, "text": {"en": "Was it necessary for me to have a headache?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Era necesario que tuvieras dolor de cabeza?"}, "text": {"en": "Was it necessary for you to have a headache?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Era necesario que él tuviera dolor de cabeza?"}, "text": {"en": "Was it necessary for him to have a headache?"}},
+          "She": {"sentence": {"es": "¿Era necesario que ella tuviera dolor de cabeza?"}, "text": {"en": "Was it necessary for her to have a headache?"}},
+          "YouFormal": {"sentence": {"es": "¿Era necesario que usted tuviera dolor de cabeza?"}, "text": {"en": "Was it necessary for you to have a headache?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Era necesario que tuviéramos dolor de cabeza?"}, "text": {"en": "Was it necessary for us to have a headache?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Era necesario que tuvierais dolor de cabeza?"}, "text": {"en": "Was it necessary for you all to have a headache?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Era necesario que tuvieran dolor de cabeza?"}, "text": {"en": "Was it necessary for them to have a headache?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Era necesario que ustedes tuvieran dolor de cabeza?"}, "text": {"en": "Was it necessary for you all to have a headache?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No era necesario que tuviera dolor de espalda."}, "text": {"en": "It was not necessary for me to have back pain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No era necesario que tuvieras dolor de espalda."}, "text": {"en": "It was not necessary for you to have back pain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No era necesario que él tuviera dolor de espalda."}, "text": {"en": "It was not necessary for him to have back pain."}},
+          "She": {"sentence": {"es": "No era necesario que ella tuviera dolor de espalda."}, "text": {"en": "It was not necessary for her to have back pain."}},
+          "YouFormal": {"sentence": {"es": "No era necesario que usted tuviera dolor de espalda."}, "text": {"en": "It was not necessary for you to have back pain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No era necesario que tuviéramos dolor de espalda."}, "text": {"en": "It was not necessary for us to have back pain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No era necesario que tuvierais dolor de espalda."}, "text": {"en": "It was not necessary for you all to have back pain."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No era necesario que tuvieran dolor de espalda."}, "text": {"en": "It was not necessary for them to have back pain."}},
+          "YouPluralFormal": {"sentence": {"es": "No era necesario que ustedes tuvieran dolor de espalda."}, "text": {"en": "It was not necessary for you all to have back pain."}}
         }
       }
     ]

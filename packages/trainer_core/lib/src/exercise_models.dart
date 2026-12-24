@@ -252,11 +252,16 @@ abstract class ContextualTrainingModule implements TrainingModule {
   List<ExerciseCard> buildCardsForContext(TrainingLanguageContext context);
 }
 
+enum NewCardPolicy { easiestTier, balancedFamilies }
+
 class ExerciseCatalog {
-  ExerciseCatalog({required List<TrainingModule> modules})
-    : _modules = List<TrainingModule>.unmodifiable(modules);
+  ExerciseCatalog({
+    required List<TrainingModule> modules,
+    this.newCardPolicy = NewCardPolicy.easiestTier,
+  }) : _modules = List<TrainingModule>.unmodifiable(modules);
 
   final List<TrainingModule> _modules;
+  final NewCardPolicy newCardPolicy;
 
   CatalogSnapshot build(
     LearningLanguage language, {

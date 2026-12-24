@@ -9,477 +9,1408 @@
     "meaning": {
       "en": {
         "short": "to be at home",
-        "description": "Practice to be at home in present, past, and future sentences."
+        "description": "Practice this meaning in varied everyday contexts and verb forms."
       },
       "es": {
         "short": "estar en casa",
-        "description": "Practicar estar en casa en frases de presente, pasado y futuro."
+        "description": "Practica este significado en situaciones cotidianas y distintas formas verbales."
       }
     }
-  },
+  }
+,
   "examples": {
     "presentIndicative": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo estoy en casa."
-            },
-            "text": {
-              "en": "I am at home."
-            }
-          }
+          "I": {"sentence": {"es": "Yo estoy en casa."}, "text": {"en": "I am at home."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú estás en casa."
-            },
-            "text": {
-              "en": "You are at home."
-            }
-          }
+          "You": {"sentence": {"es": "Tú estás en casa."}, "text": {"en": "You are at home."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él está en casa."
-            },
-            "text": {
-              "en": "He is at home."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella está en casa."
-            },
-            "text": {
-              "en": "She is at home."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted está en casa."
-            },
-            "text": {
-              "en": "You are at home."
-            }
-          }
+          "He": {"sentence": {"es": "Él está en casa."}, "text": {"en": "He is at home."}},
+          "She": {"sentence": {"es": "Ella está en casa."}, "text": {"en": "She is at home."}},
+          "YouFormal": {"sentence": {"es": "Usted está en casa."}, "text": {"en": "You are at home."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros estamos en casa."
-            },
-            "text": {
-              "en": "We are at home."
-            }
-          }
+          "We": {"sentence": {"es": "Nosotros estamos en casa."}, "text": {"en": "We are at home."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros estáis en casa."
-            },
-            "text": {
-              "en": "You are at home."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Vosotros estáis en casa."}, "text": {"en": "You all are at home."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos están en casa."
-            },
-            "text": {
-              "en": "They are at home."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes están en casa."
-            },
-            "text": {
-              "en": "You are at home."
-            }
-          }
+          "They": {"sentence": {"es": "Ellos están en casa."}, "text": {"en": "They are at home."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes están en casa."}, "text": {"en": "You all are at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Estoy en la oficina."}, "text": {"en": "I am at the office."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Estás en la oficina?"}, "text": {"en": "Are you at the office?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él está en la oficina?"}, "text": {"en": "Is he at the office?"}},
+          "She": {"sentence": {"es": "¿Ella está en la oficina?"}, "text": {"en": "Is she at the office?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted está en la oficina?"}, "text": {"en": "Are you at the office?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Estamos en la oficina?"}, "text": {"en": "Are we at the office?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Estáis en la oficina?"}, "text": {"en": "Are you all at the office?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Están en la oficina?"}, "text": {"en": "Are they at the office?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes están en la oficina?"}, "text": {"en": "Are you all at the office?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No estoy en el centro."}, "text": {"en": "I am not downtown."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No estás en el centro."}, "text": {"en": "You are not downtown."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él no está en el centro."}, "text": {"en": "He is not downtown."}},
+          "She": {"sentence": {"es": "Ella no está en el centro."}, "text": {"en": "She is not downtown."}},
+          "YouFormal": {"sentence": {"es": "Usted no está en el centro."}, "text": {"en": "You are not downtown."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No estamos en el centro."}, "text": {"en": "We are not downtown."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No estáis en el centro."}, "text": {"en": "You all are not downtown."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No están en el centro."}, "text": {"en": "They are not downtown."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes no están en el centro."}, "text": {"en": "You all are not downtown."}}
+        }
+      }
+    ],
+    "presentPerfect": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta semana, yo he estado en casa."}, "text": {"en": "This week, I have been at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Esta mañana, tú has estado en casa."}, "text": {"en": "This morning, you have been at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Últimamente, él ha estado en casa."}, "text": {"en": "Lately, he has been at home."}},
+          "She": {"sentence": {"es": "Hoy, ella ha estado en casa."}, "text": {"en": "Today, she has been at home."}},
+          "YouFormal": {"sentence": {"es": "Esta semana, usted ha estado en casa."}, "text": {"en": "This week, you have been at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Esta mañana, nosotros hemos estado en casa."}, "text": {"en": "This morning, we have been at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Últimamente, vosotros habéis estado en casa."}, "text": {"en": "Lately, you all have been at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Hoy, ellos han estado en casa."}, "text": {"en": "Today, they have been at home."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta semana, ustedes han estado en casa."}, "text": {"en": "This week, you all have been at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta mañana, he estado en la oficina."}, "text": {"en": "This morning, I have been at the office."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Has estado en la oficina últimamente?"}, "text": {"en": "Have you been at the office lately?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él ha estado en la oficina hoy?"}, "text": {"en": "Has he been at the office today?"}},
+          "She": {"sentence": {"es": "¿Ella ha estado en la oficina esta semana?"}, "text": {"en": "Has she been at the office this week?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted ha estado en la oficina esta mañana?"}, "text": {"en": "Have you been at the office this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Hemos estado en la oficina últimamente?"}, "text": {"en": "Have we been at the office lately?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Habéis estado en la oficina hoy?"}, "text": {"en": "Have you all been at the office today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Han estado en la oficina esta semana?"}, "text": {"en": "Have they been at the office this week?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes han estado en la oficina esta mañana?"}, "text": {"en": "Have you all been at the office this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todavía no he estado en el centro."}, "text": {"en": "I have not been downtown yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todavía no has estado en el centro."}, "text": {"en": "You have not been downtown yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él todavía no ha estado en el centro."}, "text": {"en": "He has not been downtown yet."}},
+          "She": {"sentence": {"es": "Ella todavía no ha estado en el centro."}, "text": {"en": "She has not been downtown yet."}},
+          "YouFormal": {"sentence": {"es": "Usted todavía no ha estado en el centro."}, "text": {"en": "You have not been downtown yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todavía no hemos estado en el centro."}, "text": {"en": "We have not been downtown yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todavía no habéis estado en el centro."}, "text": {"en": "You all have not been downtown yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todavía no han estado en el centro."}, "text": {"en": "They have not been downtown yet."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes todavía no han estado en el centro."}, "text": {"en": "You all have not been downtown yet."}}
         }
       }
     ],
     "preterite": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo estuve en casa ayer."
-            },
-            "text": {
-              "en": "I was at home yesterday."
-            }
-          }
+          "I": {"sentence": {"es": "El lunes pasado, yo estuve en casa."}, "text": {"en": "Last Monday, I was at home."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú estuviste en casa ayer."
-            },
-            "text": {
-              "en": "You were at home yesterday."
-            }
-          }
+          "You": {"sentence": {"es": "La semana pasada, tú estuviste en casa."}, "text": {"en": "Last week, you were at home."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él estuvo en casa ayer."
-            },
-            "text": {
-              "en": "He was at home yesterday."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella estuvo en casa ayer."
-            },
-            "text": {
-              "en": "She was at home yesterday."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted estuvo en casa ayer."
-            },
-            "text": {
-              "en": "You were at home yesterday."
-            }
-          }
+          "He": {"sentence": {"es": "Hace dos días, él estuvo en casa."}, "text": {"en": "Two days ago, he was at home."}},
+          "She": {"sentence": {"es": "El otro día, ella estuvo en casa."}, "text": {"en": "The other day, she was at home."}},
+          "YouFormal": {"sentence": {"es": "Anoche, usted estuvo en casa."}, "text": {"en": "Last night, you were at home."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros estuvimos en casa ayer."
-            },
-            "text": {
-              "en": "We were at home yesterday."
-            }
-          }
+          "We": {"sentence": {"es": "Ayer, nosotros estuvimos en casa."}, "text": {"en": "Yesterday, we were at home."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros estuvisteis en casa ayer."
-            },
-            "text": {
-              "en": "You were at home yesterday."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "El lunes pasado, vosotros estuvisteis en casa."}, "text": {"en": "Last Monday, you all were at home."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos estuvieron en casa ayer."
-            },
-            "text": {
-              "en": "They were at home yesterday."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes estuvieron en casa ayer."
-            },
-            "text": {
-              "en": "You were at home yesterday."
-            }
-          }
+          "They": {"sentence": {"es": "La semana pasada, ellos estuvieron en casa."}, "text": {"en": "Last week, they were at home."}},
+          "YouPluralFormal": {"sentence": {"es": "Hace dos días, ustedes estuvieron en casa."}, "text": {"en": "Two days ago, you all were at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Estuve en casa todo el fin de semana."}, "text": {"en": "I was at home all weekend."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Estuviste en la oficina hace dos días?"}, "text": {"en": "Were you at the office two days ago?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él estuvo en la oficina el otro día?"}, "text": {"en": "Was he at the office the other day?"}},
+          "She": {"sentence": {"es": "¿Ella estuvo en la oficina anoche?"}, "text": {"en": "Was she at the office last night?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted estuvo en la oficina ayer?"}, "text": {"en": "Were you at the office yesterday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Estuvimos en la oficina el lunes pasado?"}, "text": {"en": "Were we at the office last Monday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Estuvisteis en la oficina la semana pasada?"}, "text": {"en": "Were you all at the office last week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Estuvieron en la oficina hace dos días?"}, "text": {"en": "Were they at the office two days ago?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes estuvieron en la oficina el otro día?"}, "text": {"en": "Were you all at the office the other day?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Hace dos días, no estuve en el centro."}, "text": {"en": "Two days ago, I was not downtown."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "El otro día, no estuviste en el centro."}, "text": {"en": "The other day, you were not downtown."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Anoche, él no estuvo en el centro."}, "text": {"en": "Last night, he was not downtown."}},
+          "She": {"sentence": {"es": "Ayer, ella no estuvo en el centro."}, "text": {"en": "Yesterday, she was not downtown."}},
+          "YouFormal": {"sentence": {"es": "El lunes pasado, usted no estuvo en el centro."}, "text": {"en": "Last Monday, you were not downtown."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "La semana pasada, no estuvimos en el centro."}, "text": {"en": "Last week, we were not downtown."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Hace dos días, no estuvisteis en el centro."}, "text": {"en": "Two days ago, you all were not downtown."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "El otro día, no estuvieron en el centro."}, "text": {"en": "The other day, they were not downtown."}},
+          "YouPluralFormal": {"sentence": {"es": "Anoche, ustedes no estuvieron en el centro."}, "text": {"en": "Last night, you all were not downtown."}}
+        }
+      }
+    ],
+    "imperfectIndicative": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En aquella época, yo estaba en casa."}, "text": {"en": "Back then, I was at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Por aquel entonces, tú estabas en casa."}, "text": {"en": "At that time, you were at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Todos los días en aquella época, él estaba en casa."}, "text": {"en": "Every day back then, he was at home."}},
+          "She": {"sentence": {"es": "Antes, ella estaba en casa."}, "text": {"en": "In the past, she was at home."}},
+          "YouFormal": {"sentence": {"es": "En aquella época, usted estaba en casa."}, "text": {"en": "Back then, you were at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Por aquel entonces, nosotros estábamos en casa."}, "text": {"en": "At that time, we were at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todos los días en aquella época, vosotros estabais en casa."}, "text": {"en": "Every day back then, you all were at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Antes, ellos estaban en casa."}, "text": {"en": "In the past, they were at home."}},
+          "YouPluralFormal": {"sentence": {"es": "En aquella época, ustedes estaban en casa."}, "text": {"en": "Back then, you all were at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Estaba en casa cuando empezó a llover."}, "text": {"en": "I was at home when it started raining."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Estabas en la oficina todos los días en aquella época?"}, "text": {"en": "Were you at the office every day back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él estaba en la oficina antes?"}, "text": {"en": "Was he at the office in the past?"}},
+          "She": {"sentence": {"es": "¿Ella estaba en la oficina en aquella época?"}, "text": {"en": "Was she at the office back then?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted estaba en la oficina por aquel entonces?"}, "text": {"en": "Were you at the office at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Estábamos en la oficina todos los días en aquella época?"}, "text": {"en": "Were we at the office every day back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Estabais en la oficina antes?"}, "text": {"en": "Were you all at the office in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Estaban en la oficina en aquella época?"}, "text": {"en": "Were they at the office back then?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes estaban en la oficina por aquel entonces?"}, "text": {"en": "Were you all at the office at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todos los días en aquella época, no estaba en el centro."}, "text": {"en": "Every day back then, I was not downtown."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Antes, no estabas en el centro."}, "text": {"en": "In the past, you were not downtown."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En aquella época, él no estaba en el centro."}, "text": {"en": "Back then, he was not downtown."}},
+          "She": {"sentence": {"es": "Por aquel entonces, ella no estaba en el centro."}, "text": {"en": "At that time, she was not downtown."}},
+          "YouFormal": {"sentence": {"es": "Todos los días en aquella época, usted no estaba en el centro."}, "text": {"en": "Every day back then, you were not downtown."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Antes, no estábamos en el centro."}, "text": {"en": "In the past, we were not downtown."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En aquella época, no estabais en el centro."}, "text": {"en": "Back then, you all were not downtown."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Por aquel entonces, no estaban en el centro."}, "text": {"en": "At that time, they were not downtown."}},
+          "YouPluralFormal": {"sentence": {"es": "Todos los días en aquella época, ustedes no estaban en el centro."}, "text": {"en": "Every day back then, you all were not downtown."}}
+        }
+      }
+    ],
+    "nearFuture": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Mañana, yo voy a estar en casa."}, "text": {"en": "Tomorrow, I am going to be at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Esta tarde, tú vas a estar en casa."}, "text": {"en": "This afternoon, you are going to be at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Dentro de un rato, él va a estar en casa."}, "text": {"en": "In a little while, he is going to be at home."}},
+          "She": {"sentence": {"es": "Este fin de semana, ella va a estar en casa."}, "text": {"en": "This weekend, she is going to be at home."}},
+          "YouFormal": {"sentence": {"es": "En unos minutos, usted va a estar en casa."}, "text": {"en": "In a few minutes, you are going to be at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Mañana, nosotros vamos a estar en casa."}, "text": {"en": "Tomorrow, we are going to be at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta tarde, vosotros vais a estar en casa."}, "text": {"en": "This afternoon, you all are going to be at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Dentro de un rato, ellos van a estar en casa."}, "text": {"en": "In a little while, they are going to be at home."}},
+          "YouPluralFormal": {"sentence": {"es": "Este fin de semana, ustedes van a estar en casa."}, "text": {"en": "This weekend, you all are going to be at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta tarde, voy a estar en la oficina."}, "text": {"en": "This afternoon, I am going to be at the office."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Vas a estar en la oficina dentro de un rato?"}, "text": {"en": "Are you going to be at the office in a little while?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él va a estar en la oficina este fin de semana?"}, "text": {"en": "Is he going to be at the office this weekend?"}},
+          "She": {"sentence": {"es": "¿Ella va a estar en la oficina en unos minutos?"}, "text": {"en": "Is she going to be at the office in a few minutes?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted va a estar en la oficina mañana?"}, "text": {"en": "Are you going to be at the office tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Vamos a estar en la oficina esta tarde?"}, "text": {"en": "Are we going to be at the office this afternoon?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Vais a estar en la oficina dentro de un rato?"}, "text": {"en": "Are you all going to be at the office in a little while?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Van a estar en la oficina este fin de semana?"}, "text": {"en": "Are they going to be at the office this weekend?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes van a estar en la oficina en unos minutos?"}, "text": {"en": "Are you all going to be at the office in a few minutes?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Dentro de un rato, no voy a estar en el centro."}, "text": {"en": "In a little while, I am not going to be downtown."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Este fin de semana, no vas a estar en el centro."}, "text": {"en": "This weekend, you are not going to be downtown."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En unos minutos, él no va a estar en el centro."}, "text": {"en": "In a few minutes, he is not going to be downtown."}},
+          "She": {"sentence": {"es": "Mañana, ella no va a estar en el centro."}, "text": {"en": "Tomorrow, she is not going to be downtown."}},
+          "YouFormal": {"sentence": {"es": "Esta tarde, usted no va a estar en el centro."}, "text": {"en": "This afternoon, you are not going to be downtown."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Dentro de un rato, no vamos a estar en el centro."}, "text": {"en": "In a little while, we are not going to be downtown."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Este fin de semana, no vais a estar en el centro."}, "text": {"en": "This weekend, you all are not going to be downtown."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En unos minutos, no van a estar en el centro."}, "text": {"en": "In a few minutes, they are not going to be downtown."}},
+          "YouPluralFormal": {"sentence": {"es": "Mañana, ustedes no van a estar en el centro."}, "text": {"en": "Tomorrow, you all are not going to be downtown."}}
         }
       }
     ],
     "futureSimple": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo estaré en casa mañana."
-            },
-            "text": {
-              "en": "I will be at home tomorrow."
-            }
-          }
+          "I": {"sentence": {"es": "Esta noche, yo estaré en casa."}, "text": {"en": "Tonight, I will be at home."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú estarás en casa mañana."
-            },
-            "text": {
-              "en": "You will be at home tomorrow."
-            }
-          }
+          "You": {"sentence": {"es": "Mañana, tú estarás en casa."}, "text": {"en": "Tomorrow, you will be at home."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él estará en casa mañana."
-            },
-            "text": {
-              "en": "He will be at home tomorrow."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella estará en casa mañana."
-            },
-            "text": {
-              "en": "She will be at home tomorrow."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted estará en casa mañana."
-            },
-            "text": {
-              "en": "You will be at home tomorrow."
-            }
-          }
+          "He": {"sentence": {"es": "La semana que viene, él estará en casa."}, "text": {"en": "Next week, he will be at home."}},
+          "She": {"sentence": {"es": "Más tarde, ella estará en casa."}, "text": {"en": "Later, she will be at home."}},
+          "YouFormal": {"sentence": {"es": "Dentro de dos días, usted estará en casa."}, "text": {"en": "In two days, you will be at home."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros estaremos en casa mañana."
-            },
-            "text": {
-              "en": "We will be at home tomorrow."
-            }
-          }
+          "We": {"sentence": {"es": "Esta noche, nosotros estaremos en casa."}, "text": {"en": "Tonight, we will be at home."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros estaréis en casa mañana."
-            },
-            "text": {
-              "en": "You will be at home tomorrow."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Mañana, vosotros estaréis en casa."}, "text": {"en": "Tomorrow, you all will be at home."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos estarán en casa mañana."
-            },
-            "text": {
-              "en": "They will be at home tomorrow."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes estarán en casa mañana."
-            },
-            "text": {
-              "en": "You will be at home tomorrow."
-            }
-          }
+          "They": {"sentence": {"es": "La semana que viene, ellos estarán en casa."}, "text": {"en": "Next week, they will be at home."}},
+          "YouPluralFormal": {"sentence": {"es": "Más tarde, ustedes estarán en casa."}, "text": {"en": "Later, you all will be at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Mañana, estaré en la oficina."}, "text": {"en": "Tomorrow, I will be at the office."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Estarás en la oficina la semana que viene?"}, "text": {"en": "Will you be at the office next week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él estará en la oficina más tarde?"}, "text": {"en": "Will he be at the office later?"}},
+          "She": {"sentence": {"es": "¿Ella estará en la oficina dentro de dos días?"}, "text": {"en": "Will she be at the office in two days?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted estará en la oficina esta noche?"}, "text": {"en": "Will you be at the office tonight?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Estaremos en la oficina mañana?"}, "text": {"en": "Will we be at the office tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Estaréis en la oficina la semana que viene?"}, "text": {"en": "Will you all be at the office next week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Estarán en la oficina más tarde?"}, "text": {"en": "Will they be at the office later?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes estarán en la oficina dentro de dos días?"}, "text": {"en": "Will you all be at the office in two days?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "La semana que viene, no estaré en el centro."}, "text": {"en": "Next week, I will not be downtown."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Más tarde, no estarás en el centro."}, "text": {"en": "Later, you will not be downtown."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Dentro de dos días, él no estará en el centro."}, "text": {"en": "In two days, he will not be downtown."}},
+          "She": {"sentence": {"es": "Esta noche, ella no estará en el centro."}, "text": {"en": "Tonight, she will not be downtown."}},
+          "YouFormal": {"sentence": {"es": "Mañana, usted no estará en el centro."}, "text": {"en": "Tomorrow, you will not be downtown."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "La semana que viene, no estaremos en el centro."}, "text": {"en": "Next week, we will not be downtown."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Más tarde, no estaréis en el centro."}, "text": {"en": "Later, you all will not be downtown."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Dentro de dos días, no estarán en el centro."}, "text": {"en": "In two days, they will not be downtown."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta noche, ustedes no estarán en el centro."}, "text": {"en": "Tonight, you all will not be downtown."}}
+        }
+      }
+    ],
+    "conditionalSimple": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Si fuera posible, yo estaría en casa."}, "text": {"en": "If possible, I would be at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Con más tiempo, tú estarías en casa."}, "text": {"en": "With more time, you would be at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En ese caso, él estaría en casa."}, "text": {"en": "In that case, he would be at home."}},
+          "She": {"sentence": {"es": "Si fuera posible, ella estaría en casa."}, "text": {"en": "If possible, she would be at home."}},
+          "YouFormal": {"sentence": {"es": "Con más tiempo, usted estaría en casa."}, "text": {"en": "With more time, you would be at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En ese caso, nosotros estaríamos en casa."}, "text": {"en": "In that case, we would be at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Si fuera posible, vosotros estaríais en casa."}, "text": {"en": "If possible, you all would be at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Con más tiempo, ellos estarían en casa."}, "text": {"en": "With more time, they would be at home."}},
+          "YouPluralFormal": {"sentence": {"es": "En ese caso, ustedes estarían en casa."}, "text": {"en": "In that case, you all would be at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Con más tiempo, estaría en la oficina."}, "text": {"en": "With more time, I would be at the office."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Estarías en la oficina en ese caso?"}, "text": {"en": "Would you be at the office in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él estaría en la oficina si fuera posible?"}, "text": {"en": "Would he be at the office if possible?"}},
+          "She": {"sentence": {"es": "¿Ella estaría en la oficina con más tiempo?"}, "text": {"en": "Would she be at the office with more time?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted estaría en la oficina en ese caso?"}, "text": {"en": "Would you be at the office in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Estaríamos en la oficina si fuera posible?"}, "text": {"en": "Would we be at the office if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Estaríais en la oficina con más tiempo?"}, "text": {"en": "Would you all be at the office with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Estarían en la oficina en ese caso?"}, "text": {"en": "Would they be at the office in that case?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes estarían en la oficina si fuera posible?"}, "text": {"en": "Would you all be at the office if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En ese caso, no estaría en el centro."}, "text": {"en": "In that case, I would not be downtown."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Si fuera posible, no estarías en el centro."}, "text": {"en": "If possible, you would not be downtown."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Con más tiempo, él no estaría en el centro."}, "text": {"en": "With more time, he would not be downtown."}},
+          "She": {"sentence": {"es": "En ese caso, ella no estaría en el centro."}, "text": {"en": "In that case, she would not be downtown."}},
+          "YouFormal": {"sentence": {"es": "Si fuera posible, usted no estaría en el centro."}, "text": {"en": "If possible, you would not be downtown."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Con más tiempo, no estaríamos en el centro."}, "text": {"en": "With more time, we would not be downtown."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En ese caso, no estaríais en el centro."}, "text": {"en": "In that case, you all would not be downtown."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Si fuera posible, no estarían en el centro."}, "text": {"en": "If possible, they would not be downtown."}},
+          "YouPluralFormal": {"sentence": {"es": "Con más tiempo, ustedes no estarían en el centro."}, "text": {"en": "With more time, you all would not be downtown."}}
+        }
+      }
+    ],
+    "presentSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Es importante que yo esté en casa."}, "text": {"en": "It is important for me to be at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Es importante que tú estés en casa."}, "text": {"en": "It is important for you to be at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Es importante que él esté en casa."}, "text": {"en": "It is important for him to be at home."}},
+          "She": {"sentence": {"es": "Es importante que ella esté en casa."}, "text": {"en": "It is important for her to be at home."}},
+          "YouFormal": {"sentence": {"es": "Es importante que usted esté en casa."}, "text": {"en": "It is important for you to be at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Es importante que nosotros estemos en casa."}, "text": {"en": "It is important for us to be at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Es importante que vosotros estéis en casa."}, "text": {"en": "It is important for you all to be at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Es importante que ellos estén en casa."}, "text": {"en": "It is important for them to be at home."}},
+          "YouPluralFormal": {"sentence": {"es": "Es importante que ustedes estén en casa."}, "text": {"en": "It is important for you all to be at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Es necesario que esté en la oficina?"}, "text": {"en": "Is it necessary for me to be at the office?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Es necesario que estés en la oficina?"}, "text": {"en": "Is it necessary for you to be at the office?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Es necesario que él esté en la oficina?"}, "text": {"en": "Is it necessary for him to be at the office?"}},
+          "She": {"sentence": {"es": "¿Es necesario que ella esté en la oficina?"}, "text": {"en": "Is it necessary for her to be at the office?"}},
+          "YouFormal": {"sentence": {"es": "¿Es necesario que usted esté en la oficina?"}, "text": {"en": "Is it necessary for you to be at the office?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Es necesario que estemos en la oficina?"}, "text": {"en": "Is it necessary for us to be at the office?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Es necesario que estéis en la oficina?"}, "text": {"en": "Is it necessary for you all to be at the office?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Es necesario que estén en la oficina?"}, "text": {"en": "Is it necessary for them to be at the office?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Es necesario que ustedes estén en la oficina?"}, "text": {"en": "Is it necessary for you all to be at the office?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No es necesario que esté en el centro."}, "text": {"en": "It is not necessary for me to be downtown."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No es necesario que estés en el centro."}, "text": {"en": "It is not necessary for you to be downtown."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No es necesario que él esté en el centro."}, "text": {"en": "It is not necessary for him to be downtown."}},
+          "She": {"sentence": {"es": "No es necesario que ella esté en el centro."}, "text": {"en": "It is not necessary for her to be downtown."}},
+          "YouFormal": {"sentence": {"es": "No es necesario que usted esté en el centro."}, "text": {"en": "It is not necessary for you to be downtown."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No es necesario que estemos en el centro."}, "text": {"en": "It is not necessary for us to be downtown."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No es necesario que estéis en el centro."}, "text": {"en": "It is not necessary for you all to be downtown."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No es necesario que estén en el centro."}, "text": {"en": "It is not necessary for them to be downtown."}},
+          "YouPluralFormal": {"sentence": {"es": "No es necesario que ustedes estén en el centro."}, "text": {"en": "It is not necessary for you all to be downtown."}}
+        }
+      }
+    ],
+    "imperfectSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Era importante que yo estuviera en casa."}, "text": {"en": "It was important for me to be at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Era importante que tú estuvieras en casa."}, "text": {"en": "It was important for you to be at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Era importante que él estuviera en casa."}, "text": {"en": "It was important for him to be at home."}},
+          "She": {"sentence": {"es": "Era importante que ella estuviera en casa."}, "text": {"en": "It was important for her to be at home."}},
+          "YouFormal": {"sentence": {"es": "Era importante que usted estuviera en casa."}, "text": {"en": "It was important for you to be at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Era importante que nosotros estuviéramos en casa."}, "text": {"en": "It was important for us to be at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Era importante que vosotros estuvierais en casa."}, "text": {"en": "It was important for you all to be at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Era importante que ellos estuvieran en casa."}, "text": {"en": "It was important for them to be at home."}},
+          "YouPluralFormal": {"sentence": {"es": "Era importante que ustedes estuvieran en casa."}, "text": {"en": "It was important for you all to be at home."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Era necesario que estuviera en la oficina?"}, "text": {"en": "Was it necessary for me to be at the office?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Era necesario que estuvieras en la oficina?"}, "text": {"en": "Was it necessary for you to be at the office?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Era necesario que él estuviera en la oficina?"}, "text": {"en": "Was it necessary for him to be at the office?"}},
+          "She": {"sentence": {"es": "¿Era necesario que ella estuviera en la oficina?"}, "text": {"en": "Was it necessary for her to be at the office?"}},
+          "YouFormal": {"sentence": {"es": "¿Era necesario que usted estuviera en la oficina?"}, "text": {"en": "Was it necessary for you to be at the office?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Era necesario que estuviéramos en la oficina?"}, "text": {"en": "Was it necessary for us to be at the office?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Era necesario que estuvierais en la oficina?"}, "text": {"en": "Was it necessary for you all to be at the office?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Era necesario que estuvieran en la oficina?"}, "text": {"en": "Was it necessary for them to be at the office?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Era necesario que ustedes estuvieran en la oficina?"}, "text": {"en": "Was it necessary for you all to be at the office?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No era necesario que estuviera en el centro."}, "text": {"en": "It was not necessary for me to be downtown."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No era necesario que estuvieras en el centro."}, "text": {"en": "It was not necessary for you to be downtown."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No era necesario que él estuviera en el centro."}, "text": {"en": "It was not necessary for him to be downtown."}},
+          "She": {"sentence": {"es": "No era necesario que ella estuviera en el centro."}, "text": {"en": "It was not necessary for her to be downtown."}},
+          "YouFormal": {"sentence": {"es": "No era necesario que usted estuviera en el centro."}, "text": {"en": "It was not necessary for you to be downtown."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No era necesario que estuviéramos en el centro."}, "text": {"en": "It was not necessary for us to be downtown."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No era necesario que estuvierais en el centro."}, "text": {"en": "It was not necessary for you all to be downtown."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No era necesario que estuvieran en el centro."}, "text": {"en": "It was not necessary for them to be downtown."}},
+          "YouPluralFormal": {"sentence": {"es": "No era necesario que ustedes estuvieran en el centro."}, "text": {"en": "It was not necessary for you all to be downtown."}}
         }
       }
     ]

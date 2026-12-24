@@ -9,477 +9,1408 @@
     "meaning": {
       "en": {
         "short": "to remember a name",
-        "description": "Practice to remember a name in present, past, and future sentences."
+        "description": "Practice this meaning in varied everyday contexts and verb forms."
       },
       "es": {
         "short": "recordar un nombre",
-        "description": "Practicar recordar un nombre en frases de presente, pasado y futuro."
+        "description": "Practica este significado en situaciones cotidianas y distintas formas verbales."
       }
     }
-  },
+  }
+,
   "examples": {
     "presentIndicative": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo recuerdo un nombre."
-            },
-            "text": {
-              "en": "I remember a name."
-            }
-          }
+          "I": {"sentence": {"es": "A menudo, yo recuerdo un nombre."}, "text": {"en": "Often, I remember a name."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú recuerdas un nombre."
-            },
-            "text": {
-              "en": "You remember a name."
-            }
-          }
+          "You": {"sentence": {"es": "A veces, tú recuerdas un nombre."}, "text": {"en": "Sometimes, you remember a name."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él recuerda un nombre."
-            },
-            "text": {
-              "en": "He remembers a name."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella recuerda un nombre."
-            },
-            "text": {
-              "en": "She remembers a name."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted recuerda un nombre."
-            },
-            "text": {
-              "en": "You remember a name."
-            }
-          }
+          "He": {"sentence": {"es": "Por lo general, él recuerda un nombre."}, "text": {"en": "Usually, he remembers a name."}},
+          "She": {"sentence": {"es": "Normalmente, ella recuerda un nombre."}, "text": {"en": "Normally, she remembers a name."}},
+          "YouFormal": {"sentence": {"es": "A menudo, usted recuerda un nombre."}, "text": {"en": "Often, you remember a name."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros recordamos un nombre."
-            },
-            "text": {
-              "en": "We remember a name."
-            }
-          }
+          "We": {"sentence": {"es": "A veces, nosotros recordamos un nombre."}, "text": {"en": "Sometimes, we remember a name."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros recordáis un nombre."
-            },
-            "text": {
-              "en": "You remember a name."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Por lo general, vosotros recordáis un nombre."}, "text": {"en": "Usually, you all remember a name."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos recuerdan un nombre."
-            },
-            "text": {
-              "en": "They remember a name."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes recuerdan un nombre."
-            },
-            "text": {
-              "en": "You remember a name."
-            }
-          }
+          "They": {"sentence": {"es": "Normalmente, ellos recuerdan un nombre."}, "text": {"en": "Normally, they remember a name."}},
+          "YouPluralFormal": {"sentence": {"es": "A menudo, ustedes recuerdan un nombre."}, "text": {"en": "Often, you all remember a name."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "A veces, recuerdo la dirección."}, "text": {"en": "Sometimes, I remember the address."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Recuerdas la dirección?"}, "text": {"en": "Do you remember the address?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él recuerda la dirección?"}, "text": {"en": "Does he remember the address?"}},
+          "She": {"sentence": {"es": "¿Ella recuerda la dirección?"}, "text": {"en": "Does she remember the address?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted recuerda la dirección?"}, "text": {"en": "Do you remember the address?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Recordamos la dirección?"}, "text": {"en": "Do we remember the address?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Recordáis la dirección?"}, "text": {"en": "Do you all remember the address?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Recuerdan la dirección?"}, "text": {"en": "Do they remember the address?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes recuerdan la dirección?"}, "text": {"en": "Do you all remember the address?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Por lo general, no recuerdo la fecha."}, "text": {"en": "Usually, I do not remember the date."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Normalmente, no recuerdas la fecha."}, "text": {"en": "Normally, you do not remember the date."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "A menudo, él no recuerda la fecha."}, "text": {"en": "Often, he does not remember the date."}},
+          "She": {"sentence": {"es": "A veces, ella no recuerda la fecha."}, "text": {"en": "Sometimes, she does not remember the date."}},
+          "YouFormal": {"sentence": {"es": "Por lo general, usted no recuerda la fecha."}, "text": {"en": "Usually, you do not remember the date."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Normalmente, no recordamos la fecha."}, "text": {"en": "Normally, we do not remember the date."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "A menudo, no recordáis la fecha."}, "text": {"en": "Often, you all do not remember the date."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "A veces, no recuerdan la fecha."}, "text": {"en": "Sometimes, they do not remember the date."}},
+          "YouPluralFormal": {"sentence": {"es": "Por lo general, ustedes no recuerdan la fecha."}, "text": {"en": "Usually, you all do not remember the date."}}
+        }
+      }
+    ],
+    "presentPerfect": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta semana, yo he recordado un nombre."}, "text": {"en": "This week, I have remembered a name."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Esta mañana, tú has recordado un nombre."}, "text": {"en": "This morning, you have remembered a name."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Últimamente, él ha recordado un nombre."}, "text": {"en": "Lately, he has remembered a name."}},
+          "She": {"sentence": {"es": "Hoy, ella ha recordado un nombre."}, "text": {"en": "Today, she has remembered a name."}},
+          "YouFormal": {"sentence": {"es": "Esta semana, usted ha recordado un nombre."}, "text": {"en": "This week, you have remembered a name."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Esta mañana, nosotros hemos recordado un nombre."}, "text": {"en": "This morning, we have remembered a name."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Últimamente, vosotros habéis recordado un nombre."}, "text": {"en": "Lately, you all have remembered a name."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Hoy, ellos han recordado un nombre."}, "text": {"en": "Today, they have remembered a name."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta semana, ustedes han recordado un nombre."}, "text": {"en": "This week, you all have remembered a name."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta mañana, he recordado la dirección."}, "text": {"en": "This morning, I have remembered the address."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Has recordado la dirección últimamente?"}, "text": {"en": "Have you remembered the address lately?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él ha recordado la dirección hoy?"}, "text": {"en": "Has he remembered the address today?"}},
+          "She": {"sentence": {"es": "¿Ella ha recordado la dirección esta semana?"}, "text": {"en": "Has she remembered the address this week?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted ha recordado la dirección esta mañana?"}, "text": {"en": "Have you remembered the address this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Hemos recordado la dirección últimamente?"}, "text": {"en": "Have we remembered the address lately?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Habéis recordado la dirección hoy?"}, "text": {"en": "Have you all remembered the address today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Han recordado la dirección esta semana?"}, "text": {"en": "Have they remembered the address this week?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes han recordado la dirección esta mañana?"}, "text": {"en": "Have you all remembered the address this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todavía no he recordado la fecha."}, "text": {"en": "I have not remembered the date yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todavía no has recordado la fecha."}, "text": {"en": "You have not remembered the date yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él todavía no ha recordado la fecha."}, "text": {"en": "He has not remembered the date yet."}},
+          "She": {"sentence": {"es": "Ella todavía no ha recordado la fecha."}, "text": {"en": "She has not remembered the date yet."}},
+          "YouFormal": {"sentence": {"es": "Usted todavía no ha recordado la fecha."}, "text": {"en": "You have not remembered the date yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todavía no hemos recordado la fecha."}, "text": {"en": "We have not remembered the date yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todavía no habéis recordado la fecha."}, "text": {"en": "You all have not remembered the date yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todavía no han recordado la fecha."}, "text": {"en": "They have not remembered the date yet."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes todavía no han recordado la fecha."}, "text": {"en": "You all have not remembered the date yet."}}
         }
       }
     ],
     "preterite": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo recordé un nombre ayer."
-            },
-            "text": {
-              "en": "I remembered a name yesterday."
-            }
-          }
+          "I": {"sentence": {"es": "El lunes pasado, yo recordé un nombre."}, "text": {"en": "Last Monday, I remembered a name."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú recordaste un nombre ayer."
-            },
-            "text": {
-              "en": "You remembered a name yesterday."
-            }
-          }
+          "You": {"sentence": {"es": "La semana pasada, tú recordaste un nombre."}, "text": {"en": "Last week, you remembered a name."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él recordó un nombre ayer."
-            },
-            "text": {
-              "en": "He remembered a name yesterday."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella recordó un nombre ayer."
-            },
-            "text": {
-              "en": "She remembered a name yesterday."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted recordó un nombre ayer."
-            },
-            "text": {
-              "en": "You remembered a name yesterday."
-            }
-          }
+          "He": {"sentence": {"es": "Hace dos días, él recordó un nombre."}, "text": {"en": "Two days ago, he remembered a name."}},
+          "She": {"sentence": {"es": "El otro día, ella recordó un nombre."}, "text": {"en": "The other day, she remembered a name."}},
+          "YouFormal": {"sentence": {"es": "Anoche, usted recordó un nombre."}, "text": {"en": "Last night, you remembered a name."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros recordamos un nombre ayer."
-            },
-            "text": {
-              "en": "We remembered a name yesterday."
-            }
-          }
+          "We": {"sentence": {"es": "Ayer, nosotros recordamos un nombre."}, "text": {"en": "Yesterday, we remembered a name."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros recordasteis un nombre ayer."
-            },
-            "text": {
-              "en": "You remembered a name yesterday."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "El lunes pasado, vosotros recordasteis un nombre."}, "text": {"en": "Last Monday, you all remembered a name."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos recordaron un nombre ayer."
-            },
-            "text": {
-              "en": "They remembered a name yesterday."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes recordaron un nombre ayer."
-            },
-            "text": {
-              "en": "You remembered a name yesterday."
-            }
-          }
+          "They": {"sentence": {"es": "La semana pasada, ellos recordaron un nombre."}, "text": {"en": "Last week, they remembered a name."}},
+          "YouPluralFormal": {"sentence": {"es": "Hace dos días, ustedes recordaron un nombre."}, "text": {"en": "Two days ago, you all remembered a name."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "La semana pasada, recordé la dirección."}, "text": {"en": "Last week, I remembered the address."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Recordaste la dirección hace dos días?"}, "text": {"en": "Did you remember the address two days ago?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él recordó la dirección el otro día?"}, "text": {"en": "Did he remember the address the other day?"}},
+          "She": {"sentence": {"es": "¿Ella recordó la dirección anoche?"}, "text": {"en": "Did she remember the address last night?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted recordó la dirección ayer?"}, "text": {"en": "Did you remember the address yesterday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Recordamos la dirección el lunes pasado?"}, "text": {"en": "Did we remember the address last Monday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Recordasteis la dirección la semana pasada?"}, "text": {"en": "Did you all remember the address last week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Recordaron la dirección hace dos días?"}, "text": {"en": "Did they remember the address two days ago?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes recordaron la dirección el otro día?"}, "text": {"en": "Did you all remember the address the other day?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Hace dos días, no recordé la fecha."}, "text": {"en": "Two days ago, I did not remember the date."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "El otro día, no recordaste la fecha."}, "text": {"en": "The other day, you did not remember the date."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Anoche, él no recordó la fecha."}, "text": {"en": "Last night, he did not remember the date."}},
+          "She": {"sentence": {"es": "Ayer, ella no recordó la fecha."}, "text": {"en": "Yesterday, she did not remember the date."}},
+          "YouFormal": {"sentence": {"es": "El lunes pasado, usted no recordó la fecha."}, "text": {"en": "Last Monday, you did not remember the date."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "La semana pasada, no recordamos la fecha."}, "text": {"en": "Last week, we did not remember the date."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Hace dos días, no recordasteis la fecha."}, "text": {"en": "Two days ago, you all did not remember the date."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "El otro día, no recordaron la fecha."}, "text": {"en": "The other day, they did not remember the date."}},
+          "YouPluralFormal": {"sentence": {"es": "Anoche, ustedes no recordaron la fecha."}, "text": {"en": "Last night, you all did not remember the date."}}
+        }
+      }
+    ],
+    "imperfectIndicative": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En aquella época, yo recordaba un nombre."}, "text": {"en": "Back then, I used to remember a name."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Por aquel entonces, tú recordabas un nombre."}, "text": {"en": "At that time, you used to remember a name."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Todos los días en aquella época, él recordaba un nombre."}, "text": {"en": "Every day back then, he used to remember a name."}},
+          "She": {"sentence": {"es": "Antes, ella recordaba un nombre."}, "text": {"en": "In the past, she used to remember a name."}},
+          "YouFormal": {"sentence": {"es": "En aquella época, usted recordaba un nombre."}, "text": {"en": "Back then, you used to remember a name."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Por aquel entonces, nosotros recordábamos un nombre."}, "text": {"en": "At that time, we used to remember a name."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todos los días en aquella época, vosotros recordabais un nombre."}, "text": {"en": "Every day back then, you all used to remember a name."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Antes, ellos recordaban un nombre."}, "text": {"en": "In the past, they used to remember a name."}},
+          "YouPluralFormal": {"sentence": {"es": "En aquella época, ustedes recordaban un nombre."}, "text": {"en": "Back then, you all used to remember a name."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Por aquel entonces, recordaba la dirección."}, "text": {"en": "At that time, I used to remember the address."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Recordabas la dirección todos los días en aquella época?"}, "text": {"en": "Did you use to remember the address every day back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él recordaba la dirección antes?"}, "text": {"en": "Did he use to remember the address in the past?"}},
+          "She": {"sentence": {"es": "¿Ella recordaba la dirección en aquella época?"}, "text": {"en": "Did she use to remember the address back then?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted recordaba la dirección por aquel entonces?"}, "text": {"en": "Did you use to remember the address at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Recordábamos la dirección todos los días en aquella época?"}, "text": {"en": "Did we use to remember the address every day back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Recordabais la dirección antes?"}, "text": {"en": "Did you all use to remember the address in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Recordaban la dirección en aquella época?"}, "text": {"en": "Did they use to remember the address back then?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes recordaban la dirección por aquel entonces?"}, "text": {"en": "Did you all use to remember the address at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todos los días en aquella época, no recordaba la fecha."}, "text": {"en": "Every day back then, I did not use to remember the date."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Antes, no recordabas la fecha."}, "text": {"en": "In the past, you did not use to remember the date."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En aquella época, él no recordaba la fecha."}, "text": {"en": "Back then, he did not use to remember the date."}},
+          "She": {"sentence": {"es": "Por aquel entonces, ella no recordaba la fecha."}, "text": {"en": "At that time, she did not use to remember the date."}},
+          "YouFormal": {"sentence": {"es": "Todos los días en aquella época, usted no recordaba la fecha."}, "text": {"en": "Every day back then, you did not use to remember the date."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Antes, no recordábamos la fecha."}, "text": {"en": "In the past, we did not use to remember the date."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En aquella época, no recordabais la fecha."}, "text": {"en": "Back then, you all did not use to remember the date."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Por aquel entonces, no recordaban la fecha."}, "text": {"en": "At that time, they did not use to remember the date."}},
+          "YouPluralFormal": {"sentence": {"es": "Todos los días en aquella época, ustedes no recordaban la fecha."}, "text": {"en": "Every day back then, you all did not use to remember the date."}}
+        }
+      }
+    ],
+    "nearFuture": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Dentro de un rato, yo voy a recordar un nombre."}, "text": {"en": "In a little while, I am going to remember a name."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Este fin de semana, tú vas a recordar un nombre."}, "text": {"en": "This weekend, you are going to remember a name."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En unos minutos, él va a recordar un nombre."}, "text": {"en": "In a few minutes, he is going to remember a name."}},
+          "She": {"sentence": {"es": "Mañana, ella va a recordar un nombre."}, "text": {"en": "Tomorrow, she is going to remember a name."}},
+          "YouFormal": {"sentence": {"es": "Esta tarde, usted va a recordar un nombre."}, "text": {"en": "This afternoon, you are going to remember a name."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Dentro de un rato, nosotros vamos a recordar un nombre."}, "text": {"en": "In a little while, we are going to remember a name."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Este fin de semana, vosotros vais a recordar un nombre."}, "text": {"en": "This weekend, you all are going to remember a name."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En unos minutos, ellos van a recordar un nombre."}, "text": {"en": "In a few minutes, they are going to remember a name."}},
+          "YouPluralFormal": {"sentence": {"es": "Mañana, ustedes van a recordar un nombre."}, "text": {"en": "Tomorrow, you all are going to remember a name."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Este fin de semana, voy a recordar la dirección."}, "text": {"en": "This weekend, I am going to remember the address."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Vas a recordar la dirección en unos minutos?"}, "text": {"en": "Are you going to remember the address in a few minutes?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él va a recordar la dirección mañana?"}, "text": {"en": "Is he going to remember the address tomorrow?"}},
+          "She": {"sentence": {"es": "¿Ella va a recordar la dirección esta tarde?"}, "text": {"en": "Is she going to remember the address this afternoon?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted va a recordar la dirección dentro de un rato?"}, "text": {"en": "Are you going to remember the address in a little while?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Vamos a recordar la dirección este fin de semana?"}, "text": {"en": "Are we going to remember the address this weekend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Vais a recordar la dirección en unos minutos?"}, "text": {"en": "Are you all going to remember the address in a few minutes?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Van a recordar la dirección mañana?"}, "text": {"en": "Are they going to remember the address tomorrow?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes van a recordar la dirección esta tarde?"}, "text": {"en": "Are you all going to remember the address this afternoon?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En unos minutos, no voy a recordar la fecha."}, "text": {"en": "In a few minutes, I am not going to remember the date."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Mañana, no vas a recordar la fecha."}, "text": {"en": "Tomorrow, you are not going to remember the date."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Esta tarde, él no va a recordar la fecha."}, "text": {"en": "This afternoon, he is not going to remember the date."}},
+          "She": {"sentence": {"es": "Dentro de un rato, ella no va a recordar la fecha."}, "text": {"en": "In a little while, she is not going to remember the date."}},
+          "YouFormal": {"sentence": {"es": "Este fin de semana, usted no va a recordar la fecha."}, "text": {"en": "This weekend, you are not going to remember the date."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En unos minutos, no vamos a recordar la fecha."}, "text": {"en": "In a few minutes, we are not going to remember the date."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Mañana, no vais a recordar la fecha."}, "text": {"en": "Tomorrow, you all are not going to remember the date."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Esta tarde, no van a recordar la fecha."}, "text": {"en": "This afternoon, they are not going to remember the date."}},
+          "YouPluralFormal": {"sentence": {"es": "Dentro de un rato, ustedes no van a recordar la fecha."}, "text": {"en": "In a little while, you all are not going to remember the date."}}
         }
       }
     ],
     "futureSimple": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo recordaré un nombre mañana."
-            },
-            "text": {
-              "en": "I will remember a name tomorrow."
-            }
-          }
+          "I": {"sentence": {"es": "La semana que viene, yo recordaré un nombre."}, "text": {"en": "Next week, I will remember a name."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú recordarás un nombre mañana."
-            },
-            "text": {
-              "en": "You will remember a name tomorrow."
-            }
-          }
+          "You": {"sentence": {"es": "Más tarde, tú recordarás un nombre."}, "text": {"en": "Later, you will remember a name."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él recordará un nombre mañana."
-            },
-            "text": {
-              "en": "He will remember a name tomorrow."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella recordará un nombre mañana."
-            },
-            "text": {
-              "en": "She will remember a name tomorrow."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted recordará un nombre mañana."
-            },
-            "text": {
-              "en": "You will remember a name tomorrow."
-            }
-          }
+          "He": {"sentence": {"es": "Dentro de dos días, él recordará un nombre."}, "text": {"en": "In two days, he will remember a name."}},
+          "She": {"sentence": {"es": "Esta noche, ella recordará un nombre."}, "text": {"en": "Tonight, she will remember a name."}},
+          "YouFormal": {"sentence": {"es": "Mañana, usted recordará un nombre."}, "text": {"en": "Tomorrow, you will remember a name."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros recordaremos un nombre mañana."
-            },
-            "text": {
-              "en": "We will remember a name tomorrow."
-            }
-          }
+          "We": {"sentence": {"es": "La semana que viene, nosotros recordaremos un nombre."}, "text": {"en": "Next week, we will remember a name."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros recordaréis un nombre mañana."
-            },
-            "text": {
-              "en": "You will remember a name tomorrow."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Más tarde, vosotros recordaréis un nombre."}, "text": {"en": "Later, you all will remember a name."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos recordarán un nombre mañana."
-            },
-            "text": {
-              "en": "They will remember a name tomorrow."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes recordarán un nombre mañana."
-            },
-            "text": {
-              "en": "You will remember a name tomorrow."
-            }
-          }
+          "They": {"sentence": {"es": "Dentro de dos días, ellos recordarán un nombre."}, "text": {"en": "In two days, they will remember a name."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta noche, ustedes recordarán un nombre."}, "text": {"en": "Tonight, you all will remember a name."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Más tarde, recordaré la dirección."}, "text": {"en": "Later, I will remember the address."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Recordarás la dirección dentro de dos días?"}, "text": {"en": "Will you remember the address in two days?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él recordará la dirección esta noche?"}, "text": {"en": "Will he remember the address tonight?"}},
+          "She": {"sentence": {"es": "¿Ella recordará la dirección mañana?"}, "text": {"en": "Will she remember the address tomorrow?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted recordará la dirección la semana que viene?"}, "text": {"en": "Will you remember the address next week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Recordaremos la dirección más tarde?"}, "text": {"en": "Will we remember the address later?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Recordaréis la dirección dentro de dos días?"}, "text": {"en": "Will you all remember the address in two days?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Recordarán la dirección esta noche?"}, "text": {"en": "Will they remember the address tonight?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes recordarán la dirección mañana?"}, "text": {"en": "Will you all remember the address tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Dentro de dos días, no recordaré la fecha."}, "text": {"en": "In two days, I will not remember the date."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Esta noche, no recordarás la fecha."}, "text": {"en": "Tonight, you will not remember the date."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Mañana, él no recordará la fecha."}, "text": {"en": "Tomorrow, he will not remember the date."}},
+          "She": {"sentence": {"es": "La semana que viene, ella no recordará la fecha."}, "text": {"en": "Next week, she will not remember the date."}},
+          "YouFormal": {"sentence": {"es": "Más tarde, usted no recordará la fecha."}, "text": {"en": "Later, you will not remember the date."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Dentro de dos días, no recordaremos la fecha."}, "text": {"en": "In two days, we will not remember the date."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta noche, no recordaréis la fecha."}, "text": {"en": "Tonight, you all will not remember the date."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Mañana, no recordarán la fecha."}, "text": {"en": "Tomorrow, they will not remember the date."}},
+          "YouPluralFormal": {"sentence": {"es": "La semana que viene, ustedes no recordarán la fecha."}, "text": {"en": "Next week, you all will not remember the date."}}
+        }
+      }
+    ],
+    "conditionalSimple": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Si fuera posible, yo recordaría un nombre."}, "text": {"en": "If possible, I would remember a name."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Con más tiempo, tú recordarías un nombre."}, "text": {"en": "With more time, you would remember a name."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En ese caso, él recordaría un nombre."}, "text": {"en": "In that case, he would remember a name."}},
+          "She": {"sentence": {"es": "Si fuera posible, ella recordaría un nombre."}, "text": {"en": "If possible, she would remember a name."}},
+          "YouFormal": {"sentence": {"es": "Con más tiempo, usted recordaría un nombre."}, "text": {"en": "With more time, you would remember a name."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En ese caso, nosotros recordaríamos un nombre."}, "text": {"en": "In that case, we would remember a name."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Si fuera posible, vosotros recordaríais un nombre."}, "text": {"en": "If possible, you all would remember a name."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Con más tiempo, ellos recordarían un nombre."}, "text": {"en": "With more time, they would remember a name."}},
+          "YouPluralFormal": {"sentence": {"es": "En ese caso, ustedes recordarían un nombre."}, "text": {"en": "In that case, you all would remember a name."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Con más tiempo, recordaría la dirección."}, "text": {"en": "With more time, I would remember the address."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Recordarías la dirección en ese caso?"}, "text": {"en": "Would you remember the address in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él recordaría la dirección si fuera posible?"}, "text": {"en": "Would he remember the address if possible?"}},
+          "She": {"sentence": {"es": "¿Ella recordaría la dirección con más tiempo?"}, "text": {"en": "Would she remember the address with more time?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted recordaría la dirección en ese caso?"}, "text": {"en": "Would you remember the address in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Recordaríamos la dirección si fuera posible?"}, "text": {"en": "Would we remember the address if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Recordaríais la dirección con más tiempo?"}, "text": {"en": "Would you all remember the address with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Recordarían la dirección en ese caso?"}, "text": {"en": "Would they remember the address in that case?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes recordarían la dirección si fuera posible?"}, "text": {"en": "Would you all remember the address if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En ese caso, no recordaría la fecha."}, "text": {"en": "In that case, I would not remember the date."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Si fuera posible, no recordarías la fecha."}, "text": {"en": "If possible, you would not remember the date."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Con más tiempo, él no recordaría la fecha."}, "text": {"en": "With more time, he would not remember the date."}},
+          "She": {"sentence": {"es": "En ese caso, ella no recordaría la fecha."}, "text": {"en": "In that case, she would not remember the date."}},
+          "YouFormal": {"sentence": {"es": "Si fuera posible, usted no recordaría la fecha."}, "text": {"en": "If possible, you would not remember the date."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Con más tiempo, no recordaríamos la fecha."}, "text": {"en": "With more time, we would not remember the date."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En ese caso, no recordaríais la fecha."}, "text": {"en": "In that case, you all would not remember the date."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Si fuera posible, no recordarían la fecha."}, "text": {"en": "If possible, they would not remember the date."}},
+          "YouPluralFormal": {"sentence": {"es": "Con más tiempo, ustedes no recordarían la fecha."}, "text": {"en": "With more time, you all would not remember the date."}}
+        }
+      }
+    ],
+    "presentSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Es importante que yo recuerde un nombre."}, "text": {"en": "It is important for me to remember a name."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Es importante que tú recuerdes un nombre."}, "text": {"en": "It is important for you to remember a name."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Es importante que él recuerde un nombre."}, "text": {"en": "It is important for him to remember a name."}},
+          "She": {"sentence": {"es": "Es importante que ella recuerde un nombre."}, "text": {"en": "It is important for her to remember a name."}},
+          "YouFormal": {"sentence": {"es": "Es importante que usted recuerde un nombre."}, "text": {"en": "It is important for you to remember a name."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Es importante que nosotros recordemos un nombre."}, "text": {"en": "It is important for us to remember a name."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Es importante que vosotros recordéis un nombre."}, "text": {"en": "It is important for you all to remember a name."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Es importante que ellos recuerden un nombre."}, "text": {"en": "It is important for them to remember a name."}},
+          "YouPluralFormal": {"sentence": {"es": "Es importante que ustedes recuerden un nombre."}, "text": {"en": "It is important for you all to remember a name."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Es necesario que recuerde la dirección?"}, "text": {"en": "Is it necessary for me to remember the address?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Es necesario que recuerdes la dirección?"}, "text": {"en": "Is it necessary for you to remember the address?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Es necesario que él recuerde la dirección?"}, "text": {"en": "Is it necessary for him to remember the address?"}},
+          "She": {"sentence": {"es": "¿Es necesario que ella recuerde la dirección?"}, "text": {"en": "Is it necessary for her to remember the address?"}},
+          "YouFormal": {"sentence": {"es": "¿Es necesario que usted recuerde la dirección?"}, "text": {"en": "Is it necessary for you to remember the address?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Es necesario que recordemos la dirección?"}, "text": {"en": "Is it necessary for us to remember the address?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Es necesario que recordéis la dirección?"}, "text": {"en": "Is it necessary for you all to remember the address?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Es necesario que recuerden la dirección?"}, "text": {"en": "Is it necessary for them to remember the address?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Es necesario que ustedes recuerden la dirección?"}, "text": {"en": "Is it necessary for you all to remember the address?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No es necesario que recuerde la fecha."}, "text": {"en": "It is not necessary for me to remember the date."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No es necesario que recuerdes la fecha."}, "text": {"en": "It is not necessary for you to remember the date."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No es necesario que él recuerde la fecha."}, "text": {"en": "It is not necessary for him to remember the date."}},
+          "She": {"sentence": {"es": "No es necesario que ella recuerde la fecha."}, "text": {"en": "It is not necessary for her to remember the date."}},
+          "YouFormal": {"sentence": {"es": "No es necesario que usted recuerde la fecha."}, "text": {"en": "It is not necessary for you to remember the date."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No es necesario que recordemos la fecha."}, "text": {"en": "It is not necessary for us to remember the date."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No es necesario que recordéis la fecha."}, "text": {"en": "It is not necessary for you all to remember the date."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No es necesario que recuerden la fecha."}, "text": {"en": "It is not necessary for them to remember the date."}},
+          "YouPluralFormal": {"sentence": {"es": "No es necesario que ustedes recuerden la fecha."}, "text": {"en": "It is not necessary for you all to remember the date."}}
+        }
+      }
+    ],
+    "imperfectSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Era importante que yo recordara un nombre."}, "text": {"en": "It was important for me to remember a name."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Era importante que tú recordaras un nombre."}, "text": {"en": "It was important for you to remember a name."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Era importante que él recordara un nombre."}, "text": {"en": "It was important for him to remember a name."}},
+          "She": {"sentence": {"es": "Era importante que ella recordara un nombre."}, "text": {"en": "It was important for her to remember a name."}},
+          "YouFormal": {"sentence": {"es": "Era importante que usted recordara un nombre."}, "text": {"en": "It was important for you to remember a name."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Era importante que nosotros recordáramos un nombre."}, "text": {"en": "It was important for us to remember a name."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Era importante que vosotros recordarais un nombre."}, "text": {"en": "It was important for you all to remember a name."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Era importante que ellos recordaran un nombre."}, "text": {"en": "It was important for them to remember a name."}},
+          "YouPluralFormal": {"sentence": {"es": "Era importante que ustedes recordaran un nombre."}, "text": {"en": "It was important for you all to remember a name."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Era necesario que recordara la dirección?"}, "text": {"en": "Was it necessary for me to remember the address?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Era necesario que recordaras la dirección?"}, "text": {"en": "Was it necessary for you to remember the address?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Era necesario que él recordara la dirección?"}, "text": {"en": "Was it necessary for him to remember the address?"}},
+          "She": {"sentence": {"es": "¿Era necesario que ella recordara la dirección?"}, "text": {"en": "Was it necessary for her to remember the address?"}},
+          "YouFormal": {"sentence": {"es": "¿Era necesario que usted recordara la dirección?"}, "text": {"en": "Was it necessary for you to remember the address?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Era necesario que recordáramos la dirección?"}, "text": {"en": "Was it necessary for us to remember the address?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Era necesario que recordarais la dirección?"}, "text": {"en": "Was it necessary for you all to remember the address?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Era necesario que recordaran la dirección?"}, "text": {"en": "Was it necessary for them to remember the address?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Era necesario que ustedes recordaran la dirección?"}, "text": {"en": "Was it necessary for you all to remember the address?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No era necesario que recordara la fecha."}, "text": {"en": "It was not necessary for me to remember the date."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No era necesario que recordaras la fecha."}, "text": {"en": "It was not necessary for you to remember the date."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No era necesario que él recordara la fecha."}, "text": {"en": "It was not necessary for him to remember the date."}},
+          "She": {"sentence": {"es": "No era necesario que ella recordara la fecha."}, "text": {"en": "It was not necessary for her to remember the date."}},
+          "YouFormal": {"sentence": {"es": "No era necesario que usted recordara la fecha."}, "text": {"en": "It was not necessary for you to remember the date."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No era necesario que recordáramos la fecha."}, "text": {"en": "It was not necessary for us to remember the date."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No era necesario que recordarais la fecha."}, "text": {"en": "It was not necessary for you all to remember the date."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No era necesario que recordaran la fecha."}, "text": {"en": "It was not necessary for them to remember the date."}},
+          "YouPluralFormal": {"sentence": {"es": "No era necesario que ustedes recordaran la fecha."}, "text": {"en": "It was not necessary for you all to remember the date."}}
         }
       }
     ]

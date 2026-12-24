@@ -9,477 +9,1459 @@
     "meaning": {
       "en": {
         "short": "to drink water",
-        "description": "Practice to drink water in present, past, and future sentences."
+        "description": "Practice this meaning in varied everyday contexts and verb forms."
       },
       "es": {
         "short": "beber agua",
-        "description": "Practicar beber agua en frases de presente, pasado y futuro."
+        "description": "Practica este significado en situaciones cotidianas y distintas formas verbales."
       }
     }
-  },
+  }
+,
   "examples": {
     "presentIndicative": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo bebo agua."
-            },
-            "text": {
-              "en": "I drink water."
-            }
-          }
+          "I": {"sentence": {"es": "A menudo, yo bebo agua."}, "text": {"en": "Often, I drink water."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú bebes agua."
-            },
-            "text": {
-              "en": "You drink water."
-            }
-          }
+          "You": {"sentence": {"es": "A veces, tú bebes agua."}, "text": {"en": "Sometimes, you drink water."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él bebe agua."
-            },
-            "text": {
-              "en": "He drinks water."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella bebe agua."
-            },
-            "text": {
-              "en": "She drinks water."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted bebe agua."
-            },
-            "text": {
-              "en": "You drink water."
-            }
-          }
+          "He": {"sentence": {"es": "Por lo general, él bebe agua."}, "text": {"en": "Usually, he drinks water."}},
+          "She": {"sentence": {"es": "Normalmente, ella bebe agua."}, "text": {"en": "Normally, she drinks water."}},
+          "YouFormal": {"sentence": {"es": "A menudo, usted bebe agua."}, "text": {"en": "Often, you drink water."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros bebemos agua."
-            },
-            "text": {
-              "en": "We drink water."
-            }
-          }
+          "We": {"sentence": {"es": "A veces, nosotros bebemos agua."}, "text": {"en": "Sometimes, we drink water."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros bebéis agua."
-            },
-            "text": {
-              "en": "You drink water."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Por lo general, vosotros bebéis agua."}, "text": {"en": "Usually, you all drink water."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos beben agua."
-            },
-            "text": {
-              "en": "They drink water."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes beben agua."
-            },
-            "text": {
-              "en": "You drink water."
-            }
-          }
+          "They": {"sentence": {"es": "Normalmente, ellos beben agua."}, "text": {"en": "Normally, they drink water."}},
+          "YouPluralFormal": {"sentence": {"es": "A menudo, ustedes beben agua."}, "text": {"en": "Often, you all drink water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "A veces, bebo un vaso de agua."}, "text": {"en": "Sometimes, I drink a glass of water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Bebes un vaso de agua?"}, "text": {"en": "Do you drink a glass of water?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él bebe un vaso de agua?"}, "text": {"en": "Does he drink a glass of water?"}},
+          "She": {"sentence": {"es": "¿Ella bebe un vaso de agua?"}, "text": {"en": "Does she drink a glass of water?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted bebe un vaso de agua?"}, "text": {"en": "Do you drink a glass of water?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Bebemos un vaso de agua?"}, "text": {"en": "Do we drink a glass of water?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Bebéis un vaso de agua?"}, "text": {"en": "Do you all drink a glass of water?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Beben un vaso de agua?"}, "text": {"en": "Do they drink a glass of water?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes beben un vaso de agua?"}, "text": {"en": "Do you all drink a glass of water?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Por lo general, no bebo agua después del ejercicio."}, "text": {"en": "Usually, I do not drink water after exercising."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Normalmente, no bebes agua después del ejercicio."}, "text": {"en": "Normally, you do not drink water after exercising."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "A menudo, él no bebe agua después del ejercicio."}, "text": {"en": "Often, he does not drink water after exercising."}},
+          "She": {"sentence": {"es": "A veces, ella no bebe agua después del ejercicio."}, "text": {"en": "Sometimes, she does not drink water after exercising."}},
+          "YouFormal": {"sentence": {"es": "Por lo general, usted no bebe agua después del ejercicio."}, "text": {"en": "Usually, you do not drink water after exercising."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Normalmente, no bebemos agua después del ejercicio."}, "text": {"en": "Normally, we do not drink water after exercising."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "A menudo, no bebéis agua después del ejercicio."}, "text": {"en": "Often, you all do not drink water after exercising."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "A veces, no beben agua después del ejercicio."}, "text": {"en": "Sometimes, they do not drink water after exercising."}},
+          "YouPluralFormal": {"sentence": {"es": "Por lo general, ustedes no beben agua después del ejercicio."}, "text": {"en": "Usually, you all do not drink water after exercising."}}
+        }
+      }
+    ],
+    "presentPerfect": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta semana, yo he bebido agua."}, "text": {"en": "This week, I have drunk water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Esta mañana, tú has bebido agua."}, "text": {"en": "This morning, you have drunk water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Últimamente, él ha bebido agua."}, "text": {"en": "Lately, he has drunk water."}},
+          "She": {"sentence": {"es": "Hoy, ella ha bebido agua."}, "text": {"en": "Today, she has drunk water."}},
+          "YouFormal": {"sentence": {"es": "Esta semana, usted ha bebido agua."}, "text": {"en": "This week, you have drunk water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Esta mañana, nosotros hemos bebido agua."}, "text": {"en": "This morning, we have drunk water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Últimamente, vosotros habéis bebido agua."}, "text": {"en": "Lately, you all have drunk water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Hoy, ellos han bebido agua."}, "text": {"en": "Today, they have drunk water."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta semana, ustedes han bebido agua."}, "text": {"en": "This week, you all have drunk water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Esta mañana, he bebido un vaso de agua."}, "text": {"en": "This morning, I have drunk a glass of water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Has bebido un vaso de agua últimamente?"}, "text": {"en": "Have you drunk a glass of water lately?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él ha bebido un vaso de agua hoy?"}, "text": {"en": "Has he drunk a glass of water today?"}},
+          "She": {"sentence": {"es": "¿Ella ha bebido un vaso de agua esta semana?"}, "text": {"en": "Has she drunk a glass of water this week?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted ha bebido un vaso de agua esta mañana?"}, "text": {"en": "Have you drunk a glass of water this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Hemos bebido un vaso de agua últimamente?"}, "text": {"en": "Have we drunk a glass of water lately?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Habéis bebido un vaso de agua hoy?"}, "text": {"en": "Have you all drunk a glass of water today?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Han bebido un vaso de agua esta semana?"}, "text": {"en": "Have they drunk a glass of water this week?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes han bebido un vaso de agua esta mañana?"}, "text": {"en": "Have you all drunk a glass of water this morning?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todavía no he bebido agua después del ejercicio."}, "text": {"en": "I have not drunk water after exercising yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Todavía no has bebido agua después del ejercicio."}, "text": {"en": "You have not drunk water after exercising yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Él todavía no ha bebido agua después del ejercicio."}, "text": {"en": "He has not drunk water after exercising yet."}},
+          "She": {"sentence": {"es": "Ella todavía no ha bebido agua después del ejercicio."}, "text": {"en": "She has not drunk water after exercising yet."}},
+          "YouFormal": {"sentence": {"es": "Usted todavía no ha bebido agua después del ejercicio."}, "text": {"en": "You have not drunk water after exercising yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Todavía no hemos bebido agua después del ejercicio."}, "text": {"en": "We have not drunk water after exercising yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todavía no habéis bebido agua después del ejercicio."}, "text": {"en": "You all have not drunk water after exercising yet."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Todavía no han bebido agua después del ejercicio."}, "text": {"en": "They have not drunk water after exercising yet."}},
+          "YouPluralFormal": {"sentence": {"es": "Ustedes todavía no han bebido agua después del ejercicio."}, "text": {"en": "You all have not drunk water after exercising yet."}}
         }
       }
     ],
     "preterite": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo bebí agua ayer."
-            },
-            "text": {
-              "en": "I drank water yesterday."
-            }
-          }
+          "I": {"sentence": {"es": "El lunes pasado, yo bebí agua."}, "text": {"en": "Last Monday, I drank water."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú bebiste agua ayer."
-            },
-            "text": {
-              "en": "You drank water yesterday."
-            }
-          }
+          "You": {"sentence": {"es": "La semana pasada, tú bebiste agua."}, "text": {"en": "Last week, you drank water."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él bebió agua ayer."
-            },
-            "text": {
-              "en": "He drank water yesterday."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella bebió agua ayer."
-            },
-            "text": {
-              "en": "She drank water yesterday."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted bebió agua ayer."
-            },
-            "text": {
-              "en": "You drank water yesterday."
-            }
-          }
+          "He": {"sentence": {"es": "Hace dos días, él bebió agua."}, "text": {"en": "Two days ago, he drank water."}},
+          "She": {"sentence": {"es": "El otro día, ella bebió agua."}, "text": {"en": "The other day, she drank water."}},
+          "YouFormal": {"sentence": {"es": "Anoche, usted bebió agua."}, "text": {"en": "Last night, you drank water."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros bebimos agua ayer."
-            },
-            "text": {
-              "en": "We drank water yesterday."
-            }
-          }
+          "We": {"sentence": {"es": "Ayer, nosotros bebimos agua."}, "text": {"en": "Yesterday, we drank water."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros bebisteis agua ayer."
-            },
-            "text": {
-              "en": "You drank water yesterday."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "El lunes pasado, vosotros bebisteis agua."}, "text": {"en": "Last Monday, you all drank water."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos bebieron agua ayer."
-            },
-            "text": {
-              "en": "They drank water yesterday."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes bebieron agua ayer."
-            },
-            "text": {
-              "en": "You drank water yesterday."
-            }
-          }
+          "They": {"sentence": {"es": "La semana pasada, ellos bebieron agua."}, "text": {"en": "Last week, they drank water."}},
+          "YouPluralFormal": {"sentence": {"es": "Hace dos días, ustedes bebieron agua."}, "text": {"en": "Two days ago, you all drank water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "La semana pasada, bebí un vaso de agua."}, "text": {"en": "Last week, I drank a glass of water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Bebiste un vaso de agua hace dos días?"}, "text": {"en": "Did you drink a glass of water two days ago?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él bebió un vaso de agua el otro día?"}, "text": {"en": "Did he drink a glass of water the other day?"}},
+          "She": {"sentence": {"es": "¿Ella bebió un vaso de agua anoche?"}, "text": {"en": "Did she drink a glass of water last night?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted bebió un vaso de agua ayer?"}, "text": {"en": "Did you drink a glass of water yesterday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Bebimos un vaso de agua el lunes pasado?"}, "text": {"en": "Did we drink a glass of water last Monday?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Bebisteis un vaso de agua la semana pasada?"}, "text": {"en": "Did you all drink a glass of water last week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Bebieron un vaso de agua hace dos días?"}, "text": {"en": "Did they drink a glass of water two days ago?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes bebieron un vaso de agua el otro día?"}, "text": {"en": "Did you all drink a glass of water the other day?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Hace dos días, no bebí agua después del ejercicio."}, "text": {"en": "Two days ago, I did not drink water after exercising."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "El otro día, no bebiste agua después del ejercicio."}, "text": {"en": "The other day, you did not drink water after exercising."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Anoche, él no bebió agua después del ejercicio."}, "text": {"en": "Last night, he did not drink water after exercising."}},
+          "She": {"sentence": {"es": "Ayer, ella no bebió agua después del ejercicio."}, "text": {"en": "Yesterday, she did not drink water after exercising."}},
+          "YouFormal": {"sentence": {"es": "El lunes pasado, usted no bebió agua después del ejercicio."}, "text": {"en": "Last Monday, you did not drink water after exercising."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "La semana pasada, no bebimos agua después del ejercicio."}, "text": {"en": "Last week, we did not drink water after exercising."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Hace dos días, no bebisteis agua después del ejercicio."}, "text": {"en": "Two days ago, you all did not drink water after exercising."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "El otro día, no bebieron agua después del ejercicio."}, "text": {"en": "The other day, they did not drink water after exercising."}},
+          "YouPluralFormal": {"sentence": {"es": "Anoche, ustedes no bebieron agua después del ejercicio."}, "text": {"en": "Last night, you all did not drink water after exercising."}}
+        }
+      }
+    ],
+    "imperfectIndicative": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En aquella época, yo bebía agua."}, "text": {"en": "Back then, I used to drink water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Por aquel entonces, tú bebías agua."}, "text": {"en": "At that time, you used to drink water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Todos los días en aquella época, él bebía agua."}, "text": {"en": "Every day back then, he used to drink water."}},
+          "She": {"sentence": {"es": "Antes, ella bebía agua."}, "text": {"en": "In the past, she used to drink water."}},
+          "YouFormal": {"sentence": {"es": "En aquella época, usted bebía agua."}, "text": {"en": "Back then, you used to drink water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Por aquel entonces, nosotros bebíamos agua."}, "text": {"en": "At that time, we used to drink water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Todos los días en aquella época, vosotros bebíais agua."}, "text": {"en": "Every day back then, you all used to drink water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Antes, ellos bebían agua."}, "text": {"en": "In the past, they used to drink water."}},
+          "YouPluralFormal": {"sentence": {"es": "En aquella época, ustedes bebían agua."}, "text": {"en": "Back then, you all used to drink water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Por aquel entonces, bebía un vaso de agua."}, "text": {"en": "At that time, I used to drink a glass of water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Bebías un vaso de agua todos los días en aquella época?"}, "text": {"en": "Did you use to drink a glass of water every day back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él bebía un vaso de agua antes?"}, "text": {"en": "Did he use to drink a glass of water in the past?"}},
+          "She": {"sentence": {"es": "¿Ella bebía un vaso de agua en aquella época?"}, "text": {"en": "Did she use to drink a glass of water back then?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted bebía un vaso de agua por aquel entonces?"}, "text": {"en": "Did you use to drink a glass of water at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Bebíamos un vaso de agua todos los días en aquella época?"}, "text": {"en": "Did we use to drink a glass of water every day back then?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Bebíais un vaso de agua antes?"}, "text": {"en": "Did you all use to drink a glass of water in the past?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Bebían un vaso de agua en aquella época?"}, "text": {"en": "Did they use to drink a glass of water back then?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes bebían un vaso de agua por aquel entonces?"}, "text": {"en": "Did you all use to drink a glass of water at that time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Todos los días en aquella época, no bebía agua después del ejercicio."}, "text": {"en": "Every day back then, I did not use to drink water after exercising."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Antes, no bebías agua después del ejercicio."}, "text": {"en": "In the past, you did not use to drink water after exercising."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En aquella época, él no bebía agua después del ejercicio."}, "text": {"en": "Back then, he did not use to drink water after exercising."}},
+          "She": {"sentence": {"es": "Por aquel entonces, ella no bebía agua después del ejercicio."}, "text": {"en": "At that time, she did not use to drink water after exercising."}},
+          "YouFormal": {"sentence": {"es": "Todos los días en aquella época, usted no bebía agua después del ejercicio."}, "text": {"en": "Every day back then, you did not use to drink water after exercising."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Antes, no bebíamos agua después del ejercicio."}, "text": {"en": "In the past, we did not use to drink water after exercising."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En aquella época, no bebíais agua después del ejercicio."}, "text": {"en": "Back then, you all did not use to drink water after exercising."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Por aquel entonces, no bebían agua después del ejercicio."}, "text": {"en": "At that time, they did not use to drink water after exercising."}},
+          "YouPluralFormal": {"sentence": {"es": "Todos los días en aquella época, ustedes no bebían agua después del ejercicio."}, "text": {"en": "Every day back then, you all did not use to drink water after exercising."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Cuando sonó el teléfono, yo bebía agua."}, "text": {"en": "When the phone rang, I was drinking water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Cuando sonó el teléfono, tú bebías agua."}, "text": {"en": "When the phone rang, you were drinking water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Cuando sonó el teléfono, él bebía agua."}, "text": {"en": "When the phone rang, he was drinking water."}},
+          "She": {"sentence": {"es": "Cuando sonó el teléfono, ella bebía agua."}, "text": {"en": "When the phone rang, she was drinking water."}},
+          "YouFormal": {"sentence": {"es": "Cuando sonó el teléfono, usted bebía agua."}, "text": {"en": "When the phone rang, you were drinking water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Cuando sonó el teléfono, nosotros bebíamos agua."}, "text": {"en": "When the phone rang, we were drinking water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Cuando sonó el teléfono, vosotros bebíais agua."}, "text": {"en": "When the phone rang, you all were drinking water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Cuando sonó el teléfono, ellos bebían agua."}, "text": {"en": "When the phone rang, they were drinking water."}},
+          "YouPluralFormal": {"sentence": {"es": "Cuando sonó el teléfono, ustedes bebían agua."}, "text": {"en": "When the phone rang, you all were drinking water."}}
+        }
+      }
+    ],
+    "nearFuture": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Dentro de un rato, yo voy a beber agua."}, "text": {"en": "In a little while, I am going to drink water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Este fin de semana, tú vas a beber agua."}, "text": {"en": "This weekend, you are going to drink water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En unos minutos, él va a beber agua."}, "text": {"en": "In a few minutes, he is going to drink water."}},
+          "She": {"sentence": {"es": "Mañana, ella va a beber agua."}, "text": {"en": "Tomorrow, she is going to drink water."}},
+          "YouFormal": {"sentence": {"es": "Esta tarde, usted va a beber agua."}, "text": {"en": "This afternoon, you are going to drink water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Dentro de un rato, nosotros vamos a beber agua."}, "text": {"en": "In a little while, we are going to drink water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Este fin de semana, vosotros vais a beber agua."}, "text": {"en": "This weekend, you all are going to drink water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "En unos minutos, ellos van a beber agua."}, "text": {"en": "In a few minutes, they are going to drink water."}},
+          "YouPluralFormal": {"sentence": {"es": "Mañana, ustedes van a beber agua."}, "text": {"en": "Tomorrow, you all are going to drink water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Este fin de semana, voy a beber un vaso de agua."}, "text": {"en": "This weekend, I am going to drink a glass of water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Vas a beber un vaso de agua en unos minutos?"}, "text": {"en": "Are you going to drink a glass of water in a few minutes?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él va a beber un vaso de agua mañana?"}, "text": {"en": "Is he going to drink a glass of water tomorrow?"}},
+          "She": {"sentence": {"es": "¿Ella va a beber un vaso de agua esta tarde?"}, "text": {"en": "Is she going to drink a glass of water this afternoon?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted va a beber un vaso de agua dentro de un rato?"}, "text": {"en": "Are you going to drink a glass of water in a little while?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Vamos a beber un vaso de agua este fin de semana?"}, "text": {"en": "Are we going to drink a glass of water this weekend?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Vais a beber un vaso de agua en unos minutos?"}, "text": {"en": "Are you all going to drink a glass of water in a few minutes?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Van a beber un vaso de agua mañana?"}, "text": {"en": "Are they going to drink a glass of water tomorrow?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes van a beber un vaso de agua esta tarde?"}, "text": {"en": "Are you all going to drink a glass of water this afternoon?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En unos minutos, no voy a beber agua después del ejercicio."}, "text": {"en": "In a few minutes, I am not going to drink water after exercising."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Mañana, no vas a beber agua después del ejercicio."}, "text": {"en": "Tomorrow, you are not going to drink water after exercising."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Esta tarde, él no va a beber agua después del ejercicio."}, "text": {"en": "This afternoon, he is not going to drink water after exercising."}},
+          "She": {"sentence": {"es": "Dentro de un rato, ella no va a beber agua después del ejercicio."}, "text": {"en": "In a little while, she is not going to drink water after exercising."}},
+          "YouFormal": {"sentence": {"es": "Este fin de semana, usted no va a beber agua después del ejercicio."}, "text": {"en": "This weekend, you are not going to drink water after exercising."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En unos minutos, no vamos a beber agua después del ejercicio."}, "text": {"en": "In a few minutes, we are not going to drink water after exercising."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Mañana, no vais a beber agua después del ejercicio."}, "text": {"en": "Tomorrow, you all are not going to drink water after exercising."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Esta tarde, no van a beber agua después del ejercicio."}, "text": {"en": "This afternoon, they are not going to drink water after exercising."}},
+          "YouPluralFormal": {"sentence": {"es": "Dentro de un rato, ustedes no van a beber agua después del ejercicio."}, "text": {"en": "In a little while, you all are not going to drink water after exercising."}}
         }
       }
     ],
     "futureSimple": [
       {
-        "formGroup": {
-          "es": "firstSingular"
-        },
-        "roles": [
-          "I"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "I": {
-            "sentence": {
-              "es": "Yo beberé agua mañana."
-            },
-            "text": {
-              "en": "I will drink water tomorrow."
-            }
-          }
+          "I": {"sentence": {"es": "La semana que viene, yo beberé agua."}, "text": {"en": "Next week, I will drink water."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondSingular"
-        },
-        "roles": [
-          "You"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "You": {
-            "sentence": {
-              "es": "Tú beberás agua mañana."
-            },
-            "text": {
-              "en": "You will drink water tomorrow."
-            }
-          }
+          "You": {"sentence": {"es": "Más tarde, tú beberás agua."}, "text": {"en": "Later, you will drink water."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdSingular"
-        },
-        "roles": [
-          "He",
-          "She",
-          "YouFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "He": {
-            "sentence": {
-              "es": "Él beberá agua mañana."
-            },
-            "text": {
-              "en": "He will drink water tomorrow."
-            }
-          },
-          "She": {
-            "sentence": {
-              "es": "Ella beberá agua mañana."
-            },
-            "text": {
-              "en": "She will drink water tomorrow."
-            }
-          },
-          "YouFormal": {
-            "sentence": {
-              "es": "Usted beberá agua mañana."
-            },
-            "text": {
-              "en": "You will drink water tomorrow."
-            }
-          }
+          "He": {"sentence": {"es": "Dentro de dos días, él beberá agua."}, "text": {"en": "In two days, he will drink water."}},
+          "She": {"sentence": {"es": "Esta noche, ella beberá agua."}, "text": {"en": "Tonight, she will drink water."}},
+          "YouFormal": {"sentence": {"es": "Mañana, usted beberá agua."}, "text": {"en": "Tomorrow, you will drink water."}}
         }
       },
       {
-        "formGroup": {
-          "es": "firstPlural"
-        },
-        "roles": [
-          "We"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "We": {
-            "sentence": {
-              "es": "Nosotros beberemos agua mañana."
-            },
-            "text": {
-              "en": "We will drink water tomorrow."
-            }
-          }
+          "We": {"sentence": {"es": "La semana que viene, nosotros beberemos agua."}, "text": {"en": "Next week, we will drink water."}}
         }
       },
       {
-        "formGroup": {
-          "es": "secondPlural"
-        },
-        "roles": [
-          "YouPlural"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "YouPlural": {
-            "sentence": {
-              "es": "Vosotros beberéis agua mañana."
-            },
-            "text": {
-              "en": "You will drink water tomorrow."
-            }
-          }
+          "YouPlural": {"sentence": {"es": "Más tarde, vosotros beberéis agua."}, "text": {"en": "Later, you all will drink water."}}
         }
       },
       {
-        "formGroup": {
-          "es": "thirdPlural"
-        },
-        "roles": [
-          "They",
-          "YouPluralFormal"
-        ],
-        "pattern": {
-          "es": "{sentence}"
-        },
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
         "variants": {
-          "They": {
-            "sentence": {
-              "es": "Ellos beberán agua mañana."
-            },
-            "text": {
-              "en": "They will drink water tomorrow."
-            }
-          },
-          "YouPluralFormal": {
-            "sentence": {
-              "es": "Ustedes beberán agua mañana."
-            },
-            "text": {
-              "en": "You will drink water tomorrow."
-            }
-          }
+          "They": {"sentence": {"es": "Dentro de dos días, ellos beberán agua."}, "text": {"en": "In two days, they will drink water."}},
+          "YouPluralFormal": {"sentence": {"es": "Esta noche, ustedes beberán agua."}, "text": {"en": "Tonight, you all will drink water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Más tarde, beberé un vaso de agua."}, "text": {"en": "Later, I will drink a glass of water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Beberás un vaso de agua dentro de dos días?"}, "text": {"en": "Will you drink a glass of water in two days?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él beberá un vaso de agua esta noche?"}, "text": {"en": "Will he drink a glass of water tonight?"}},
+          "She": {"sentence": {"es": "¿Ella beberá un vaso de agua mañana?"}, "text": {"en": "Will she drink a glass of water tomorrow?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted beberá un vaso de agua la semana que viene?"}, "text": {"en": "Will you drink a glass of water next week?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Beberemos un vaso de agua más tarde?"}, "text": {"en": "Will we drink a glass of water later?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Beberéis un vaso de agua dentro de dos días?"}, "text": {"en": "Will you all drink a glass of water in two days?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Beberán un vaso de agua esta noche?"}, "text": {"en": "Will they drink a glass of water tonight?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes beberán un vaso de agua mañana?"}, "text": {"en": "Will you all drink a glass of water tomorrow?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Dentro de dos días, no beberé agua después del ejercicio."}, "text": {"en": "In two days, I will not drink water after exercising."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Esta noche, no beberás agua después del ejercicio."}, "text": {"en": "Tonight, you will not drink water after exercising."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Mañana, él no beberá agua después del ejercicio."}, "text": {"en": "Tomorrow, he will not drink water after exercising."}},
+          "She": {"sentence": {"es": "La semana que viene, ella no beberá agua después del ejercicio."}, "text": {"en": "Next week, she will not drink water after exercising."}},
+          "YouFormal": {"sentence": {"es": "Más tarde, usted no beberá agua después del ejercicio."}, "text": {"en": "Later, you will not drink water after exercising."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Dentro de dos días, no beberemos agua después del ejercicio."}, "text": {"en": "In two days, we will not drink water after exercising."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Esta noche, no beberéis agua después del ejercicio."}, "text": {"en": "Tonight, you all will not drink water after exercising."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Mañana, no beberán agua después del ejercicio."}, "text": {"en": "Tomorrow, they will not drink water after exercising."}},
+          "YouPluralFormal": {"sentence": {"es": "La semana que viene, ustedes no beberán agua después del ejercicio."}, "text": {"en": "Next week, you all will not drink water after exercising."}}
+        }
+      }
+    ],
+    "conditionalSimple": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Si fuera posible, yo bebería agua."}, "text": {"en": "If possible, I would drink water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Con más tiempo, tú beberías agua."}, "text": {"en": "With more time, you would drink water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "En ese caso, él bebería agua."}, "text": {"en": "In that case, he would drink water."}},
+          "She": {"sentence": {"es": "Si fuera posible, ella bebería agua."}, "text": {"en": "If possible, she would drink water."}},
+          "YouFormal": {"sentence": {"es": "Con más tiempo, usted bebería agua."}, "text": {"en": "With more time, you would drink water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "En ese caso, nosotros beberíamos agua."}, "text": {"en": "In that case, we would drink water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Si fuera posible, vosotros beberíais agua."}, "text": {"en": "If possible, you all would drink water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Con más tiempo, ellos beberían agua."}, "text": {"en": "With more time, they would drink water."}},
+          "YouPluralFormal": {"sentence": {"es": "En ese caso, ustedes beberían agua."}, "text": {"en": "In that case, you all would drink water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Con más tiempo, bebería un vaso de agua."}, "text": {"en": "With more time, I would drink a glass of water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Beberías un vaso de agua en ese caso?"}, "text": {"en": "Would you drink a glass of water in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Él bebería un vaso de agua si fuera posible?"}, "text": {"en": "Would he drink a glass of water if possible?"}},
+          "She": {"sentence": {"es": "¿Ella bebería un vaso de agua con más tiempo?"}, "text": {"en": "Would she drink a glass of water with more time?"}},
+          "YouFormal": {"sentence": {"es": "¿Usted bebería un vaso de agua en ese caso?"}, "text": {"en": "Would you drink a glass of water in that case?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Beberíamos un vaso de agua si fuera posible?"}, "text": {"en": "Would we drink a glass of water if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Beberíais un vaso de agua con más tiempo?"}, "text": {"en": "Would you all drink a glass of water with more time?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Beberían un vaso de agua en ese caso?"}, "text": {"en": "Would they drink a glass of water in that case?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Ustedes beberían un vaso de agua si fuera posible?"}, "text": {"en": "Would you all drink a glass of water if possible?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "En ese caso, no bebería agua después del ejercicio."}, "text": {"en": "In that case, I would not drink water after exercising."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Si fuera posible, no beberías agua después del ejercicio."}, "text": {"en": "If possible, you would not drink water after exercising."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Con más tiempo, él no bebería agua después del ejercicio."}, "text": {"en": "With more time, he would not drink water after exercising."}},
+          "She": {"sentence": {"es": "En ese caso, ella no bebería agua después del ejercicio."}, "text": {"en": "In that case, she would not drink water after exercising."}},
+          "YouFormal": {"sentence": {"es": "Si fuera posible, usted no bebería agua después del ejercicio."}, "text": {"en": "If possible, you would not drink water after exercising."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Con más tiempo, no beberíamos agua después del ejercicio."}, "text": {"en": "With more time, we would not drink water after exercising."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "En ese caso, no beberíais agua después del ejercicio."}, "text": {"en": "In that case, you all would not drink water after exercising."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Si fuera posible, no beberían agua después del ejercicio."}, "text": {"en": "If possible, they would not drink water after exercising."}},
+          "YouPluralFormal": {"sentence": {"es": "Con más tiempo, ustedes no beberían agua después del ejercicio."}, "text": {"en": "With more time, you all would not drink water after exercising."}}
+        }
+      }
+    ],
+    "presentSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Es importante que yo beba agua."}, "text": {"en": "It is important for me to drink water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Es importante que tú bebas agua."}, "text": {"en": "It is important for you to drink water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Es importante que él beba agua."}, "text": {"en": "It is important for him to drink water."}},
+          "She": {"sentence": {"es": "Es importante que ella beba agua."}, "text": {"en": "It is important for her to drink water."}},
+          "YouFormal": {"sentence": {"es": "Es importante que usted beba agua."}, "text": {"en": "It is important for you to drink water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Es importante que nosotros bebamos agua."}, "text": {"en": "It is important for us to drink water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Es importante que vosotros bebáis agua."}, "text": {"en": "It is important for you all to drink water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Es importante que ellos beban agua."}, "text": {"en": "It is important for them to drink water."}},
+          "YouPluralFormal": {"sentence": {"es": "Es importante que ustedes beban agua."}, "text": {"en": "It is important for you all to drink water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Es necesario que beba un vaso de agua?"}, "text": {"en": "Is it necessary for me to drink a glass of water?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Es necesario que bebas un vaso de agua?"}, "text": {"en": "Is it necessary for you to drink a glass of water?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Es necesario que él beba un vaso de agua?"}, "text": {"en": "Is it necessary for him to drink a glass of water?"}},
+          "She": {"sentence": {"es": "¿Es necesario que ella beba un vaso de agua?"}, "text": {"en": "Is it necessary for her to drink a glass of water?"}},
+          "YouFormal": {"sentence": {"es": "¿Es necesario que usted beba un vaso de agua?"}, "text": {"en": "Is it necessary for you to drink a glass of water?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Es necesario que bebamos un vaso de agua?"}, "text": {"en": "Is it necessary for us to drink a glass of water?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Es necesario que bebáis un vaso de agua?"}, "text": {"en": "Is it necessary for you all to drink a glass of water?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Es necesario que beban un vaso de agua?"}, "text": {"en": "Is it necessary for them to drink a glass of water?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Es necesario que ustedes beban un vaso de agua?"}, "text": {"en": "Is it necessary for you all to drink a glass of water?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No es necesario que beba agua después del ejercicio."}, "text": {"en": "It is not necessary for me to drink water after exercising."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No es necesario que bebas agua después del ejercicio."}, "text": {"en": "It is not necessary for you to drink water after exercising."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No es necesario que él beba agua después del ejercicio."}, "text": {"en": "It is not necessary for him to drink water after exercising."}},
+          "She": {"sentence": {"es": "No es necesario que ella beba agua después del ejercicio."}, "text": {"en": "It is not necessary for her to drink water after exercising."}},
+          "YouFormal": {"sentence": {"es": "No es necesario que usted beba agua después del ejercicio."}, "text": {"en": "It is not necessary for you to drink water after exercising."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No es necesario que bebamos agua después del ejercicio."}, "text": {"en": "It is not necessary for us to drink water after exercising."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No es necesario que bebáis agua después del ejercicio."}, "text": {"en": "It is not necessary for you all to drink water after exercising."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No es necesario que beban agua después del ejercicio."}, "text": {"en": "It is not necessary for them to drink water after exercising."}},
+          "YouPluralFormal": {"sentence": {"es": "No es necesario que ustedes beban agua después del ejercicio."}, "text": {"en": "It is not necessary for you all to drink water after exercising."}}
+        }
+      }
+    ],
+    "imperfectSubjunctive": [
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "Era importante que yo bebiera agua."}, "text": {"en": "It was important for me to drink water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "Era importante que tú bebieras agua."}, "text": {"en": "It was important for you to drink water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "Era importante que él bebiera agua."}, "text": {"en": "It was important for him to drink water."}},
+          "She": {"sentence": {"es": "Era importante que ella bebiera agua."}, "text": {"en": "It was important for her to drink water."}},
+          "YouFormal": {"sentence": {"es": "Era importante que usted bebiera agua."}, "text": {"en": "It was important for you to drink water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "Era importante que nosotros bebiéramos agua."}, "text": {"en": "It was important for us to drink water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "Era importante que vosotros bebierais agua."}, "text": {"en": "It was important for you all to drink water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "Era importante que ellos bebieran agua."}, "text": {"en": "It was important for them to drink water."}},
+          "YouPluralFormal": {"sentence": {"es": "Era importante que ustedes bebieran agua."}, "text": {"en": "It was important for you all to drink water."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "¿Era necesario que bebiera un vaso de agua?"}, "text": {"en": "Was it necessary for me to drink a glass of water?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "¿Era necesario que bebieras un vaso de agua?"}, "text": {"en": "Was it necessary for you to drink a glass of water?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "¿Era necesario que él bebiera un vaso de agua?"}, "text": {"en": "Was it necessary for him to drink a glass of water?"}},
+          "She": {"sentence": {"es": "¿Era necesario que ella bebiera un vaso de agua?"}, "text": {"en": "Was it necessary for her to drink a glass of water?"}},
+          "YouFormal": {"sentence": {"es": "¿Era necesario que usted bebiera un vaso de agua?"}, "text": {"en": "Was it necessary for you to drink a glass of water?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "¿Era necesario que bebiéramos un vaso de agua?"}, "text": {"en": "Was it necessary for us to drink a glass of water?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "¿Era necesario que bebierais un vaso de agua?"}, "text": {"en": "Was it necessary for you all to drink a glass of water?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "¿Era necesario que bebieran un vaso de agua?"}, "text": {"en": "Was it necessary for them to drink a glass of water?"}},
+          "YouPluralFormal": {"sentence": {"es": "¿Era necesario que ustedes bebieran un vaso de agua?"}, "text": {"en": "Was it necessary for you all to drink a glass of water?"}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstSingular"},
+        "roles": ["I"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "I": {"sentence": {"es": "No era necesario que bebiera agua después del ejercicio."}, "text": {"en": "It was not necessary for me to drink water after exercising."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondSingular"},
+        "roles": ["You"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "You": {"sentence": {"es": "No era necesario que bebieras agua después del ejercicio."}, "text": {"en": "It was not necessary for you to drink water after exercising."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdSingular"},
+        "roles": ["He", "She", "YouFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "He": {"sentence": {"es": "No era necesario que él bebiera agua después del ejercicio."}, "text": {"en": "It was not necessary for him to drink water after exercising."}},
+          "She": {"sentence": {"es": "No era necesario que ella bebiera agua después del ejercicio."}, "text": {"en": "It was not necessary for her to drink water after exercising."}},
+          "YouFormal": {"sentence": {"es": "No era necesario que usted bebiera agua después del ejercicio."}, "text": {"en": "It was not necessary for you to drink water after exercising."}}
+        }
+      },
+      {
+        "formGroup": {"es": "firstPlural"},
+        "roles": ["We"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "We": {"sentence": {"es": "No era necesario que bebiéramos agua después del ejercicio."}, "text": {"en": "It was not necessary for us to drink water after exercising."}}
+        }
+      },
+      {
+        "formGroup": {"es": "secondPlural"},
+        "roles": ["YouPlural"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "YouPlural": {"sentence": {"es": "No era necesario que bebierais agua después del ejercicio."}, "text": {"en": "It was not necessary for you all to drink water after exercising."}}
+        }
+      },
+      {
+        "formGroup": {"es": "thirdPlural"},
+        "roles": ["They", "YouPluralFormal"],
+        "pattern": {"es": "{sentence}"},
+        "variants": {
+          "They": {"sentence": {"es": "No era necesario que bebieran agua después del ejercicio."}, "text": {"en": "It was not necessary for them to drink water after exercising."}},
+          "YouPluralFormal": {"sentence": {"es": "No era necesario que ustedes bebieran agua después del ejercicio."}, "text": {"en": "It was not necessary for you all to drink water after exercising."}}
         }
       }
     ]
