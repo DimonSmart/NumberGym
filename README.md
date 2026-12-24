@@ -56,7 +56,7 @@ Use `-IncludeScaffolds` when you want root validation scripts to include the Ver
 
 ## Run on Apple platforms
 
-Use Flutter 3.50.1, Xcode with the iOS Simulator runtime, and CocoaPods.
+Use Flutter 3.50.4, Xcode with the iOS Simulator runtime, and CocoaPods.
 Open Xcode's iOS Simulator before running the iPhone commands. Replace
 `<iphone-simulator-id>` with the iPhone ID listed by `flutter devices`.
 

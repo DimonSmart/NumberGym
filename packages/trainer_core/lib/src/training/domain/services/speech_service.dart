@@ -91,7 +91,8 @@ class SpeechService implements SpeechServiceBase {
       if (!micStatus.isGranted) {
         return const SpeechInitResult(
           ready: false,
-          errorMessage: 'Microphone permission is required. Enable it in system settings.',
+          errorMessage:
+              'Microphone permission is required. Enable it in system settings.',
         );
       }
     }
@@ -131,10 +132,10 @@ class SpeechService implements SpeechServiceBase {
     await _speech.listen(
       onResult: onResult,
       onSoundLevelChange: onSoundLevelChange,
-      listenFor: listenFor,
-      pauseFor: pauseFor,
-      localeId: localeId,
       listenOptions: stt.SpeechListenOptions(
+        listenFor: listenFor,
+        pauseFor: pauseFor,
+        localeId: localeId,
         listenMode: listenMode,
         partialResults: partialResults,
       ),
@@ -185,7 +186,8 @@ class SpeechService implements SpeechServiceBase {
     if (usesAppleSpeechPermissions && !await _speech.hasPermission) {
       return const SpeechInitResult(
         ready: false,
-        errorMessage: 'Microphone and speech recognition permissions are required. Enable them in system settings.',
+        errorMessage:
+            'Microphone and speech recognition permissions are required. Enable them in system settings.',
       );
     }
 

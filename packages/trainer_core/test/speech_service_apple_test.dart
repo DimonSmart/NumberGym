@@ -33,6 +33,16 @@ void main() {
               return true;
             case 'locales':
               return ['en_US:English'];
+            case 'listen':
+              expect(call.arguments, containsPair('localeId', 'en_US'));
+              expect(call.arguments, containsPair('listenFor', 8000));
+              expect(call.arguments, containsPair('pauseFor', 3000));
+              expect(
+                call.arguments,
+                containsPair('listenMode', ListenMode.search.index),
+              );
+              expect(call.arguments, containsPair('partialResults', false));
+              return false;
             default:
               throw StateError('Unexpected speech call: ${call.method}');
           }
@@ -59,6 +69,17 @@ void main() {
           'has_permission',
           'locales',
         ]);
+
+        await service.listen(
+          onResult: (_) {},
+          onSoundLevelChange: (_) {},
+          listenFor: const Duration(seconds: 8),
+          pauseFor: const Duration(seconds: 3),
+          localeId: 'en_US',
+          listenMode: ListenMode.search,
+          partialResults: false,
+        );
+        expect(calls.last, 'listen');
       },
     );
   }

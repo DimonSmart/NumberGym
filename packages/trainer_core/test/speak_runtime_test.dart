@@ -128,26 +128,26 @@ class _ControllableSpeechService implements SpeechServiceBase {
 
   Future<void> emitPartial(String text) async {
     _onResult?.call(
-      SpeechRecognitionResult(<SpeechRecognitionWords>[
+      SpeechRecognitionResult.init(<SpeechRecognitionWords>[
         SpeechRecognitionWords(
           text,
           null,
           SpeechRecognitionWords.missingConfidence,
         ),
-      ], false),
+      ], ResultType.partial),
     );
     await Future<void>.delayed(Duration.zero);
   }
 
   Future<void> emitFinal(String text) async {
     _onResult?.call(
-      SpeechRecognitionResult(<SpeechRecognitionWords>[
+      SpeechRecognitionResult.init(<SpeechRecognitionWords>[
         SpeechRecognitionWords(
           text,
           null,
           SpeechRecognitionWords.missingConfidence,
         ),
-      ], true),
+      ], ResultType.finalResult),
     );
     await Future<void>.delayed(Duration.zero);
   }
