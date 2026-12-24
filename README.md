@@ -54,6 +54,21 @@ Use `-IncludeScaffolds` when you want root validation scripts to include the Ver
 - App lockfiles are committed.
 - Internal package lockfiles are not treated as source of truth and are ignored.
 
+## Run on Apple platforms
+
+Use Flutter 3.50.1, Xcode with the iOS Simulator runtime, and CocoaPods.
+Open Xcode's iOS Simulator before running the iPhone commands. Replace
+`<iphone-simulator-id>` with the iPhone ID listed by `flutter devices`.
+
+| Application | From | macOS | iPhone simulator |
+| --- | --- | --- | --- |
+| NumberGym | `apps/number_gym` | `flutter run -d macos` | `flutter run -d <iphone-simulator-id>` |
+| VerbGym | `apps/verb_gym` | `flutter run -d macos` | `flutter run -d <iphone-simulator-id>` |
+
+From either app directory, use `flutter build macos` to build a standalone
+Mac app, or `flutter build ios --simulator` to build for the simulator.
+A physical iPhone requires signing with an Apple development team in Xcode.
+
 ## Shipping Commands
 
 - Run NumberGym on a connected phone: `pwsh ./tool/run_number_gym.ps1 -DeviceId <device-id>`

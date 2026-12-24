@@ -1,5 +1,6 @@
 import 'dart:async';
 
+import 'package:flutter/foundation.dart';
 import 'package:permission_handler/permission_handler.dart';
 import 'package:speech_to_text/speech_recognition_error.dart';
 import 'package:speech_to_text/speech_recognition_result.dart';
@@ -69,22 +70,37 @@ class SpeechService implements SpeechServiceBase {
   }) async {
     _errorSink = onError;
     _statusSink = onStatus;
-    final micStatus = requestPermission
-        ? await Permission.microphone.request()
-        : await Permission.microphone.status;
-    if (!micStatus.isGranted) {
-      return const SpeechInitResult(
-        ready: false,
-        errorMessage:
-            'Microphone permission is required. Enable it in system settings.',
-      );
+    final usesAppleSpeechPermissions =
+        !kIsWeb &&
+        (defaultTargetPlatform == TargetPlatform.iOS ||
+            defaultTargetPlatform == TargetPlatform.macOS);
+    if (usesAppleSpeechPermissions) {
+      // The Apple speech plugin checks both microphone and speech authorization.
+      // A passive capability check must not show either system prompt.
+      if (!requestPermission && !await _speech.hasPermission) {
+        return const SpeechInitResult(
+          ready: false,
+          errorMessage:
+              'Microphone and speech recognition permissions are required.',
+        );
+      }
+    } else {
+      final micStatus = requestPermission
+          ? await Permission.microphone.request()
+          : await Permission.microphone.status;
+      if (!micStatus.isGranted) {
+        return const SpeechInitResult(
+          ready: false,
+          errorMessage: 'Microphone permission is required. Enable it in system settings.',
+        );
+      }
     }
 
     if (_initialized) {
       return SpeechInitResult(ready: true, locales: _locales);
     }
 
-    _initFuture ??= _initializeSpeech();
+    _initFuture ??= _initializeSpeech(usesAppleSpeechPermissions);
     final result = await _initFuture!;
     if (result.ready) {
       _initialized = true;
@@ -158,11 +174,20 @@ class SpeechService implements SpeechServiceBase {
     );
   }
 
-  Future<SpeechInitResult> _initializeSpeech() async {
+  Future<SpeechInitResult> _initializeSpeech(
+    bool usesAppleSpeechPermissions,
+  ) async {
     final available = await _speech.initialize(
       onError: _handleError,
       onStatus: _handleStatus,
     );
+
+    if (usesAppleSpeechPermissions && !await _speech.hasPermission) {
+      return const SpeechInitResult(
+        ready: false,
+        errorMessage: 'Microphone and speech recognition permissions are required. Enable them in system settings.',
+      );
+    }
 
     if (!available) {
       return const SpeechInitResult(
