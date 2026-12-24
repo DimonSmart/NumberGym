@@ -15,13 +15,14 @@ LanguagePack buildSpanishPack() {
     locale: 'es-ES',
     textDirection: TextDirection.ltr,
     numberWordsConverter: _numberToSpanish,
+    numberWordsVariants: _spanishNumberVariants,
     timeWordsConverter: _timeToSpanish,
     numberLexicon: _spanishLexicon,
     timeLexicon: _spanishTimeLexicon,
     operatorWords: _spanishOperatorWords,
     ignoredWords: _spanishIgnoredWords,
     ttsPreviewText: '¡Hola! Soy tu voz nueva. ¿Qué tal sueno?',
-    preferredSpeechLocaleId: null,
+    preferredSpeechLocaleId: 'es_ES',
     normalizer: normalizeLatin,
   );
 }
@@ -47,17 +48,17 @@ String _numberToSpanish(int value) {
       'trece',
       'catorce',
       'quince',
-      'dieciseis',
+      'dieciséis',
       'diecisiete',
       'dieciocho',
       'diecinueve',
       'veinte',
       'veintiuno',
-      'veintidos',
-      'veintitres',
+      'veintidós',
+      'veintitrés',
       'veinticuatro',
       'veinticinco',
-      'veintiseis',
+      'veintiséis',
       'veintisiete',
       'veintiocho',
       'veintinueve',
@@ -131,33 +132,33 @@ String _numberToSpanish(int value) {
   return value.toString();
 }
 
+String _spanishHour(int hour) => switch (hour) {
+  0 => 'medianoche',
+  1 => 'la una',
+  21 => 'las veintiuna',
+  _ => 'las ${_numberToSpanish(hour)}',
+};
+
 String _timeToSpanish(TimeValue time) {
+  final hour = time.hour;
   final minute = time.minute;
-  if (time.hour == 0 && minute == 0) {
-    return 'medianoche';
+  if (hour == 0 && minute == 0) return 'medianoche';
+  if (hour == 12 && minute == 0) return 'mediodía';
+  final words = _spanishHour(hour);
+  if (minute == 0) return '$words en punto';
+  if (minute == 15) return '$words y cuarto';
+  if (minute == 30) return '$words y media';
+  if (minute == 45) return '${_spanishHour((hour + 1) % 24)} menos cuarto';
+  return '$words y ${_numberToSpanish(minute)}';
+}
+
+Iterable<String> _spanishNumberVariants(int value) sync* {
+  final words = _numberToSpanish(value);
+  if (words.endsWith('uno')) {
+    yield '${words.substring(0, words.length - 3)}una';
+    yield '${words.substring(0, words.length - 3)}un';
+    if (value == 21) yield 'veintiún';
   }
-  if (time.hour == 12 && minute == 0) {
-    return 'mediodia';
-  }
-  final hourWords = _numberToSpanish(time.hour);
-  if (minute == 0) {
-    return '$hourWords en punto';
-  }
-  if (minute == 15) {
-    return '$hourWords y cuarto';
-  }
-  if (minute == 30) {
-    return '$hourWords y media';
-  }
-  if (minute == 45) {
-    final nextHour = (time.hour + 1) % 24;
-    if (nextHour == 0) {
-      return 'medianoche menos cuarto';
-    }
-    return '${_numberToSpanish(nextHour)} menos cuarto';
-  }
-  final minuteWords = _numberToSpanish(minute);
-  return '$hourWords $minuteWords';
 }
 
 const _spanishLexicon = NumberLexicon(

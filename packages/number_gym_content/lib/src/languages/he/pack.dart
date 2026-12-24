@@ -15,6 +15,7 @@ LanguagePack buildHebrewPack() {
     locale: 'he-IL',
     textDirection: TextDirection.rtl,
     numberWordsConverter: _numberToHebrew,
+    numberWordsVariants: _hebrewNumberVariants,
     timeWordsConverter: _timeToHebrew,
     numberLexicon: _hebrewLexicon,
     timeLexicon: _hebrewTimeLexicon,
@@ -26,15 +27,13 @@ LanguagePack buildHebrewPack() {
   );
 }
 
-String _numberToHebrew(int value) {
-  if (value < 0) {
-    throw RangeError('Negative numbers not supported');
-  }
+String _numberToHebrew(int value, {bool masculine = false}) {
+  if (value < 0) throw RangeError('Negative numbers not supported');
   if (value < 20) {
-    const small = <String>[
+    const feminine = [
       'אפס',
-      'אחד',
-      'שניים',
+      'אחת',
+      'שתיים',
       'שלוש',
       'ארבע',
       'חמש',
@@ -43,6 +42,28 @@ String _numberToHebrew(int value) {
       'שמונה',
       'תשע',
       'עשר',
+      'אחת עשרה',
+      'שתים עשרה',
+      'שלוש עשרה',
+      'ארבע עשרה',
+      'חמש עשרה',
+      'שש עשרה',
+      'שבע עשרה',
+      'שמונה עשרה',
+      'תשע עשרה',
+    ];
+    const masculineWords = [
+      'אפס',
+      'אחד',
+      'שניים',
+      'שלושה',
+      'ארבעה',
+      'חמישה',
+      'שישה',
+      'שבעה',
+      'שמונה',
+      'תשעה',
+      'עשרה',
       'אחד עשר',
       'שנים עשר',
       'שלושה עשר',
@@ -53,89 +74,98 @@ String _numberToHebrew(int value) {
       'שמונה עשר',
       'תשעה עשר',
     ];
-    return small[value];
+    return (masculine ? masculineWords : feminine)[value];
   }
   if (value < 100) {
-    const tens = <int, String>{
-      20: 'עשרים',
-      30: 'שלושים',
-      40: 'ארבעים',
-      50: 'חמישים',
-      60: 'שישים',
-      70: 'שבעים',
-      80: 'שמונים',
-      90: 'תשעים',
-    };
-    final tensValue = (value ~/ 10) * 10;
-    final ones = value % 10;
-    if (ones == 0) return tens[tensValue]!;
-    return '${tens[tensValue]} ו${_numberToHebrew(ones)}';
+    const tens = [
+      '',
+      '',
+      'עשרים',
+      'שלושים',
+      'ארבעים',
+      'חמישים',
+      'שישים',
+      'שבעים',
+      'שמונים',
+      'תשעים',
+    ];
+    final prefix = tens[value ~/ 10];
+    final remainder = value % 10;
+    return remainder == 0
+        ? prefix
+        : '$prefix ו${_numberToHebrew(remainder, masculine: masculine)}';
   }
+  String append(String prefix, int remainder) {
+    if (remainder == 0) return prefix;
+    final conjunction =
+        remainder < 20 || remainder % 10 == 0 && remainder < 100;
+    return '$prefix ${conjunction ? 'ו' : ''}${_numberToHebrew(remainder, masculine: masculine)}';
+  }
+
   if (value < 1000) {
-    const hundreds = <int, String>{
-      100: 'מאה',
-      200: 'מאתיים',
-      300: 'שלוש מאות',
-      400: 'ארבע מאות',
-      500: 'חמש מאות',
-      600: 'שש מאות',
-      700: 'שבע מאות',
-      800: 'שמונה מאות',
-      900: 'תשע מאות',
-    };
-    final hundredsValue = (value ~/ 100) * 100;
-    final remainder = value % 100;
-    final prefix = hundreds[hundredsValue]!;
-    return remainder == 0 ? prefix : '$prefix ${_numberToHebrew(remainder)}';
+    const hundreds = [
+      '',
+      'מאה',
+      'מאתיים',
+      'שלוש מאות',
+      'ארבע מאות',
+      'חמש מאות',
+      'שש מאות',
+      'שבע מאות',
+      'שמונה מאות',
+      'תשע מאות',
+    ];
+    return append(hundreds[value ~/ 100], value % 100);
   }
   if (value < 1000000) {
-    final thousands = value ~/ 1000;
-    final remainder = value % 1000;
-    final prefix = switch (thousands) {
-      1 => 'אלף',
-      2 => 'אלפיים',
-      _ => '${_numberToHebrew(thousands)} אלף',
-    };
-    return remainder == 0 ? prefix : '$prefix ${_numberToHebrew(remainder)}';
+    const thousands = [
+      '',
+      'אלף',
+      'אלפיים',
+      'שלושת אלפים',
+      'ארבעת אלפים',
+      'חמשת אלפים',
+      'ששת אלפים',
+      'שבעת אלפים',
+      'שמונת אלפים',
+      'תשעת אלפים',
+      'עשרת אלפים',
+    ];
+    final count = value ~/ 1000;
+    final prefix = count <= 10
+        ? thousands[count]
+        : '${_numberToHebrew(count, masculine: true)} אלף';
+    return append(prefix, value % 1000);
   }
   if (value == 1000000) return 'מיליון';
-
   return value.toString();
 }
 
-const _hebrewQuarter = '\u05e8\u05d1\u05e2';
-const _hebrewHalf = '\u05d7\u05e6\u05d9';
-const _hebrewPast = '\u05d0\u05d7\u05e8\u05d9';
-const _hebrewTo = '\u05dc\u05e4\u05e0\u05d9';
+Iterable<String> _hebrewNumberVariants(int value) sync* {
+  yield _numberToHebrew(value, masculine: true);
+  final words = _numberToHebrew(value);
+  yield words.replaceAll('שתים עשרה', 'שתיים עשרה');
+  yield words.replaceAll('שתיים', 'שתים');
+}
+
+const _hebrewQuarter = 'רבע';
+const _hebrewHalf = 'חצי';
+const _hebrewPast = 'אחרי';
+const _hebrewTo = 'לפני';
 
 String _timeToHebrew(TimeValue time) {
+  final hour = time.hour;
   final minute = time.minute;
-  if (time.hour == 0 && minute == 0) {
-    return 'חצות';
-  }
-  if (time.hour == 12 && minute == 0) {
-    return 'צהריים';
-  }
-  final hourWords = _numberToHebrew(time.hour);
-  if (minute == 0) {
-    return hourWords;
-  }
-  if (minute == 15) {
-    return '$_hebrewQuarter $_hebrewPast $hourWords';
-  }
-  if (minute == 30) {
-    return '$_hebrewHalf $_hebrewPast $hourWords';
-  }
-  if (minute == 45) {
-    final nextHour = (time.hour + 1) % 24;
-    if (nextHour == 0) {
-      return '$_hebrewQuarter $_hebrewTo חצות';
-    }
-    final nextWords = _numberToHebrew(nextHour);
-    return '$_hebrewQuarter $_hebrewTo $nextWords';
-  }
-  final minuteWords = _numberToHebrew(minute);
-  return '$hourWords $minuteWords';
+  if (hour == 0 && minute == 0) return 'חצות';
+  if (hour == 12 && minute == 0) return 'צהריים';
+  final words = hour == 0 ? 'חצות' : _numberToHebrew(hour);
+  if (minute == 0) return words;
+  if (minute == 15) return '$words ורבע';
+  if (minute == 30) return '$words וחצי';
+  if (minute == 45 && hour == 23) return 'רבע לפני חצות';
+  if (minute == 45 && hour < 12) return 'רבע ל${_numberToHebrew(hour + 1)}';
+  if (minute < 10 && hour >= 13) return '$words אפס ${_numberToHebrew(minute)}';
+  return '$words ו${_numberToHebrew(minute)}';
 }
 
 const _hebrewLexicon = NumberLexicon(

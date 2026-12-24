@@ -24,6 +24,7 @@ final _testFamily = ExerciseFamily(
 ExerciseCard _buildCard({
   String promptText = '7',
   List<String> acceptedAnswers = const <String>['seven', '7'],
+  ExerciseMatcherConfig matcherConfig = const ExerciseMatcherConfig(),
 }) {
   return ExerciseCard(
     id: const ExerciseId(
@@ -37,6 +38,7 @@ ExerciseCard _buildCard({
     promptText: promptText,
     acceptedAnswers: acceptedAnswers,
     celebrationText: '7 -> seven',
+    matcherConfig: matcherConfig,
   );
 }
 
@@ -384,4 +386,60 @@ void main() {
     await subscription.cancel();
     await runtime.dispose();
   });
+  test(
+    'custom recognition keeps confirmed groups and tolerates revised hypotheses',
+    () async {
+      final speech = _ControllableSpeechService();
+      final seen = <String>[];
+      final card = _buildCard(
+        promptText: '123 456 789',
+        acceptedAnswers: const [],
+        matcherConfig: ExerciseMatcherConfig(
+          segmentMatcher: (text, matched) {
+            seen.add(text);
+            final groups = text.split(RegExp(r'[, ]+'));
+            return [
+              for (final (index, group) in ['123', '456', '789'].indexed)
+                if (!matched[index] && groups.contains(group)) index,
+            ];
+          },
+        ),
+      );
+      final runtime = SpeakRuntime(
+        card: card,
+        profile: _buildProfile(),
+        tokenizer: _SimpleTokenizer(),
+        speechService: speech,
+        soundWaveService: FakeSoundWaveService(),
+        cardTimer: FakeCardTimer(),
+        cardDuration: const Duration(seconds: 15),
+        hintText: null,
+      );
+      final completions = <TaskCompleted>[];
+      final subscription = runtime.events.listen((event) {
+        if (event is TaskCompleted) completions.add(event);
+      });
+      await runtime.start();
+      await speech.emitPartial('124,456,789');
+      expect((runtime.state as SpeakState).previewMatchedIndices, [1, 2]);
+      expect((runtime.state as SpeakState).matchedTokens, [
+        false,
+        false,
+        false,
+      ]);
+      await speech.emitPartial('124,456');
+      expect((runtime.state as SpeakState).previewMatchedIndices, [1]);
+      await speech.emitFinal('124,456,789');
+      await Future<void>.delayed(const Duration(milliseconds: 700));
+      expect((runtime.state as SpeakState).matchedTokens, [false, true, true]);
+      expect(completions, isEmpty);
+      await speech.emitPartial('123');
+      await speech.emitFinal('123');
+      await Future<void>.delayed(Duration.zero);
+      expect(completions.map((e) => e.outcome), [TrainingOutcome.correct]);
+      expect(seen, contains('124,456,789'));
+      await subscription.cancel();
+      await runtime.dispose();
+    },
+  );
 }

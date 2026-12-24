@@ -201,6 +201,7 @@ class SpeakRuntime extends TaskRuntimeBase {
       prompt: _card.promptText,
       answers: _card.acceptedAnswers,
       promptAliases: _card.matcherConfig.promptAliases,
+      segmentMatcher: _card.matcherConfig.segmentMatcher,
     );
     _lastHeardText = null;
     _lastHeardTokens = const <String>[];
@@ -403,7 +404,7 @@ class SpeakRuntime extends TaskRuntimeBase {
         _lastPartialResult = recognizedWords;
         _updatePreviewFromPartial(recognizedWords);
         final wouldComplete = _answerMatcher.wouldCompleteWith(
-          recognizedWords.replaceAll(',', ''),
+          _recognitionInput(recognizedWords),
         );
         _logSpeech(
           'partial evaluated attempt=$attemptId wouldComplete=$wouldComplete '
@@ -480,7 +481,7 @@ class SpeakRuntime extends TaskRuntimeBase {
 
     _clearPreview(emit: false);
     final matchResult = _answerMatcher.applyRecognition(
-      resolvedText.replaceAll(',', ''),
+      _recognitionInput(resolvedText),
     );
     _lastHeardText = matchResult.normalizedText.isEmpty
         ? null
@@ -1031,9 +1032,14 @@ class SpeakRuntime extends TaskRuntimeBase {
     return next;
   }
 
+  String _recognitionInput(String text) =>
+      _card.matcherConfig.segmentMatcher == null
+      ? text.replaceAll(',', '')
+      : text;
+
   void _updatePreviewFromPartial(String recognizedText) {
     final preview = _answerMatcher.previewRecognition(
-      recognizedText.replaceAll(',', ''),
+      _recognitionInput(recognizedText),
     );
     _previewHeardText = preview.normalizedText.isEmpty
         ? null

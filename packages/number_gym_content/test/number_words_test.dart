@@ -8,7 +8,7 @@ void main() {
       LearningLanguage.english,
     ).numberWordsConverter;
     expect(toWords(0), 'zero');
-    expect(toWords(42), 'forty two');
+    expect(toWords(42), 'forty-two');
     expect(toWords(100), 'one hundred');
     expect(toWords(101), 'one hundred and one');
   });
@@ -18,7 +18,7 @@ void main() {
       LearningLanguage.spanish,
     ).numberWordsConverter;
     expect(toWords(0), 'cero');
-    expect(toWords(16), 'dieciseis');
+    expect(toWords(16), 'dieciséis');
     expect(toWords(21), 'veintiuno');
     expect(toWords(42), 'cuarenta y dos');
     expect(toWords(100), 'cien');

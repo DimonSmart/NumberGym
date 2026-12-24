@@ -87,6 +87,43 @@ class NumberGymMatcherTokenizer implements MatcherTokenizer {
     return tokens;
   }
 
+  /// All valid numeric readings at each lexical boundary. Phone groups may
+  /// omit their separators: a greedy reading of "ninety three hundred"
+  /// would otherwise consume "ninety three" instead of 90 / 300.
+  List<List<({String digits, int next})>> digitReadings(String text) {
+    final raw = _splitTokens(text);
+    return List.generate(raw.length, (start) {
+      final token = raw[start];
+      if (token.isOperatorSymbol) return [];
+      if (RegExp(r'^[0-9]+$').hasMatch(token.normalized)) {
+        return [(digits: token.normalized, next: start + 1)];
+      }
+      final readings = <({String digits, int next})>[];
+      final phrase = <String>[];
+      for (
+        var end = start;
+        end < raw.length && end - start < _numberPhraseLexicon.maxWordCount;
+        end++
+      ) {
+        final part = raw[end];
+        if (part.isOperatorSymbol ||
+            int.tryParse(part.normalized) != null ||
+            _pack.operatorWords.containsKey(part.normalized) ||
+            _pack.ignoredWords.contains(part.normalized)) {
+          break;
+        }
+        phrase.add(part.normalized);
+        final value =
+            _numberPhraseLexicon.phraseToValue[phrase.join(' ')] ??
+            _numberPhraseLexicon.phraseToValue[phrase.join()];
+        if (value != null) {
+          readings.add((digits: value.toString(), next: end + 1));
+        }
+      }
+      return readings;
+    });
+  }
+
   _NumberParseResult? _parseNumberSequence(List<_RawToken> tokens, int start) {
     if (start >= tokens.length) {
       return null;
@@ -137,7 +174,9 @@ class NumberGymMatcherTokenizer implements MatcherTokenizer {
       }
 
       final phrase = phraseWords.join(' ');
-      final value = _numberPhraseLexicon.phraseToValue[phrase];
+      final value =
+          _numberPhraseLexicon.phraseToValue[phrase] ??
+          _numberPhraseLexicon.phraseToValue[phraseWords.join()];
       if (value != null) {
         return _NumberParseResult(value: value, length: length);
       }
@@ -147,8 +186,12 @@ class NumberGymMatcherTokenizer implements MatcherTokenizer {
   }
 
   List<_RawToken> _splitTokens(String text) {
-    final tokenRegex = RegExp(r"[\p{L}\p{N}']+|[=+\-*/]", unicode: true);
-    return tokenRegex.allMatches(text).map((match) {
+    final tokenRegex = RegExp(r'[0-9]+|[\p{L}\p{M}]+|[=+\-*/]', unicode: true);
+    final wordsSeparated = text.replaceAllMapped(
+      RegExp(r'([\p{L}\p{M}])[-‐‑–](?=\p{L})', unicode: true),
+      (match) => '${match.group(1)} ',
+    );
+    return tokenRegex.allMatches(wordsSeparated).map((match) {
       final raw = match.group(0) ?? '';
       final isOperator = _operatorSymbols.containsKey(raw);
       final normalized = isOperator ? '' : _pack.normalizer(raw);
@@ -176,32 +219,35 @@ class NumberGymMatcherTokenizer implements MatcherTokenizer {
     }
 
     for (var value = 0; value <= _generatedPhraseMaxValue; value += 1) {
-      String words;
-      try {
-        words = pack.numberWordsConverter(value);
-      } catch (_) {
-        continue;
-      }
-
-      final normalized = pack.normalizer(words);
-      if (normalized.isEmpty) {
-        continue;
-      }
-      addPhrase(normalized, value);
-
-      final withoutConjunction = normalized
-          .split(_whitespaceRegex)
-          .where(
-            (word) => word.isNotEmpty && !lexicon.conjunctions.contains(word),
-          )
-          .join(' ');
-      if (withoutConjunction.isNotEmpty && withoutConjunction != normalized) {
+      final phrases = [
+        pack.numberWordsConverter(value),
+        ...?pack.numberWordsVariants?.call(value),
+      ];
+      for (final phrase in phrases) {
+        final normalized = pack.normalizer(phrase);
+        if (normalized.isEmpty) continue;
+        addPhrase(normalized, value);
+        addPhrase(normalized.replaceAll(' ', ''), value);
+        final withoutConjunction = normalized
+            .split(_whitespaceRegex)
+            .where(
+              (word) => word.isNotEmpty && !lexicon.conjunctions.contains(word),
+            )
+            .map(
+              (word) =>
+                  pack.code == 'he' && word.startsWith('ו') && word.length > 1
+                  ? word.substring(1)
+                  : word,
+            )
+            .join(' ');
         addPhrase(withoutConjunction, value);
+        addPhrase(withoutConjunction.replaceAll(' ', ''), value);
       }
     }
 
     for (final entry in lexicon.units.entries) {
       addPhrase(pack.normalizer(entry.key), entry.value);
+      if (pack.code == 'he') addPhrase('ו${entry.key}', entry.value);
     }
     for (final entry in lexicon.tens.entries) {
       addPhrase(pack.normalizer(entry.key), entry.value);

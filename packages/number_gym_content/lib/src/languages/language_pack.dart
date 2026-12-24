@@ -6,6 +6,7 @@ import 'number_lexicon.dart';
 import 'time_lexicon.dart';
 
 typedef NumberWordsConverter = String Function(int);
+typedef NumberWordsVariants = Iterable<String> Function(int);
 typedef TimeWordsConverter = String Function(TimeValue);
 typedef TextNormalizer = String Function(String text);
 
@@ -16,6 +17,7 @@ class LanguagePack {
   final String locale;
   final TextDirection textDirection;
   final NumberWordsConverter numberWordsConverter;
+  final NumberWordsVariants? numberWordsVariants;
   final TimeWordsConverter timeWordsConverter;
   final NumberLexicon numberLexicon;
   final TimeLexicon timeLexicon;
@@ -32,6 +34,7 @@ class LanguagePack {
     required this.locale,
     required this.textDirection,
     required this.numberWordsConverter,
+    this.numberWordsVariants,
     required this.timeWordsConverter,
     required this.numberLexicon,
     required this.timeLexicon,

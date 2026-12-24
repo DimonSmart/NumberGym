@@ -145,9 +145,13 @@ class ListeningExerciseSpec {
 }
 
 class ExerciseMatcherConfig {
-  const ExerciseMatcherConfig({this.promptAliases = const <String>[]});
+  const ExerciseMatcherConfig({
+    this.promptAliases = const <String>[],
+    this.segmentMatcher,
+  });
 
   final List<String> promptAliases;
+  final RecognitionSegmentMatcher? segmentMatcher;
 }
 
 typedef DynamicExerciseResolver = ExerciseCard Function();

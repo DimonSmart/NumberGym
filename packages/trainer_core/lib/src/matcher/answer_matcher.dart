@@ -31,6 +31,7 @@ class AnswerMatcher {
   Set<String> _acceptedAnswers = const <String>{};
   List<String> _expectedTokens = const <String>[];
   int _requiredAtomCount = 0;
+  RecognitionSegmentMatcher? _segmentMatcher;
 
   List<String> get expectedTokens => _expectedTokens;
   List<bool> get matchedTokens => _matchedAtoms;
@@ -43,9 +44,12 @@ class AnswerMatcher {
     required String prompt,
     required List<String> answers,
     required List<String> promptAliases,
+    RecognitionSegmentMatcher? segmentMatcher,
   }) {
+    _segmentMatcher = segmentMatcher;
     _atoms = _EtalonParser(_tokenizer).parse(prompt);
-    if (!_hasEtalonSyntax(prompt) &&
+    if (segmentMatcher == null &&
+        !_hasEtalonSyntax(prompt) &&
         _atoms.length == 1 &&
         _atoms.first.isMatchable &&
         answers.isNotEmpty) {
@@ -62,13 +66,15 @@ class AnswerMatcher {
     _matchedAtoms = List<bool>.filled(_atoms.length, false);
     _requiredAtomCount = _atoms.where((atom) => atom.isRequired).length;
 
-    final accepted = <String>{
-      for (final answer in answers)
-        if (_normalizer(answer).isNotEmpty) _normalizer(answer),
-      if (_normalizer(prompt).isNotEmpty) _normalizer(prompt),
-      for (final alias in promptAliases)
-        if (_normalizer(alias).isNotEmpty) _normalizer(alias),
-    };
+    final accepted = segmentMatcher == null
+        ? <String>{
+            for (final answer in answers)
+              if (_normalizer(answer).isNotEmpty) _normalizer(answer),
+            if (_normalizer(prompt).isNotEmpty) _normalizer(prompt),
+            for (final alias in promptAliases)
+              if (_normalizer(alias).isNotEmpty) _normalizer(alias),
+          }
+        : const <String>{};
     _acceptedAnswers = Set<String>.unmodifiable(accepted);
   }
 
@@ -78,114 +84,89 @@ class AnswerMatcher {
     _matchedAtoms = const <bool>[];
     _requiredAtomCount = 0;
     _acceptedAnswers = const <String>{};
+    _segmentMatcher = null;
   }
 
   bool isAcceptedAnswer(String recognizedText) {
     final normalized = _normalizer(recognizedText);
-    if (normalized.isEmpty) {
-      return false;
-    }
-    return _acceptedAnswers.contains(normalized);
+    if (normalized.isEmpty) return false;
+    final custom = _segmentMatcher;
+    if (custom == null) return _acceptedAnswers.contains(normalized);
+    final empty = List<bool>.filled(_atoms.length, false);
+    return _completeAfter(
+      empty,
+      custom(recognizedText, List.unmodifiable(empty)),
+    );
   }
 
   bool wouldCompleteWith(String recognizedText) {
-    final normalizedText = _normalizer(recognizedText);
-    if (normalizedText.isEmpty) {
-      return false;
-    }
-    if (_acceptedAnswers.contains(normalizedText)) {
-      return true;
-    }
-
-    final tokens = _tokenizer.tokenize(recognizedText);
-    if (_atoms.isEmpty || tokens.isEmpty) {
-      return false;
-    }
-
-    final matchedIndices = _matcher.match(
-      atoms: _atoms,
-      tokens: tokens,
-      matched: _matchedAtoms,
+    if (_normalizer(recognizedText).isEmpty) return false;
+    final indices = _matchRecognition(
+      recognizedText,
+      _tokenizer.tokenize(recognizedText),
     );
-    if (matchedIndices.isEmpty) {
-      return _isCompleteFor(_matchedAtoms);
-    }
-
-    final matchedAfterRecognition = List<bool>.from(_matchedAtoms);
-    for (final index in matchedIndices) {
-      if (index >= 0 && index < matchedAfterRecognition.length) {
-        matchedAfterRecognition[index] = true;
-      }
-    }
-    return _isCompleteFor(matchedAfterRecognition);
+    return _completeAfter(_matchedAtoms, indices);
   }
 
-  MatchResult previewRecognition(String recognizedText) {
-    final normalizedText = _normalizer(recognizedText);
-    final tokens = _tokenizer.tokenize(recognizedText);
-    final recognizedTokens = tokens.map((token) => token.display).toList();
+  MatchResult previewRecognition(String recognizedText) =>
+      _recognitionResult(recognizedText, apply: false);
 
-    if (normalizedText.isEmpty || _atoms.isEmpty || tokens.isEmpty) {
-      return MatchResult(
-        normalizedText: normalizedText,
-        recognizedTokens: recognizedTokens,
-        matchedSegmentIndices: const <int>[],
-        acceptedAnswer: _acceptedAnswers.contains(normalizedText),
-      );
-    }
+  MatchResult applyRecognition(String recognizedText) =>
+      _recognitionResult(recognizedText, apply: true);
 
-    final matchedIndices = _matcher.match(
-      atoms: _atoms,
-      tokens: tokens,
-      matched: _matchedAtoms,
-    );
+  MatchResult _recognitionResult(String text, {required bool apply}) {
+    final normalized = _normalizer(text);
+    final tokens = _tokenizer.tokenize(text);
+    final indices = normalized.isEmpty
+        ? const <int>[]
+        : _matchRecognition(text, tokens);
+    final accepted = isAcceptedAnswer(text);
+    if (apply) _applyMatchedAtoms(indices);
     return MatchResult(
-      normalizedText: normalizedText,
-      recognizedTokens: recognizedTokens,
-      matchedSegmentIndices: matchedIndices,
-      acceptedAnswer: _acceptedAnswers.contains(normalizedText),
+      normalizedText: normalized,
+      recognizedTokens: tokens.map((token) => token.display).toList(),
+      matchedSegmentIndices: indices,
+      acceptedAnswer: accepted,
     );
   }
 
-  MatchResult applyRecognition(String recognizedText) {
-    final normalizedText = _normalizer(recognizedText);
-    final tokens = _tokenizer.tokenize(recognizedText);
-    final recognizedTokens = tokens.map((token) => token.display).toList();
-
-    if (normalizedText.isNotEmpty &&
-        _acceptedAnswers.contains(normalizedText)) {
-      final indices = _markAllMatched();
-      return MatchResult(
-        normalizedText: normalizedText,
-        recognizedTokens: recognizedTokens,
-        matchedSegmentIndices: indices,
-        acceptedAnswer: true,
-      );
+  List<int> _matchRecognition(String text, List<MatchingToken> tokens) {
+    if (_atoms.isEmpty) return const <int>[];
+    final custom = _segmentMatcher;
+    if (custom != null) {
+      final indices = custom(text, List<bool>.unmodifiable(_matchedAtoms));
+      return indices
+          .toSet()
+          .where(
+            (i) =>
+                i >= 0 &&
+                i < _atoms.length &&
+                !_matchedAtoms[i] &&
+                _atoms[i].isMatchable,
+          )
+          .toList()
+        ..sort();
     }
-
-    if (_atoms.isEmpty || tokens.isEmpty) {
-      return MatchResult(
-        normalizedText: normalizedText,
-        recognizedTokens: recognizedTokens,
-        matchedSegmentIndices: const <int>[],
-        acceptedAnswer: false,
-      );
+    if (_acceptedAnswers.contains(_normalizer(text))) {
+      return [
+        for (var i = 0; i < _atoms.length; i++)
+          if (!_matchedAtoms[i]) i,
+      ];
     }
-
-    final matchedIndices = _matcher.match(
+    if (tokens.isEmpty) return const <int>[];
+    return _matcher.match(
       atoms: _atoms,
       tokens: tokens,
       matched: _matchedAtoms,
     );
-    if (matchedIndices.isNotEmpty) {
-      _applyMatchedAtoms(matchedIndices);
+  }
+
+  bool _completeAfter(List<bool> previous, List<int> indices) {
+    final after = List<bool>.from(previous);
+    for (final index in indices) {
+      if (index >= 0 && index < after.length) after[index] = true;
     }
-    return MatchResult(
-      normalizedText: normalizedText,
-      recognizedTokens: recognizedTokens,
-      matchedSegmentIndices: matchedIndices,
-      acceptedAnswer: false,
-    );
+    return _isCompleteFor(after);
   }
 
   bool _hasEtalonSyntax(String text) {
@@ -212,21 +193,6 @@ class AnswerMatcher {
     addAll(extra);
     merged.sort((a, b) => b.tokens.length.compareTo(a.tokens.length));
     return merged;
-  }
-
-  List<int> _markAllMatched() {
-    if (_atoms.isEmpty) {
-      return const <int>[];
-    }
-
-    final indices = <int>[];
-    for (var i = 0; i < _matchedAtoms.length; i += 1) {
-      if (!_matchedAtoms[i]) {
-        indices.add(i);
-      }
-    }
-    _matchedAtoms = List<bool>.filled(_atoms.length, true);
-    return indices;
   }
 
   void _applyMatchedAtoms(List<int> indices) {

@@ -1,7 +1,7 @@
 String normalizeLatin(String text) {
   final trimmed = text.trim().toLowerCase();
   if (trimmed.isEmpty) return '';
-  var normalized = trimmed;
+  var normalized = trimmed.replaceAll(RegExp(r'\p{M}', unicode: true), '');
   for (final entry in _latinReplacements.entries) {
     normalized = normalized.replaceAll(entry.key, entry.value);
   }

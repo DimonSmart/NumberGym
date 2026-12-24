@@ -59,11 +59,11 @@ void main() {
           prompt: card.promptText,
           answers: card.acceptedAnswers,
           promptAliases: card.matcherConfig.promptAliases,
+          segmentMatcher: card.matcherConfig.segmentMatcher,
         );
 
     final result = matcher.applyRecognition('12 o clock');
 
-    expect(card.matcherConfig.promptAliases, contains('12 o clock'));
     expect(result.matchedSegmentIndices, equals(const <int>[0]));
     expect(matcher.isComplete, isTrue);
   });

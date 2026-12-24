@@ -15,6 +15,7 @@ LanguagePack buildEnglishPack() {
     locale: 'en-US',
     textDirection: TextDirection.ltr,
     numberWordsConverter: _numberToEnglish,
+    numberWordsVariants: _englishNumberVariants,
     timeWordsConverter: _timeToEnglish,
     numberLexicon: _englishLexicon,
     timeLexicon: _englishTimeLexicon,
@@ -70,7 +71,7 @@ String _numberToEnglish(int value) {
     final ones = value % 10;
     return ones == 0
         ? tens[tensValue]!
-        : '${tens[tensValue]} ${_numberToEnglish(ones)}';
+        : '${tens[tensValue]}-${_numberToEnglish(ones)}';
   }
   if (value < 1000) {
     final hundreds = value ~/ 100;
@@ -92,32 +93,55 @@ String _numberToEnglish(int value) {
 }
 
 String _timeToEnglish(TimeValue time) {
+  final hour = time.hour;
   final minute = time.minute;
-  if (time.hour == 0 && minute == 0) {
-    return 'midnight';
-  }
-  if (time.hour == 12 && minute == 0) {
-    return 'noon';
-  }
-  final hourWords = _numberToEnglish(time.hour);
+  if (hour == 0 && minute == 0) return 'midnight';
+  if (hour == 12 && minute == 0) return 'noon';
+  final clockHour = hour % 12 == 0 ? 12 : hour % 12;
+  final words = _numberToEnglish(clockHour);
+  final period = hour >= 12 ? ' p.m.' : ' a.m.';
   if (minute == 0) {
-    return '$hourWords o clock';
+    final part = hour < 12
+        ? 'morning'
+        : hour < 18
+        ? 'afternoon'
+        : 'evening';
+    return "$words o'clock in the $part";
   }
-  if (minute == 15) {
-    return 'quarter past $hourWords';
-  }
-  if (minute == 30) {
-    return 'half past $hourWords';
+  if (minute == 15 || minute == 30) {
+    final part = minute == 15 ? 'quarter past' : 'half past';
+    if (hour == 0) return '$part midnight';
+    if (hour == 12) return '$part noon';
+    return '$part $words${hour >= 18
+        ? ' in the evening'
+        : hour >= 12
+        ? ' in the afternoon'
+        : ''}';
   }
   if (minute == 45) {
-    final nextHour = (time.hour + 1) % 24;
-    if (nextHour == 0) {
-      return 'quarter to midnight';
-    }
-    return 'quarter to ${_numberToEnglish(nextHour)}';
+    final next = (hour + 1) % 24;
+    if (next == 0) return 'quarter to midnight';
+    if (next == 12) return 'quarter to noon';
+    final nextWords = _numberToEnglish(next % 12);
+    return 'quarter to $nextWords${next >= 18
+        ? ' in the evening'
+        : next >= 12
+        ? ' in the afternoon'
+        : ''}';
   }
-  final minuteWords = _numberToEnglish(minute);
-  return '$hourWords $minuteWords';
+  final minutes = _numberToEnglish(minute);
+  return '$words ${minute < 10 ? 'oh ' : ''}$minutes$period';
+}
+
+Iterable<String> _englishNumberVariants(int value) sync* {
+  final words = _numberToEnglish(value);
+  if (words.startsWith('one hundred') || words.startsWith('one thousand')) {
+    yield words.replaceFirst('one ', 'a ');
+  }
+  if (value == 0) yield 'oh';
+  if (value >= 1000 && value % 1000 > 0 && value % 1000 < 100) {
+    yield words.replaceFirst('thousand ', 'thousand and ');
+  }
 }
 
 const _englishLexicon = NumberLexicon(

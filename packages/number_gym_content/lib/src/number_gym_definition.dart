@@ -6,6 +6,7 @@ import 'domain/time_value.dart';
 import 'languages/language_pack.dart';
 import 'languages/registry.dart';
 import 'number_gym_matcher_tokenizer.dart';
+import 'number_gym_speech_matcher.dart';
 
 const _numberGymModuleId = 'number_gym';
 const _countryCode = 34;
@@ -477,6 +478,9 @@ class NumberGymModule implements TrainingModule {
       displayText: displayText,
       promptText: displayText,
       acceptedAnswers: _uniqueStrings(<String>[displayText, spoken]),
+      matcherConfig: ExerciseMatcherConfig(
+        segmentMatcher: NumberGymSpeechMatcher(pack).number(value),
+      ),
       celebrationText: '$displayText -> $spoken',
       chooseFromPrompt: ChoiceExerciseSpec(
         prompt: displayText,
@@ -519,7 +523,6 @@ class NumberGymModule implements TrainingModule {
   }) {
     final displayText = value.displayText;
     final spoken = pack.timeWordsConverter(value);
-    final promptAliases = _timePromptAliases(pack, value);
 
     return ExerciseCard(
       id: seed.id,
@@ -533,7 +536,9 @@ class NumberGymModule implements TrainingModule {
           ? 'Random time'
           : '$displayText -> $spoken',
       progressLabel: seed.kind == _SeedKind.timeRandom ? 'Random time' : null,
-      matcherConfig: ExerciseMatcherConfig(promptAliases: promptAliases),
+      matcherConfig: ExerciseMatcherConfig(
+        segmentMatcher: NumberGymSpeechMatcher(pack).time(value),
+      ),
       chooseFromPrompt: ChoiceExerciseSpec(
         prompt: displayText,
         correctOption: spoken,
@@ -602,6 +607,13 @@ class NumberGymModule implements TrainingModule {
         if (includePrefix) '+$_countryCode$compact',
         if (includePrefix) '$_countryCode$compact',
       ]),
+      matcherConfig: ExerciseMatcherConfig(
+        segmentMatcher: NumberGymSpeechMatcher(pack).phone(
+          groupedLocal.split(_spaces),
+          includePrefix: includePrefix,
+          countryCode: _countryCode.toString(),
+        ),
+      ),
       celebrationText: '${seed.family.shortLabel} · drill ${seed.slot}',
       progressLabel: 'Drill ${seed.slot}',
       dynamicResolver: dynamicResolver,
@@ -725,13 +737,6 @@ class NumberGymModule implements TrainingModule {
     return options;
   }
 
-  List<String> _timePromptAliases(LanguagePack pack, TimeValue value) {
-    if (pack.language != LearningLanguage.english || value.minute != 0) {
-      return const <String>[];
-    }
-    return <String>['${value.hour} o clock'];
-  }
-
   TimeValue _nextRandomTime(LearningLanguage language) {
     final key = language.code;
     late TimeValue candidate;
@@ -844,6 +849,7 @@ class NumberGymModule implements TrainingModule {
   }
 
   String _plusWord(LanguagePack pack) {
+    if (pack.code == 'es') return 'más';
     for (final entry in pack.operatorWords.entries) {
       if (entry.value == 'PLUS') {
         return entry.key;

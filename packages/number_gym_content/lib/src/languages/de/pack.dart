@@ -15,6 +15,7 @@ LanguagePack buildGermanPack() {
     locale: 'de-DE',
     textDirection: TextDirection.ltr,
     numberWordsConverter: _numberToGerman,
+    numberWordsVariants: _germanNumberVariants,
     timeWordsConverter: _timeToGerman,
     numberLexicon: _germanLexicon,
     timeLexicon: _germanTimeLexicon,
@@ -93,33 +94,41 @@ String _numberToGerman(int value) {
   return value.toString();
 }
 
+String _germanHour(int hour) => hour == 1 ? 'ein' : _numberToGerman(hour);
+
 String _timeToGerman(TimeValue time) {
+  final hour = time.hour;
   final minute = time.minute;
-  if (time.hour == 0 && minute == 0) {
-    return 'Mitternacht';
+  if (hour == 0 && minute == 0) return 'Mitternacht';
+  if (hour == 12 && minute == 0) return 'Mittag';
+  final words = _germanHour(hour);
+  if (minute == 0) return '$words Uhr';
+  if (minute == 45 && hour == 23) return 'Viertel vor Mitternacht';
+  if (hour >= 12 || hour == 0) return '$words Uhr ${_numberToGerman(minute)}';
+  if (minute == 15) return 'Viertel nach ${_numberToGerman(hour)}';
+  if (minute == 30) return 'halb ${_numberToGerman(hour + 1)}';
+  if (minute == 45) return 'Viertel vor ${_numberToGerman(hour + 1)}';
+  return '$words Uhr ${_numberToGerman(minute)}';
+}
+
+Iterable<String> _germanNumberVariants(int value) sync* {
+  final words = _numberToGerman(value);
+  yield words
+      .replaceAllMapped(
+        RegExp(r'hundert|tausend|und'),
+        (m) => ' ${m.group(0)} ',
+      )
+      .replaceAll(RegExp(r' +'), ' ')
+      .trim();
+  yield words
+      .replaceAll('ä', 'ae')
+      .replaceAll('ö', 'oe')
+      .replaceAll('ü', 'ue')
+      .replaceAll('ß', 'ss');
+  if (words.startsWith('einhundert') || words.startsWith('eintausend')) {
+    yield words.substring(3);
   }
-  if (time.hour == 12 && minute == 0) {
-    return 'Mittag';
-  }
-  final hourWords = _numberToGerman(time.hour);
-  if (minute == 0) {
-    return '$hourWords uhr';
-  }
-  if (minute == 15) {
-    return 'viertel nach $hourWords';
-  }
-  if (minute == 30) {
-    return 'halb nach $hourWords';
-  }
-  if (minute == 45) {
-    final nextHour = (time.hour + 1) % 24;
-    if (nextHour == 0) {
-      return 'viertel vor Mitternacht';
-    }
-    return 'viertel vor ${_numberToGerman(nextHour)}';
-  }
-  final minuteWords = _numberToGerman(minute);
-  return '$hourWords $minuteWords';
+  if (value == 1000) yield 'tausend';
 }
 
 const _germanLexicon = NumberLexicon(
