@@ -53,8 +53,6 @@ void main() {
               correctAnswer: 'veinticinco',
             ),
             accentColor: Colors.red,
-            successAssetPrefix: 'assets/animations/success/',
-            fallbackSuccessAsset: 'assets/animations/success/Success.json',
           ),
         ),
       ),

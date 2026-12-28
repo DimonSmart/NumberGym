@@ -1,3 +1,4 @@
+import 'five_mascot.dart';
 import 'dart:async';
 
 import 'package:audioplayers/audioplayers.dart';
@@ -254,7 +255,13 @@ class _CelebrationOverlayState extends State<CelebrationOverlay> {
                                   maxWidth: mediaSize,
                                   maxHeight: mediaSize,
                                 ),
-                                child: _buildMediaContent(theme),
+                                child: RewardWithFive(
+                                  action: widget.celebration.counter.isOdd
+                                      ? FiveAction.highFive
+                                      : FiveAction.medal,
+                                  size: mediaSize,
+                                  art: _buildMediaContent(theme),
+                                ),
                               ),
                             ),
                           ],

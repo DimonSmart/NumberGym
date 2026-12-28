@@ -1,3 +1,4 @@
+import '../widgets/five_mascot.dart';
 import 'dart:async';
 import 'dart:math' as math;
 
@@ -44,9 +45,6 @@ class _TrainingScreenState extends State<TrainingScreen>
   bool _stoppingTraining = false;
   bool _allowSystemPop = false;
 
-  static const String _successAnimationPrefix = 'assets/animations/success/';
-  static const String _fallbackSuccessAnimation =
-      'assets/animations/success/Success.json';
   static const Duration _overlayTransition = Duration(milliseconds: 200);
   static const Duration _autoSimulationTickDelay = Duration(milliseconds: 90);
   static const Duration _autoSimulationAfterFeedbackDelay = Duration(
@@ -62,8 +60,7 @@ class _TrainingScreenState extends State<TrainingScreen>
   final math.Random _random = math.Random();
   late final AnimationController _sliderPeekController;
 
-  List<SliderPeekAsset> _sliderAssets = const [];
-  SliderPeekAsset? _activeSliderAsset;
+  FiveAction? _peekAction;
   Animation<Offset>? _sliderPeekAnimation;
   bool _sliderPeekRunning = false;
   int _lastObservedSessionCards = -1;
@@ -96,7 +93,6 @@ class _TrainingScreenState extends State<TrainingScreen>
       duration: sliderPeekMoveDuration,
     );
     _initializeAndStart();
-    unawaited(_loadSliderAssets());
   }
 
   @override
@@ -135,21 +131,6 @@ class _TrainingScreenState extends State<TrainingScreen>
     }
   }
 
-  Future<void> _loadSliderAssets() async {
-    try {
-      final parsed = await loadSliderPeekAssets();
-      if (!mounted) return;
-      setState(() {
-        _sliderAssets = parsed;
-      });
-    } catch (_) {
-      if (!mounted) return;
-      setState(() {
-        _sliderAssets = const [];
-      });
-    }
-  }
-
   void _trackSessionProgress({
     required int cardsCompleted,
     required bool canShowPeek,
@@ -185,22 +166,17 @@ class _TrainingScreenState extends State<TrainingScreen>
   Future<void> _tryShowPendingPeek() async {
     if (_sliderPeekRunning) return;
     if (_pendingPeekMilestone <= _lastShownPeekMilestone) return;
-    if (_sliderAssets.isEmpty) return;
 
     final day = DateTime.now().toIso8601String().substring(0, 10);
-    final selected =
-        _sliderAssets[rewardMediaIndex(
-          day,
-          _controller.dailyCardsCompleted ~/ 10,
-          _sliderAssets.length,
-        )];
+    final wave =
+        rewardMediaIndex(day, _controller.dailyCardsCompleted ~/ 10, 2) == 0;
     final animation = createSliderPeekAnimation(
       controller: _sliderPeekController,
-      clockPosition: selected.clockPosition,
+      clockPosition: wave ? 3 : 9,
     );
 
     setState(() {
-      _activeSliderAsset = selected;
+      _peekAction = wave ? FiveAction.wave : FiveAction.flex;
       _sliderPeekAnimation = animation;
       _sliderPeekRunning = true;
       _lastShownPeekMilestone = _pendingPeekMilestone;
@@ -215,7 +191,7 @@ class _TrainingScreenState extends State<TrainingScreen>
     } finally {
       if (mounted) {
         setState(() {
-          _activeSliderAsset = null;
+          _peekAction = null;
           _sliderPeekAnimation = null;
           _sliderPeekRunning = false;
         });
@@ -490,14 +466,14 @@ class _TrainingScreenState extends State<TrainingScreen>
   }
 
   Widget _buildSliderPeekOverlay(BuildContext context) {
-    final asset = _activeSliderAsset;
+    final action = _peekAction;
     final animation = _sliderPeekAnimation;
-    if (asset == null || animation == null) {
+    if (action == null || animation == null) {
       return const SizedBox.shrink();
     }
     return SliderPeekOverlay(
-      assetPath: asset.assetPath,
-      clockPosition: asset.clockPosition,
+      action: action,
+      clockPosition: action == FiveAction.wave ? 3 : 9,
       animation: animation,
     );
   }
@@ -523,8 +499,11 @@ class _TrainingScreenState extends State<TrainingScreen>
                 key: ValueKey(feedback),
                 feedback: feedback,
                 accentColor: feedbackViewModel.overlayColor,
-                successAssetPrefix: _successAnimationPrefix,
-                fallbackSuccessAsset: _fallbackSuccessAnimation,
+                action: feedbackAction(
+                  feedback.outcome,
+                  _controller.dailyCardsCompleted,
+                  speech: _controller.state.currentTask is SpeakState,
+                ),
                 animationSize: _resolveOverlayAnimationSize(context),
               )
             : const SizedBox.shrink(key: ValueKey('feedback-hidden')),

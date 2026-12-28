@@ -1,3 +1,4 @@
+import 'five_mascot.dart';
 import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
@@ -153,7 +154,21 @@ class _SessionSummaryCardState extends State<_SessionSummaryCard> {
         final content = Column(
           mainAxisSize: MainAxisSize.min,
           children: [
-            _buildSessionImage(theme, selectedImage, imageSize),
+            widget.stats.earnedSessionReward
+                ? RewardWithFive(
+                    size: imageSize,
+                    action:
+                        rewardMediaIndex(
+                              widget.stats.dayKey,
+                              widget.stats.sessionsCompletedToday,
+                              2,
+                            ) ==
+                            0
+                        ? FiveAction.skipRope
+                        : FiveAction.lift,
+                    art: _buildSessionImage(theme, selectedImage, imageSize),
+                  )
+                : _buildSessionImage(theme, selectedImage, imageSize),
             const SizedBox(height: 16),
             Text(
               widget.stats.courseCompleted

@@ -1,3 +1,4 @@
+import '../../../training/ui/widgets/five_mascot.dart';
 import 'dart:async';
 import 'dart:math' as math;
 
@@ -276,11 +277,9 @@ class _IntroScreenState extends State<IntroScreen> {
     return Column(
       mainAxisSize: MainAxisSize.min,
       children: [
-        Image.asset(
-          'assets/images/app_icon_transparent.png',
-          width: heroImageWidth,
-          fit: BoxFit.contain,
-          filterQuality: FilterQuality.high,
+        SizedBox.square(
+          dimension: heroImageWidth,
+          child: const FiveMascot(FiveAction.idle),
         ),
         const SizedBox(height: 16),
         _buildDailyPlanActionCard(theme, context),

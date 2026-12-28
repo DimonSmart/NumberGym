@@ -1,20 +1,8 @@
+import 'five_mascot.dart';
 import 'package:flutter/material.dart';
-import 'package:flutter/services.dart';
-
-final RegExp _sliderAssetPattern = RegExp(
-  r'^assets/images/sliders/(\d+)_.*\.(png|jpg|jpeg|webp)$',
-  caseSensitive: false,
-);
 
 const Duration sliderPeekMoveDuration = Duration(milliseconds: 500);
 const Duration sliderPeekHoldDuration = Duration(milliseconds: 500);
-
-class SliderPeekAsset {
-  const SliderPeekAsset({required this.assetPath, required this.clockPosition});
-
-  final String assetPath;
-  final int clockPosition;
-}
 
 class SliderPeekPlacement {
   const SliderPeekPlacement({
@@ -24,25 +12,6 @@ class SliderPeekPlacement {
 
   final Alignment alignment;
   final Offset hiddenOffset;
-}
-
-Future<List<SliderPeekAsset>> loadSliderPeekAssets({
-  AssetBundle? assetBundle,
-}) async {
-  final bundle = assetBundle ?? rootBundle;
-  final manifest = await AssetManifest.loadFromAssetBundle(bundle);
-  final parsed = <SliderPeekAsset>[];
-  for (final asset in manifest.listAssets()) {
-    final match = _sliderAssetPattern.firstMatch(asset);
-    if (match == null) continue;
-    final clockPosition = int.tryParse(match.group(1)!);
-    if (clockPosition == null || clockPosition < 0 || clockPosition > 11) {
-      continue;
-    }
-    parsed.add(SliderPeekAsset(assetPath: asset, clockPosition: clockPosition));
-  }
-  parsed.sort((a, b) => a.assetPath.compareTo(b.assetPath));
-  return parsed;
 }
 
 SliderPeekPlacement sliderPeekPlacementForClockPosition(int clockPosition) {
@@ -150,12 +119,12 @@ Size resolveSliderPeekSize(BuildContext context) {
 class SliderPeekOverlay extends StatelessWidget {
   const SliderPeekOverlay({
     super.key,
-    required this.assetPath,
+    required this.action,
     required this.clockPosition,
     required this.animation,
   });
 
-  final String assetPath;
+  final FiveAction action;
   final int clockPosition;
   final Animation<Offset> animation;
 
@@ -170,10 +139,12 @@ class SliderPeekOverlay extends StatelessWidget {
           width: sliderSize.width,
           height: sliderSize.height,
           child: SlideTransition(
-            position: animation,
+            position: MediaQuery.disableAnimationsOf(context)
+                ? const AlwaysStoppedAnimation(Offset.zero)
+                : animation,
             child: ClipRRect(
               borderRadius: BorderRadius.circular(12),
-              child: Image.asset(assetPath, fit: BoxFit.contain),
+              child: FiveMascot(action),
             ),
           ),
         ),
